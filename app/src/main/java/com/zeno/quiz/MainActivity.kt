@@ -9,6 +9,8 @@ import android.content.Intent
 import android.content.IntentFilter
 import android.content.SharedPreferences
 import android.content.pm.ActivityInfo
+import android.content.res.Configuration
+import android.graphics.Outline
 import android.graphics.Color
 import android.graphics.Typeface
 import android.graphics.drawable.GradientDrawable
@@ -21,6 +23,7 @@ import android.os.Environment
 import android.provider.Settings
 import android.view.Gravity
 import android.view.View
+import android.view.ViewOutlineProvider
 import android.widget.Button
 import android.widget.ImageView
 import android.widget.LinearLayout
@@ -45,6 +48,9 @@ class MainActivity : Activity() {
     private lateinit var prefs: SharedPreferences
     private var lang = "ar"
     private var soundOn = true
+    private var themeMode = "system" // system | light | dark
+    private var screen = "home" // home | settings | quiz | result
+    private lateinit var rootView: LinearLayout
     private val categories = mutableListOf<Category>()
 
     // ---------- ui ----------
@@ -100,6 +106,44 @@ class MainActivity : Activity() {
         const val UPDATE_URL = "https://api.github.com/repos/mokni3009-prog/ZenoQuiz/releases/latest"
     }
 
+
+    // ---------- theme palette (white light / navy dark, gold identity) ----------
+    private val isDark: Boolean get() = when (themeMode) {
+        "dark" -> true
+        "light" -> false
+        else -> (resources.configuration.uiMode and Configuration.UI_MODE_NIGHT_MASK) ==
+            Configuration.UI_MODE_NIGHT_YES
+    }
+    private val bgColor get() = if (isDark) NAVY else WHITE
+    private val surfaceColor get() = if (isDark) SURFACE else 0xFFF4F7FC.toInt()
+    private val surface2Color get() = if (isDark) SURFACE2 else WHITE
+    private val textColor get() = if (isDark) WHITE else NAVY
+    private val mutedColor get() = if (isDark) MUTED else 0xFF5A6B84.toInt()
+    private val borderColor get() = if (isDark) 0xFF33497A.toInt() else 0xFFC9D6EA.toInt()
+    private val goldText get() = if (isDark) GOLD else 0xFF9A6B00.toInt()
+
+    /** Soft shadow: clear on white, toned down in dark mode. */
+    private fun applyShadow(view: View, radiusDp: Int) {
+        view.elevation = dp(if (isDark) 3 else 6).toFloat()
+        view.outlineProvider = object : ViewOutlineProvider() {
+            override fun getOutline(v: View, outline: Outline) {
+                outline.setRoundRect(0, 0, v.width, v.height, dp(radiusDp).toFloat())
+            }
+        }
+        view.clipToOutline = false
+        if (view is Button) {
+            view.stateListAnimator = null
+            view.setOnTouchListener { v, e ->
+                when (e.actionMasked) {
+                    android.view.MotionEvent.ACTION_DOWN -> v.translationZ = dp(3).toFloat()
+                    android.view.MotionEvent.ACTION_UP,
+                    android.view.MotionEvent.ACTION_CANCEL -> v.translationZ = 0f
+                }
+                false
+            }
+        }
+    }
+
     private fun s(ar: String, fr: String, en: String) = when (lang) { "fr" -> fr; "en" -> en; else -> ar }
     private fun credit() = s("طوّر التطبيق: $DEVELOPER",
         "Application développée par : $DEVELOPER",
@@ -111,21 +155,27 @@ class MainActivity : Activity() {
         prefs = getSharedPreferences("zeno_quiz", MODE_PRIVATE)
         lang = prefs.getString("lang", "ar") ?: "ar"
         soundOn = prefs.getBoolean("sound", true)
+        themeMode = prefs.getString("theme", "system") ?: "system"
         loadQuestions()
 
         val root = LinearLayout(this).apply {
             orientation = LinearLayout.VERTICAL
-            setBackgroundColor(NAVY)
+            setBackgroundColor(bgColor)
+            clipChildren = false; clipToPadding = false
         }
-        val scroll = ScrollView(this).apply { isFillViewport = true }
+        rootView = root
+        val scroll = ScrollView(this).apply {
+            isFillViewport = true; clipChildren = false; clipToPadding = false
+        }
         content = LinearLayout(this).apply {
             orientation = LinearLayout.VERTICAL
+            clipChildren = false; clipToPadding = false
             val p = dp(18); setPadding(p, p, p, p)
         }
         scroll.addView(content, LinearLayout.LayoutParams(-1, -2))
         root.addView(scroll, LinearLayout.LayoutParams(-1, 0, 1f))
         creditView = TextView(this).apply {
-            text = credit(); setTextColor(MUTED); textSize = 13f
+            text = credit(); setTextColor(mutedColor); textSize = 13f
             gravity = Gravity.CENTER; setPadding(dp(8), dp(8), dp(8), dp(12))
         }
         root.addView(creditView, LinearLayout.LayoutParams(-1, -2))
@@ -140,6 +190,19 @@ class MainActivity : Activity() {
         }
         showHome()
         checkForUpdate(silent = true)
+    }
+
+    override fun onConfigurationChanged(newConfig: Configuration) {
+        super.onConfigurationChanged(newConfig)
+        if (themeMode == "system") {
+            rootView.setBackgroundColor(bgColor)
+            creditView.setTextColor(mutedColor)
+            when (screen) {
+                "home" -> showHome()
+                "settings" -> showSettings()
+                // quiz/result pick the new palette on the next screen; timer untouched
+            }
+        }
     }
 
     override fun onPause() {
@@ -194,10 +257,11 @@ class MainActivity : Activity() {
     private fun card(): LinearLayout = LinearLayout(this).apply {
         orientation = LinearLayout.VERTICAL
         background = GradientDrawable().apply {
-            setColor(SURFACE); cornerRadius = dp(18).toFloat()
-            setStroke(dp(1), 0xFF33497A.toInt())
+            setColor(surfaceColor); cornerRadius = dp(18).toFloat()
+            setStroke(dp(1), borderColor)
         }
         val p = dp(16); setPadding(p, p, p, p)
+        applyShadow(this, 18)
     }
     private fun label(text: String, size: Float, color: Int, bold: Boolean = false,
                       gravity: Int = Gravity.CENTER): TextView = TextView(this).apply {
@@ -211,14 +275,16 @@ class MainActivity : Activity() {
         background = GradientDrawable().apply { setColor(GOLD); cornerRadius = dp(14).toFloat() }
         setPadding(dp(16), dp(12), dp(16), dp(12))
         isAllCaps = false
+        applyShadow(this, 14)
     }
     private fun ghostButton(text: String): Button = Button(this).apply {
-        this.text = text; textSize = 15f; setTextColor(GOLD)
+        this.text = text; textSize = 15f; setTextColor(goldText)
         background = GradientDrawable().apply {
-            setColor(SURFACE2); cornerRadius = dp(14).toFloat(); setStroke(dp(1), GOLD)
+            setColor(surface2Color); cornerRadius = dp(14).toFloat(); setStroke(dp(1), GOLD)
         }
         setPadding(dp(12), dp(10), dp(12), dp(10))
         isAllCaps = false
+        applyShadow(this, 14)
     }
     private fun spacer(h: Int) = View(this).apply {
         layoutParams = LinearLayout.LayoutParams(-1, dp(h))
@@ -243,13 +309,20 @@ class MainActivity : Activity() {
     }
 
     // ---------- home ----------
+    private fun refreshChrome() {
+        rootView.setBackgroundColor(bgColor)
+        creditView.text = credit()
+        creditView.setTextColor(mutedColor)
+        content.layoutDirection = if (lang == "ar") View.LAYOUT_DIRECTION_RTL else View.LAYOUT_DIRECTION_LTR
+    }
+
     private fun showHome() {
+        screen = "home"
         inQuiz = false
         timer?.cancel()
         current = null
         content.removeAllViews()
-        creditView.text = credit()
-        content.layoutDirection = if (lang == "ar") View.LAYOUT_DIRECTION_RTL else View.LAYOUT_DIRECTION_LTR
+        refreshChrome()
 
         val logo = ImageView(this).apply {
             setImageResource(R.drawable.logo)
@@ -259,34 +332,15 @@ class MainActivity : Activity() {
         }
         content.addView(logo)
         content.addView(spacer(10))
-        content.addView(label("Zeno Quiz", 34f, GOLD, bold = true))
+        content.addView(label("Zeno Quiz", 34f, goldText, bold = true))
         content.addView(label(
             s("100 سؤال • 5 أصناف • تحدّى روحك", "100 questions • 5 catégories • À vous de jouer",
-              "100 questions • 5 categories • Challenge yourself"), 15f, MUTED))
+              "100 questions • 5 categories • Challenge yourself"), 15f, mutedColor))
         content.addView(spacer(16))
 
-        // language + sound row
-        val row = LinearLayout(this).apply { orientation = LinearLayout.HORIZONTAL; gravity = Gravity.CENTER }
-        for ((code, name) in listOf("ar" to "العربية", "fr" to "Français", "en" to "English")) {
-            val b = if (lang == code) goldButton(name) else ghostButton(name)
-            b.textSize = 14f
-            b.setOnClickListener {
-                lang = code; prefs.edit().putString("lang", code).apply(); showHome()
-            }
-            row.addView(b, LinearLayout.LayoutParams(0, -2, 1f).apply { setMargins(dp(4), 0, dp(4), 0) })
-        }
-        content.addView(row)
-        content.addView(spacer(10))
-        val soundBtn = ghostButton(
-            if (soundOn) s("🔊 الصوت: محلول", "🔊 Son : activé", "🔊 Sound: on")
-            else s("🔇 الصوت: مسكّر", "🔇 Son : coupé", "🔇 Sound: off"))
-        soundBtn.setOnClickListener {
-            soundOn = !soundOn
-            prefs.edit().putBoolean("sound", soundOn).apply()
-            if (soundOn) playMusic(R.raw.music_general) else stopMusic()
-            showHome()
-        }
-        content.addView(soundBtn)
+        val settingsBtn = ghostButton(s("⚙ الإعدادات", "⚙ Paramètres", "⚙ Settings"))
+        settingsBtn.setOnClickListener { showSettings() }
+        content.addView(settingsBtn)
         content.addView(spacer(18))
 
         for (cat in categories) {
@@ -294,7 +348,7 @@ class MainActivity : Activity() {
             val stars = prefs.getInt("stars_${cat.id}", 0)
             val progress = prefs.getInt("progress_${cat.id}", 0)
             val c = card()
-            c.addView(label(cat.names[lang] ?: cat.id, 21f, WHITE, bold = true,
+            c.addView(label(cat.names[lang] ?: cat.id, 21f, textColor, bold = true,
                 gravity = if (lang == "ar") Gravity.RIGHT else Gravity.LEFT))
             val info = StringBuilder()
             info.append(s("20 سؤال", "20 questions", "20 questions"))
@@ -306,7 +360,7 @@ class MainActivity : Activity() {
                 info.append("\n").append(s("تقدم محفوظ: السؤال ", "Progression sauvée : question ",
                     "Saved progress: question ")).append(progress + 1).append("/20")
             }
-            c.addView(label(info.toString(), 14f, MUTED,
+            c.addView(label(info.toString(), 14f, mutedColor,
                 gravity = if (lang == "ar") Gravity.RIGHT else Gravity.LEFT))
             c.addView(spacer(10))
             val play = goldButton(
@@ -329,8 +383,77 @@ class MainActivity : Activity() {
         content.addView(updateBtn)
         content.addView(spacer(8))
         content.addView(label(
-            s("النسخة ", "Version ", "Version ") + versionName(), 13f, MUTED))
+            s("النسخة ", "Version ", "Version ") + versionName(), 13f, mutedColor))
         playMusic(R.raw.music_general)
+    }
+
+
+    // ---------- settings ----------
+    private fun showSettings() {
+        screen = "settings"
+        inQuiz = false
+        timer?.cancel()
+        content.removeAllViews()
+        refreshChrome()
+        content.addView(label(s("⚙ الإعدادات", "⚙ Paramètres", "⚙ Settings"), 28f, goldText, bold = true))
+        content.addView(spacer(18))
+
+        fun sectionTitle(text: String) {
+            content.addView(label(text, 18f, textColor, bold = true,
+                gravity = if (lang == "ar") Gravity.RIGHT else Gravity.LEFT))
+            content.addView(spacer(8))
+        }
+        fun choiceRow(options: List<Pair<String, String>>, selected: String, onPick: (String) -> Unit) {
+            val row = LinearLayout(this).apply {
+                orientation = LinearLayout.HORIZONTAL; gravity = Gravity.CENTER
+                clipChildren = false; clipToPadding = false
+            }
+            for ((code, name) in options) {
+                val b = if (selected == code) goldButton(name) else ghostButton(name)
+                b.textSize = 14f
+                b.setOnClickListener { onPick(code) }
+                row.addView(b, LinearLayout.LayoutParams(0, -2, 1f).apply {
+                    setMargins(dp(4), dp(4), dp(4), dp(4))
+                })
+            }
+            content.addView(row)
+            content.addView(spacer(18))
+        }
+
+        sectionTitle(s("اللغة", "Langue", "Language"))
+        choiceRow(listOf("ar" to "العربية", "fr" to "Français", "en" to "English"), lang) { code ->
+            lang = code
+            prefs.edit().putString("lang", code).apply()
+            showSettings() // applies immediately, RTL for Arabic
+        }
+
+        sectionTitle(s("الوضع الداكن", "Mode sombre", "Dark mode"))
+        choiceRow(listOf(
+            "light" to s("فاتح", "Clair", "Light"),
+            "dark" to s("داكن", "Sombre", "Dark"),
+            "system" to s("حسب النظام", "Système", "System")
+        ), themeMode) { mode ->
+            themeMode = mode
+            prefs.edit().putString("theme", mode).apply()
+            showSettings() // repaint with the new palette, no flicker
+        }
+
+        sectionTitle(s("الصوت", "Son", "Sound"))
+        val soundBtn = ghostButton(
+            if (soundOn) s("🔊 الصوت: محلول", "🔊 Son : activé", "🔊 Sound: on")
+            else s("🔇 الصوت: مسكّر", "🔇 Son : coupé", "🔇 Sound: off"))
+        soundBtn.setOnClickListener {
+            soundOn = !soundOn
+            prefs.edit().putBoolean("sound", soundOn).apply()
+            if (soundOn) playMusic(R.raw.music_general) else stopMusic()
+            showSettings()
+        }
+        content.addView(soundBtn)
+        content.addView(spacer(22))
+
+        val back = goldButton(s("ارجع", "Retour", "Back"))
+        back.setOnClickListener { showHome() }
+        content.addView(back)
     }
 
     private fun versionName(): String = try {
@@ -380,13 +503,13 @@ class MainActivity : Activity() {
         remainingMs = 30_000L
         val q = cat.questions[index]
         shuffled = (0..3).shuffled()
+        screen = "quiz"
         content.removeAllViews()
-        creditView.text = credit()
-        content.layoutDirection = if (lang == "ar") View.LAYOUT_DIRECTION_RTL else View.LAYOUT_DIRECTION_LTR
+        refreshChrome()
 
         // header: category, question number, score, sound
         val header = LinearLayout(this).apply { orientation = LinearLayout.HORIZONTAL; gravity = Gravity.CENTER_VERTICAL }
-        header.addView(label(cat.names[lang] ?: cat.id, 16f, GOLD, bold = true),
+        header.addView(label(cat.names[lang] ?: cat.id, 16f, goldText, bold = true),
             LinearLayout.LayoutParams(0, -2, 1f))
         val soundBtn = ghostButton(if (soundOn) "🔊" else "🔇")
         soundBtn.textSize = 16f
@@ -402,14 +525,14 @@ class MainActivity : Activity() {
 
         val meta = LinearLayout(this).apply { orientation = LinearLayout.HORIZONTAL }
         meta.addView(label(
-            s("السؤال ", "Question ", "Question ") + (index + 1) + "/20", 15f, MUTED),
+            s("السؤال ", "Question ", "Question ") + (index + 1) + "/20", 15f, mutedColor),
             LinearLayout.LayoutParams(0, -2, 1f))
-        scoreView = label(s("النقاط: ", "Score : ", "Score: ") + score, 16f, GOLD, bold = true)
+        scoreView = label(s("النقاط: ", "Score : ", "Score: ") + score, 16f, goldText, bold = true)
         meta.addView(scoreView)
         content.addView(meta)
         content.addView(spacer(8))
 
-        timerView = label("30", 26f, WHITE, bold = true)
+        timerView = label("30", 26f, textColor, bold = true)
         content.addView(timerView)
         timerBar = ProgressBar(this, null, android.R.attr.progressBarStyleHorizontal).apply {
             max = 30_000; progress = 30_000
@@ -419,7 +542,7 @@ class MainActivity : Activity() {
         content.addView(spacer(16))
 
         val qCard = card()
-        qCard.addView(label(q.text[lang] ?: "", 21f, WHITE, bold = true))
+        qCard.addView(label(q.text[lang] ?: "", 21f, textColor, bold = true))
         content.addView(qCard)
         content.addView(spacer(16))
 
@@ -428,12 +551,13 @@ class MainActivity : Activity() {
             val optIndex = shuffled[pos]
             val b = Button(this).apply {
                 text = q.options[optIndex][lang] ?: ""
-                textSize = 17f; setTextColor(WHITE); isAllCaps = false
+                textSize = 17f; setTextColor(textColor); isAllCaps = false
                 gravity = Gravity.CENTER
                 background = GradientDrawable().apply {
-                    setColor(SURFACE2); cornerRadius = dp(14).toFloat(); setStroke(dp(1), 0xFF33497A.toInt())
+                    setColor(surface2Color); cornerRadius = dp(14).toFloat(); setStroke(dp(1), borderColor)
                 }
                 setPadding(dp(14), dp(14), dp(14), dp(14))
+                applyShadow(this, 14)
                 setOnClickListener { answer(pos) }
             }
             optionButtons.add(b)
@@ -456,7 +580,7 @@ class MainActivity : Activity() {
         content.addView(life)
         content.addView(spacer(14))
 
-        explanationView = label("", 15f, MUTED).apply { visibility = View.GONE }
+        explanationView = label("", 15f, mutedColor).apply { visibility = View.GONE }
         content.addView(explanationView)
         content.addView(spacer(10))
         nextButton = goldButton(
@@ -485,7 +609,7 @@ class MainActivity : Activity() {
                 remainingMs = millisUntilFinished
                 val sec = (millisUntilFinished + 999) / 1000
                 timerView?.text = sec.toString()
-                timerView?.setTextColor(if (sec <= 5) RED else WHITE)
+                timerView?.setTextColor(if (sec <= 5) RED else textColor)
                 timerBar?.progress = millisUntilFinished.toInt()
             }
             override fun onFinish() {
@@ -538,12 +662,15 @@ class MainActivity : Activity() {
             val color = when {
                 i == correctPos -> GREEN
                 i == pos -> RED
-                else -> SURFACE2
+                else -> surface2Color
             }
+            if (i == correctPos || i == pos) b.setTextColor(WHITE)
             b.background = GradientDrawable().apply {
                 setColor(color); cornerRadius = dp(14).toFloat()
                 if (i == correctPos || i == pos) setStroke(dp(2), WHITE)
+                else setStroke(dp(1), borderColor)
             }
+            applyShadow(b, 14)
             if (i != correctPos && i != pos) b.alpha = 0.55f
         }
         val head = when {
@@ -584,9 +711,9 @@ class MainActivity : Activity() {
             .apply()
         clearProgress(cat.id)
 
+        screen = "result"
         content.removeAllViews()
-        creditView.text = credit()
-        content.layoutDirection = if (lang == "ar") View.LAYOUT_DIRECTION_RTL else View.LAYOUT_DIRECTION_LTR
+        refreshChrome()
         val logo = ImageView(this).apply {
             setImageResource(R.drawable.logo)
             layoutParams = LinearLayout.LayoutParams(dp(110), dp(110)).apply {
@@ -595,15 +722,15 @@ class MainActivity : Activity() {
         }
         content.addView(logo)
         content.addView(spacer(10))
-        content.addView(label(cat.names[lang] ?: cat.id, 24f, GOLD, bold = true))
-        content.addView(label(starsText(stars), 44f, GOLD))
+        content.addView(label(cat.names[lang] ?: cat.id, 24f, goldText, bold = true))
+        content.addView(label(starsText(stars), 44f, goldText))
         content.addView(spacer(12))
         val c = card()
-        c.addView(label(s("النقاط: ", "Score : ", "Score: ") + score, 24f, WHITE, bold = true))
+        c.addView(label(s("النقاط: ", "Score : ", "Score: ") + score, 24f, textColor, bold = true))
         c.addView(spacer(8))
         c.addView(label(
             s("✅ صحيح: ", "✅ Correctes : ", "✅ Correct: ") + correctCount +
-            s("    ❌ غالط: ", "    ❌ Fausses : ", "    ❌ Wrong: ") + wrongCount, 17f, MUTED))
+            s("    ❌ غالط: ", "    ❌ Fausses : ", "    ❌ Wrong: ") + wrongCount, 17f, mutedColor))
         content.addView(c)
         content.addView(spacer(18))
 
