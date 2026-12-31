@@ -19,6 +19,8 @@ import android.net.Uri
 import android.os.Build
 import android.os.Bundle
 import android.os.CountDownTimer
+import android.os.Handler
+import android.os.Looper
 import android.os.Environment
 import android.provider.Settings
 import android.view.Gravity
@@ -74,7 +76,9 @@ class MainActivity : Activity() {
     private var scoreView: TextView? = null
     private val optionButtons = mutableListOf<Button>()
     private var explanationView: TextView? = null
-    private var nextButton: Button? = null
+    // auto-advance after answering / timeout (no next button)
+    private val advanceHandler = Handler(Looper.getMainLooper())
+    private var advanceRunnable: Runnable? = null
     private var fiftyButton: Button? = null
     private var extraButton: Button? = null
     private var inQuiz = false
@@ -208,17 +212,21 @@ class MainActivity : Activity() {
     override fun onPause() {
         super.onPause()
         timer?.cancel()
+        cancelAdvance()
         music?.pause()
     }
 
     override fun onResume() {
         super.onResume()
         if (inQuiz && !answered && current != null) startTimer(remainingMs)
+        // answered before pausing: finish the feedback pause, then move on
+        if (inQuiz && answered && current != null && advanceRunnable == null) scheduleAdvance()
         if (soundOn && music != null) try { music?.start() } catch (_: Exception) {}
     }
 
     override fun onDestroy() {
         timer?.cancel()
+        cancelAdvance()
         music?.release(); tone?.release()
         try { unregisterReceiver(downloadReceiver) } catch (_: Exception) {}
         super.onDestroy()
@@ -320,6 +328,7 @@ class MainActivity : Activity() {
         screen = "home"
         inQuiz = false
         timer?.cancel()
+        cancelAdvance()
         current = null
         content.removeAllViews()
         refreshChrome()
@@ -393,6 +402,7 @@ class MainActivity : Activity() {
         screen = "settings"
         inQuiz = false
         timer?.cancel()
+        cancelAdvance()
         content.removeAllViews()
         refreshChrome()
         content.addView(label(s("⚙ الإعدادات", "⚙ Paramètres", "⚙ Settings"), 28f, goldText, bold = true))
@@ -490,6 +500,29 @@ class MainActivity : Activity() {
             .putBoolean("pextra_${cat.id}", extraUsed)
             .apply()
     }
+
+    /** After the colours/explanation show for a moment, go to the next
+     *  question (or the result screen after the last one) automatically. */
+    private fun scheduleAdvance() {
+        cancelAdvance()
+        val catAtSchedule = current ?: return
+        val indexAtSchedule = index
+        val r = Runnable {
+            advanceRunnable = null
+            if (!inQuiz || !answered || screen != "quiz") return@Runnable
+            if (current !== catAtSchedule || index != indexAtSchedule) return@Runnable
+            index++
+            saveProgress()
+            showQuestion()
+        }
+        advanceRunnable = r
+        advanceHandler.postDelayed(r, 2800)
+    }
+
+    private fun cancelAdvance() {
+        advanceRunnable?.let { advanceHandler.removeCallbacks(it) }
+        advanceRunnable = null
+    }
     private fun clearProgress(id: String) {
         prefs.edit().remove("progress_$id").remove("pscore_$id").remove("pcorrect_$id")
             .remove("pwrong_$id").remove("pfifty_$id").remove("pextra_$id").apply()
@@ -583,17 +616,6 @@ class MainActivity : Activity() {
         explanationView = label("", 15f, mutedColor).apply { visibility = View.GONE }
         content.addView(explanationView)
         content.addView(spacer(10))
-        nextButton = goldButton(
-            if (index == 19) s("شوف النتيجة", "Voir le résultat", "See result")
-            else s("السؤال اللي بعدو ←", "Question suivante →", "Next question →"))
-        nextButton!!.visibility = View.GONE
-        nextButton!!.setOnClickListener {
-            index++
-            saveProgress()
-            showQuestion()
-        }
-        content.addView(nextButton)
-        content.addView(spacer(10))
         val quit = ghostButton(s("ارجع للأصناف", "Retour aux catégories", "Back to categories"))
         quit.setOnClickListener { saveProgress(); showHome() }
         content.addView(quit)
@@ -680,7 +702,6 @@ class MainActivity : Activity() {
         }
         explanationView?.text = head + (q.explanation[lang] ?: "")
         explanationView?.visibility = View.VISIBLE
-        nextButton?.visibility = View.VISIBLE
         fiftyButton?.isEnabled = false
         extraButton?.isEnabled = false
         // progress points at next question once answered
@@ -691,6 +712,8 @@ class MainActivity : Activity() {
             .putBoolean("pfifty_${cat.id}", fiftyUsed)
             .putBoolean("pextra_${cat.id}", extraUsed)
             .apply()
+        // no next button: brief feedback pause, then move on by itself
+        scheduleAdvance()
     }
 
     // ---------- result ----------
@@ -698,6 +721,7 @@ class MainActivity : Activity() {
         val cat = current ?: return
         inQuiz = false
         timer?.cancel()
+        cancelAdvance()
         val stars = when {
             correctCount >= 16 -> 3
             correctCount >= 11 -> 2

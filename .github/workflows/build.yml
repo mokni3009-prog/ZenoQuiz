@@ -44,24 +44,24 @@ jobs:
       - name: Verify APK
         run: |
           APK=$(find app/build/outputs/apk/release -name "*.apk" | head -1)
-          cp "$APK" ZenoQuiz-v1.0.1-universal.apk
-          echo "APK=ZenoQuiz-v1.0.1-universal.apk" >> "$GITHUB_ENV"
-          ls -la ZenoQuiz-v1.0.1-universal.apk
-          "$ANDROID_HOME/build-tools/36.0.0/aapt" dump badging ZenoQuiz-v1.0.1-universal.apk | head -20
-          "$ANDROID_HOME/build-tools/36.0.0/apksigner" verify --print-certs ZenoQuiz-v1.0.1-universal.apk | head -10
-          sha256sum ZenoQuiz-v1.0.1-universal.apk | tee ZenoQuiz-v1.0.1-universal.apk.sha256
+          cp "$APK" ZenoQuiz-v1.0.2-universal.apk
+          echo "APK=ZenoQuiz-v1.0.2-universal.apk" >> "$GITHUB_ENV"
+          ls -la ZenoQuiz-v1.0.2-universal.apk
+          "$ANDROID_HOME/build-tools/36.0.0/aapt" dump badging ZenoQuiz-v1.0.2-universal.apk | head -20
+          "$ANDROID_HOME/build-tools/36.0.0/apksigner" verify --print-certs ZenoQuiz-v1.0.2-universal.apk | head -10
+          sha256sum ZenoQuiz-v1.0.2-universal.apk | tee ZenoQuiz-v1.0.2-universal.apk.sha256
       - uses: actions/upload-artifact@v4
         with:
           name: ZenoQuiz-APK
           path: |
             ${{ env.APK }}
             ${{ env.APK }}.sha256
-      - name: Publish Release v1.0.1
+      - name: Publish Release v1.0.2
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          if gh release view v1.0.1 > /dev/null 2>&1; then
-            gh release upload v1.0.1 "$APK" "$APK.sha256" --clobber
+          if gh release view v1.0.2 > /dev/null 2>&1; then
+            gh release upload v1.0.2 "$APK" "$APK.sha256" --clobber
           else
-            gh release create v1.0.1 "$APK" "$APK.sha256" --title "Zeno Quiz v1.0.1" --notes "Zeno Quiz v1.0.1 — ظل على الأزرار وخانات الإجابات، خلفية بيضاء مع دارك مود (فاتح/داكن/حسب النظام)، قائمة إعدادات فيها تغيير اللغة والوضع الداكن والصوت. طوّر التطبيق: mouhamed belhaj Hammouda"
+            gh release create v1.0.2 "$APK" "$APK.sha256" --title "Zeno Quiz v1.0.2" --notes "Zeno Quiz v1.0.2 — الانتقال للسؤال التالي وحدو بعد الإجابة بلا زر التالي، وانتهاء الوقت بلا إجابة يتحسب غالط (-1) ويمر للسؤال التالي وحدو. طوّر التطبيق: mouhamed belhaj Hammouda"
           fi
