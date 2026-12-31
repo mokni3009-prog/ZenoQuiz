@@ -222,13 +222,14 @@ class MainActivity : Activity() {
      * Golden stars celebration overlay (3-star result only): light drawn
      * particles falling and fading for about 2.6 s, never blocks touches.
      */
+    private data class CelebrationStar(val x: Float, val delay: Long, val size: Float,
+                                       val drift: Float, val spin: Float, val gold: Boolean)
+
     private inner class StarsCelebrationView : View(this@MainActivity) {
-        private data class Star(val x: Float, val delay: Long, val size: Float,
-                                val drift: Float, val spin: Float, val gold: Boolean)
         private val paint = Paint(Paint.ANTI_ALIAS_FLAG).apply { style = Paint.Style.FILL }
         private val starPath = Path()
         private val stars = List(42) {
-            Star(Random.nextFloat(), Random.nextLong(0, 700),
+            CelebrationStar(Random.nextFloat(), Random.nextLong(0, 700),
                 0.5f + Random.nextFloat(), (Random.nextFloat() - 0.5f) * 0.16f,
                 (Random.nextFloat() - 0.5f) * 260f, Random.nextFloat() < 0.8f)
         }
@@ -275,6 +276,71 @@ class MainActivity : Activity() {
             }
             postInvalidateOnAnimation()
         }
+    }
+
+    /**
+     * Small elegant burst of golden sparkles around the correct answer.
+     * Light, about 750 ms, never blocks touches, explanation or auto-advance.
+     */
+    private data class BurstSpark(val angle: Double, val dist: Float,
+                                  val size: Float, val delay: Long, val gold: Boolean)
+
+    private inner class SparkleBurstView(
+        private val cx: Float, private val cy: Float
+    ) : View(this@MainActivity) {
+        private val paint = Paint(Paint.ANTI_ALIAS_FLAG).apply { style = Paint.Style.FILL }
+        private val starPath = Path()
+        private val sparks = List(18) {
+            BurstSpark(Random.nextDouble(0.0, Math.PI * 2), 0.55f + Random.nextFloat() * 0.75f,
+                0.45f + Random.nextFloat() * 0.75f, Random.nextLong(0, 120),
+                Random.nextFloat() < 0.85f)
+        }
+        private val startAt = SystemClock.uptimeMillis()
+        private val durationMs = 750L
+
+        init { isClickable = false; isFocusable = false }
+
+        override fun onDraw(canvas: Canvas) {
+            super.onDraw(canvas)
+            val elapsed = SystemClock.uptimeMillis() - startAt
+            if (elapsed >= durationMs) {
+                (parent as? FrameLayout)?.removeView(this)
+                return
+            }
+            for (spark in sparks) {
+                val t = ((elapsed - spark.delay).toFloat() / (durationMs - 120)).coerceIn(0f, 1f)
+                if (t <= 0f) continue
+                val ease = 1f - (1f - t) * (1f - t)
+                val dist = dp(86) * spark.dist * ease
+                val x = cx + (cos(spark.angle) * dist).toFloat()
+                val y = cy + (sin(spark.angle) * dist * 0.62).toFloat() - dp(14) * t
+                val r = dp(8) * spark.size * (1f - t * 0.45f)
+                paint.color = if (spark.gold) GOLD else WHITE
+                paint.alpha = (235 * (1f - t)).toInt()
+                starPath.reset()
+                for (i in 0 until 10) {
+                    val rad = if (i % 2 == 0) r else r * 0.45f
+                    val ang = Math.toRadians(-90.0 + i * 36.0) + spark.angle * t
+                    val px = (cos(ang) * rad).toFloat()
+                    val py = (sin(ang) * rad).toFloat()
+                    if (i == 0) starPath.moveTo(px, py) else starPath.lineTo(px, py)
+                }
+                starPath.close()
+                canvas.save()
+                canvas.translate(x, y)
+                canvas.drawPath(starPath, paint)
+                canvas.restore()
+            }
+            postInvalidateOnAnimation()
+        }
+    }
+
+    private fun celebrateCorrect(button: Button) {
+        val btnLoc = IntArray(2); button.getLocationOnScreen(btnLoc)
+        val frameLoc = IntArray(2); frameRoot.getLocationOnScreen(frameLoc)
+        val cx = btnLoc[0] - frameLoc[0] + button.width / 2f
+        val cy = btnLoc[1] - frameLoc[1] + button.height / 2f
+        frameRoot.addView(SparkleBurstView(cx, cy), FrameLayout.LayoutParams(-1, -1))
     }
 
     private fun stopCelebration() {
@@ -569,15 +635,15 @@ class MainActivity : Activity() {
     private fun goldBg(): Drawable = buttonBg(
         intArrayOf(0xFFFFE29A.toInt(), GOLD, 0xFFE8A93D.toInt()),
         intArrayOf(0xFFF6C453.toInt(), 0xFFE8A93D.toInt(), 0xFFD18F1F.toInt()),
-        16, 0xFFD18F1F.toInt(), 0x55FFFFFF)
+        18, 0xFFD18F1F.toInt(), 0x55FFFFFF)
 
     private fun ghostBg(): Drawable = if (isDark) buttonBg(
         intArrayOf(0xFF2A4066.toInt(), SURFACE2, SURFACE),
         intArrayOf(SURFACE2, SURFACE, NAVY),
-        16, GOLD, 0x44F6C453) else buttonBg(
+        18, GOLD, 0x44F6C453) else buttonBg(
         intArrayOf(WHITE, 0xFFF7FAFF.toInt(), 0xFFEDF2FA.toInt()),
         intArrayOf(0xFFEDF2FA.toInt(), 0xFFDFE9F6.toInt(), 0xFFD2E0F2.toInt()),
-        16, 0xFFE8A93D.toInt(), 0x33E8A93D)
+        18, 0xFFE8A93D.toInt(), 0x33E8A93D)
 
     private fun card(): LinearLayout = LinearLayout(this).apply {
         orientation = LinearLayout.VERTICAL
@@ -602,7 +668,7 @@ class MainActivity : Activity() {
         minHeight = dp(54)
         setPadding(dp(18), dp(13), dp(18), dp(13))
         isAllCaps = false
-        applyShadow(this, 16)
+        applyShadow(this, 18)
     }
     private fun ghostButton(text: String): Button = Button(this).apply {
         this.text = text; textSize = 15f; setTextColor(goldText)
@@ -611,12 +677,20 @@ class MainActivity : Activity() {
         minHeight = dp(50)
         setPadding(dp(14), dp(11), dp(14), dp(11))
         isAllCaps = false
-        applyShadow(this, 16)
+        applyShadow(this, 18)
     }
+    /** Premium vector icon at the start of a button, tinted to the palette. */
+    private fun withIcon(button: Button, res: Int, tint: Int): Button {
+        val icon = getDrawable(res)?.mutate()?.apply { setTint(tint) }
+        button.setCompoundDrawablesRelativeWithIntrinsicBounds(icon, null, null, null)
+        button.compoundDrawablePadding = dp(9)
+        return button
+    }
+
     /** Professional vector volume icon (on/off), tinted to the palette. */
     private fun volumeIcon(): Drawable =
         getDrawable(if (soundOn) R.drawable.ic_volume_on else R.drawable.ic_volume_off)!!.apply {
-            setTint(goldText)
+            setTint(GOLD)
         }
 
     /** Round professional sound button with the vector volume icon. */
@@ -624,12 +698,9 @@ class MainActivity : Activity() {
         setImageDrawable(volumeIcon())
         contentDescription = s("الصوت", "Son", "Sound")
         background = buttonBg(
-            if (isDark) intArrayOf(0xFF2A4066.toInt(), SURFACE2, SURFACE)
-            else intArrayOf(WHITE, 0xFFF7FAFF.toInt(), 0xFFEDF2FA.toInt()),
-            if (isDark) intArrayOf(SURFACE2, SURFACE, NAVY)
-            else intArrayOf(0xFFEDF2FA.toInt(), 0xFFDFE9F6.toInt(), 0xFFD2E0F2.toInt()),
-            24, if (isDark) GOLD else 0xFFE8A93D.toInt(),
-            if (isDark) 0x44F6C453 else 0x33E8A93D)
+            intArrayOf(0xFF2A4066.toInt(), SURFACE2, NAVY),
+            intArrayOf(SURFACE2, SURFACE, 0xFF081226.toInt()),
+            24, GOLD, 0x44F6C453)
         scaleType = ImageView.ScaleType.CENTER_INSIDE
         val p = dp(11); setPadding(p, p, p, p)
         applyShadow(this, 24)
@@ -695,7 +766,7 @@ class MainActivity : Activity() {
               "500 questions • 5 categories • Challenge yourself"), 15f, mutedColor))
         content.addView(spacer(16))
 
-        val settingsBtn = ghostButton(s("⚙ الإعدادات", "⚙ Paramètres", "⚙ Settings"))
+        val settingsBtn = withIcon(ghostButton(s("الإعدادات", "Paramètres", "Settings")), R.drawable.ic_settings, goldText)
         settingsBtn.setOnClickListener { showSettings() }
         content.addView(settingsBtn)
         content.addView(spacer(18))
@@ -712,13 +783,12 @@ class MainActivity : Activity() {
             }
             val badge = FrameLayout(this).apply {
                 background = gradientBg(
-                    if (isDark) intArrayOf(0xFF2A4066.toInt(), SURFACE2, SURFACE)
-                    else intArrayOf(WHITE, 0xFFF7FAFF.toInt(), 0xFFEDF2FA.toInt()),
-                    28, if (isDark) GOLD else 0xFFE8A93D.toInt(), 1)
+                    intArrayOf(0xFF2A4066.toInt(), SURFACE2, NAVY),
+                    28, GOLD, 1)
                 applyShadow(this, 28)
             }
             val icon = ImageView(this).apply {
-                setImageDrawable(getDrawable(categoryIconRes(cat.id))?.apply { setTint(goldText) })
+                setImageDrawable(getDrawable(categoryIconRes(cat.id))?.apply { setTint(GOLD) })
                 scaleType = ImageView.ScaleType.CENTER_INSIDE
                 val p = dp(11); setPadding(p, p, p, p)
                 contentDescription = cat.names[lang] ?: cat.id
@@ -744,14 +814,14 @@ class MainActivity : Activity() {
             c.addView(label(info.toString(), 14f, mutedColor,
                 gravity = if (lang == "ar") Gravity.RIGHT else Gravity.LEFT))
             c.addView(spacer(10))
-            val play = goldButton(
-                if (progress in 1 until cat.questions.size) s("▶ تابع", "▶ Continuer", "▶ Continue")
-                else s("▶ العب", "▶ Jouer", "▶ Play"))
+            val play = withIcon(goldButton(
+                if (progress in 1 until cat.questions.size) s("تابع", "Continuer", "Continue")
+                else s("العب", "Jouer", "Play")), R.drawable.ic_play, NAVY)
             play.setOnClickListener { startCategory(cat, resume = progress in 1 until cat.questions.size) }
             c.addView(play)
             if (progress in 1 until cat.questions.size) {
                 c.addView(spacer(8))
-                val restart = ghostButton(s("↺ ابدأ من جديد", "↺ Recommencer", "↺ Start over"))
+                val restart = withIcon(ghostButton(s("ابدأ من جديد", "Recommencer", "Start over")), R.drawable.ic_restart, goldText)
                 restart.setOnClickListener { startCategory(cat, resume = false) }
                 c.addView(restart)
             }
@@ -759,7 +829,7 @@ class MainActivity : Activity() {
             content.addView(spacer(12))
         }
 
-        val updateBtn = ghostButton(s("⟳ تحقق من التحديثات", "⟳ Vérifier les mises à jour", "⟳ Check for updates"))
+        val updateBtn = withIcon(ghostButton(s("تحقق من التحديثات", "Vérifier les mises à jour", "Check for updates")), R.drawable.ic_update, goldText)
         updateBtn.setOnClickListener { checkForUpdate(silent = false) }
         content.addView(updateBtn)
         content.addView(spacer(8))
@@ -777,7 +847,7 @@ class MainActivity : Activity() {
         cancelAdvance()
         content.removeAllViews()
         refreshChrome()
-        content.addView(label(s("⚙ الإعدادات", "⚙ Paramètres", "⚙ Settings"), 28f, goldText, bold = true))
+        content.addView(label(s("الإعدادات", "Paramètres", "Settings"), 28f, goldText, bold = true))
         content.addView(spacer(18))
 
         fun sectionTitle(text: String) {
@@ -824,7 +894,7 @@ class MainActivity : Activity() {
         val soundBtn = ghostButton(
             if (soundOn) s("الصوت: مفعّل", "Son : activé", "Sound: on")
             else s("الصوت: مكتوم", "Son : coupé", "Sound: off"))
-        soundBtn.setCompoundDrawablesWithIntrinsicBounds(volumeIcon(), null, null, null)
+        withIcon(soundBtn, if (soundOn) R.drawable.ic_volume_on else R.drawable.ic_volume_off, goldText)
         soundBtn.compoundDrawablePadding = dp(10)
         soundBtn.setOnClickListener {
             soundOn = !soundOn
@@ -835,7 +905,7 @@ class MainActivity : Activity() {
         content.addView(soundBtn)
         content.addView(spacer(22))
 
-        val back = goldButton(s("عودة", "Retour", "Back"))
+        val back = withIcon(goldButton(s("عودة", "Retour", "Back")), R.drawable.ic_back, NAVY)
         back.setOnClickListener { showHome() }
         content.addView(back)
     }
@@ -993,14 +1063,15 @@ class MainActivity : Activity() {
         for (pos in 0..3) {
             val optIndex = shuffled[pos]
             val b = Button(this).apply {
-                text = q.options[optIndex][lang] ?: ""
+                text = (if (lang == "ar") listOf("أ", "ب", "ج", "د")[pos] else listOf("A", "B", "C", "D")[pos]) +
+                    ".  " + (q.options[optIndex][lang] ?: "")
                 textSize = 17f; setTextColor(textColor); isAllCaps = false
                 setTypeface(typeface, Typeface.BOLD)
                 gravity = Gravity.CENTER
                 background = ghostBg()
                 minHeight = dp(58)
                 setPadding(dp(16), dp(14), dp(16), dp(14))
-                applyShadow(this, 16)
+                applyShadow(this, 18)
                 setOnClickListener { answer(pos) }
             }
             optionButtons.add(b)
@@ -1010,12 +1081,12 @@ class MainActivity : Activity() {
 
         // lifelines
         val life = LinearLayout(this).apply { orientation = LinearLayout.HORIZONTAL }
-        fiftyButton = ghostButton(s("✂ حذف إجابتين", "✂ 50/50", "✂ 50/50"))
+        fiftyButton = withIcon(ghostButton(s("حذف إجابتين", "50/50", "50/50")), R.drawable.ic_scissors, goldText)
         fiftyButton!!.isEnabled = !fiftyUsed
         fiftyButton!!.alpha = if (fiftyUsed) 0.4f else 1f
         fiftyButton!!.setOnClickListener { useFifty() }
         life.addView(fiftyButton, LinearLayout.LayoutParams(0, -2, 1f).apply { setMargins(0, 0, dp(6), 0) })
-        extraButton = ghostButton(s("⏱ +15 ثانية", "⏱ +15 s", "⏱ +15s"))
+        extraButton = withIcon(ghostButton(s("+15 ثانية", "+15 s", "+15s")), R.drawable.ic_timer, goldText)
         extraButton!!.isEnabled = !extraUsed
         extraButton!!.alpha = if (extraUsed) 0.4f else 1f
         extraButton!!.setOnClickListener { useExtra() }
@@ -1028,7 +1099,7 @@ class MainActivity : Activity() {
         }
         content.addView(explanationView)
         content.addView(spacer(10))
-        val quit = ghostButton(s("العودة إلى الأصناف", "Retour aux catégories", "Back to categories"))
+        val quit = withIcon(ghostButton(s("العودة إلى الأصناف", "Retour aux catégories", "Back to categories")), R.drawable.ic_back, goldText)
         quitButton = quit
         quit.setOnClickListener { if (!answered) { saveProgress(); showHome() } }
         content.addView(quit)
@@ -1102,23 +1173,26 @@ class MainActivity : Activity() {
             if (i == correctPos || i == pos) b.setTextColor(WHITE)
             b.background = when {
                 i == correctPos -> gradientBg(
-                    intArrayOf(0xFF2FBF63.toInt(), GREEN, 0xFF147A38.toInt()), 16, WHITE, 2)
+                    intArrayOf(0xFF2FBF63.toInt(), GREEN, 0xFF147A38.toInt()), 18, WHITE, 2)
                 i == pos -> gradientBg(
-                    intArrayOf(0xFFF0564F.toInt(), RED, 0xFFB71F1F.toInt()), 16, WHITE, 2)
+                    intArrayOf(0xFFF0564F.toInt(), RED, 0xFFB71F1F.toInt()), 18, WHITE, 2)
                 else -> gradientBg(
                     if (isDark) intArrayOf(SURFACE2, SURFACE)
-                    else intArrayOf(WHITE, 0xFFEDF2FA.toInt()), 16, borderColor, 1)
+                    else intArrayOf(WHITE, 0xFFEDF2FA.toInt()), 18, borderColor, 1)
             }
-            applyShadow(b, 16)
+            applyShadow(b, 18)
             if (i != correctPos && i != pos) b.alpha = 0.55f
         }
         val head = when {
-            pos == -1 -> s("⏰ انتهى الوقت! ", "⏰ Temps écoulé ! ", "⏰ Time's up! ")
-            isCorrect -> s("✅ إجابة صحيحة! ", "✅ Correct ! ", "✅ Correct! ")
-            else -> s("❌ إجابة خاطئة. ", "❌ Faux. ", "❌ Wrong. ")
+            pos == -1 -> s("انتهى الوقت! ", "Temps écoulé ! ", "Time's up! ")
+            isCorrect -> s("إجابة صحيحة! ", "Correct ! ", "Correct! ")
+            else -> s("إجابة خاطئة. ", "Faux. ", "Wrong. ")
         }
-        // correct answer pulses green; a wrong pick shakes briefly
+        // correct answer pulses green with a small golden sparkle burst
+        // (only when the player actually picked it — not on timeout);
+        // a wrong pick shakes briefly, with no celebration
         pulse(optionButtons[correctPos])
+        if (isCorrect) celebrateCorrect(optionButtons[correctPos])
         if (!isCorrect && pos in 0..3) shake(optionButtons[pos])
         explanationView?.text = head + (q.explanation[lang] ?: "")
         explanationView?.visibility = View.VISIBLE
@@ -1176,12 +1250,12 @@ class MainActivity : Activity() {
         c.addView(label(s("النقاط: ", "Score : ", "Score: ") + score, 24f, textColor, bold = true))
         c.addView(spacer(8))
         c.addView(label(
-            s("✅ إجابات صحيحة: ", "✅ Correctes : ", "✅ Correct: ") + correctCount +
-            s("    ❌ إجابات خاطئة: ", "    ❌ Fausses : ", "    ❌ Wrong: ") + wrongCount, 17f, mutedColor))
+            s("إجابات صحيحة: ", "Correctes : ", "Correct: ") + correctCount +
+            s("    إجابات خاطئة: ", "    Fausses : ", "    Wrong: ") + wrongCount, 17f, mutedColor))
         content.addView(c)
         content.addView(spacer(18))
 
-        val share = goldButton(s("↗ شارك النتيجة", "↗ Partager le résultat", "↗ Share result"))
+        val share = withIcon(goldButton(s("شارك النتيجة", "Partager le résultat", "Share result")), R.drawable.ic_share, NAVY)
         share.setOnClickListener {
             val msg = s(
                 "حصلت على $score نقطة في Zeno Quiz — فئة ${cat.names[lang]} (${starsText(stars)})! هل تستطيع تحدّيّ؟",
@@ -1196,11 +1270,11 @@ class MainActivity : Activity() {
         }
         content.addView(share)
         content.addView(spacer(10))
-        val again = ghostButton(s("↺ العب مجددًا", "↺ Rejouer", "↺ Play again"))
+        val again = withIcon(ghostButton(s("العب مجددًا", "Rejouer", "Play again")), R.drawable.ic_restart, goldText)
         again.setOnClickListener { startCategory(cat, resume = false) }
         content.addView(again)
         content.addView(spacer(10))
-        val home = ghostButton(s("العودة إلى الأصناف", "Retour aux catégories", "Back to categories"))
+        val home = withIcon(ghostButton(s("العودة إلى الأصناف", "Retour aux catégories", "Back to categories")), R.drawable.ic_back, goldText)
         home.setOnClickListener { showHome() }
         content.addView(home)
 
