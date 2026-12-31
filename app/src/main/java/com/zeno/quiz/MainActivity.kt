@@ -29,6 +29,7 @@ import android.os.Environment
 import android.provider.Settings
 import android.view.Gravity
 import android.view.View
+import android.view.WindowInsets
 import android.view.ViewOutlineProvider
 import android.widget.Button
 import android.widget.FrameLayout
@@ -172,6 +173,25 @@ class MainActivity : Activity() {
             orientation = LinearLayout.VERTICAL
             setBackgroundColor(bgColor)
             clipChildren = false; clipToPadding = false
+            // targetSdk 36 draws edge-to-edge: keep every screen (home, quiz,
+            // result, settings) below the status bar and above the navigation
+            // bar using the real system insets, plus a comfortable extra gap.
+            setOnApplyWindowInsetsListener { v, insets ->
+                if (Build.VERSION.SDK_INT >= 30) {
+                    val bars = insets.getInsets(
+                        WindowInsets.Type.statusBars() or
+                            WindowInsets.Type.navigationBars() or
+                            WindowInsets.Type.displayCutout())
+                    v.setPadding(bars.left, bars.top + dp(10), bars.right, bars.bottom)
+                } else {
+                    @Suppress("DEPRECATION")
+                    v.setPadding(insets.systemWindowInsetLeft,
+                        insets.systemWindowInsetTop + dp(10),
+                        insets.systemWindowInsetRight,
+                        insets.systemWindowInsetBottom)
+                }
+                insets
+            }
         }
         rootView = root
         val scroll = ScrollView(this).apply {
@@ -190,6 +210,7 @@ class MainActivity : Activity() {
         }
         root.addView(creditView, LinearLayout.LayoutParams(-1, -2))
         setContentView(root)
+        root.requestApplyInsets()
 
         if (Build.VERSION.SDK_INT >= 33) {
             registerReceiver(downloadReceiver, IntentFilter(DownloadManager.ACTION_DOWNLOAD_COMPLETE),
