@@ -31,6 +31,8 @@ import android.view.Gravity
 import android.view.View
 import android.view.ViewOutlineProvider
 import android.widget.Button
+import android.widget.FrameLayout
+import android.widget.ImageButton
 import android.widget.ImageView
 import android.widget.LinearLayout
 import android.widget.ProgressBar
@@ -336,6 +338,34 @@ class MainActivity : Activity() {
         isAllCaps = false
         applyShadow(this, 16)
     }
+    /** Professional vector volume icon (on/off), tinted to the palette. */
+    private fun volumeIcon(): Drawable =
+        getDrawable(if (soundOn) R.drawable.ic_volume_on else R.drawable.ic_volume_off)!!.apply {
+            setTint(goldText)
+        }
+
+    /** Round professional sound button with the vector volume icon. */
+    private fun soundIconButton(onToggle: () -> Unit): ImageButton = ImageButton(this).apply {
+        setImageDrawable(volumeIcon())
+        contentDescription = s("الصوت", "Son", "Sound")
+        background = buttonBg(
+            if (isDark) intArrayOf(0xFF2A4066.toInt(), SURFACE2, SURFACE)
+            else intArrayOf(WHITE, 0xFFF7FAFF.toInt(), 0xFFEDF2FA.toInt()),
+            if (isDark) intArrayOf(SURFACE2, SURFACE, NAVY)
+            else intArrayOf(0xFFEDF2FA.toInt(), 0xFFDFE9F6.toInt(), 0xFFD2E0F2.toInt()),
+            24, if (isDark) GOLD else 0xFFE8A93D.toInt(),
+            if (isDark) 0x44F6C453 else 0x33E8A93D)
+        scaleType = ImageView.ScaleType.CENTER_INSIDE
+        val p = dp(11); setPadding(p, p, p, p)
+        applyShadow(this, 24)
+        setOnClickListener {
+            soundOn = !soundOn
+            prefs.edit().putBoolean("sound", soundOn).apply()
+            setImageDrawable(volumeIcon())
+            onToggle()
+        }
+    }
+
     private fun spacer(h: Int) = View(this).apply {
         layoutParams = LinearLayout.LayoutParams(-1, dp(h))
     }
@@ -492,8 +522,10 @@ class MainActivity : Activity() {
 
         sectionTitle(s("الصوت", "Son", "Sound"))
         val soundBtn = ghostButton(
-            if (soundOn) s("🔊 الصوت: محلول", "🔊 Son : activé", "🔊 Sound: on")
-            else s("🔇 الصوت: مسكّر", "🔇 Son : coupé", "🔇 Sound: off"))
+            if (soundOn) s("الصوت: محلول", "Son : activé", "Sound: on")
+            else s("الصوت: مسكّر", "Son : coupé", "Sound: off"))
+        soundBtn.setCompoundDrawablesWithIntrinsicBounds(volumeIcon(), null, null, null)
+        soundBtn.compoundDrawablePadding = dp(10)
         soundBtn.setOnClickListener {
             soundOn = !soundOn
             prefs.edit().putBoolean("sound", soundOn).apply()
@@ -582,33 +614,46 @@ class MainActivity : Activity() {
         content.removeAllViews()
         refreshChrome()
 
-        // header: category, question number, score, sound
-        val header = LinearLayout(this).apply { orientation = LinearLayout.HORIZONTAL; gravity = Gravity.CENTER_VERTICAL }
-        header.addView(label(cat.names[lang] ?: cat.id, 16f, goldText, bold = true),
-            LinearLayout.LayoutParams(0, -2, 1f))
-        val soundBtn = ghostButton(if (soundOn) "🔊" else "🔇")
-        soundBtn.textSize = 16f
-        soundBtn.setOnClickListener {
-            soundOn = !soundOn
-            prefs.edit().putBoolean("sound", soundOn).apply()
-            if (soundOn) playMusic(cat.musicRes) else stopMusic()
-            soundBtn.text = if (soundOn) "🔊" else "🔇"
+        // one single row: category (start) • question number (centre) • score (end)
+        val header = LinearLayout(this).apply {
+            orientation = LinearLayout.HORIZONTAL; gravity = Gravity.CENTER_VERTICAL
         }
-        header.addView(soundBtn)
+        val headerFont = try {
+            if (Build.VERSION.SDK_INT >= 26) resources.getFont(R.font.ibm_plex_sans_arabic_bold)
+            else null
+        } catch (_: Exception) { null }
+        val catLabel = label(cat.names[lang] ?: cat.id, 16f, goldText, bold = true,
+            gravity = Gravity.START or Gravity.CENTER_VERTICAL).apply {
+            maxLines = 1
+            ellipsize = android.text.TextUtils.TruncateAt.END
+        }
+        header.addView(catLabel, LinearLayout.LayoutParams(0, -2, 1.35f))
+        val qLabel = label(
+            s("السؤال ", "Question ", "Question ") + (index + 1) + "/" + cat.questions.size,
+            15f, goldText, bold = true, gravity = Gravity.CENTER).apply { maxLines = 1 }
+        header.addView(qLabel, LinearLayout.LayoutParams(0, -2, 1f))
+        scoreView = label(s("النقاط: ", "Score : ", "Score: ") + score, 16f, goldText, bold = true,
+            gravity = Gravity.END or Gravity.CENTER_VERTICAL).apply { maxLines = 1 }
+        header.addView(scoreView, LinearLayout.LayoutParams(0, -2, 1f))
+        if (headerFont != null) {
+            catLabel.typeface = headerFont
+            qLabel.typeface = headerFont
+            scoreView?.typeface = headerFont
+        }
         content.addView(header)
-        content.addView(spacer(8))
+        content.addView(spacer(6))
 
-        val meta = LinearLayout(this).apply { orientation = LinearLayout.HORIZONTAL }
-        meta.addView(label(
-            s("السؤال ", "Question ", "Question ") + (index + 1) + "/" + cat.questions.size, 15f, mutedColor),
-            LinearLayout.LayoutParams(0, -2, 1f))
-        scoreView = label(s("النقاط: ", "Score : ", "Score: ") + score, 16f, goldText, bold = true)
-        meta.addView(scoreView)
-        content.addView(meta)
-        content.addView(spacer(8))
-
+        // timer centred, professional sound button at the end side, clear of
+        // the header row and the status bar
+        val timerRow = FrameLayout(this)
         timerView = label("30", 26f, textColor, bold = true)
-        content.addView(timerView)
+        timerRow.addView(timerView, FrameLayout.LayoutParams(-2, -2, Gravity.CENTER))
+        val soundBtn = soundIconButton {
+            if (soundOn) playMusic(cat.musicRes) else stopMusic()
+        }
+        timerRow.addView(soundBtn, FrameLayout.LayoutParams(dp(48), dp(48),
+            Gravity.END or Gravity.CENTER_VERTICAL))
+        content.addView(timerRow, LinearLayout.LayoutParams(-1, dp(52)))
         timerBar = ProgressBar(this, null, android.R.attr.progressBarStyleHorizontal).apply {
             max = 30_000; progress = 30_000
             progressDrawable?.setTint(GOLD)
