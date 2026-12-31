@@ -385,8 +385,8 @@ class MainActivity : Activity() {
         content.addView(spacer(10))
         content.addView(label("Zeno Quiz", 34f, goldText, bold = true))
         content.addView(label(
-            s("100 سؤال • 5 أصناف • تحدّى روحك", "100 questions • 5 catégories • À vous de jouer",
-              "100 questions • 5 categories • Challenge yourself"), 15f, mutedColor))
+            s("500 سؤال • 5 أصناف • تحدّى روحك", "500 questions • 5 catégories • À vous de jouer",
+              "500 questions • 5 categories • Challenge yourself"), 15f, mutedColor))
         content.addView(spacer(16))
 
         val settingsBtn = ghostButton(s("⚙ الإعدادات", "⚙ Paramètres", "⚙ Settings"))
@@ -402,24 +402,24 @@ class MainActivity : Activity() {
             c.addView(label(cat.names[lang] ?: cat.id, 21f, textColor, bold = true,
                 gravity = if (lang == "ar") Gravity.RIGHT else Gravity.LEFT))
             val info = StringBuilder()
-            info.append(s("20 سؤال", "20 questions", "20 questions"))
+            info.append(s("100 سؤال", "100 questions", "100 questions"))
             if (best != Int.MIN_VALUE) {
                 info.append("  •  ").append(s("أحسن نتيجة: ", "Meilleur score : ", "Best score: ")).append(best)
                 info.append("  ").append(starsText(stars))
             }
-            if (progress in 1 until 20) {
+            if (progress in 1 until cat.questions.size) {
                 info.append("\n").append(s("تقدم محفوظ: السؤال ", "Progression sauvée : question ",
-                    "Saved progress: question ")).append(progress + 1).append("/20")
+                    "Saved progress: question ")).append(progress + 1).append("/").append(cat.questions.size)
             }
             c.addView(label(info.toString(), 14f, mutedColor,
                 gravity = if (lang == "ar") Gravity.RIGHT else Gravity.LEFT))
             c.addView(spacer(10))
             val play = goldButton(
-                if (progress in 1 until 20) s("▶ كمّل", "▶ Continuer", "▶ Continue")
+                if (progress in 1 until cat.questions.size) s("▶ كمّل", "▶ Continuer", "▶ Continue")
                 else s("▶ العب", "▶ Jouer", "▶ Play"))
-            play.setOnClickListener { startCategory(cat, resume = progress in 1 until 20) }
+            play.setOnClickListener { startCategory(cat, resume = progress in 1 until cat.questions.size) }
             c.addView(play)
-            if (progress in 1 until 20) {
+            if (progress in 1 until cat.questions.size) {
                 c.addView(spacer(8))
                 val restart = ghostButton(s("↺ ابدا من الأول", "↺ Recommencer", "↺ Start over"))
                 restart.setOnClickListener { startCategory(cat, resume = false) }
@@ -600,7 +600,7 @@ class MainActivity : Activity() {
 
         val meta = LinearLayout(this).apply { orientation = LinearLayout.HORIZONTAL }
         meta.addView(label(
-            s("السؤال ", "Question ", "Question ") + (index + 1) + "/20", 15f, mutedColor),
+            s("السؤال ", "Question ", "Question ") + (index + 1) + "/" + cat.questions.size, 15f, mutedColor),
             LinearLayout.LayoutParams(0, -2, 1f))
         scoreView = label(s("النقاط: ", "Score : ", "Score: ") + score, 16f, goldText, bold = true)
         meta.addView(scoreView)
@@ -764,8 +764,8 @@ class MainActivity : Activity() {
         timer?.cancel()
         cancelAdvance()
         val stars = when {
-            correctCount >= 16 -> 3
-            correctCount >= 11 -> 2
+            correctCount >= 80 -> 3
+            correctCount >= 55 -> 2
             else -> 1
         }
         val prevBest = prefs.getInt("best_${cat.id}", Int.MIN_VALUE)

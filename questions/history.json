@@ -1,1 +1,3505 @@
-{"category":"history","questions":[{"answer":1,"explanation":{"ar":"باريس هي عاصمة فرنسا وأكبر مدنها.","en":"Paris is the capital and largest city of France.","fr":"Paris est la capitale et la plus grande ville de la France."},"options":[{"ar":"لندن","en":"London","fr":"Londres"},{"ar":"باريس","en":"Paris","fr":"Paris"},{"ar":"روما","en":"Rome","fr":"Rome"},{"ar":"برلين","en":"Berlin","fr":"Berlin"}],"q":{"ar":"ما هي عاصمة فرنسا؟","en":"What is the capital of France?","fr":"Quelle est la capitale de la France ?"}},{"answer":2,"explanation":{"ar":"المحيط الهادئ هو أكبر محيطات الأرض وأعمقها.","en":"The Pacific Ocean is the largest and deepest ocean on Earth.","fr":"L'océan Pacifique est le plus grand et le plus profond des océans de la Terre."},"options":[{"ar":"المحيط الأطلسي","en":"The Atlantic Ocean","fr":"L'océan Atlantique"},{"ar":"المحيط الهندي","en":"The Indian Ocean","fr":"L'océan Indien"},{"ar":"المحيط الهادئ","en":"The Pacific Ocean","fr":"L'océan Pacifique"},{"ar":"المحيط المتجمد الشمالي","en":"The Arctic Ocean","fr":"L'océan Arctique"}],"q":{"ar":"ما هو أكبر محيط في العالم؟","en":"What is the largest ocean in the world?","fr":"Quel est le plus grand océan du monde ?"}},{"answer":0,"explanation":{"ar":"البرازيل هي أكبر دولة في أمريكا الجنوبية.","en":"Brazil is the largest country in South America.","fr":"Le Brésil est le plus grand pays d'Amérique du Sud."},"options":[{"ar":"أمريكا الجنوبية","en":"South America","fr":"L'Amérique du Sud"},{"ar":"أفريقيا","en":"Africa","fr":"L'Afrique"},{"ar":"آسيا","en":"Asia","fr":"L'Asie"},{"ar":"أوروبا","en":"Europe","fr":"L'Europe"}],"q":{"ar":"في أي قارة تقع البرازيل؟","en":"On which continent is Brazil located?","fr":"Sur quel continent se trouve le Brésil ?"}},{"answer":3,"explanation":{"ar":"يمر نهر النيل عبر مصر ويصب في البحر الأبيض المتوسط.","en":"The Nile flows through Egypt and empties into the Mediterranean Sea.","fr":"Le Nil traverse l'Égypte et se jette dans la mer Méditerranée."},"options":[{"ar":"نهر الفرات","en":"The Euphrates","fr":"L'Euphrate"},{"ar":"نهر الدانوب","en":"The Danube","fr":"Le Danube"},{"ar":"نهر الأمازون","en":"The Amazon","fr":"L'Amazone"},{"ar":"نهر النيل","en":"The Nile","fr":"Le Nil"}],"q":{"ar":"ما هو النهر الذي يمر عبر مصر؟","en":"Which river flows through Egypt?","fr":"Quel fleuve traverse l'Égypte ?"}},{"answer":1,"explanation":{"ar":"طوكيو هي عاصمة اليابان منذ سنة 1868.","en":"Tokyo has been the capital of Japan since 1868.","fr":"Tokyo est la capitale du Japon depuis 1868."},"options":[{"ar":"بكين","en":"Beijing","fr":"Pékin"},{"ar":"طوكيو","en":"Tokyo","fr":"Tokyo"},{"ar":"سيول","en":"Seoul","fr":"Séoul"},{"ar":"بانكوك","en":"Bangkok","fr":"Bangkok"}],"q":{"ar":"ما هي عاصمة اليابان؟","en":"What is the capital of Japan?","fr":"Quelle est la capitale du Japon ?"}},{"answer":2,"explanation":{"ar":"يقع جبل إفرست في سلسلة الهيمالايا وهو أعلى قمة في العالم.","en":"Mount Everest, in the Himalayas, is the highest peak in the world.","fr":"L'Everest, dans l'Himalaya, est le plus haut sommet du monde."},"options":[{"ar":"جبل كليمنجارو","en":"Mount Kilimanjaro","fr":"Le Kilimandjaro"},{"ar":"مون بلان","en":"Mont Blanc","fr":"Le mont Blanc"},{"ar":"جبل إفرست","en":"Mount Everest","fr":"L'Everest"},{"ar":"جبل فوجي","en":"Mount Fuji","fr":"Le mont Fuji"}],"q":{"ar":"ما هي أعلى قمة جبلية في العالم؟","en":"What is the highest mountain peak in the world?","fr":"Quel est le plus haut sommet du monde ?"}},{"answer":3,"explanation":{"ar":"بنى المصريون القدماء أهرامات الجيزة قرب مدينة القاهرة الحالية.","en":"The ancient Egyptians built the Pyramids of Giza near present-day Cairo.","fr":"Les anciens Égyptiens ont construit les pyramides de Gizeh près de l'actuelle ville du Caire."},"options":[{"ar":"المكسيك","en":"Mexico","fr":"Le Mexique"},{"ar":"العراق","en":"Iraq","fr":"L'Irak"},{"ar":"اليونان","en":"Greece","fr":"La Grèce"},{"ar":"مصر","en":"Egypt","fr":"L'Égypte"}],"q":{"ar":"في أي دولة تقع أهرامات الجيزة؟","en":"In which country are the Pyramids of Giza located?","fr":"Dans quel pays se trouvent les pyramides de Gizeh ?"}},{"answer":2,"explanation":{"ar":"كانبرا هي عاصمة أستراليا، بينما سيدني هي أكبر مدنها.","en":"Canberra is the capital of Australia, while Sydney is its largest city.","fr":"Canberra est la capitale de l'Australie, tandis que Sydney en est la plus grande ville."},"options":[{"ar":"سيدني","en":"Sydney","fr":"Sydney"},{"ar":"ملبورن","en":"Melbourne","fr":"Melbourne"},{"ar":"كانبرا","en":"Canberra","fr":"Canberra"},{"ar":"بيرث","en":"Perth","fr":"Perth"}],"q":{"ar":"ما هي عاصمة أستراليا؟","en":"What is the capital of Australia?","fr":"Quelle est la capitale de l'Australie ?"}},{"answer":0,"explanation":{"ar":"يمر نهر التايمز عبر لندن، عاصمة المملكة المتحدة.","en":"The Thames flows through London, the capital of the United Kingdom.","fr":"La Tamise traverse Londres, la capitale du Royaume-Uni."},"options":[{"ar":"نهر التايمز","en":"The Thames","fr":"La Tamise"},{"ar":"نهر السين","en":"The Seine","fr":"La Seine"},{"ar":"نهر الراين","en":"The Rhine","fr":"Le Rhin"},{"ar":"نهر التيبر","en":"The Tiber","fr":"Le Tibre"}],"q":{"ar":"ما هو النهر الذي يمر عبر مدينة لندن؟","en":"Which river flows through London?","fr":"Quel fleuve traverse la ville de Londres ?"}},{"answer":3,"explanation":{"ar":"انتهت الحرب العالمية الثانية سنة 1945 باستسلام ألمانيا ثم اليابان.","en":"World War II ended in 1945 with the surrender of Germany and then Japan.","fr":"La Seconde Guerre mondiale s'est terminée en 1945 avec la capitulation de l'Allemagne puis du Japon."},"options":[{"ar":"1939","en":"1939","fr":"1939"},{"ar":"1941","en":"1941","fr":"1941"},{"ar":"1943","en":"1943","fr":"1943"},{"ar":"1945","en":"1945","fr":"1945"}],"q":{"ar":"في أي سنة انتهت الحرب العالمية الثانية؟","en":"In which year did World War II end?","fr":"En quelle année s'est terminée la Seconde Guerre mondiale ?"}},{"answer":1,"explanation":{"ar":"مشى نيل أرمسترونغ على سطح القمر سنة 1969 خلال مهمة أبولو 11.","en":"Neil Armstrong walked on the Moon in 1969 during the Apollo 11 mission.","fr":"Neil Armstrong a marché sur la Lune en 1969 pendant la mission Apollo 11."},"options":[{"ar":"يوري غاغارين","en":"Yuri Gagarin","fr":"Youri Gagarine"},{"ar":"نيل أرمسترونغ","en":"Neil Armstrong","fr":"Neil Armstrong"},{"ar":"باز ألدرين","en":"Buzz Aldrin","fr":"Buzz Aldrin"},{"ar":"مايكل كولينز","en":"Michael Collins","fr":"Michael Collins"}],"q":{"ar":"من هو أول إنسان مشى على سطح القمر؟","en":"Who was the first person to walk on the Moon?","fr":"Qui est le premier homme à avoir marché sur la Lune ?"}},{"answer":3,"explanation":{"ar":"أوتاوا هي عاصمة كندا، بينما تورونتو هي أكبر مدنها.","en":"Ottawa is the capital of Canada, while Toronto is its largest city.","fr":"Ottawa est la capitale du Canada, tandis que Toronto en est la plus grande ville."},"options":[{"ar":"تورونتو","en":"Toronto","fr":"Toronto"},{"ar":"فانكوفر","en":"Vancouver","fr":"Vancouver"},{"ar":"مونتريال","en":"Montreal","fr":"Montréal"},{"ar":"أوتاوا","en":"Ottawa","fr":"Ottawa"}],"q":{"ar":"ما هي عاصمة كندا؟","en":"What is the capital of Canada?","fr":"Quelle est la capitale du Canada ?"}},{"answer":1,"explanation":{"ar":"بنى الصينيون سور الصين العظيم عبر قرون لحماية حدودهم الشمالية.","en":"The Chinese built the Great Wall over centuries to protect their northern borders.","fr":"Les Chinois ont construit la Grande Muraille pendant des siècles pour protéger leurs frontières du nord."},"options":[{"ar":"الحضارة الرومانية","en":"The Roman civilization","fr":"La civilisation romaine"},{"ar":"الحضارة الصينية","en":"The Chinese civilization","fr":"La civilisation chinoise"},{"ar":"الحضارة المصرية","en":"The Egyptian civilization","fr":"La civilisation égyptienne"},{"ar":"حضارة المايا","en":"The Maya civilization","fr":"La civilisation maya"}],"q":{"ar":"أي حضارة قديمة بنت سور الصين العظيم؟","en":"Which ancient civilization built the Great Wall?","fr":"Quelle civilisation ancienne a construit la Grande Muraille ?"}},{"answer":2,"explanation":{"ar":"غرينلاند هي أكبر جزيرة في العالم وتقع في شمال المحيط الأطلسي.","en":"Greenland is the largest island in the world and lies in the northern Atlantic Ocean.","fr":"Le Groenland est la plus grande île du monde et se trouve dans le nord de l'océan Atlantique."},"options":[{"ar":"مدغشقر","en":"Madagascar","fr":"Madagascar"},{"ar":"بورنيو","en":"Borneo","fr":"Bornéo"},{"ar":"غرينلاند","en":"Greenland","fr":"Le Groenland"},{"ar":"سومطرة","en":"Sumatra","fr":"Sumatra"}],"q":{"ar":"ما هي أكبر جزيرة في العالم؟","en":"What is the largest island in the world?","fr":"Quelle est la plus grande île du monde ?"}},{"answer":1,"explanation":{"ar":"سقط جدار برلين سنة 1989، ومهد ذلك لتوحيد ألمانيا سنة 1990.","en":"The Berlin Wall fell in 1989, paving the way for German reunification in 1990.","fr":"Le mur de Berlin est tombé en 1989, ce qui a préparé la réunification de l'Allemagne en 1990."},"options":[{"ar":"1985","en":"1985","fr":"1985"},{"ar":"1989","en":"1989","fr":"1989"},{"ar":"1991","en":"1991","fr":"1991"},{"ar":"1979","en":"1979","fr":"1979"}],"q":{"ar":"في أي سنة سقط جدار برلين؟","en":"In which year did the Berlin Wall fall?","fr":"En quelle année le mur de Berlin est-il tombé ?"}},{"answer":3,"explanation":{"ar":"أسس الفينيقيون القادمون من مدينة صور مدينة قرطاج على ساحل تونس الحالي.","en":"Phoenicians from the city of Tyre founded Carthage on the coast of present-day Tunisia.","fr":"Les Phéniciens venus de la ville de Tyr ont fondé Carthage sur la côte de l'actuelle Tunisie."},"options":[{"ar":"الرومان","en":"The Romans","fr":"Les Romains"},{"ar":"الإغريق","en":"The Greeks","fr":"Les Grecs"},{"ar":"الفرس","en":"The Persians","fr":"Les Perses"},{"ar":"الفينيقيون","en":"The Phoenicians","fr":"Les Phéniciens"}],"q":{"ar":"من أسس مدينة قرطاج القديمة؟","en":"Who founded the ancient city of Carthage?","fr":"Qui a fondé l'ancienne ville de Carthage ?"}},{"answer":0,"explanation":{"ar":"أولان باتور هي عاصمة منغوليا وأكبر مدنها.","en":"Ulaanbaatar is the capital and largest city of Mongolia.","fr":"Oulan-Bator est la capitale et la plus grande ville de la Mongolie."},"options":[{"ar":"أولان باتور","en":"Ulaanbaatar","fr":"Oulan-Bator"},{"ar":"أستانا","en":"Astana","fr":"Astana"},{"ar":"بيشكيك","en":"Bishkek","fr":"Bichkek"},{"ar":"طشقند","en":"Tashkent","fr":"Tachkent"}],"q":{"ar":"ما هي عاصمة منغوليا؟","en":"What is the capital of Mongolia?","fr":"Quelle est la capitale de la Mongolie ?"}},{"answer":2,"explanation":{"ar":"كانت القسطنطينية عاصمة الإمبراطورية البيزنطية حتى سنة 1453.","en":"Constantinople was the capital of the Byzantine Empire until 1453.","fr":"Constantinople a été la capitale de l'Empire byzantin jusqu'en 1453."},"options":[{"ar":"الإمبراطورية الفارسية","en":"The Persian Empire","fr":"L'Empire perse"},{"ar":"الإمبراطورية المغولية","en":"The Mongol Empire","fr":"L'Empire mongol"},{"ar":"الإمبراطورية البيزنطية","en":"The Byzantine Empire","fr":"L'Empire byzantin"},{"ar":"إمبراطورية الإنكا","en":"The Inca Empire","fr":"L'Empire inca"}],"q":{"ar":"كانت القسطنطينية عاصمة لأي إمبراطورية؟","en":"Constantinople was the capital of which empire?","fr":"Constantinople était la capitale de quel empire ?"}},{"answer":1,"explanation":{"ar":"بنى الإنكا ماتشو بيتشو في بيرو الحالية خلال القرن الخامس عشر.","en":"The Incas built Machu Picchu in present-day Peru in the 15th century.","fr":"Les Incas ont construit Machu Picchu dans l'actuel Pérou au XVe siècle."},"options":[{"ar":"الأزتيك","en":"The Aztecs","fr":"Les Aztèques"},{"ar":"الإنكا","en":"The Incas","fr":"Les Incas"},{"ar":"المايا","en":"The Maya","fr":"Les Mayas"},{"ar":"الأولمك","en":"The Olmecs","fr":"Les Olmèques"}],"q":{"ar":"أي حضارة بنت مدينة ماتشو بيتشو في جبال الأنديز؟","en":"Which civilization built Machu Picchu in the Andes?","fr":"Quelle civilisation a construit Machu Picchu dans les Andes ?"}},{"answer":3,"explanation":{"ar":"وُقعت معاهدة فرساي سنة 1919 بين ألمانيا ودول الحلفاء المنتصرة.","en":"The Treaty of Versailles was signed in 1919 between Germany and the victorious Allies.","fr":"Le traité de Versailles a été signé en 1919 entre l'Allemagne et les Alliés victorieux."},"options":[{"ar":"1914","en":"1914","fr":"1914"},{"ar":"1917","en":"1917","fr":"1917"},{"ar":"1923","en":"1923","fr":"1923"},{"ar":"1919","en":"1919","fr":"1919"}],"q":{"ar":"في أي سنة وُقعت معاهدة فرساي بعد الحرب العالمية الأولى؟","en":"In which year was the Treaty of Versailles signed after World War I?","fr":"En quelle année le traité de Versailles a-t-il été signé après la Première Guerre mondiale ?"}}]}
+{
+ "category": "history",
+ "questions": [
+  {
+   "answer": 1,
+   "explanation": {
+    "ar": "باريس هي عاصمة فرنسا وأكبر مدنها.",
+    "en": "Paris is the capital and largest city of France.",
+    "fr": "Paris est la capitale et la plus grande ville de la France."
+   },
+   "options": [
+    {
+     "ar": "لندن",
+     "en": "London",
+     "fr": "Londres"
+    },
+    {
+     "ar": "باريس",
+     "en": "Paris",
+     "fr": "Paris"
+    },
+    {
+     "ar": "روما",
+     "en": "Rome",
+     "fr": "Rome"
+    },
+    {
+     "ar": "برلين",
+     "en": "Berlin",
+     "fr": "Berlin"
+    }
+   ],
+   "q": {
+    "ar": "ما هي عاصمة فرنسا؟",
+    "en": "What is the capital of France?",
+    "fr": "Quelle est la capitale de la France ?"
+   }
+  },
+  {
+   "answer": 2,
+   "explanation": {
+    "ar": "المحيط الهادئ هو أكبر محيطات الأرض وأعمقها.",
+    "en": "The Pacific Ocean is the largest and deepest ocean on Earth.",
+    "fr": "L'océan Pacifique est le plus grand et le plus profond des océans de la Terre."
+   },
+   "options": [
+    {
+     "ar": "المحيط الأطلسي",
+     "en": "The Atlantic Ocean",
+     "fr": "L'océan Atlantique"
+    },
+    {
+     "ar": "المحيط الهندي",
+     "en": "The Indian Ocean",
+     "fr": "L'océan Indien"
+    },
+    {
+     "ar": "المحيط الهادئ",
+     "en": "The Pacific Ocean",
+     "fr": "L'océan Pacifique"
+    },
+    {
+     "ar": "المحيط المتجمد الشمالي",
+     "en": "The Arctic Ocean",
+     "fr": "L'océan Arctique"
+    }
+   ],
+   "q": {
+    "ar": "ما هو أكبر محيط في العالم؟",
+    "en": "What is the largest ocean in the world?",
+    "fr": "Quel est le plus grand océan du monde ?"
+   }
+  },
+  {
+   "answer": 0,
+   "explanation": {
+    "ar": "البرازيل هي أكبر دولة في أمريكا الجنوبية.",
+    "en": "Brazil is the largest country in South America.",
+    "fr": "Le Brésil est le plus grand pays d'Amérique du Sud."
+   },
+   "options": [
+    {
+     "ar": "أمريكا الجنوبية",
+     "en": "South America",
+     "fr": "L'Amérique du Sud"
+    },
+    {
+     "ar": "أفريقيا",
+     "en": "Africa",
+     "fr": "L'Afrique"
+    },
+    {
+     "ar": "آسيا",
+     "en": "Asia",
+     "fr": "L'Asie"
+    },
+    {
+     "ar": "أوروبا",
+     "en": "Europe",
+     "fr": "L'Europe"
+    }
+   ],
+   "q": {
+    "ar": "في أي قارة تقع البرازيل؟",
+    "en": "On which continent is Brazil located?",
+    "fr": "Sur quel continent se trouve le Brésil ?"
+   }
+  },
+  {
+   "answer": 3,
+   "explanation": {
+    "ar": "يمر نهر النيل عبر مصر ويصب في البحر الأبيض المتوسط.",
+    "en": "The Nile flows through Egypt and empties into the Mediterranean Sea.",
+    "fr": "Le Nil traverse l'Égypte et se jette dans la mer Méditerranée."
+   },
+   "options": [
+    {
+     "ar": "نهر الفرات",
+     "en": "The Euphrates",
+     "fr": "L'Euphrate"
+    },
+    {
+     "ar": "نهر الدانوب",
+     "en": "The Danube",
+     "fr": "Le Danube"
+    },
+    {
+     "ar": "نهر الأمازون",
+     "en": "The Amazon",
+     "fr": "L'Amazone"
+    },
+    {
+     "ar": "نهر النيل",
+     "en": "The Nile",
+     "fr": "Le Nil"
+    }
+   ],
+   "q": {
+    "ar": "ما هو النهر الذي يمر عبر مصر؟",
+    "en": "Which river flows through Egypt?",
+    "fr": "Quel fleuve traverse l'Égypte ?"
+   }
+  },
+  {
+   "answer": 1,
+   "explanation": {
+    "ar": "طوكيو هي عاصمة اليابان منذ سنة 1868.",
+    "en": "Tokyo has been the capital of Japan since 1868.",
+    "fr": "Tokyo est la capitale du Japon depuis 1868."
+   },
+   "options": [
+    {
+     "ar": "بكين",
+     "en": "Beijing",
+     "fr": "Pékin"
+    },
+    {
+     "ar": "طوكيو",
+     "en": "Tokyo",
+     "fr": "Tokyo"
+    },
+    {
+     "ar": "سيول",
+     "en": "Seoul",
+     "fr": "Séoul"
+    },
+    {
+     "ar": "بانكوك",
+     "en": "Bangkok",
+     "fr": "Bangkok"
+    }
+   ],
+   "q": {
+    "ar": "ما هي عاصمة اليابان؟",
+    "en": "What is the capital of Japan?",
+    "fr": "Quelle est la capitale du Japon ?"
+   }
+  },
+  {
+   "answer": 2,
+   "explanation": {
+    "ar": "يقع جبل إفرست في سلسلة الهيمالايا وهو أعلى قمة في العالم.",
+    "en": "Mount Everest, in the Himalayas, is the highest peak in the world.",
+    "fr": "L'Everest, dans l'Himalaya, est le plus haut sommet du monde."
+   },
+   "options": [
+    {
+     "ar": "جبل كليمنجارو",
+     "en": "Mount Kilimanjaro",
+     "fr": "Le Kilimandjaro"
+    },
+    {
+     "ar": "مون بلان",
+     "en": "Mont Blanc",
+     "fr": "Le mont Blanc"
+    },
+    {
+     "ar": "جبل إفرست",
+     "en": "Mount Everest",
+     "fr": "L'Everest"
+    },
+    {
+     "ar": "جبل فوجي",
+     "en": "Mount Fuji",
+     "fr": "Le mont Fuji"
+    }
+   ],
+   "q": {
+    "ar": "ما هي أعلى قمة جبلية في العالم؟",
+    "en": "What is the highest mountain peak in the world?",
+    "fr": "Quel est le plus haut sommet du monde ?"
+   }
+  },
+  {
+   "answer": 3,
+   "explanation": {
+    "ar": "بنى المصريون القدماء أهرامات الجيزة قرب مدينة القاهرة الحالية.",
+    "en": "The ancient Egyptians built the Pyramids of Giza near present-day Cairo.",
+    "fr": "Les anciens Égyptiens ont construit les pyramides de Gizeh près de l'actuelle ville du Caire."
+   },
+   "options": [
+    {
+     "ar": "المكسيك",
+     "en": "Mexico",
+     "fr": "Le Mexique"
+    },
+    {
+     "ar": "العراق",
+     "en": "Iraq",
+     "fr": "L'Irak"
+    },
+    {
+     "ar": "اليونان",
+     "en": "Greece",
+     "fr": "La Grèce"
+    },
+    {
+     "ar": "مصر",
+     "en": "Egypt",
+     "fr": "L'Égypte"
+    }
+   ],
+   "q": {
+    "ar": "في أي دولة تقع أهرامات الجيزة؟",
+    "en": "In which country are the Pyramids of Giza located?",
+    "fr": "Dans quel pays se trouvent les pyramides de Gizeh ?"
+   }
+  },
+  {
+   "answer": 2,
+   "explanation": {
+    "ar": "كانبرا هي عاصمة أستراليا، بينما سيدني هي أكبر مدنها.",
+    "en": "Canberra is the capital of Australia, while Sydney is its largest city.",
+    "fr": "Canberra est la capitale de l'Australie, tandis que Sydney en est la plus grande ville."
+   },
+   "options": [
+    {
+     "ar": "سيدني",
+     "en": "Sydney",
+     "fr": "Sydney"
+    },
+    {
+     "ar": "ملبورن",
+     "en": "Melbourne",
+     "fr": "Melbourne"
+    },
+    {
+     "ar": "كانبرا",
+     "en": "Canberra",
+     "fr": "Canberra"
+    },
+    {
+     "ar": "بيرث",
+     "en": "Perth",
+     "fr": "Perth"
+    }
+   ],
+   "q": {
+    "ar": "ما هي عاصمة أستراليا؟",
+    "en": "What is the capital of Australia?",
+    "fr": "Quelle est la capitale de l'Australie ?"
+   }
+  },
+  {
+   "answer": 0,
+   "explanation": {
+    "ar": "يمر نهر التايمز عبر لندن، عاصمة المملكة المتحدة.",
+    "en": "The Thames flows through London, the capital of the United Kingdom.",
+    "fr": "La Tamise traverse Londres, la capitale du Royaume-Uni."
+   },
+   "options": [
+    {
+     "ar": "نهر التايمز",
+     "en": "The Thames",
+     "fr": "La Tamise"
+    },
+    {
+     "ar": "نهر السين",
+     "en": "The Seine",
+     "fr": "La Seine"
+    },
+    {
+     "ar": "نهر الراين",
+     "en": "The Rhine",
+     "fr": "Le Rhin"
+    },
+    {
+     "ar": "نهر التيبر",
+     "en": "The Tiber",
+     "fr": "Le Tibre"
+    }
+   ],
+   "q": {
+    "ar": "ما هو النهر الذي يمر عبر مدينة لندن؟",
+    "en": "Which river flows through London?",
+    "fr": "Quel fleuve traverse la ville de Londres ?"
+   }
+  },
+  {
+   "answer": 3,
+   "explanation": {
+    "ar": "انتهت الحرب العالمية الثانية سنة 1945 باستسلام ألمانيا ثم اليابان.",
+    "en": "World War II ended in 1945 with the surrender of Germany and then Japan.",
+    "fr": "La Seconde Guerre mondiale s'est terminée en 1945 avec la capitulation de l'Allemagne puis du Japon."
+   },
+   "options": [
+    {
+     "ar": "1939",
+     "en": "1939",
+     "fr": "1939"
+    },
+    {
+     "ar": "1941",
+     "en": "1941",
+     "fr": "1941"
+    },
+    {
+     "ar": "1943",
+     "en": "1943",
+     "fr": "1943"
+    },
+    {
+     "ar": "1945",
+     "en": "1945",
+     "fr": "1945"
+    }
+   ],
+   "q": {
+    "ar": "في أي سنة انتهت الحرب العالمية الثانية؟",
+    "en": "In which year did World War II end?",
+    "fr": "En quelle année s'est terminée la Seconde Guerre mondiale ?"
+   }
+  },
+  {
+   "answer": 1,
+   "explanation": {
+    "ar": "مشى نيل أرمسترونغ على سطح القمر سنة 1969 خلال مهمة أبولو 11.",
+    "en": "Neil Armstrong walked on the Moon in 1969 during the Apollo 11 mission.",
+    "fr": "Neil Armstrong a marché sur la Lune en 1969 pendant la mission Apollo 11."
+   },
+   "options": [
+    {
+     "ar": "يوري غاغارين",
+     "en": "Yuri Gagarin",
+     "fr": "Youri Gagarine"
+    },
+    {
+     "ar": "نيل أرمسترونغ",
+     "en": "Neil Armstrong",
+     "fr": "Neil Armstrong"
+    },
+    {
+     "ar": "باز ألدرين",
+     "en": "Buzz Aldrin",
+     "fr": "Buzz Aldrin"
+    },
+    {
+     "ar": "مايكل كولينز",
+     "en": "Michael Collins",
+     "fr": "Michael Collins"
+    }
+   ],
+   "q": {
+    "ar": "من هو أول إنسان مشى على سطح القمر؟",
+    "en": "Who was the first person to walk on the Moon?",
+    "fr": "Qui est le premier homme à avoir marché sur la Lune ?"
+   }
+  },
+  {
+   "answer": 3,
+   "explanation": {
+    "ar": "أوتاوا هي عاصمة كندا، بينما تورونتو هي أكبر مدنها.",
+    "en": "Ottawa is the capital of Canada, while Toronto is its largest city.",
+    "fr": "Ottawa est la capitale du Canada, tandis que Toronto en est la plus grande ville."
+   },
+   "options": [
+    {
+     "ar": "تورونتو",
+     "en": "Toronto",
+     "fr": "Toronto"
+    },
+    {
+     "ar": "فانكوفر",
+     "en": "Vancouver",
+     "fr": "Vancouver"
+    },
+    {
+     "ar": "مونتريال",
+     "en": "Montreal",
+     "fr": "Montréal"
+    },
+    {
+     "ar": "أوتاوا",
+     "en": "Ottawa",
+     "fr": "Ottawa"
+    }
+   ],
+   "q": {
+    "ar": "ما هي عاصمة كندا؟",
+    "en": "What is the capital of Canada?",
+    "fr": "Quelle est la capitale du Canada ?"
+   }
+  },
+  {
+   "answer": 1,
+   "explanation": {
+    "ar": "بنى الصينيون سور الصين العظيم عبر قرون لحماية حدودهم الشمالية.",
+    "en": "The Chinese built the Great Wall over centuries to protect their northern borders.",
+    "fr": "Les Chinois ont construit la Grande Muraille pendant des siècles pour protéger leurs frontières du nord."
+   },
+   "options": [
+    {
+     "ar": "الحضارة الرومانية",
+     "en": "The Roman civilization",
+     "fr": "La civilisation romaine"
+    },
+    {
+     "ar": "الحضارة الصينية",
+     "en": "The Chinese civilization",
+     "fr": "La civilisation chinoise"
+    },
+    {
+     "ar": "الحضارة المصرية",
+     "en": "The Egyptian civilization",
+     "fr": "La civilisation égyptienne"
+    },
+    {
+     "ar": "حضارة المايا",
+     "en": "The Maya civilization",
+     "fr": "La civilisation maya"
+    }
+   ],
+   "q": {
+    "ar": "أي حضارة قديمة بنت سور الصين العظيم؟",
+    "en": "Which ancient civilization built the Great Wall?",
+    "fr": "Quelle civilisation ancienne a construit la Grande Muraille ?"
+   }
+  },
+  {
+   "answer": 2,
+   "explanation": {
+    "ar": "غرينلاند هي أكبر جزيرة في العالم وتقع في شمال المحيط الأطلسي.",
+    "en": "Greenland is the largest island in the world and lies in the northern Atlantic Ocean.",
+    "fr": "Le Groenland est la plus grande île du monde et se trouve dans le nord de l'océan Atlantique."
+   },
+   "options": [
+    {
+     "ar": "مدغشقر",
+     "en": "Madagascar",
+     "fr": "Madagascar"
+    },
+    {
+     "ar": "بورنيو",
+     "en": "Borneo",
+     "fr": "Bornéo"
+    },
+    {
+     "ar": "غرينلاند",
+     "en": "Greenland",
+     "fr": "Le Groenland"
+    },
+    {
+     "ar": "سومطرة",
+     "en": "Sumatra",
+     "fr": "Sumatra"
+    }
+   ],
+   "q": {
+    "ar": "ما هي أكبر جزيرة في العالم؟",
+    "en": "What is the largest island in the world?",
+    "fr": "Quelle est la plus grande île du monde ?"
+   }
+  },
+  {
+   "answer": 1,
+   "explanation": {
+    "ar": "سقط جدار برلين سنة 1989، ومهد ذلك لتوحيد ألمانيا سنة 1990.",
+    "en": "The Berlin Wall fell in 1989, paving the way for German reunification in 1990.",
+    "fr": "Le mur de Berlin est tombé en 1989, ce qui a préparé la réunification de l'Allemagne en 1990."
+   },
+   "options": [
+    {
+     "ar": "1985",
+     "en": "1985",
+     "fr": "1985"
+    },
+    {
+     "ar": "1989",
+     "en": "1989",
+     "fr": "1989"
+    },
+    {
+     "ar": "1991",
+     "en": "1991",
+     "fr": "1991"
+    },
+    {
+     "ar": "1979",
+     "en": "1979",
+     "fr": "1979"
+    }
+   ],
+   "q": {
+    "ar": "في أي سنة سقط جدار برلين؟",
+    "en": "In which year did the Berlin Wall fall?",
+    "fr": "En quelle année le mur de Berlin est-il tombé ?"
+   }
+  },
+  {
+   "answer": 3,
+   "explanation": {
+    "ar": "أسس الفينيقيون القادمون من مدينة صور مدينة قرطاج على ساحل تونس الحالي.",
+    "en": "Phoenicians from the city of Tyre founded Carthage on the coast of present-day Tunisia.",
+    "fr": "Les Phéniciens venus de la ville de Tyr ont fondé Carthage sur la côte de l'actuelle Tunisie."
+   },
+   "options": [
+    {
+     "ar": "الرومان",
+     "en": "The Romans",
+     "fr": "Les Romains"
+    },
+    {
+     "ar": "الإغريق",
+     "en": "The Greeks",
+     "fr": "Les Grecs"
+    },
+    {
+     "ar": "الفرس",
+     "en": "The Persians",
+     "fr": "Les Perses"
+    },
+    {
+     "ar": "الفينيقيون",
+     "en": "The Phoenicians",
+     "fr": "Les Phéniciens"
+    }
+   ],
+   "q": {
+    "ar": "من أسس مدينة قرطاج القديمة؟",
+    "en": "Who founded the ancient city of Carthage?",
+    "fr": "Qui a fondé l'ancienne ville de Carthage ?"
+   }
+  },
+  {
+   "answer": 0,
+   "explanation": {
+    "ar": "أولان باتور هي عاصمة منغوليا وأكبر مدنها.",
+    "en": "Ulaanbaatar is the capital and largest city of Mongolia.",
+    "fr": "Oulan-Bator est la capitale et la plus grande ville de la Mongolie."
+   },
+   "options": [
+    {
+     "ar": "أولان باتور",
+     "en": "Ulaanbaatar",
+     "fr": "Oulan-Bator"
+    },
+    {
+     "ar": "أستانا",
+     "en": "Astana",
+     "fr": "Astana"
+    },
+    {
+     "ar": "بيشكيك",
+     "en": "Bishkek",
+     "fr": "Bichkek"
+    },
+    {
+     "ar": "طشقند",
+     "en": "Tashkent",
+     "fr": "Tachkent"
+    }
+   ],
+   "q": {
+    "ar": "ما هي عاصمة منغوليا؟",
+    "en": "What is the capital of Mongolia?",
+    "fr": "Quelle est la capitale de la Mongolie ?"
+   }
+  },
+  {
+   "answer": 2,
+   "explanation": {
+    "ar": "كانت القسطنطينية عاصمة الإمبراطورية البيزنطية حتى سنة 1453.",
+    "en": "Constantinople was the capital of the Byzantine Empire until 1453.",
+    "fr": "Constantinople a été la capitale de l'Empire byzantin jusqu'en 1453."
+   },
+   "options": [
+    {
+     "ar": "الإمبراطورية الفارسية",
+     "en": "The Persian Empire",
+     "fr": "L'Empire perse"
+    },
+    {
+     "ar": "الإمبراطورية المغولية",
+     "en": "The Mongol Empire",
+     "fr": "L'Empire mongol"
+    },
+    {
+     "ar": "الإمبراطورية البيزنطية",
+     "en": "The Byzantine Empire",
+     "fr": "L'Empire byzantin"
+    },
+    {
+     "ar": "إمبراطورية الإنكا",
+     "en": "The Inca Empire",
+     "fr": "L'Empire inca"
+    }
+   ],
+   "q": {
+    "ar": "كانت القسطنطينية عاصمة لأي إمبراطورية؟",
+    "en": "Constantinople was the capital of which empire?",
+    "fr": "Constantinople était la capitale de quel empire ?"
+   }
+  },
+  {
+   "answer": 1,
+   "explanation": {
+    "ar": "بنى الإنكا ماتشو بيتشو في بيرو الحالية خلال القرن الخامس عشر.",
+    "en": "The Incas built Machu Picchu in present-day Peru in the 15th century.",
+    "fr": "Les Incas ont construit Machu Picchu dans l'actuel Pérou au XVe siècle."
+   },
+   "options": [
+    {
+     "ar": "الأزتيك",
+     "en": "The Aztecs",
+     "fr": "Les Aztèques"
+    },
+    {
+     "ar": "الإنكا",
+     "en": "The Incas",
+     "fr": "Les Incas"
+    },
+    {
+     "ar": "المايا",
+     "en": "The Maya",
+     "fr": "Les Mayas"
+    },
+    {
+     "ar": "الأولمك",
+     "en": "The Olmecs",
+     "fr": "Les Olmèques"
+    }
+   ],
+   "q": {
+    "ar": "أي حضارة بنت مدينة ماتشو بيتشو في جبال الأنديز؟",
+    "en": "Which civilization built Machu Picchu in the Andes?",
+    "fr": "Quelle civilisation a construit Machu Picchu dans les Andes ?"
+   }
+  },
+  {
+   "answer": 3,
+   "explanation": {
+    "ar": "وُقعت معاهدة فرساي سنة 1919 بين ألمانيا ودول الحلفاء المنتصرة.",
+    "en": "The Treaty of Versailles was signed in 1919 between Germany and the victorious Allies.",
+    "fr": "Le traité de Versailles a été signé en 1919 entre l'Allemagne et les Alliés victorieux."
+   },
+   "options": [
+    {
+     "ar": "1914",
+     "en": "1914",
+     "fr": "1914"
+    },
+    {
+     "ar": "1917",
+     "en": "1917",
+     "fr": "1917"
+    },
+    {
+     "ar": "1923",
+     "en": "1923",
+     "fr": "1923"
+    },
+    {
+     "ar": "1919",
+     "en": "1919",
+     "fr": "1919"
+    }
+   ],
+   "q": {
+    "ar": "في أي سنة وُقعت معاهدة فرساي بعد الحرب العالمية الأولى؟",
+    "en": "In which year was the Treaty of Versailles signed after World War I?",
+    "fr": "En quelle année le traité de Versailles a-t-il été signé après la Première Guerre mondiale ?"
+   }
+  },
+  {
+   "q": {
+    "ar": "ما هي عاصمة إسبانيا؟",
+    "fr": "Quelle est la capitale de l'Espagne ?",
+    "en": "What is the capital of Spain?"
+   },
+   "options": [
+    {
+     "ar": "مدريد",
+     "fr": "Madrid",
+     "en": "Madrid"
+    },
+    {
+     "ar": "برشلونة",
+     "fr": "Barcelone",
+     "en": "Barcelona"
+    },
+    {
+     "ar": "فالنسيا",
+     "fr": "Valence",
+     "en": "Valencia"
+    },
+    {
+     "ar": "إشبيلية",
+     "fr": "Séville",
+     "en": "Seville"
+    }
+   ],
+   "answer": 0,
+   "explanation": {
+    "ar": "مدريد هي عاصمة إسبانيا وأكبر مدنها.",
+    "fr": "Madrid est la capitale et la plus grande ville de l'Espagne.",
+    "en": "Madrid is the capital and largest city of Spain."
+   }
+  },
+  {
+   "q": {
+    "ar": "ما هي أكبر صحراء حارة في العالم؟",
+    "fr": "Quel est le plus grand désert chaud du monde ?",
+    "en": "What is the largest hot desert in the world?"
+   },
+   "options": [
+    {
+     "ar": "صحراء غوبي",
+     "fr": "Le désert de Gobi",
+     "en": "The Gobi Desert"
+    },
+    {
+     "ar": "الصحراء الكبرى",
+     "fr": "Le Sahara",
+     "en": "The Sahara"
+    },
+    {
+     "ar": "صحراء كالاهاري",
+     "fr": "Le désert du Kalahari",
+     "en": "The Kalahari Desert"
+    },
+    {
+     "ar": "صحراء موهافي",
+     "fr": "Le désert de Mojave",
+     "en": "The Mojave Desert"
+    }
+   ],
+   "answer": 1,
+   "explanation": {
+    "ar": "الصحراء الكبرى في شمال أفريقيا هي أكبر صحراء حارة في العالم.",
+    "fr": "Le Sahara, en Afrique du Nord, est le plus grand désert chaud du monde.",
+    "en": "The Sahara in North Africa is the largest hot desert in the world."
+   }
+  },
+  {
+   "q": {
+    "ar": "أي نهر يمر عبر مدينة بغداد؟",
+    "fr": "Quel fleuve traverse la ville de Bagdad ?",
+    "en": "Which river flows through Baghdad?"
+   },
+   "options": [
+    {
+     "ar": "نهر الفرات",
+     "fr": "L'Euphrate",
+     "en": "The Euphrates"
+    },
+    {
+     "ar": "نهر الأردن",
+     "fr": "Le Jourdain",
+     "en": "The Jordan"
+    },
+    {
+     "ar": "نهر دجلة",
+     "fr": "Le Tigre",
+     "en": "The Tigris"
+    },
+    {
+     "ar": "نهر العاصي",
+     "fr": "L'Oronte",
+     "en": "The Orontes"
+    }
+   ],
+   "answer": 2,
+   "explanation": {
+    "ar": "يمر نهر دجلة عبر بغداد ويقسمها إلى جانبين.",
+    "fr": "Le Tigre traverse Bagdad et la divise en deux rives.",
+    "en": "The Tigris flows through Baghdad, dividing it into two banks."
+   }
+  },
+  {
+   "q": {
+    "ar": "من كان أول رئيس للولايات المتحدة الأمريكية؟",
+    "fr": "Qui fut le premier président des États-Unis ?",
+    "en": "Who was the first president of the United States?"
+   },
+   "options": [
+    {
+     "ar": "توماس جيفرسون",
+     "fr": "Thomas Jefferson",
+     "en": "Thomas Jefferson"
+    },
+    {
+     "ar": "أبراهام لينكولن",
+     "fr": "Abraham Lincoln",
+     "en": "Abraham Lincoln"
+    },
+    {
+     "ar": "جون آدامز",
+     "fr": "John Adams",
+     "en": "John Adams"
+    },
+    {
+     "ar": "جورج واشنطن",
+     "fr": "George Washington",
+     "en": "George Washington"
+    }
+   ],
+   "answer": 3,
+   "explanation": {
+    "ar": "تولى جورج واشنطن الرئاسة سنة 1789 وكان أول رئيس للولايات المتحدة.",
+    "fr": "George Washington est devenu président en 1789, le premier des États-Unis.",
+    "en": "George Washington took office in 1789 as the first US president."
+   }
+  },
+  {
+   "q": {
+    "ar": "من كان أول إمبراطور روماني؟",
+    "fr": "Qui fut le premier empereur romain ?",
+    "en": "Who was the first Roman emperor?"
+   },
+   "options": [
+    {
+     "ar": "يوليوس قيصر",
+     "fr": "Jules César",
+     "en": "Julius Caesar"
+    },
+    {
+     "ar": "أغسطس",
+     "fr": "Auguste",
+     "en": "Augustus"
+    },
+    {
+     "ar": "نيرون",
+     "fr": "Néron",
+     "en": "Nero"
+    },
+    {
+     "ar": "تراجان",
+     "fr": "Trajan",
+     "en": "Trajan"
+    }
+   ],
+   "answer": 1,
+   "explanation": {
+    "ar": "أصبح أغسطس أول إمبراطور روماني سنة 27 قبل الميلاد.",
+    "fr": "Auguste est devenu le premier empereur romain en 27 av. J.-C.",
+    "en": "Augustus became the first Roman emperor in 27 BC."
+   }
+  },
+  {
+   "q": {
+    "ar": "في أي دولة تقع مدينة تشيتشن إيتزا الأثرية للمايا؟",
+    "fr": "Dans quel pays se trouve le site maya de Chichén Itzá ?",
+    "en": "In which country is the Maya site of Chichen Itza?"
+   },
+   "options": [
+    {
+     "ar": "بيرو",
+     "fr": "Le Pérou",
+     "en": "Peru"
+    },
+    {
+     "ar": "غواتيمالا",
+     "fr": "Le Guatemala",
+     "en": "Guatemala"
+    },
+    {
+     "ar": "المكسيك",
+     "fr": "Le Mexique",
+     "en": "Mexico"
+    },
+    {
+     "ar": "الإكوادور",
+     "fr": "L'Équateur",
+     "en": "Ecuador"
+    }
+   ],
+   "answer": 2,
+   "explanation": {
+    "ar": "تقع تشيتشن إيتزا في شبه جزيرة يوكاتان بالمكسيك.",
+    "fr": "Chichén Itzá se trouve dans la péninsule du Yucatán, au Mexique.",
+    "en": "Chichen Itza lies in Mexico's Yucatan Peninsula."
+   }
+  },
+  {
+   "q": {
+    "ar": "ما هي عاصمة الأرجنتين؟",
+    "fr": "Quelle est la capitale de l'Argentine ?",
+    "en": "What is the capital of Argentina?"
+   },
+   "options": [
+    {
+     "ar": "سانتياغو",
+     "fr": "Santiago",
+     "en": "Santiago"
+    },
+    {
+     "ar": "ليما",
+     "fr": "Lima",
+     "en": "Lima"
+    },
+    {
+     "ar": "مونتيفيديو",
+     "fr": "Montevideo",
+     "en": "Montevideo"
+    },
+    {
+     "ar": "بوينس آيرس",
+     "fr": "Buenos Aires",
+     "en": "Buenos Aires"
+    }
+   ],
+   "answer": 3,
+   "explanation": {
+    "ar": "بوينس آيرس هي عاصمة الأرجنتين وأكبر مدنها.",
+    "fr": "Buenos Aires est la capitale et la plus grande ville de l'Argentine.",
+    "en": "Buenos Aires is the capital and largest city of Argentina."
+   }
+  },
+  {
+   "q": {
+    "ar": "أي مضيق يفصل بين إسبانيا والمغرب؟",
+    "fr": "Quel détroit sépare l'Espagne du Maroc ?",
+    "en": "Which strait separates Spain from Morocco?"
+   },
+   "options": [
+    {
+     "ar": "مضيق جبل طارق",
+     "fr": "Le détroit de Gibraltar",
+     "en": "The Strait of Gibraltar"
+    },
+    {
+     "ar": "مضيق البوسفور",
+     "fr": "Le Bosphore",
+     "en": "The Bosphorus"
+    },
+    {
+     "ar": "مضيق ملقا",
+     "fr": "Le détroit de Malacca",
+     "en": "The Strait of Malacca"
+    },
+    {
+     "ar": "مضيق دوفر",
+     "fr": "Le pas de Calais",
+     "en": "The Strait of Dover"
+    }
+   ],
+   "answer": 0,
+   "explanation": {
+    "ar": "يفصل مضيق جبل طارق بين جنوب إسبانيا وشمال المغرب.",
+    "fr": "Le détroit de Gibraltar sépare le sud de l'Espagne du nord du Maroc.",
+    "en": "The Strait of Gibraltar separates southern Spain from northern Morocco."
+   }
+  },
+  {
+   "q": {
+    "ar": "في أي سنة استعاد صلاح الدين الأيوبي القدس؟",
+    "fr": "En quelle année Saladin a-t-il repris Jérusalem ?",
+    "en": "In which year did Saladin recapture Jerusalem?"
+   },
+   "options": [
+    {
+     "ar": "1099",
+     "fr": "1099",
+     "en": "1099"
+    },
+    {
+     "ar": "1244",
+     "fr": "1244",
+     "en": "1244"
+    },
+    {
+     "ar": "1187",
+     "fr": "1187",
+     "en": "1187"
+    },
+    {
+     "ar": "1291",
+     "fr": "1291",
+     "en": "1291"
+    }
+   ],
+   "answer": 2,
+   "explanation": {
+    "ar": "استعاد صلاح الدين القدس سنة 1187 بعد معركة حطين.",
+    "fr": "Saladin a repris Jérusalem en 1187, après la bataille de Hattin.",
+    "en": "Saladin recaptured Jerusalem in 1187, after the Battle of Hattin."
+   }
+  },
+  {
+   "q": {
+    "ar": "ما اسم الكتابة المصورة عند المصريين القدماء؟",
+    "fr": "Comment s'appelle l'écriture imagée des anciens Égyptiens ?",
+    "en": "What is the picture writing of the ancient Egyptians called?"
+   },
+   "options": [
+    {
+     "ar": "الكتابة المسمارية",
+     "fr": "L'écriture cunéiforme",
+     "en": "Cuneiform"
+    },
+    {
+     "ar": "الأبجدية اللاتينية",
+     "fr": "L'alphabet latin",
+     "en": "The Latin alphabet"
+    },
+    {
+     "ar": "الأحرف الرونية",
+     "fr": "Les runes",
+     "en": "Runes"
+    },
+    {
+     "ar": "الهيروغليفية",
+     "fr": "Les hiéroglyphes",
+     "en": "Hieroglyphs"
+    }
+   ],
+   "answer": 3,
+   "explanation": {
+    "ar": "استعمل المصريون القدماء الهيروغليفية، وهي رموز مصورة، في كتابتهم.",
+    "fr": "Les anciens Égyptiens écrivaient en hiéroglyphes, des signes imagés.",
+    "en": "The ancient Egyptians wrote in hieroglyphs, picture signs."
+   }
+  },
+  {
+   "q": {
+    "ar": "ما هو أطول نهر في أمريكا الجنوبية؟",
+    "fr": "Quel est le plus long fleuve d'Amérique du Sud ?",
+    "en": "What is the longest river in South America?"
+   },
+   "options": [
+    {
+     "ar": "نهر الأمازون",
+     "fr": "L'Amazone",
+     "en": "The Amazon"
+    },
+    {
+     "ar": "نهر بارانا",
+     "fr": "Le Paraná",
+     "en": "The Paraná"
+    },
+    {
+     "ar": "نهر أورينوكو",
+     "fr": "L'Orénoque",
+     "en": "The Orinoco"
+    },
+    {
+     "ar": "نهر ساو فرانسيسكو",
+     "fr": "Le São Francisco",
+     "en": "The São Francisco"
+    }
+   ],
+   "answer": 0,
+   "explanation": {
+    "ar": "الأمازون هو أطول أنهار أمريكا الجنوبية وأغزرها ماء.",
+    "fr": "L'Amazone est le plus long fleuve d'Amérique du Sud et le plus abondant.",
+    "en": "The Amazon is South America's longest river and carries the most water."
+   }
+  },
+  {
+   "q": {
+    "ar": "ما هي عاصمة كوريا الجنوبية؟",
+    "fr": "Quelle est la capitale de la Corée du Sud ?",
+    "en": "What is the capital of South Korea?"
+   },
+   "options": [
+    {
+     "ar": "بيونغ يانغ",
+     "fr": "Pyongyang",
+     "en": "Pyongyang"
+    },
+    {
+     "ar": "سيول",
+     "fr": "Séoul",
+     "en": "Seoul"
+    },
+    {
+     "ar": "بوسان",
+     "fr": "Busan",
+     "en": "Busan"
+    },
+    {
+     "ar": "إنتشون",
+     "fr": "Incheon",
+     "en": "Incheon"
+    }
+   ],
+   "answer": 1,
+   "explanation": {
+    "ar": "سيول هي عاصمة كوريا الجنوبية وأكبر مدنها.",
+    "fr": "Séoul est la capitale et la plus grande ville de la Corée du Sud.",
+    "en": "Seoul is the capital and largest city of South Korea."
+   }
+  },
+  {
+   "q": {
+    "ar": "في أي سنة وصل كريستوفر كولومبوس إلى جزر الكاريبي؟",
+    "fr": "En quelle année Christophe Colomb a-t-il atteint les Caraïbes ?",
+    "en": "In which year did Christopher Columbus reach the Caribbean islands?"
+   },
+   "options": [
+    {
+     "ar": "1488",
+     "fr": "1488",
+     "en": "1488"
+    },
+    {
+     "ar": "1519",
+     "fr": "1519",
+     "en": "1519"
+    },
+    {
+     "ar": "1607",
+     "fr": "1607",
+     "en": "1607"
+    },
+    {
+     "ar": "1492",
+     "fr": "1492",
+     "en": "1492"
+    }
+   ],
+   "answer": 3,
+   "explanation": {
+    "ar": "وصل كولومبوس إلى جزر الكاريبي سنة 1492 في رحلته الأولى عبر الأطلسي.",
+    "fr": "Colomb a atteint les Caraïbes en 1492 lors de sa première traversée de l'Atlantique.",
+    "en": "Columbus reached the Caribbean in 1492 on his first Atlantic crossing."
+   }
+  },
+  {
+   "q": {
+    "ar": "من مؤسس الدولة العثمانية؟",
+    "fr": "Qui a fondé l'État ottoman ?",
+    "en": "Who founded the Ottoman state?"
+   },
+   "options": [
+    {
+     "ar": "عثمان الأول",
+     "fr": "Osman Ier",
+     "en": "Osman I"
+    },
+    {
+     "ar": "سليمان القانوني",
+     "fr": "Soliman le Magnifique",
+     "en": "Suleiman the Magnificent"
+    },
+    {
+     "ar": "محمد الفاتح",
+     "fr": "Mehmed II",
+     "en": "Mehmed II"
+    },
+    {
+     "ar": "سليم الأول",
+     "fr": "Sélim Ier",
+     "en": "Selim I"
+    }
+   ],
+   "answer": 0,
+   "explanation": {
+    "ar": "أسس عثمان الأول الدولة العثمانية في أواخر القرن الثالث عشر.",
+    "fr": "Osman Ier a fondé l'État ottoman à la fin du XIIIe siècle.",
+    "en": "Osman I founded the Ottoman state in the late 13th century."
+   }
+  },
+  {
+   "q": {
+    "ar": "أي سلسلة جبال تفصل بين فرنسا وإسبانيا؟",
+    "fr": "Quelle chaîne de montagnes sépare la France de l'Espagne ?",
+    "en": "Which mountain range separates France from Spain?"
+   },
+   "options": [
+    {
+     "ar": "جبال الألب",
+     "fr": "Les Alpes",
+     "en": "The Alps"
+    },
+    {
+     "ar": "جبال الأبينيني",
+     "fr": "Les Apennins",
+     "en": "The Apennines"
+    },
+    {
+     "ar": "جبال البرانس",
+     "fr": "Les Pyrénées",
+     "en": "The Pyrenees"
+    },
+    {
+     "ar": "جبال الكاربات",
+     "fr": "Les Carpates",
+     "en": "The Carpathians"
+    }
+   ],
+   "answer": 2,
+   "explanation": {
+    "ar": "تشكل جبال البرانس الحدود الطبيعية بين فرنسا وإسبانيا.",
+    "fr": "Les Pyrénées forment la frontière naturelle entre la France et l'Espagne.",
+    "en": "The Pyrenees form the natural border between France and Spain."
+   }
+  },
+  {
+   "q": {
+    "ar": "ما هي عاصمة المغرب؟",
+    "fr": "Quelle est la capitale du Maroc ?",
+    "en": "What is the capital of Morocco?"
+   },
+   "options": [
+    {
+     "ar": "الدار البيضاء",
+     "fr": "Casablanca",
+     "en": "Casablanca"
+    },
+    {
+     "ar": "الرباط",
+     "fr": "Rabat",
+     "en": "Rabat"
+    },
+    {
+     "ar": "مراكش",
+     "fr": "Marrakech",
+     "en": "Marrakech"
+    },
+    {
+     "ar": "فاس",
+     "fr": "Fès",
+     "en": "Fez"
+    }
+   ],
+   "answer": 1,
+   "explanation": {
+    "ar": "الرباط هي عاصمة المغرب، بينما الدار البيضاء أكبر مدنه.",
+    "fr": "Rabat est la capitale du Maroc, tandis que Casablanca en est la plus grande ville.",
+    "en": "Rabat is Morocco's capital, while Casablanca is its largest city."
+   }
+  },
+  {
+   "q": {
+    "ar": "بين أي نهرين قامت حضارة بلاد الرافدين القديمة؟",
+    "fr": "Entre quels deux fleuves s'est développée la Mésopotamie antique ?",
+    "en": "Between which two rivers did ancient Mesopotamia develop?"
+   },
+   "options": [
+    {
+     "ar": "دجلة والفرات",
+     "fr": "Le Tigre et l'Euphrate",
+     "en": "The Tigris and Euphrates"
+    },
+    {
+     "ar": "النيل والأردن",
+     "fr": "Le Nil et le Jourdain",
+     "en": "The Nile and Jordan"
+    },
+    {
+     "ar": "السند والغانج",
+     "fr": "L'Indus et le Gange",
+     "en": "The Indus and Ganges"
+    },
+    {
+     "ar": "الدانوب والراين",
+     "fr": "Le Danube et le Rhin",
+     "en": "The Danube and Rhine"
+    }
+   ],
+   "answer": 0,
+   "explanation": {
+    "ar": "قامت بلاد الرافدين بين نهري دجلة والفرات في العراق الحالي.",
+    "fr": "La Mésopotamie s'est développée entre le Tigre et l'Euphrate, dans l'Irak actuel.",
+    "en": "Mesopotamia developed between the Tigris and Euphrates, in present-day Iraq."
+   }
+  },
+  {
+   "q": {
+    "ar": "في أي سنة بدأت الحرب العالمية الأولى؟",
+    "fr": "En quelle année a commencé la Première Guerre mondiale ?",
+    "en": "In which year did World War I begin?"
+   },
+   "options": [
+    {
+     "ar": "1905",
+     "fr": "1905",
+     "en": "1905"
+    },
+    {
+     "ar": "1918",
+     "fr": "1918",
+     "en": "1918"
+    },
+    {
+     "ar": "1914",
+     "fr": "1914",
+     "en": "1914"
+    },
+    {
+     "ar": "1939",
+     "fr": "1939",
+     "en": "1939"
+    }
+   ],
+   "answer": 2,
+   "explanation": {
+    "ar": "اندلعت الحرب العالمية الأولى سنة 1914 وانتهت سنة 1918.",
+    "fr": "La Première Guerre mondiale a éclaté en 1914 et s'est terminée en 1918.",
+    "en": "World War I broke out in 1914 and ended in 1918."
+   }
+  },
+  {
+   "q": {
+    "ar": "ما هي أكبر جزيرة قبالة الساحل الجنوبي الشرقي لأفريقيا؟",
+    "fr": "Quelle est la plus grande île au large de la côte sud-est de l'Afrique ?",
+    "en": "What is the largest island off the south-east coast of Africa?"
+   },
+   "options": [
+    {
+     "ar": "موريشيوس",
+     "fr": "Maurice",
+     "en": "Mauritius"
+    },
+    {
+     "ar": "مدغشقر",
+     "fr": "Madagascar",
+     "en": "Madagascar"
+    },
+    {
+     "ar": "سيشل",
+     "fr": "Les Seychelles",
+     "en": "Seychelles"
+    },
+    {
+     "ar": "جزر القمر",
+     "fr": "Les Comores",
+     "en": "Comoros"
+    }
+   ],
+   "answer": 1,
+   "explanation": {
+    "ar": "مدغشقر جزيرة كبيرة تقع قبالة الساحل الجنوبي الشرقي لأفريقيا.",
+    "fr": "Madagascar est une grande île au large de la côte sud-est de l'Afrique.",
+    "en": "Madagascar is a large island off Africa's south-east coast."
+   }
+  },
+  {
+   "q": {
+    "ar": "من أسس الإمبراطورية المغولية؟",
+    "fr": "Qui a fondé l'Empire mongol ?",
+    "en": "Who founded the Mongol Empire?"
+   },
+   "options": [
+    {
+     "ar": "أتيلا",
+     "fr": "Attila",
+     "en": "Attila"
+    },
+    {
+     "ar": "تيمورلنك",
+     "fr": "Tamerlan",
+     "en": "Timur"
+    },
+    {
+     "ar": "قوبلاي خان",
+     "fr": "Kubilai Khan",
+     "en": "Kublai Khan"
+    },
+    {
+     "ar": "جنكيز خان",
+     "fr": "Gengis Khan",
+     "en": "Genghis Khan"
+    }
+   ],
+   "answer": 3,
+   "explanation": {
+    "ar": "وحّد جنكيز خان القبائل المغولية وأسس الإمبراطورية سنة 1206.",
+    "fr": "Gengis Khan a uni les tribus mongoles et fondé l'Empire en 1206.",
+    "en": "Genghis Khan united the Mongol tribes and founded the empire in 1206."
+   }
+  },
+  {
+   "q": {
+    "ar": "ما هي العاصمة الدستورية لبوليفيا؟",
+    "fr": "Quelle est la capitale constitutionnelle de la Bolivie ?",
+    "en": "What is the constitutional capital of Bolivia?"
+   },
+   "options": [
+    {
+     "ar": "لاباز",
+     "fr": "La Paz",
+     "en": "La Paz"
+    },
+    {
+     "ar": "سانتا كروز",
+     "fr": "Santa Cruz",
+     "en": "Santa Cruz"
+    },
+    {
+     "ar": "سوكري",
+     "fr": "Sucre",
+     "en": "Sucre"
+    },
+    {
+     "ar": "كوتشابامبا",
+     "fr": "Cochabamba",
+     "en": "Cochabamba"
+    }
+   ],
+   "answer": 2,
+   "explanation": {
+    "ar": "سوكري هي العاصمة الدستورية، بينما لاباز مقر الحكومة.",
+    "fr": "Sucre est la capitale constitutionnelle, tandis que La Paz abrite le gouvernement.",
+    "en": "Sucre is the constitutional capital, while La Paz is the seat of government."
+   }
+  },
+  {
+   "q": {
+    "ar": "أي معاهدات أنهت حرب الثلاثين عامًا سنة 1648؟",
+    "fr": "Quels traités ont mis fin à la guerre de Trente Ans en 1648 ?",
+    "en": "Which treaties ended the Thirty Years' War in 1648?"
+   },
+   "options": [
+    {
+     "ar": "معاهدات وستفاليا",
+     "fr": "Les traités de Westphalie",
+     "en": "The Peace of Westphalia"
+    },
+    {
+     "ar": "معاهدة أوترخت",
+     "fr": "Le traité d'Utrecht",
+     "en": "The Treaty of Utrecht"
+    },
+    {
+     "ar": "معاهدة باريس",
+     "fr": "Le traité de Paris",
+     "en": "The Treaty of Paris"
+    },
+    {
+     "ar": "مؤتمر فيينا",
+     "fr": "Le congrès de Vienne",
+     "en": "The Congress of Vienna"
+    }
+   ],
+   "answer": 0,
+   "explanation": {
+    "ar": "أنهت معاهدات وستفاليا سنة 1648 حرب الثلاثين عامًا في أوروبا.",
+    "fr": "Les traités de Westphalie de 1648 ont mis fin à la guerre de Trente Ans en Europe.",
+    "en": "The Peace of Westphalia in 1648 ended Europe's Thirty Years' War."
+   }
+  },
+  {
+   "q": {
+    "ar": "في أي بحر يصب نهر الدانوب؟",
+    "fr": "Dans quelle mer se jette le Danube ?",
+    "en": "Into which sea does the Danube flow?"
+   },
+   "options": [
+    {
+     "ar": "بحر قزوين",
+     "fr": "La mer Caspienne",
+     "en": "The Caspian Sea"
+    },
+    {
+     "ar": "البحر الأبيض المتوسط",
+     "fr": "La mer Méditerranée",
+     "en": "The Mediterranean Sea"
+    },
+    {
+     "ar": "بحر البلطيق",
+     "fr": "La mer Baltique",
+     "en": "The Baltic Sea"
+    },
+    {
+     "ar": "البحر الأسود",
+     "fr": "La mer Noire",
+     "en": "The Black Sea"
+    }
+   ],
+   "answer": 3,
+   "explanation": {
+    "ar": "يصب الدانوب في البحر الأسود عبر دلتا في رومانيا وأوكرانيا.",
+    "fr": "Le Danube se jette dans la mer Noire par un delta en Roumanie et en Ukraine.",
+    "en": "The Danube empties into the Black Sea through a delta in Romania and Ukraine."
+   }
+  },
+  {
+   "q": {
+    "ar": "من انتصر في معركة هاستينغز سنة 1066؟",
+    "fr": "Qui a remporté la bataille d'Hastings en 1066 ?",
+    "en": "Who won the Battle of Hastings in 1066?"
+   },
+   "options": [
+    {
+     "ar": "هارولد غودوينسون",
+     "fr": "Harold Godwinson",
+     "en": "Harold Godwinson"
+    },
+    {
+     "ar": "ويليام دوق نورماندي",
+     "fr": "Guillaume de Normandie",
+     "en": "William of Normandy"
+    },
+    {
+     "ar": "هارالد هاردرادا",
+     "fr": "Harald Hardrada",
+     "en": "Harald Hardrada"
+    },
+    {
+     "ar": "إدوارد المعترف",
+     "fr": "Édouard le Confesseur",
+     "en": "Edward the Confessor"
+    }
+   ],
+   "answer": 1,
+   "explanation": {
+    "ar": "هزم ويليام النورماندي الملك هارولد في هاستينغز وأصبح ملك إنجلترا.",
+    "fr": "Guillaume de Normandie a battu le roi Harold à Hastings et est devenu roi d'Angleterre.",
+    "en": "William of Normandy defeated King Harold at Hastings and became king of England."
+   }
+  },
+  {
+   "q": {
+    "ar": "من أسس مدينة بغداد؟",
+    "fr": "Qui a fondé la ville de Bagdad ?",
+    "en": "Who founded the city of Baghdad?"
+   },
+   "options": [
+    {
+     "ar": "هارون الرشيد",
+     "fr": "Haroun al-Rachid",
+     "en": "Harun al-Rashid"
+    },
+    {
+     "ar": "المأمون",
+     "fr": "Al-Ma'mun",
+     "en": "Al-Ma'mun"
+    },
+    {
+     "ar": "معاوية بن أبي سفيان",
+     "fr": "Muawiya Ier",
+     "en": "Muawiya I"
+    },
+    {
+     "ar": "أبو جعفر المنصور",
+     "fr": "Al-Mansur",
+     "en": "Al-Mansur"
+    }
+   ],
+   "answer": 3,
+   "explanation": {
+    "ar": "أسس الخليفة العباسي أبو جعفر المنصور بغداد سنة 762.",
+    "fr": "Le calife abbasside al-Mansur a fondé Bagdad en 762.",
+    "en": "The Abbasid caliph al-Mansur founded Baghdad in 762."
+   }
+  },
+  {
+   "q": {
+    "ar": "من وحّد الصين وأصبح أول إمبراطور لها؟",
+    "fr": "Qui a unifié la Chine et en est devenu le premier empereur ?",
+    "en": "Who unified China and became its first emperor?"
+   },
+   "options": [
+    {
+     "ar": "ليو بانغ",
+     "fr": "Liu Bang",
+     "en": "Liu Bang"
+    },
+    {
+     "ar": "تشين شي هوانغ",
+     "fr": "Qin Shi Huang",
+     "en": "Qin Shi Huang"
+    },
+    {
+     "ar": "الإمبراطور وو من هان",
+     "fr": "L'empereur Wu des Han",
+     "en": "Emperor Wu of Han"
+    },
+    {
+     "ar": "سون يات سين",
+     "fr": "Sun Yat-sen",
+     "en": "Sun Yat-sen"
+    }
+   ],
+   "answer": 1,
+   "explanation": {
+    "ar": "وحّد تشين شي هوانغ الصين سنة 221 قبل الميلاد وأصبح أول أباطرتها.",
+    "fr": "Qin Shi Huang a unifié la Chine en 221 av. J.-C. et en est devenu le premier empereur.",
+    "en": "Qin Shi Huang unified China in 221 BC and became its first emperor."
+   }
+  },
+  {
+   "q": {
+    "ar": "ما هي عاصمة إثيوبيا؟",
+    "fr": "Quelle est la capitale de l'Éthiopie ?",
+    "en": "What is the capital of Ethiopia?"
+   },
+   "options": [
+    {
+     "ar": "أديس أبابا",
+     "fr": "Addis-Abeba",
+     "en": "Addis Ababa"
+    },
+    {
+     "ar": "أسمرة",
+     "fr": "Asmara",
+     "en": "Asmara"
+    },
+    {
+     "ar": "مدينة جيبوتي",
+     "fr": "Djibouti",
+     "en": "Djibouti City"
+    },
+    {
+     "ar": "الخرطوم",
+     "fr": "Khartoum",
+     "en": "Khartoum"
+    }
+   ],
+   "answer": 0,
+   "explanation": {
+    "ar": "أديس أبابا هي عاصمة إثيوبيا ومقر الاتحاد الأفريقي.",
+    "fr": "Addis-Abeba est la capitale de l'Éthiopie et le siège de l'Union africaine.",
+    "en": "Addis Ababa is Ethiopia's capital and seat of the African Union."
+   }
+  },
+  {
+   "q": {
+    "ar": "أي بحر يقع بين اليونان وتركيا؟",
+    "fr": "Quelle mer se trouve entre la Grèce et la Turquie ?",
+    "en": "Which sea lies between Greece and Turkey?"
+   },
+   "options": [
+    {
+     "ar": "البحر الأيوني",
+     "fr": "La mer Ionienne",
+     "en": "The Ionian Sea"
+    },
+    {
+     "ar": "البحر الأدرياتيكي",
+     "fr": "La mer Adriatique",
+     "en": "The Adriatic Sea"
+    },
+    {
+     "ar": "بحر إيجه",
+     "fr": "La mer Égée",
+     "en": "The Aegean Sea"
+    },
+    {
+     "ar": "البحر التيراني",
+     "fr": "La mer Tyrrhénienne",
+     "en": "The Tyrrhenian Sea"
+    }
+   ],
+   "answer": 2,
+   "explanation": {
+    "ar": "يفصل بحر إيجه بين اليونان غربًا وتركيا شرقًا.",
+    "fr": "La mer Égée sépare la Grèce, à l'ouest, de la Turquie, à l'est.",
+    "en": "The Aegean Sea separates Greece to the west from Turkey to the east."
+   }
+  },
+  {
+   "q": {
+    "ar": "من أكمل أول رحلة حول العالم بعد وفاة ماجلان؟",
+    "fr": "Qui a achevé le premier tour du monde après la mort de Magellan ?",
+    "en": "Who completed the first circumnavigation after Magellan's death?"
+   },
+   "options": [
+    {
+     "ar": "فرناندو ماجلان",
+     "fr": "Fernand de Magellan",
+     "en": "Ferdinand Magellan"
+    },
+    {
+     "ar": "خوان سيباستيان إلكانو",
+     "fr": "Juan Sebastián Elcano",
+     "en": "Juan Sebastián Elcano"
+    },
+    {
+     "ar": "فاسكو دا غاما",
+     "fr": "Vasco de Gama",
+     "en": "Vasco da Gama"
+    },
+    {
+     "ar": "أميريغو فيسبوتشي",
+     "fr": "Amerigo Vespucci",
+     "en": "Amerigo Vespucci"
+    }
+   ],
+   "answer": 1,
+   "explanation": {
+    "ar": "قاد إلكانو السفينة فيكتوريا عائدًا إلى إسبانيا سنة 1522 مكملًا الدورة حول العالم.",
+    "fr": "Elcano a ramené la Victoria en Espagne en 1522, achevant le tour du monde.",
+    "en": "Elcano brought the Victoria back to Spain in 1522, completing the circumnavigation."
+   }
+  },
+  {
+   "q": {
+    "ar": "من قاد الفرنجة في معركة بواتييه سنة 732؟",
+    "fr": "Qui commandait les Francs à la bataille de Poitiers en 732 ?",
+    "en": "Who led the Franks at the Battle of Poitiers in 732?"
+   },
+   "options": [
+    {
+     "ar": "شارلمان",
+     "fr": "Charlemagne",
+     "en": "Charlemagne"
+    },
+    {
+     "ar": "بيبين القصير",
+     "fr": "Pépin le Bref",
+     "en": "Pepin the Short"
+    },
+    {
+     "ar": "كلوفيس",
+     "fr": "Clovis",
+     "en": "Clovis"
+    },
+    {
+     "ar": "شارل مارتل",
+     "fr": "Charles Martel",
+     "en": "Charles Martel"
+    }
+   ],
+   "answer": 3,
+   "explanation": {
+    "ar": "أوقف شارل مارتل تقدم الجيش الأموي في بواتييه سنة 732.",
+    "fr": "Charles Martel a arrêté l'armée omeyyade à Poitiers en 732.",
+    "en": "Charles Martel halted the Umayyad army at Poitiers in 732."
+   }
+  },
+  {
+   "q": {
+    "ar": "ما كانت عاصمة إمبراطورية الأزتيك؟",
+    "fr": "Quelle était la capitale de l'Empire aztèque ?",
+    "en": "What was the capital of the Aztec Empire?"
+   },
+   "options": [
+    {
+     "ar": "كوسكو",
+     "fr": "Cuzco",
+     "en": "Cusco"
+    },
+    {
+     "ar": "كيتو",
+     "fr": "Quito",
+     "en": "Quito"
+    },
+    {
+     "ar": "تينوتشتيتلان",
+     "fr": "Tenochtitlan",
+     "en": "Tenochtitlan"
+    },
+    {
+     "ar": "تشان تشان",
+     "fr": "Chan Chan",
+     "en": "Chan Chan"
+    }
+   ],
+   "answer": 2,
+   "explanation": {
+    "ar": "كانت تينوتشتيتلان عاصمة الأزتيك، وتقع مدينة مكسيكو فوق أطلالها.",
+    "fr": "Tenochtitlan était la capitale aztèque ; Mexico s'élève sur ses ruines.",
+    "en": "Tenochtitlan was the Aztec capital; Mexico City stands on its ruins."
+   }
+  },
+  {
+   "q": {
+    "ar": "في أي سنة افتُتحت قناة السويس؟",
+    "fr": "En quelle année le canal de Suez a-t-il été inauguré ?",
+    "en": "In which year was the Suez Canal opened?"
+   },
+   "options": [
+    {
+     "ar": "1869",
+     "fr": "1869",
+     "en": "1869"
+    },
+    {
+     "ar": "1882",
+     "fr": "1882",
+     "en": "1882"
+    },
+    {
+     "ar": "1914",
+     "fr": "1914",
+     "en": "1914"
+    },
+    {
+     "ar": "1956",
+     "fr": "1956",
+     "en": "1956"
+    }
+   ],
+   "answer": 0,
+   "explanation": {
+    "ar": "افتُتحت قناة السويس سنة 1869 وربطت البحر المتوسط بالبحر الأحمر.",
+    "fr": "Le canal de Suez a été inauguré en 1869, reliant la Méditerranée à la mer Rouge.",
+    "en": "The Suez Canal opened in 1869, linking the Mediterranean to the Red Sea."
+   }
+  },
+  {
+   "q": {
+    "ar": "ما هي أكبر دولة أفريقية من حيث المساحة؟",
+    "fr": "Quel est le plus grand pays d'Afrique par la superficie ?",
+    "en": "What is the largest African country by area?"
+   },
+   "options": [
+    {
+     "ar": "الجزائر",
+     "fr": "L'Algérie",
+     "en": "Algeria"
+    },
+    {
+     "ar": "السودان",
+     "fr": "Le Soudan",
+     "en": "Sudan"
+    },
+    {
+     "ar": "جمهورية الكونغو الديمقراطية",
+     "fr": "La RD du Congo",
+     "en": "DR Congo"
+    },
+    {
+     "ar": "ليبيا",
+     "fr": "La Libye",
+     "en": "Libya"
+    }
+   ],
+   "answer": 0,
+   "explanation": {
+    "ar": "الجزائر هي أكبر دول أفريقيا مساحة.",
+    "fr": "L'Algérie est le plus grand pays d'Afrique par la superficie.",
+    "en": "Algeria is Africa's largest country by area."
+   }
+  },
+  {
+   "q": {
+    "ar": "أي إمبراطور بيزنطي جمع القانون الروماني في مدونة «كوربوس يوريس سيفيلس»؟",
+    "fr": "Quel empereur byzantin a codifié le droit romain dans le Corpus Juris Civilis ?",
+    "en": "Which Byzantine emperor codified Roman law in the Corpus Juris Civilis?"
+   },
+   "options": [
+    {
+     "ar": "قسطنطين",
+     "fr": "Constantin",
+     "en": "Constantine"
+    },
+    {
+     "ar": "ثيودوسيوس الأول",
+     "fr": "Théodose Ier",
+     "en": "Theodosius I"
+    },
+    {
+     "ar": "جستنيان الأول",
+     "fr": "Justinien Ier",
+     "en": "Justinian I"
+    },
+    {
+     "ar": "هرقل",
+     "fr": "Héraclius",
+     "en": "Heraclius"
+    }
+   ],
+   "answer": 2,
+   "explanation": {
+    "ar": "أمر جستنيان الأول بجمع القانون الروماني في القرن السادس الميلادي.",
+    "fr": "Justinien Ier a fait compiler le droit romain au VIe siècle.",
+    "en": "Justinian I had Roman law compiled in the 6th century."
+   }
+  },
+  {
+   "q": {
+    "ar": "ما هو أطول نهر في أوروبا؟",
+    "fr": "Quel est le plus long fleuve d'Europe ?",
+    "en": "What is the longest river in Europe?"
+   },
+   "options": [
+    {
+     "ar": "نهر الدانوب",
+     "fr": "Le Danube",
+     "en": "The Danube"
+    },
+    {
+     "ar": "نهر الفولغا",
+     "fr": "La Volga",
+     "en": "The Volga"
+    },
+    {
+     "ar": "نهر الدنيبر",
+     "fr": "Le Dniepr",
+     "en": "The Dnieper"
+    },
+    {
+     "ar": "نهر الراين",
+     "fr": "Le Rhin",
+     "en": "The Rhine"
+    }
+   ],
+   "answer": 1,
+   "explanation": {
+    "ar": "الفولغا في روسيا هو أطول أنهار أوروبا ويصب في بحر قزوين.",
+    "fr": "La Volga, en Russie, est le plus long fleuve d'Europe et se jette dans la Caspienne.",
+    "en": "Russia's Volga is Europe's longest river and flows into the Caspian Sea."
+   }
+  },
+  {
+   "q": {
+    "ar": "في أي سنة نالت الهند استقلالها عن بريطانيا؟",
+    "fr": "En quelle année l'Inde a-t-elle obtenu son indépendance du Royaume-Uni ?",
+    "en": "In which year did India gain independence from Britain?"
+   },
+   "options": [
+    {
+     "ar": "1935",
+     "fr": "1935",
+     "en": "1935"
+    },
+    {
+     "ar": "1942",
+     "fr": "1942",
+     "en": "1942"
+    },
+    {
+     "ar": "1950",
+     "fr": "1950",
+     "en": "1950"
+    },
+    {
+     "ar": "1947",
+     "fr": "1947",
+     "en": "1947"
+    }
+   ],
+   "answer": 3,
+   "explanation": {
+    "ar": "نالت الهند استقلالها في 15 أغسطس 1947.",
+    "fr": "L'Inde a obtenu son indépendance le 15 août 1947.",
+    "en": "India gained independence on 15 August 1947."
+   }
+  },
+  {
+   "q": {
+    "ar": "أي مدينة-دولة يونانية قديمة اشتهرت بنظامها العسكري الصارم؟",
+    "fr": "Quelle cité-État grecque antique était célèbre pour son régime militaire strict ?",
+    "en": "Which ancient Greek city-state was famous for its strict military system?"
+   },
+   "options": [
+    {
+     "ar": "أثينا",
+     "fr": "Athènes",
+     "en": "Athens"
+    },
+    {
+     "ar": "كورنث",
+     "fr": "Corinthe",
+     "en": "Corinth"
+    },
+    {
+     "ar": "طيبة",
+     "fr": "Thèbes",
+     "en": "Thebes"
+    },
+    {
+     "ar": "إسبرطة",
+     "fr": "Sparte",
+     "en": "Sparta"
+    }
+   ],
+   "answer": 3,
+   "explanation": {
+    "ar": "اشتهرت إسبرطة بتدريب مواطنيها عسكريًا منذ الصغر.",
+    "fr": "Sparte était célèbre pour l'entraînement militaire de ses citoyens dès l'enfance.",
+    "en": "Sparta was famous for training its citizens as soldiers from childhood."
+   }
+  },
+  {
+   "q": {
+    "ar": "ما كانت عاصمة الخلافة الأموية؟",
+    "fr": "Quelle était la capitale du califat omeyyade ?",
+    "en": "What was the capital of the Umayyad Caliphate?"
+   },
+   "options": [
+    {
+     "ar": "بغداد",
+     "fr": "Bagdad",
+     "en": "Baghdad"
+    },
+    {
+     "ar": "دمشق",
+     "fr": "Damas",
+     "en": "Damascus"
+    },
+    {
+     "ar": "القاهرة",
+     "fr": "Le Caire",
+     "en": "Cairo"
+    },
+    {
+     "ar": "قرطبة",
+     "fr": "Cordoue",
+     "en": "Cordoba"
+    }
+   ],
+   "answer": 1,
+   "explanation": {
+    "ar": "كانت دمشق عاصمة الخلافة الأموية من 661 إلى 750.",
+    "fr": "Damas a été la capitale du califat omeyyade de 661 à 750.",
+    "en": "Damascus was the Umayyad capital from 661 to 750."
+   }
+  },
+  {
+   "q": {
+    "ar": "في أي دولة يقع رأس الرجاء الصالح؟",
+    "fr": "Dans quel pays se trouve le cap de Bonne-Espérance ?",
+    "en": "In which country is the Cape of Good Hope?"
+   },
+   "options": [
+    {
+     "ar": "ناميبيا",
+     "fr": "La Namibie",
+     "en": "Namibia"
+    },
+    {
+     "ar": "موزمبيق",
+     "fr": "Le Mozambique",
+     "en": "Mozambique"
+    },
+    {
+     "ar": "جنوب أفريقيا",
+     "fr": "L'Afrique du Sud",
+     "en": "South Africa"
+    },
+    {
+     "ar": "أنغولا",
+     "fr": "L'Angola",
+     "en": "Angola"
+    }
+   ],
+   "answer": 2,
+   "explanation": {
+    "ar": "يقع رأس الرجاء الصالح قرب كيب تاون في جنوب أفريقيا.",
+    "fr": "Le cap de Bonne-Espérance se trouve près du Cap, en Afrique du Sud.",
+    "en": "The Cape of Good Hope is near Cape Town in South Africa."
+   }
+  },
+  {
+   "q": {
+    "ar": "من طوّر الطباعة بالحروف المتحركة في أوروبا في القرن الخامس عشر؟",
+    "fr": "Qui a développé l'imprimerie à caractères mobiles en Europe au XVe siècle ?",
+    "en": "Who developed movable-type printing in 15th-century Europe?"
+   },
+   "options": [
+    {
+     "ar": "يوهانس غوتنبرغ",
+     "fr": "Johannes Gutenberg",
+     "en": "Johannes Gutenberg"
+    },
+    {
+     "ar": "ليوناردو دا فينشي",
+     "fr": "Léonard de Vinci",
+     "en": "Leonardo da Vinci"
+    },
+    {
+     "ar": "غاليليو غاليلي",
+     "fr": "Galilée",
+     "en": "Galileo Galilei"
+    },
+    {
+     "ar": "إسحاق نيوتن",
+     "fr": "Isaac Newton",
+     "en": "Isaac Newton"
+    }
+   ],
+   "answer": 0,
+   "explanation": {
+    "ar": "طوّر غوتنبرغ الطباعة بالحروف المتحركة في ألمانيا حوالي سنة 1450.",
+    "fr": "Gutenberg a développé l'imprimerie à caractères mobiles en Allemagne vers 1450.",
+    "en": "Gutenberg developed movable-type printing in Germany around 1450."
+   }
+  },
+  {
+   "q": {
+    "ar": "أي معاهدة قسمت مناطق النفوذ الاستعماري بين إسبانيا والبرتغال سنة 1494؟",
+    "fr": "Quel traité a partagé les zones d'influence coloniale entre l'Espagne et le Portugal en 1494 ?",
+    "en": "Which treaty divided colonial spheres between Spain and Portugal in 1494?"
+   },
+   "options": [
+    {
+     "ar": "معاهدة أوترخت",
+     "fr": "Le traité d'Utrecht",
+     "en": "The Treaty of Utrecht"
+    },
+    {
+     "ar": "معاهدة تورديسياس",
+     "fr": "Le traité de Tordesillas",
+     "en": "The Treaty of Tordesillas"
+    },
+    {
+     "ar": "معاهدة فرساي",
+     "fr": "Le traité de Versailles",
+     "en": "The Treaty of Versailles"
+    },
+    {
+     "ar": "مؤتمر فيينا",
+     "fr": "Le congrès de Vienne",
+     "en": "The Congress of Vienna"
+    }
+   ],
+   "answer": 1,
+   "explanation": {
+    "ar": "قسمت معاهدة تورديسياس سنة 1494 العالم الجديد بين إسبانيا والبرتغال.",
+    "fr": "Le traité de Tordesillas de 1494 a partagé le Nouveau Monde entre l'Espagne et le Portugal.",
+    "en": "The 1494 Treaty of Tordesillas divided the New World between Spain and Portugal."
+   }
+  },
+  {
+   "q": {
+    "ar": "ما هي عاصمة بوتان؟",
+    "fr": "Quelle est la capitale du Bhoutan ?",
+    "en": "What is the capital of Bhutan?"
+   },
+   "options": [
+    {
+     "ar": "كاتماندو",
+     "fr": "Katmandou",
+     "en": "Kathmandu"
+    },
+    {
+     "ar": "دكا",
+     "fr": "Dacca",
+     "en": "Dhaka"
+    },
+    {
+     "ar": "كولومبو",
+     "fr": "Colombo",
+     "en": "Colombo"
+    },
+    {
+     "ar": "تيمفو",
+     "fr": "Thimphou",
+     "en": "Thimphu"
+    }
+   ],
+   "answer": 3,
+   "explanation": {
+    "ar": "تيمفو هي عاصمة بوتان، المملكة الواقعة في جبال الهيمالايا.",
+    "fr": "Thimphou est la capitale du Bhoutan, royaume de l'Himalaya.",
+    "en": "Thimphu is the capital of Bhutan, a Himalayan kingdom."
+   }
+  },
+  {
+   "q": {
+    "ar": "من هزم البيزنطيين في معركة ملاذكرد سنة 1071؟",
+    "fr": "Qui a vaincu les Byzantins à la bataille de Manzikert en 1071 ?",
+    "en": "Who defeated the Byzantines at the Battle of Manzikert in 1071?"
+   },
+   "options": [
+    {
+     "ar": "الأتراك السلاجقة",
+     "fr": "Les Turcs seldjoukides",
+     "en": "The Seljuk Turks"
+    },
+    {
+     "ar": "المغول",
+     "fr": "Les Mongols",
+     "en": "The Mongols"
+    },
+    {
+     "ar": "الصليبيون",
+     "fr": "Les croisés",
+     "en": "The Crusaders"
+    },
+    {
+     "ar": "العثمانيون",
+     "fr": "Les Ottomans",
+     "en": "The Ottomans"
+    }
+   ],
+   "answer": 0,
+   "explanation": {
+    "ar": "هزم السلاجقة بقيادة ألب أرسلان البيزنطيين وأسروا إمبراطورهم في ملاذكرد.",
+    "fr": "Les Seldjoukides d'Alp Arslan ont battu les Byzantins et capturé leur empereur à Manzikert.",
+    "en": "Alp Arslan's Seljuks defeated the Byzantines and captured their emperor at Manzikert."
+   }
+  },
+  {
+   "q": {
+    "ar": "في أي بحر يصب نهر الميكونغ؟",
+    "fr": "Dans quelle mer se jette le Mékong ?",
+    "en": "Into which sea does the Mekong River flow?"
+   },
+   "options": [
+    {
+     "ar": "خليج البنغال",
+     "fr": "Le golfe du Bengale",
+     "en": "The Bay of Bengal"
+    },
+    {
+     "ar": "بحر أندامان",
+     "fr": "La mer d'Andaman",
+     "en": "The Andaman Sea"
+    },
+    {
+     "ar": "بحر الصين الجنوبي",
+     "fr": "La mer de Chine méridionale",
+     "en": "The South China Sea"
+    },
+    {
+     "ar": "خليج تايلاند",
+     "fr": "Le golfe de Thaïlande",
+     "en": "The Gulf of Thailand"
+    }
+   ],
+   "answer": 2,
+   "explanation": {
+    "ar": "يصب الميكونغ في بحر الصين الجنوبي عبر دلتا في فيتنام.",
+    "fr": "Le Mékong se jette dans la mer de Chine méridionale par un delta au Vietnam.",
+    "en": "The Mekong empties into the South China Sea through a delta in Vietnam."
+   }
+  },
+  {
+   "q": {
+    "ar": "من كان أول خليفة فاطمي؟",
+    "fr": "Qui fut le premier calife fatimide ?",
+    "en": "Who was the first Fatimid caliph?"
+   },
+   "options": [
+    {
+     "ar": "أبو جعفر المنصور",
+     "fr": "Al-Mansur",
+     "en": "Al-Mansur"
+    },
+    {
+     "ar": "هارون الرشيد",
+     "fr": "Haroun al-Rachid",
+     "en": "Harun al-Rashid"
+    },
+    {
+     "ar": "عبيد الله المهدي",
+     "fr": "Ubayd Allah al-Mahdi",
+     "en": "Ubayd Allah al-Mahdi"
+    },
+    {
+     "ar": "صلاح الدين الأيوبي",
+     "fr": "Saladin",
+     "en": "Saladin"
+    }
+   ],
+   "answer": 2,
+   "explanation": {
+    "ar": "أسس عبيد الله المهدي الخلافة الفاطمية في إفريقية سنة 909.",
+    "fr": "Ubayd Allah al-Mahdi a fondé le califat fatimide en Ifriqiya en 909.",
+    "en": "Ubayd Allah al-Mahdi founded the Fatimid Caliphate in Ifriqiya in 909."
+   }
+  },
+  {
+   "q": {
+    "ar": "إلى أي إمبراطورية هندية انتمى الإمبراطور أشوكا؟",
+    "fr": "À quel empire indien appartenait l'empereur Ashoka ?",
+    "en": "To which Indian empire did Emperor Ashoka belong?"
+   },
+   "options": [
+    {
+     "ar": "إمبراطورية موريا",
+     "fr": "L'Empire maurya",
+     "en": "The Maurya Empire"
+    },
+    {
+     "ar": "إمبراطورية غوبتا",
+     "fr": "L'Empire gupta",
+     "en": "The Gupta Empire"
+    },
+    {
+     "ar": "إمبراطورية المغول",
+     "fr": "L'Empire moghol",
+     "en": "The Mughal Empire"
+    },
+    {
+     "ar": "إمبراطورية تشولا",
+     "fr": "L'Empire chola",
+     "en": "The Chola Empire"
+    }
+   ],
+   "answer": 0,
+   "explanation": {
+    "ar": "حكم أشوكا إمبراطورية موريا في القرن الثالث قبل الميلاد.",
+    "fr": "Ashoka a régné sur l'Empire maurya au IIIe siècle av. J.-C.",
+    "en": "Ashoka ruled the Maurya Empire in the 3rd century BC."
+   }
+  },
+  {
+   "q": {
+    "ar": "ما هي عاصمة بوركينا فاسو؟",
+    "fr": "Quelle est la capitale du Burkina Faso ?",
+    "en": "What is the capital of Burkina Faso?"
+   },
+   "options": [
+    {
+     "ar": "باماكو",
+     "fr": "Bamako",
+     "en": "Bamako"
+    },
+    {
+     "ar": "نيامي",
+     "fr": "Niamey",
+     "en": "Niamey"
+    },
+    {
+     "ar": "أبيدجان",
+     "fr": "Abidjan",
+     "en": "Abidjan"
+    },
+    {
+     "ar": "واغادوغو",
+     "fr": "Ouagadougou",
+     "en": "Ouagadougou"
+    }
+   ],
+   "answer": 3,
+   "explanation": {
+    "ar": "واغادوغو هي عاصمة بوركينا فاسو وأكبر مدنها.",
+    "fr": "Ouagadougou est la capitale et la plus grande ville du Burkina Faso.",
+    "en": "Ouagadougou is the capital and largest city of Burkina Faso."
+   }
+  },
+  {
+   "q": {
+    "ar": "أي مضيق يقع بين شبه جزيرة الملايو وجزيرة سومطرة؟",
+    "fr": "Quel détroit se trouve entre la péninsule malaise et Sumatra ?",
+    "en": "Which strait lies between the Malay Peninsula and Sumatra?"
+   },
+   "options": [
+    {
+     "ar": "مضيق سوندا",
+     "fr": "Le détroit de la Sonde",
+     "en": "The Sunda Strait"
+    },
+    {
+     "ar": "مضيق ملقا",
+     "fr": "Le détroit de Malacca",
+     "en": "The Strait of Malacca"
+    },
+    {
+     "ar": "مضيق لومبوك",
+     "fr": "Le détroit de Lombok",
+     "en": "The Lombok Strait"
+    },
+    {
+     "ar": "مضيق ماكاسار",
+     "fr": "Le détroit de Makassar",
+     "en": "The Makassar Strait"
+    }
+   ],
+   "answer": 1,
+   "explanation": {
+    "ar": "يفصل مضيق ملقا بين شبه جزيرة الملايو وسومطرة وهو ممر ملاحي رئيسي.",
+    "fr": "Le détroit de Malacca, entre la péninsule malaise et Sumatra, est une voie maritime majeure.",
+    "en": "The Strait of Malacca, between the Malay Peninsula and Sumatra, is a major shipping route."
+   }
+  },
+  {
+   "q": {
+    "ar": "من خلع آخر إمبراطور روماني غربي، رومولوس أوغوستولوس، سنة 476؟",
+    "fr": "Qui a déposé Romulus Augustule, dernier empereur romain d'Occident, en 476 ?",
+    "en": "Who deposed Romulus Augustulus, the last Western Roman emperor, in 476?"
+   },
+   "options": [
+    {
+     "ar": "ألاريك",
+     "fr": "Alaric",
+     "en": "Alaric"
+    },
+    {
+     "ar": "أتيلا",
+     "fr": "Attila",
+     "en": "Attila"
+    },
+    {
+     "ar": "ثيودوريك",
+     "fr": "Théodoric",
+     "en": "Theodoric"
+    },
+    {
+     "ar": "أودواكر",
+     "fr": "Odoacre",
+     "en": "Odoacer"
+    }
+   ],
+   "answer": 3,
+   "explanation": {
+    "ar": "خلع أودواكر رومولوس أوغوستولوس سنة 476 منهيا الإمبراطورية الرومانية الغربية.",
+    "fr": "Odoacre a déposé Romulus Augustule en 476, mettant fin à l'Empire romain d'Occident.",
+    "en": "Odoacer deposed Romulus Augustulus in 476, ending the Western Roman Empire."
+   }
+  },
+  {
+   "q": {
+    "ar": "في أي معركة بحرية هزمت العصبة المقدسة الأسطول العثماني سنة 1571؟",
+    "fr": "Dans quelle bataille navale la Sainte-Ligue a-t-elle vaincu la flotte ottomane en 1571 ?",
+    "en": "In which naval battle did the Holy League defeat the Ottoman fleet in 1571?"
+   },
+   "options": [
+    {
+     "ar": "معركة أكتيوم",
+     "fr": "La bataille d'Actium",
+     "en": "The Battle of Actium"
+    },
+    {
+     "ar": "معركة ليبانتو",
+     "fr": "La bataille de Lépante",
+     "en": "The Battle of Lepanto"
+    },
+    {
+     "ar": "معركة طرف الغار",
+     "fr": "La bataille de Trafalgar",
+     "en": "The Battle of Trafalgar"
+    },
+    {
+     "ar": "معركة سلاميس",
+     "fr": "La bataille de Salamine",
+     "en": "The Battle of Salamis"
+    }
+   ],
+   "answer": 1,
+   "explanation": {
+    "ar": "انتصرت العصبة المقدسة على الأسطول العثماني في ليبانتو سنة 1571.",
+    "fr": "La Sainte-Ligue a vaincu la flotte ottomane à Lépante en 1571.",
+    "en": "The Holy League defeated the Ottoman fleet at Lepanto in 1571."
+   }
+  },
+  {
+   "q": {
+    "ar": "أي حضارة اخترعت الكتابة المسمارية؟",
+    "fr": "Quelle civilisation a inventé l'écriture cunéiforme ?",
+    "en": "Which civilization invented cuneiform writing?"
+   },
+   "options": [
+    {
+     "ar": "المصريون القدماء",
+     "fr": "Les anciens Égyptiens",
+     "en": "The ancient Egyptians"
+    },
+    {
+     "ar": "الفينيقيون",
+     "fr": "Les Phéniciens",
+     "en": "The Phoenicians"
+    },
+    {
+     "ar": "السومريون",
+     "fr": "Les Sumériens",
+     "en": "The Sumerians"
+    },
+    {
+     "ar": "الحيثيون",
+     "fr": "Les Hittites",
+     "en": "The Hittites"
+    }
+   ],
+   "answer": 2,
+   "explanation": {
+    "ar": "اخترع السومريون في جنوب العراق الكتابة المسمارية حوالي سنة 3400 قبل الميلاد.",
+    "fr": "Les Sumériens du sud de l'Irak ont inventé le cunéiforme vers 3400 av. J.-C.",
+    "en": "The Sumerians of southern Iraq invented cuneiform around 3400 BC."
+   }
+  },
+  {
+   "q": {
+    "ar": "ما هي أعمق بحيرة في العالم؟",
+    "fr": "Quel est le lac le plus profond du monde ?",
+    "en": "What is the deepest lake in the world?"
+   },
+   "options": [
+    {
+     "ar": "بحيرة بايكال",
+     "fr": "Le lac Baïkal",
+     "en": "Lake Baikal"
+    },
+    {
+     "ar": "بحيرة تنجانيقا",
+     "fr": "Le lac Tanganyika",
+     "en": "Lake Tanganyika"
+    },
+    {
+     "ar": "بحيرة سوبيريور",
+     "fr": "Le lac Supérieur",
+     "en": "Lake Superior"
+    },
+    {
+     "ar": "بحيرة فيكتوريا",
+     "fr": "Le lac Victoria",
+     "en": "Lake Victoria"
+    }
+   ],
+   "answer": 0,
+   "explanation": {
+    "ar": "بحيرة بايكال في سيبيريا هي أعمق بحيرات العالم.",
+    "fr": "Le lac Baïkal, en Sibérie, est le lac le plus profond du monde.",
+    "en": "Lake Baikal in Siberia is the world's deepest lake."
+   }
+  },
+  {
+   "q": {
+    "ar": "إلى أي إمبراطورية أفريقية انتمى الملك مانسا موسى؟",
+    "fr": "À quel empire africain appartenait le roi Mansa Moussa ?",
+    "en": "To which African empire did King Mansa Musa belong?"
+   },
+   "options": [
+    {
+     "ar": "إمبراطورية مالي",
+     "fr": "L'Empire du Mali",
+     "en": "The Mali Empire"
+    },
+    {
+     "ar": "إمبراطورية سونغاي",
+     "fr": "L'Empire songhaï",
+     "en": "The Songhai Empire"
+    },
+    {
+     "ar": "إمبراطورية غانا",
+     "fr": "L'Empire du Ghana",
+     "en": "The Ghana Empire"
+    },
+    {
+     "ar": "مملكة بنين",
+     "fr": "Le royaume du Bénin",
+     "en": "The Kingdom of Benin"
+    }
+   ],
+   "answer": 0,
+   "explanation": {
+    "ar": "حكم مانسا موسى إمبراطورية مالي في القرن الرابع عشر واشتهر بحجه الغني.",
+    "fr": "Mansa Moussa a régné sur l'Empire du Mali au XIVe siècle et fut célèbre pour son pèlerinage fastueux.",
+    "en": "Mansa Musa ruled the Mali Empire in the 14th century and was famed for his lavish pilgrimage."
+   }
+  },
+  {
+   "q": {
+    "ar": "أي معاهدة أنهت حرب الخلافة الإسبانية سنة 1713؟",
+    "fr": "Quel traité a mis fin à la guerre de Succession d'Espagne en 1713 ?",
+    "en": "Which treaty ended the War of the Spanish Succession in 1713?"
+   },
+   "options": [
+    {
+     "ar": "معاهدات وستفاليا",
+     "fr": "Les traités de Westphalie",
+     "en": "The Peace of Westphalia"
+    },
+    {
+     "ar": "معاهدة باريس 1763",
+     "fr": "Le traité de Paris de 1763",
+     "en": "The Treaty of Paris of 1763"
+    },
+    {
+     "ar": "مؤتمر فيينا",
+     "fr": "Le congrès de Vienne",
+     "en": "The Congress of Vienna"
+    },
+    {
+     "ar": "معاهدة أوترخت",
+     "fr": "Le traité d'Utrecht",
+     "en": "The Treaty of Utrecht"
+    }
+   ],
+   "answer": 3,
+   "explanation": {
+    "ar": "أنهت معاهدات أوترخت سنة 1713 حرب الخلافة الإسبانية.",
+    "fr": "Les traités d'Utrecht de 1713 ont mis fin à la guerre de Succession d'Espagne.",
+    "en": "The Treaties of Utrecht in 1713 ended the War of the Spanish Succession."
+   }
+  },
+  {
+   "q": {
+    "ar": "ما هي عاصمة باراغواي؟",
+    "fr": "Quelle est la capitale du Paraguay ?",
+    "en": "What is the capital of Paraguay?"
+   },
+   "options": [
+    {
+     "ar": "مونتيفيديو",
+     "fr": "Montevideo",
+     "en": "Montevideo"
+    },
+    {
+     "ar": "أسونسيون",
+     "fr": "Asuncion",
+     "en": "Asunción"
+    },
+    {
+     "ar": "لاباز",
+     "fr": "La Paz",
+     "en": "La Paz"
+    },
+    {
+     "ar": "كيتو",
+     "fr": "Quito",
+     "en": "Quito"
+    }
+   ],
+   "answer": 1,
+   "explanation": {
+    "ar": "أسونسيون هي عاصمة باراغواي وتقع على نهر باراغواي.",
+    "fr": "Asuncion est la capitale du Paraguay, sur le fleuve Paraguay.",
+    "en": "Asunción is Paraguay's capital, on the Paraguay River."
+   }
+  },
+  {
+   "q": {
+    "ar": "في أي مدينة وُلد الرحالة ابن بطوطة؟",
+    "fr": "Dans quelle ville est né le voyageur Ibn Battuta ?",
+    "en": "In which city was the traveller Ibn Battuta born?"
+   },
+   "options": [
+    {
+     "ar": "فاس",
+     "fr": "Fès",
+     "en": "Fez"
+    },
+    {
+     "ar": "القاهرة",
+     "fr": "Le Caire",
+     "en": "Cairo"
+    },
+    {
+     "ar": "طنجة",
+     "fr": "Tanger",
+     "en": "Tangier"
+    },
+    {
+     "ar": "تونس",
+     "fr": "Tunis",
+     "en": "Tunis"
+    }
+   ],
+   "answer": 2,
+   "explanation": {
+    "ar": "وُلد ابن بطوطة في طنجة بالمغرب سنة 1304.",
+    "fr": "Ibn Battuta est né à Tanger, au Maroc, en 1304.",
+    "en": "Ibn Battuta was born in Tangier, Morocco, in 1304."
+   }
+  },
+  {
+   "q": {
+    "ar": "من أسس الإمبراطورية الأكدية، أول إمبراطورية في بلاد الرافدين؟",
+    "fr": "Qui a fondé l'Empire d'Akkad, le premier de Mésopotamie ?",
+    "en": "Who founded the Akkadian Empire, Mesopotamia's first empire?"
+   },
+   "options": [
+    {
+     "ar": "حمورابي",
+     "fr": "Hammurabi",
+     "en": "Hammurabi"
+    },
+    {
+     "ar": "آشور بانيبال",
+     "fr": "Assurbanipal",
+     "en": "Ashurbanipal"
+    },
+    {
+     "ar": "سرجون الأكدي",
+     "fr": "Sargon d'Akkad",
+     "en": "Sargon of Akkad"
+    },
+    {
+     "ar": "نبوخذ نصر الثاني",
+     "fr": "Nabuchodonosor II",
+     "en": "Nebuchadnezzar II"
+    }
+   ],
+   "answer": 2,
+   "explanation": {
+    "ar": "أسس سرجون الأكدي إمبراطوريته حوالي سنة 2334 قبل الميلاد.",
+    "fr": "Sargon d'Akkad a fondé son empire vers 2334 av. J.-C.",
+    "en": "Sargon of Akkad founded his empire around 2334 BC."
+   }
+  },
+  {
+   "q": {
+    "ar": "في أي دولة يقع معظم مجرى نهر إيراوادي؟",
+    "fr": "Dans quel pays coule la majeure partie de l'Irrawaddy ?",
+    "en": "In which country does most of the Irrawaddy River flow?"
+   },
+   "options": [
+    {
+     "ar": "تايلاند",
+     "fr": "La Thaïlande",
+     "en": "Thailand"
+    },
+    {
+     "ar": "ميانمار",
+     "fr": "Le Myanmar",
+     "en": "Myanmar"
+    },
+    {
+     "ar": "فيتنام",
+     "fr": "Le Vietnam",
+     "en": "Vietnam"
+    },
+    {
+     "ar": "كمبوديا",
+     "fr": "Le Cambodge",
+     "en": "Cambodia"
+    }
+   ],
+   "answer": 1,
+   "explanation": {
+    "ar": "يمر نهر إيراوادي عبر ميانمار ويصب في بحر أندامان.",
+    "fr": "L'Irrawaddy traverse le Myanmar et se jette dans la mer d'Andaman.",
+    "en": "The Irrawaddy flows through Myanmar into the Andaman Sea."
+   }
+  },
+  {
+   "q": {
+    "ar": "ما كان الهدف الرئيسي لمؤتمر فيينا 1814-1815؟",
+    "fr": "Quel était l'objectif principal du congrès de Vienne de 1814-1815 ?",
+    "en": "What was the main purpose of the Congress of Vienna of 1814-1815?"
+   },
+   "options": [
+    {
+     "ar": "إعادة رسم خريطة أوروبا بعد الحروب النابليونية",
+     "fr": "Redessiner la carte de l'Europe après les guerres napoléoniennes",
+     "en": "To redraw Europe's map after the Napoleonic Wars"
+    },
+    {
+     "ar": "تقسيم أفريقيا بين القوى الاستعمارية",
+     "fr": "Partager l'Afrique entre les puissances coloniales",
+     "en": "To divide Africa among colonial powers"
+    },
+    {
+     "ar": "إنهاء الحرب العالمية الأولى",
+     "fr": "Mettre fin à la Première Guerre mondiale",
+     "en": "To end World War I"
+    },
+    {
+     "ar": "تأسيس الأمم المتحدة",
+     "fr": "Fonder les Nations unies",
+     "en": "To found the United Nations"
+    }
+   ],
+   "answer": 0,
+   "explanation": {
+    "ar": "أعاد مؤتمر فيينا تنظيم أوروبا بعد هزيمة نابليون.",
+    "fr": "Le congrès de Vienne a réorganisé l'Europe après la défaite de Napoléon.",
+    "en": "The Congress of Vienna reorganised Europe after Napoleon's defeat."
+   }
+  },
+  {
+   "q": {
+    "ar": "إلى أي سلالة صينية انتمى الملاح تشنغ خه؟",
+    "fr": "À quelle dynastie chinoise appartenait le navigateur Zheng He ?",
+    "en": "To which Chinese dynasty did the navigator Zheng He belong?"
+   },
+   "options": [
+    {
+     "ar": "سلالة سونغ",
+     "fr": "La dynastie Song",
+     "en": "The Song dynasty"
+    },
+    {
+     "ar": "سلالة يوان",
+     "fr": "La dynastie Yuan",
+     "en": "The Yuan dynasty"
+    },
+    {
+     "ar": "سلالة تشينغ",
+     "fr": "La dynastie Qing",
+     "en": "The Qing dynasty"
+    },
+    {
+     "ar": "سلالة مينغ",
+     "fr": "La dynastie Ming",
+     "en": "The Ming dynasty"
+    }
+   ],
+   "answer": 3,
+   "explanation": {
+    "ar": "قاد تشنغ خه رحلات بحرية كبرى في عهد سلالة مينغ في القرن الخامس عشر.",
+    "fr": "Zheng He a mené de grandes expéditions maritimes sous la dynastie Ming au XVe siècle.",
+    "en": "Zheng He led great sea voyages under the Ming dynasty in the 15th century."
+   }
+  },
+  {
+   "q": {
+    "ar": "أي معاهدة وُقعت سنة 1689 بين روسيا والصين في عهد تشينغ؟",
+    "fr": "Quel traité a été signé en 1689 entre la Russie et la Chine des Qing ?",
+    "en": "Which treaty was signed in 1689 between Russia and Qing China?"
+   },
+   "options": [
+    {
+     "ar": "معاهدة باريس",
+     "fr": "Le traité de Paris",
+     "en": "The Treaty of Paris"
+    },
+    {
+     "ar": "معاهدة أوترخت",
+     "fr": "Le traité d'Utrecht",
+     "en": "The Treaty of Utrecht"
+    },
+    {
+     "ar": "معاهدة تورديسياس",
+     "fr": "Le traité de Tordesillas",
+     "en": "The Treaty of Tordesillas"
+    },
+    {
+     "ar": "معاهدة نيرتشينسك",
+     "fr": "Le traité de Nertchinsk",
+     "en": "The Treaty of Nerchinsk"
+    }
+   ],
+   "answer": 3,
+   "explanation": {
+    "ar": "كانت معاهدة نيرتشينسك سنة 1689 أول معاهدة بين روسيا والصين ورسمت حدودهما.",
+    "fr": "Le traité de Nertchinsk de 1689, premier entre la Russie et la Chine, a fixé leur frontière.",
+    "en": "The 1689 Treaty of Nerchinsk, the first between Russia and China, set their border."
+   }
+  },
+  {
+   "q": {
+    "ar": "ما هي عاصمة بالاو؟",
+    "fr": "Quelle est la capitale des Palaos ?",
+    "en": "What is the capital of Palau?"
+   },
+   "options": [
+    {
+     "ar": "كورور",
+     "fr": "Koror",
+     "en": "Koror"
+    },
+    {
+     "ar": "ميليكيوك",
+     "fr": "Melekeok",
+     "en": "Melekeok"
+    },
+    {
+     "ar": "نغرولمود",
+     "fr": "Ngerulmud",
+     "en": "Ngerulmud"
+    },
+    {
+     "ar": "يارين",
+     "fr": "Yaren",
+     "en": "Yaren"
+    }
+   ],
+   "answer": 2,
+   "explanation": {
+    "ar": "نغرولمود هي عاصمة بالاو منذ سنة 2006، بينما كورور أكبر مدنها.",
+    "fr": "Ngerulmud est la capitale des Palaos depuis 2006 ; Koror en est la plus grande ville.",
+    "en": "Ngerulmud has been Palau's capital since 2006; Koror is its largest city."
+   }
+  },
+  {
+   "q": {
+    "ar": "أي معركة سنة 751 جمعت العباسيين بجيش سلالة تانغ الصينية؟",
+    "fr": "Quelle bataille de 751 a opposé les Abbassides à l'armée de la dynastie Tang ?",
+    "en": "Which battle of 751 pitted the Abbasids against Tang China?"
+   },
+   "options": [
+    {
+     "ar": "معركة ملاذكرد",
+     "fr": "La bataille de Manzikert",
+     "en": "The Battle of Manzikert"
+    },
+    {
+     "ar": "معركة نهر طلاس",
+     "fr": "La bataille de Talas",
+     "en": "The Battle of Talas"
+    },
+    {
+     "ar": "معركة عين جالوت",
+     "fr": "La bataille d'Ain Jalut",
+     "en": "The Battle of Ain Jalut"
+    },
+    {
+     "ar": "معركة حطين",
+     "fr": "La bataille de Hattin",
+     "en": "The Battle of Hattin"
+    }
+   ],
+   "answer": 1,
+   "explanation": {
+    "ar": "انتصر العباسيون على قوات تانغ في معركة نهر طلاس سنة 751.",
+    "fr": "Les Abbassides ont vaincu les forces Tang à la bataille de Talas en 751.",
+    "en": "The Abbasids defeated Tang forces at the Battle of Talas in 751."
+   }
+  },
+  {
+   "q": {
+    "ar": "ما الاسم الحديث للنهر الذي عُرف قديمًا باسم أوكسوس؟",
+    "fr": "Quel est le nom moderne du fleuve antique appelé Oxus ?",
+    "en": "What is the modern name of the river known in antiquity as the Oxus?"
+   },
+   "options": [
+    {
+     "ar": "نهر آمو داريا",
+     "fr": "L'Amou-Daria",
+     "en": "The Amu Darya"
+    },
+    {
+     "ar": "نهر سيرداريا",
+     "fr": "Le Syr-Daria",
+     "en": "The Syr Darya"
+    },
+    {
+     "ar": "نهر السند",
+     "fr": "L'Indus",
+     "en": "The Indus"
+    },
+    {
+     "ar": "نهر هلمند",
+     "fr": "Le Helmand",
+     "en": "The Helmand"
+    }
+   ],
+   "answer": 0,
+   "explanation": {
+    "ar": "الأوكسوس القديم هو نهر آمو داريا في آسيا الوسطى.",
+    "fr": "L'ancien Oxus est l'Amou-Daria, en Asie centrale.",
+    "en": "The ancient Oxus is the Amu Darya in Central Asia."
+   }
+  },
+  {
+   "q": {
+    "ar": "من أسس الإمبراطورية الساسانية في فارس؟",
+    "fr": "Qui a fondé l'Empire sassanide en Perse ?",
+    "en": "Who founded the Sasanian Empire in Persia?"
+   },
+   "options": [
+    {
+     "ar": "أردشير الأول",
+     "fr": "Ardachir Ier",
+     "en": "Ardashir I"
+    },
+    {
+     "ar": "شابور الأول",
+     "fr": "Chapour Ier",
+     "en": "Shapur I"
+    },
+    {
+     "ar": "خسرو الأول",
+     "fr": "Khosrow Ier",
+     "en": "Khosrow I"
+    },
+    {
+     "ar": "يزدجرد الثالث",
+     "fr": "Yazdgard III",
+     "en": "Yazdegerd III"
+    }
+   ],
+   "answer": 0,
+   "explanation": {
+    "ar": "أسس أردشير الأول الدولة الساسانية سنة 224 بعد هزيمة البارثيين.",
+    "fr": "Ardachir Ier a fondé l'Empire sassanide en 224 après avoir vaincu les Parthes.",
+    "en": "Ardashir I founded the Sasanian Empire in 224 after defeating the Parthians."
+   }
+  },
+  {
+   "q": {
+    "ar": "ما هي العاصمة الإدارية لإسواتيني؟",
+    "fr": "Quelle est la capitale administrative de l'Eswatini ?",
+    "en": "What is the administrative capital of Eswatini?"
+   },
+   "options": [
+    {
+     "ar": "لوبامبا",
+     "fr": "Lobamba",
+     "en": "Lobamba"
+    },
+    {
+     "ar": "مانزيني",
+     "fr": "Manzini",
+     "en": "Manzini"
+    },
+    {
+     "ar": "ماتسافا",
+     "fr": "Matsapha",
+     "en": "Matsapha"
+    },
+    {
+     "ar": "مباباني",
+     "fr": "Mbabane",
+     "en": "Mbabane"
+    }
+   ],
+   "answer": 3,
+   "explanation": {
+    "ar": "مباباني هي العاصمة الإدارية، بينما لوبامبا العاصمة الملكية والتشريعية.",
+    "fr": "Mbabane est la capitale administrative ; Lobamba est la capitale royale et législative.",
+    "en": "Mbabane is the administrative capital; Lobamba is the royal and legislative capital."
+   }
+  },
+  {
+   "q": {
+    "ar": "أي مرسوم سنة 313 منح التسامح الديني للمسيحيين في الإمبراطورية الرومانية؟",
+    "fr": "Quel édit de 313 a accordé la tolérance religieuse aux chrétiens dans l'Empire romain ?",
+    "en": "Which edict of 313 granted religious tolerance to Christians in the Roman Empire?"
+   },
+   "options": [
+    {
+     "ar": "مرسوم تسالونيكي",
+     "fr": "L'édit de Thessalonique",
+     "en": "The Edict of Thessalonica"
+    },
+    {
+     "ar": "مرسوم نانت",
+     "fr": "L'édit de Nantes",
+     "en": "The Edict of Nantes"
+    },
+    {
+     "ar": "مرسوم ميلانو",
+     "fr": "L'édit de Milan",
+     "en": "The Edict of Milan"
+    },
+    {
+     "ar": "مرسوم كاراكالا",
+     "fr": "L'édit de Caracalla",
+     "en": "The Edict of Caracalla"
+    }
+   ],
+   "answer": 2,
+   "explanation": {
+    "ar": "أصدر قسطنطين وليكينيوس مرسوم ميلانو سنة 313 منهين اضطهاد المسيحيين.",
+    "fr": "Constantin et Licinius ont promulgué l'édit de Milan en 313, mettant fin aux persécutions des chrétiens.",
+    "en": "Constantine and Licinius issued the Edict of Milan in 313, ending persecution of Christians."
+   }
+  },
+  {
+   "q": {
+    "ar": "ما كانت العاصمة اللاحقة لمملكة كوش النوبية؟",
+    "fr": "Quelle fut la capitale tardive du royaume nubien de Koush ?",
+    "en": "What was the later capital of the Nubian Kingdom of Kush?"
+   },
+   "options": [
+    {
+     "ar": "نبتة",
+     "fr": "Napata",
+     "en": "Napata"
+    },
+    {
+     "ar": "مروي",
+     "fr": "Méroé",
+     "en": "Meroë"
+    },
+    {
+     "ar": "طيبة",
+     "fr": "Thèbes",
+     "en": "Thebes"
+    },
+    {
+     "ar": "أكسوم",
+     "fr": "Axoum",
+     "en": "Aksum"
+    }
+   ],
+   "answer": 1,
+   "explanation": {
+    "ar": "انتقلت عاصمة كوش من نبتة إلى مروي حوالي سنة 590 قبل الميلاد.",
+    "fr": "La capitale de Koush est passée de Napata à Méroé vers 590 av. J.-C.",
+    "en": "Kush's capital moved from Napata to Meroë around 590 BC."
+   }
+  },
+  {
+   "q": {
+    "ar": "أي معاهدة أنهت الحرب الروسية العثمانية سنة 1774؟",
+    "fr": "Quel traité a mis fin à la guerre russo-turque en 1774 ?",
+    "en": "Which treaty ended the Russo-Turkish War in 1774?"
+   },
+   "options": [
+    {
+     "ar": "معاهدة أدرنة",
+     "fr": "Le traité d'Andrinople",
+     "en": "The Treaty of Adrianople"
+    },
+    {
+     "ar": "معاهدة كوجوك كينارجة",
+     "fr": "Le traité de Koutchouk-Kaïnardji",
+     "en": "The Treaty of Küçük Kaynarca"
+    },
+    {
+     "ar": "معاهدة بوخارست",
+     "fr": "Le traité de Bucarest",
+     "en": "The Treaty of Bucharest"
+    },
+    {
+     "ar": "معاهدة سان ستيفانو",
+     "fr": "Le traité de San Stefano",
+     "en": "The Treaty of San Stefano"
+    }
+   ],
+   "answer": 1,
+   "explanation": {
+    "ar": "أنهت معاهدة كوجوك كينارجة سنة 1774 الحرب الروسية العثمانية لصالح روسيا.",
+    "fr": "Le traité de Koutchouk-Kaïnardji de 1774 a mis fin à la guerre russo-turque en faveur de la Russie.",
+    "en": "The 1774 Treaty of Küçük Kaynarca ended the Russo-Turkish War in Russia's favour."
+   }
+  },
+  {
+   "q": {
+    "ar": "بين أي بحرين يقع مضيق باب المندب؟",
+    "fr": "Entre quelles mers se trouve le détroit de Bab el-Mandeb ?",
+    "en": "Between which two seas does the Bab el-Mandeb strait lie?"
+   },
+   "options": [
+    {
+     "ar": "البحر الأحمر وخليج عدن",
+     "fr": "La mer Rouge et le golfe d'Aden",
+     "en": "The Red Sea and the Gulf of Aden"
+    },
+    {
+     "ar": "الخليج العربي وخليج عمان",
+     "fr": "Le golfe Persique et le golfe d'Oman",
+     "en": "The Persian Gulf and the Gulf of Oman"
+    },
+    {
+     "ar": "البحر المتوسط والبحر الأحمر",
+     "fr": "La Méditerranée et la mer Rouge",
+     "en": "The Mediterranean and the Red Sea"
+    },
+    {
+     "ar": "البحر الأسود وبحر آزوف",
+     "fr": "La mer Noire et la mer d'Azov",
+     "en": "The Black Sea and the Sea of Azov"
+    }
+   ],
+   "answer": 0,
+   "explanation": {
+    "ar": "يربط مضيق باب المندب البحر الأحمر بخليج عدن والمحيط الهندي.",
+    "fr": "Bab el-Mandeb relie la mer Rouge au golfe d'Aden et à l'océan Indien.",
+    "en": "Bab el-Mandeb connects the Red Sea to the Gulf of Aden and the Indian Ocean."
+   }
+  },
+  {
+   "q": {
+    "ar": "من يُنسب إليه تقليديًا توحيد مصر العليا والسفلى؟",
+    "fr": "À qui attribue-t-on traditionnellement l'unification de la Haute et de la Basse-Égypte ?",
+    "en": "Who is traditionally credited with unifying Upper and Lower Egypt?"
+   },
+   "options": [
+    {
+     "ar": "خوفو",
+     "fr": "Khéops",
+     "en": "Khufu"
+    },
+    {
+     "ar": "زوسر",
+     "fr": "Djéser",
+     "en": "Djoser"
+    },
+    {
+     "ar": "حتشبسوت",
+     "fr": "Hatchepsout",
+     "en": "Hatshepsut"
+    },
+    {
+     "ar": "نارمر",
+     "fr": "Narmer",
+     "en": "Narmer"
+    }
+   ],
+   "answer": 3,
+   "explanation": {
+    "ar": "يُنسب إلى الملك نارمر توحيد مصر حوالي سنة 3100 قبل الميلاد.",
+    "fr": "On attribue au roi Narmer l'unification de l'Égypte vers 3100 av. J.-C.",
+    "en": "King Narmer is credited with unifying Egypt around 3100 BC."
+   }
+  },
+  {
+   "q": {
+    "ar": "في أي سنة وقعت معركة قوصوه بين العثمانيين وقوات صربية؟",
+    "fr": "En quelle année a eu lieu la bataille de Kosovo entre les Ottomans et les forces serbes ?",
+    "en": "In which year was the Battle of Kosovo fought between the Ottomans and Serbian forces?"
+   },
+   "options": [
+    {
+     "ar": "1071",
+     "fr": "1071",
+     "en": "1071"
+    },
+    {
+     "ar": "1241",
+     "fr": "1241",
+     "en": "1241"
+    },
+    {
+     "ar": "1389",
+     "fr": "1389",
+     "en": "1389"
+    },
+    {
+     "ar": "1453",
+     "fr": "1453",
+     "en": "1453"
+    }
+   ],
+   "answer": 2,
+   "explanation": {
+    "ar": "وقعت معركة قوصوه سنة 1389 وقُتل فيها السلطان مراد الأول والأمير لازار.",
+    "fr": "La bataille de Kosovo a eu lieu en 1389 ; le sultan Mourad Ier et le prince Lazar y sont morts.",
+    "en": "The Battle of Kosovo was fought in 1389; Sultan Murad I and Prince Lazar both died there."
+   }
+  },
+  {
+   "q": {
+    "ar": "ما هي عاصمة كيريباتي؟",
+    "fr": "Quelle est la capitale des Kiribati ?",
+    "en": "What is the capital of Kiribati?"
+   },
+   "options": [
+    {
+     "ar": "فونافوتي",
+     "fr": "Funafuti",
+     "en": "Funafuti"
+    },
+    {
+     "ar": "ماجورو",
+     "fr": "Majuro",
+     "en": "Majuro"
+    },
+    {
+     "ar": "جنوب تاراوا",
+     "fr": "Tarawa-Sud",
+     "en": "South Tarawa"
+    },
+    {
+     "ar": "يارين",
+     "fr": "Yaren",
+     "en": "Yaren"
+    }
+   ],
+   "answer": 2,
+   "explanation": {
+    "ar": "جنوب تاراوا هي عاصمة كيريباتي، الدولة الجزرية في المحيط الهادئ.",
+    "fr": "Tarawa-Sud est la capitale des Kiribati, État insulaire du Pacifique.",
+    "en": "South Tarawa is the capital of Kiribati, a Pacific island nation."
+   }
+  },
+  {
+   "q": {
+    "ar": "ما كانت عاصمة إمبراطورية الحيثيين؟",
+    "fr": "Quelle était la capitale de l'Empire hittite ?",
+    "en": "What was the capital of the Hittite Empire?"
+   },
+   "options": [
+    {
+     "ar": "سارديس",
+     "fr": "Sardes",
+     "en": "Sardis"
+    },
+    {
+     "ar": "حاتوشا",
+     "fr": "Hattusa",
+     "en": "Hattusa"
+    },
+    {
+     "ar": "نينوى",
+     "fr": "Ninive",
+     "en": "Nineveh"
+    },
+    {
+     "ar": "بابل",
+     "fr": "Babylone",
+     "en": "Babylon"
+    }
+   ],
+   "answer": 1,
+   "explanation": {
+    "ar": "كانت حاتوشا في الأناضول عاصمة الحيثيين، وأطلالها قرب بوغازكاله بتركيا.",
+    "fr": "Hattusa, en Anatolie, était la capitale hittite ; ses ruines sont près de Boğazkale, en Turquie.",
+    "en": "Hattusa in Anatolia was the Hittite capital; its ruins lie near Boğazkale in Turkey."
+   }
+  },
+  {
+   "q": {
+    "ar": "لأي دولة تنازلت فرنسا عن كندا بموجب معاهدة باريس 1763؟",
+    "fr": "À quel pays la France a-t-elle cédé le Canada par le traité de Paris de 1763 ?",
+    "en": "To which country did France cede Canada under the Treaty of Paris of 1763?"
+   },
+   "options": [
+    {
+     "ar": "بريطانيا",
+     "fr": "La Grande-Bretagne",
+     "en": "Britain"
+    },
+    {
+     "ar": "إسبانيا",
+     "fr": "L'Espagne",
+     "en": "Spain"
+    },
+    {
+     "ar": "هولندا",
+     "fr": "Les Pays-Bas",
+     "en": "The Netherlands"
+    },
+    {
+     "ar": "النمسا",
+     "fr": "L'Autriche",
+     "en": "Austria"
+    }
+   ],
+   "answer": 0,
+   "explanation": {
+    "ar": "تنازلت فرنسا عن كندا لبريطانيا بعد حرب السنوات السبع سنة 1763.",
+    "fr": "La France a cédé le Canada à la Grande-Bretagne après la guerre de Sept Ans, en 1763.",
+    "en": "France ceded Canada to Britain after the Seven Years' War in 1763."
+   }
+  },
+  {
+   "q": {
+    "ar": "في أي بحر يصب نهر لينا السيبيري؟",
+    "fr": "Dans quelle mer se jette la Léna, fleuve de Sibérie ?",
+    "en": "Into which sea does Siberia's Lena River flow?"
+   },
+   "options": [
+    {
+     "ar": "بحر كارا",
+     "fr": "La mer de Kara",
+     "en": "The Kara Sea"
+    },
+    {
+     "ar": "بحر بارنتس",
+     "fr": "La mer de Barents",
+     "en": "The Barents Sea"
+    },
+    {
+     "ar": "بحر سيبيريا الشرقي",
+     "fr": "La mer de Sibérie orientale",
+     "en": "The East Siberian Sea"
+    },
+    {
+     "ar": "بحر لابتيف",
+     "fr": "La mer des Laptev",
+     "en": "The Laptev Sea"
+    }
+   ],
+   "answer": 3,
+   "explanation": {
+    "ar": "يصب نهر لينا في بحر لابتيف بالمجمد الشمالي عبر دلتا واسعة.",
+    "fr": "La Léna se jette dans la mer des Laptev, dans l'Arctique, par un vaste delta.",
+    "en": "The Lena empties into the Arctic's Laptev Sea through a vast delta."
+   }
+  },
+  {
+   "q": {
+    "ar": "من أسس الحركة الموحدية في المغرب في القرن الثاني عشر؟",
+    "fr": "Qui a fondé le mouvement almohade au Maghreb au XIIe siècle ?",
+    "en": "Who founded the Almohad movement in the Maghreb in the 12th century?"
+   },
+   "options": [
+    {
+     "ar": "عبد المؤمن بن علي",
+     "fr": "Abd al-Mumin",
+     "en": "Abd al-Mu'min"
+    },
+    {
+     "ar": "يوسف بن تاشفين",
+     "fr": "Youssef Ibn Tachfin",
+     "en": "Yusuf ibn Tashfin"
+    },
+    {
+     "ar": "طارق بن زياد",
+     "fr": "Tariq ibn Ziyad",
+     "en": "Tariq ibn Ziyad"
+    },
+    {
+     "ar": "محمد بن تومرت",
+     "fr": "Ibn Toumert",
+     "en": "Ibn Tumart"
+    }
+   ],
+   "answer": 3,
+   "explanation": {
+    "ar": "أسس ابن تومرت الحركة الموحدية، وخلفه عبد المؤمن مؤسس الدولة.",
+    "fr": "Ibn Toumert a fondé le mouvement almohade ; Abd al-Mumin lui a succédé et fondé l'État.",
+    "en": "Ibn Tumart founded the Almohad movement; Abd al-Mu'min succeeded him and founded the state."
+   }
+  },
+  {
+   "q": {
+    "ar": "ما كانت عاصمة إمبراطورية أكسوم القديمة؟",
+    "fr": "Quelle était la capitale de l'ancien Empire d'Axoum ?",
+    "en": "What was the capital of the ancient Aksumite Empire?"
+   },
+   "options": [
+    {
+     "ar": "أكسوم",
+     "fr": "Axoum",
+     "en": "Aksum"
+    },
+    {
+     "ar": "غوندار",
+     "fr": "Gondar",
+     "en": "Gondar"
+    },
+    {
+     "ar": "لاليبيلا",
+     "fr": "Lalibela",
+     "en": "Lalibela"
+    },
+    {
+     "ar": "هرر",
+     "fr": "Harar",
+     "en": "Harar"
+    }
+   ],
+   "answer": 0,
+   "explanation": {
+    "ar": "كانت مدينة أكسوم في شمال إثيوبيا عاصمة الإمبراطورية الأكسومية.",
+    "fr": "La ville d'Axoum, dans le nord de l'Éthiopie, était la capitale de l'Empire axoumite.",
+    "en": "The city of Aksum in northern Ethiopia was the Aksumite Empire's capital."
+   }
+  },
+  {
+   "q": {
+    "ar": "ما كانت نتيجة معركة عدوة سنة 1896؟",
+    "fr": "Quel fut le résultat de la bataille d'Adoua en 1896 ?",
+    "en": "What was the outcome of the Battle of Adwa in 1896?"
+   },
+   "options": [
+    {
+     "ar": "ضمت إيطاليا إثيوبيا",
+     "fr": "L'Italie a annexé l'Éthiopie",
+     "en": "Italy annexed Ethiopia"
+    },
+    {
+     "ar": "انتهت بالتعادل",
+     "fr": "Elle s'est terminée par un match nul",
+     "en": "It ended in a draw"
+    },
+    {
+     "ar": "هزمت إثيوبيا إيطاليا وحافظت على استقلالها",
+     "fr": "L'Éthiopie a vaincu l'Italie et gardé son indépendance",
+     "en": "Ethiopia defeated Italy and kept its independence"
+    },
+    {
+     "ar": "تدخلت بريطانيا وحسمتها",
+     "fr": "La Grande-Bretagne est intervenue et l'a tranchée",
+     "en": "Britain intervened and decided it"
+    }
+   ],
+   "answer": 2,
+   "explanation": {
+    "ar": "هزم الجيش الإثيوبي بقيادة منليك الثاني إيطاليا في عدوة سنة 1896.",
+    "fr": "L'armée éthiopienne de Ménélik II a vaincu l'Italie à Adoua en 1896.",
+    "en": "Menelik II's Ethiopian army defeated Italy at Adwa in 1896."
+   }
+  },
+  {
+   "q": {
+    "ar": "أي معاهدة وُقعت سنة 1840 بين التاج البريطاني وزعماء الماوري في نيوزيلندا؟",
+    "fr": "Quel traité a été signé en 1840 entre la Couronne britannique et des chefs maoris en Nouvelle-Zélande ?",
+    "en": "Which treaty was signed in 1840 between the British Crown and Māori chiefs in New Zealand?"
+   },
+   "options": [
+    {
+     "ar": "معاهدة باريس",
+     "fr": "Le traité de Paris",
+     "en": "The Treaty of Paris"
+    },
+    {
+     "ar": "معاهدة وايتانغي",
+     "fr": "Le traité de Waitangi",
+     "en": "The Treaty of Waitangi"
+    },
+    {
+     "ar": "معاهدة أوترخت",
+     "fr": "Le traité d'Utrecht",
+     "en": "The Treaty of Utrecht"
+    },
+    {
+     "ar": "معاهدة تورديسياس",
+     "fr": "Le traité de Tordesillas",
+     "en": "The Treaty of Tordesillas"
+    }
+   ],
+   "answer": 1,
+   "explanation": {
+    "ar": "وُقعت معاهدة وايتانغي سنة 1840 وتعد وثيقة تأسيسية لنيوزيلندا.",
+    "fr": "Le traité de Waitangi, signé en 1840, est un document fondateur de la Nouvelle-Zélande.",
+    "en": "The Treaty of Waitangi, signed in 1840, is a founding document of New Zealand."
+   }
+  }
+ ]
+}

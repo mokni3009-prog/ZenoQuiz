@@ -1,1 +1,3505 @@
-{"category":"general","questions":[{"answer":1,"explanation":{"ar":"رسم ليوناردو دا فينشي لوحة «الموناليزا» في بداية القرن السادس عشر.","en":"Leonardo da Vinci painted the \"Mona Lisa\" in the early 16th century.","fr":"Léonard de Vinci a peint la « Joconde » au début du XVIe siècle."},"options":[{"ar":"بابلو بيكاسو","en":"Pablo Picasso","fr":"Pablo Picasso"},{"ar":"ليوناردو دا فينشي","en":"Leonardo da Vinci","fr":"Léonard de Vinci"},{"ar":"كلود مونيه","en":"Claude Monet","fr":"Claude Monet"},{"ar":"سلفادور دالي","en":"Salvador Dalí","fr":"Salvador Dalí"}],"q":{"ar":"من رسم لوحة «الموناليزا»؟","en":"Who painted the \"Mona Lisa\"?","fr":"Qui a peint la « Joconde » ?"}},{"answer":2,"explanation":{"ar":"خلط الطلاء الأزرق مع الأصفر يعطي اللون الأخضر.","en":"Mixing blue and yellow paint gives green.","fr":"Mélanger de la peinture bleue et jaune donne du vert."},"options":[{"ar":"الأحمر","en":"Red","fr":"Le rouge"},{"ar":"البنفسجي","en":"Purple","fr":"Le violet"},{"ar":"الأخضر","en":"Green","fr":"Le vert"},{"ar":"البرتقالي","en":"Orange","fr":"L'orange"}],"q":{"ar":"ما اللون الذي نحصل عليه عند خلط الأزرق والأصفر في الطلاء؟","en":"What color do you get when you mix blue and yellow paint?","fr":"Quelle couleur obtient-on en mélangeant du bleu et du jaune en peinture ?"}},{"answer":3,"explanation":{"ar":"للعناكب ثماني أرجل، وهذا ما يميزها عن الحشرات ذات الأرجل الست.","en":"Spiders have eight legs, which sets them apart from six-legged insects.","fr":"Les araignées ont huit pattes, ce qui les distingue des insectes qui en ont six."},"options":[{"ar":"ست أرجل","en":"Six legs","fr":"Six pattes"},{"ar":"عشر أرجل","en":"Ten legs","fr":"Dix pattes"},{"ar":"أربع أرجل","en":"Four legs","fr":"Quatre pattes"},{"ar":"ثماني أرجل","en":"Eight legs","fr":"Huit pattes"}],"q":{"ar":"كم عدد أرجل العنكبوت؟","en":"How many legs does a spider have?","fr":"Combien de pattes a une araignée ?"}},{"answer":0,"explanation":{"ar":"السوشي طبق ياباني تقليدي يُحضَّر عادة بالأرز المتبل والسمك النيئ.","en":"Sushi is a traditional Japanese dish usually made with seasoned rice and raw fish.","fr":"Le sushi est un plat traditionnel japonais préparé en général avec du riz vinaigré et du poisson cru."},"options":[{"ar":"اليابان","en":"Japan","fr":"Le Japon"},{"ar":"الصين","en":"China","fr":"La Chine"},{"ar":"تايلاند","en":"Thailand","fr":"La Thaïlande"},{"ar":"الهند","en":"India","fr":"L'Inde"}],"q":{"ar":"من أي بلد جاء طبق السوشي؟","en":"Which country does sushi come from?","fr":"De quel pays vient le sushi ?"}},{"answer":2,"explanation":{"ar":"كتب ويليام شكسبير مسرحية «روميو وجولييت» في أواخر القرن السادس عشر.","en":"William Shakespeare wrote \"Romeo and Juliet\" in the late 16th century.","fr":"William Shakespeare a écrit « Roméo et Juliette » à la fin du XVIe siècle."},"options":[{"ar":"تشارلز ديكنز","en":"Charles Dickens","fr":"Charles Dickens"},{"ar":"فيكتور هوغو","en":"Victor Hugo","fr":"Victor Hugo"},{"ar":"ويليام شكسبير","en":"William Shakespeare","fr":"William Shakespeare"},{"ar":"مارك توين","en":"Mark Twain","fr":"Mark Twain"}],"q":{"ar":"من كتب مسرحية «روميو وجولييت»؟","en":"Who wrote the play \"Romeo and Juliet\"?","fr":"Qui a écrit la pièce « Roméo et Juliette » ?"}},{"answer":1,"explanation":{"ar":"تحمل أنثى الكنغر صغيرها في جيب على بطنها حتى يكبر.","en":"A female kangaroo carries her baby in a belly pouch until it grows.","fr":"La femelle kangourou porte son petit dans une poche ventrale jusqu'à ce qu'il grandisse."},"options":[{"ar":"الفيل","en":"The elephant","fr":"L'éléphant"},{"ar":"الكنغر","en":"The kangaroo","fr":"Le kangourou"},{"ar":"الحصان","en":"The horse","fr":"Le cheval"},{"ar":"الذئب","en":"The wolf","fr":"Le loup"}],"q":{"ar":"أي حيوان يحمل صغيره في جيب على بطنه؟","en":"Which animal carries its baby in a pouch on its belly?","fr":"Quel animal porte son petit dans une poche sur son ventre ?"}},{"answer":3,"explanation":{"ar":"يُقسَّم قوس قزح تقليديًا إلى سبعة ألوان، من الأحمر إلى البنفسجي.","en":"A rainbow is traditionally divided into seven colors, from red to violet.","fr":"On divise traditionnellement l'arc-en-ciel en sept couleurs, du rouge au violet."},"options":[{"ar":"خمسة ألوان","en":"Five colors","fr":"Cinq couleurs"},{"ar":"ستة ألوان","en":"Six colors","fr":"Six couleurs"},{"ar":"ثمانية ألوان","en":"Eight colors","fr":"Huit couleurs"},{"ar":"سبعة ألوان","en":"Seven colors","fr":"Sept couleurs"}],"q":{"ar":"كم عدد ألوان قوس قزح تقليديًا؟","en":"How many colors does a rainbow traditionally have?","fr":"Combien de couleurs compte traditionnellement un arc-en-ciel ?"}},{"answer":2,"explanation":{"ar":"رمز الذهب Au مأخوذ من اسمه اللاتيني «aurum».","en":"Gold's symbol Au comes from its Latin name \"aurum\".","fr":"Le symbole de l'or, Au, vient de son nom latin « aurum »."},"options":[{"ar":"Ag","en":"Ag","fr":"Ag"},{"ar":"Fe","en":"Fe","fr":"Fe"},{"ar":"Au","en":"Au","fr":"Au"},{"ar":"Pb","en":"Pb","fr":"Pb"}],"q":{"ar":"ما الرمز الكيميائي للذهب؟","en":"What is the chemical symbol for gold?","fr":"Quel est le symbole chimique de l'or ?"}},{"answer":0,"explanation":{"ar":"رسم فنسنت فان غوخ لوحة «ليلة النجوم» سنة 1889.","en":"Vincent van Gogh painted \"The Starry Night\" in 1889.","fr":"Vincent van Gogh a peint « La Nuit étoilée » en 1889."},"options":[{"ar":"فنسنت فان غوخ","en":"Vincent van Gogh","fr":"Vincent van Gogh"},{"ar":"بول سيزان","en":"Paul Cézanne","fr":"Paul Cézanne"},{"ar":"هنري ماتيس","en":"Henri Matisse","fr":"Henri Matisse"},{"ar":"إدفارد مونك","en":"Edvard Munch","fr":"Edvard Munch"}],"q":{"ar":"من رسم لوحة «ليلة النجوم»؟","en":"Who painted \"The Starry Night\"?","fr":"Qui a peint « La Nuit étoilée » ?"}},{"answer":3,"explanation":{"ar":"الغواكامولي صلصة مكسيكية تُحضَّر أساسًا من الأفوكادو المهروس.","en":"Guacamole is a Mexican sauce made mainly from mashed avocado.","fr":"Le guacamole est une sauce mexicaine préparée principalement à base d'avocat écrasé."},"options":[{"ar":"الطماطم","en":"Tomato","fr":"La tomate"},{"ar":"البطاطس","en":"Potato","fr":"La pomme de terre"},{"ar":"الذرة","en":"Corn","fr":"Le maïs"},{"ar":"الأفوكادو","en":"Avocado","fr":"L'avocat"}],"q":{"ar":"ما المكوّن الرئيسي في صلصة الغواكامولي؟","en":"What is the main ingredient in guacamole?","fr":"Quel est l'ingrédient principal du guacamole ?"}},{"answer":1,"explanation":{"ar":"طوّر يوهانس غوتنبرغ الطباعة بالحروف المتحركة في أوروبا في القرن الخامس عشر.","en":"Johannes Gutenberg developed movable-type printing in Europe in the 15th century.","fr":"Johannes Gutenberg a développé l'imprimerie à caractères mobiles en Europe au XVe siècle."},"options":[{"ar":"إسحاق نيوتن","en":"Isaac Newton","fr":"Isaac Newton"},{"ar":"يوهانس غوتنبرغ","en":"Johannes Gutenberg","fr":"Johannes Gutenberg"},{"ar":"غاليلو غاليلي","en":"Galileo Galilei","fr":"Galilée"},{"ar":"ليوناردو دا فينشي","en":"Leonardo da Vinci","fr":"Léonard de Vinci"}],"q":{"ar":"من يُنسب إليه تطوير الطباعة بالحروف المتحركة في أوروبا؟","en":"Who is credited with developing movable-type printing in Europe?","fr":"À qui attribue-t-on le développement de l'imprimerie à caractères mobiles en Europe ?"}},{"answer":2,"explanation":{"ar":"كتب الإسباني ميغيل دي سيرفانتس رواية «دون كيخوتي» في بداية القرن السابع عشر.","en":"The Spaniard Miguel de Cervantes wrote \"Don Quixote\" in the early 17th century.","fr":"L'Espagnol Miguel de Cervantes a écrit « Don Quichotte » au début du XVIIe siècle."},"options":[{"ar":"غابرييل غارسيا ماركيز","en":"Gabriel García Márquez","fr":"Gabriel García Márquez"},{"ar":"هوميروس","en":"Homer","fr":"Homère"},{"ar":"ميغيل دي سيرفانتس","en":"Miguel de Cervantes","fr":"Miguel de Cervantes"},{"ar":"دانتي أليغييري","en":"Dante Alighieri","fr":"Dante Alighieri"}],"q":{"ar":"من كتب رواية «دون كيخوتي»؟","en":"Who wrote the novel \"Don Quixote\"?","fr":"Qui a écrit le roman « Don Quichotte » ?"}},{"answer":0,"explanation":{"ar":"البطريق طائر لا يطير، لكنه سبّاح ماهر يستعمل جناحيه كزعانف.","en":"The penguin is a flightless bird, but an excellent swimmer that uses its wings as flippers.","fr":"Le manchot est un oiseau qui ne vole pas, mais c'est un excellent nageur qui utilise ses ailes comme des nageoires."},"options":[{"ar":"البطريق","en":"The penguin","fr":"Le manchot"},{"ar":"النسر","en":"The eagle","fr":"L'aigle"},{"ar":"البومة","en":"The owl","fr":"Le hibou"},{"ar":"النورس","en":"The seagull","fr":"La mouette"}],"q":{"ar":"أي من هذه الطيور لا يستطيع الطيران؟","en":"Which of these birds cannot fly?","fr":"Lequel de ces oiseaux ne peut pas voler ?"}},{"answer":3,"explanation":{"ar":"ألّف لودفيغ فان بيتهوفن «سوناتا ضوء القمر» سنة 1801.","en":"Ludwig van Beethoven composed the \"Moonlight Sonata\" in 1801.","fr":"Ludwig van Beethoven a composé la « Sonate au clair de lune » en 1801."},"options":[{"ar":"يوهان سيباستيان باخ","en":"Johann Sebastian Bach","fr":"Jean-Sébastien Bach"},{"ar":"فولفغانغ أماديوس موتسارت","en":"Wolfgang Amadeus Mozart","fr":"Wolfgang Amadeus Mozart"},{"ar":"فريديريك شوبان","en":"Frédéric Chopin","fr":"Frédéric Chopin"},{"ar":"لودفيغ فان بيتهوفن","en":"Ludwig van Beethoven","fr":"Ludwig van Beethoven"}],"q":{"ar":"من ألّف مقطوعة «سوناتا ضوء القمر» للبيانو؟","en":"Who composed the \"Moonlight Sonata\" for piano?","fr":"Qui a composé la « Sonate au clair de lune » pour piano ?"}},{"answer":1,"explanation":{"ar":"فازت ماري كوري بجائزة نوبل في الفيزياء سنة 1903، فكانت أول امرأة تنال جائزة نوبل.","en":"Marie Curie won the Nobel Prize in Physics in 1903, becoming the first woman to win a Nobel Prize.","fr":"Marie Curie a reçu le prix Nobel de physique en 1903, devenant la première femme lauréate d'un prix Nobel."},"options":[{"ar":"روزاليند فرانكلين","en":"Rosalind Franklin","fr":"Rosalind Franklin"},{"ar":"ماري كوري","en":"Marie Curie","fr":"Marie Curie"},{"ar":"آدا لوفلايس","en":"Ada Lovelace","fr":"Ada Lovelace"},{"ar":"إيمي نويثر","en":"Emmy Noether","fr":"Emmy Noether"}],"q":{"ar":"من كانت أول امرأة تفوز بجائزة نوبل؟","en":"Who was the first woman to win a Nobel Prize?","fr":"Qui fut la première femme à recevoir un prix Nobel ?"}},{"answer":3,"explanation":{"ar":"بنى الإنكا مدينة ماتشو بيتشو في القرن الخامس عشر في ما يُعرف اليوم بالبيرو.","en":"The Inca built Machu Picchu in the 15th century, in present-day Peru.","fr":"Les Incas ont construit Machu Picchu au XVe siècle, dans l'actuel Pérou."},"options":[{"ar":"المايا","en":"The Maya","fr":"Les Mayas"},{"ar":"الأزتيك","en":"The Aztecs","fr":"Les Aztèques"},{"ar":"الفراعنة","en":"The ancient Egyptians","fr":"Les anciens Égyptiens"},{"ar":"الإنكا","en":"The Inca","fr":"Les Incas"}],"q":{"ar":"أي حضارة قديمة بنت مدينة ماتشو بيتشو في جبال الأنديز؟","en":"Which ancient civilization built the city of Machu Picchu in the Andes?","fr":"Quelle civilisation ancienne a construit la cité de Machu Picchu dans les Andes ?"}},{"answer":0,"explanation":{"ar":"كتب الروسي ليو تولستوي رواية «الحرب والسلم» ونُشرت سنة 1869.","en":"The Russian Leo Tolstoy wrote \"War and Peace\", published in 1869.","fr":"Le Russe Léon Tolstoï a écrit « Guerre et Paix », publié en 1869."},"options":[{"ar":"ليو تولستوي","en":"Leo Tolstoy","fr":"Léon Tolstoï"},{"ar":"فيودور دوستويفسكي","en":"Fyodor Dostoevsky","fr":"Fiodor Dostoïevski"},{"ar":"أنطون تشيخوف","en":"Anton Chekhov","fr":"Anton Tchekhov"},{"ar":"إيفان تورغينيف","en":"Ivan Turgenev","fr":"Ivan Tourgueniev"}],"q":{"ar":"من كتب رواية «الحرب والسلم»؟","en":"Who wrote the novel \"War and Peace\"?","fr":"Qui a écrit le roman « Guerre et Paix » ?"}},{"answer":2,"explanation":{"ar":"الزئبق معدن سائل في درجة حرارة الغرفة، على عكس أغلب المعادن.","en":"Mercury is a metal that is liquid at room temperature, unlike most metals.","fr":"Le mercure est un métal liquide à température ambiante, contrairement à la plupart des métaux."},"options":[{"ar":"الألمنيوم","en":"Aluminium","fr":"L'aluminium"},{"ar":"النحاس","en":"Copper","fr":"Le cuivre"},{"ar":"الزئبق","en":"Mercury","fr":"Le mercure"},{"ar":"القصدير","en":"Tin","fr":"L'étain"}],"q":{"ar":"أي معدن يكون سائلًا في درجة حرارة الغرفة؟","en":"Which metal is liquid at room temperature?","fr":"Quel métal est liquide à température ambiante ?"}},{"answer":1,"explanation":{"ar":"أخرج أورسون ويلز فيلم «المواطن كين» سنة 1941 وقام أيضًا بدور البطولة فيه.","en":"Orson Welles directed \"Citizen Kane\" in 1941 and also played the leading role.","fr":"Orson Welles a réalisé « Citizen Kane » en 1941 et y tient aussi le rôle principal."},"options":[{"ar":"ألفريد هيتشكوك","en":"Alfred Hitchcock","fr":"Alfred Hitchcock"},{"ar":"أورسون ويلز","en":"Orson Welles","fr":"Orson Welles"},{"ar":"جون فورد","en":"John Ford","fr":"John Ford"},{"ar":"فرانك كابرا","en":"Frank Capra","fr":"Frank Capra"}],"q":{"ar":"من أخرج الفيلم الكلاسيكي «المواطن كين» سنة 1941؟","en":"Who directed the classic film \"Citizen Kane\" in 1941?","fr":"Qui a réalisé le film classique « Citizen Kane » en 1941 ?"}},{"answer":2,"explanation":{"ar":"كتب الكولومبي غابرييل غارسيا ماركيز رواية «مئة عام من العزلة» ونُشرت سنة 1967.","en":"The Colombian Gabriel García Márquez wrote \"One Hundred Years of Solitude\", published in 1967.","fr":"Le Colombien Gabriel García Márquez a écrit « Cent ans de solitude », publié en 1967."},"options":[{"ar":"خورخي لويس بورخيس","en":"Jorge Luis Borges","fr":"Jorge Luis Borges"},{"ar":"بابلو نيرودا","en":"Pablo Neruda","fr":"Pablo Neruda"},{"ar":"غابرييل غارسيا ماركيز","en":"Gabriel García Márquez","fr":"Gabriel García Márquez"},{"ar":"ماريو فارغاس يوسا","en":"Mario Vargas Llosa","fr":"Mario Vargas Llosa"}],"q":{"ar":"من كتب رواية «مئة عام من العزلة»؟","en":"Who wrote the novel \"One Hundred Years of Solitude\"?","fr":"Qui a écrit le roman « Cent ans de solitude » ?"}}]}
+{
+ "category": "general",
+ "questions": [
+  {
+   "answer": 1,
+   "explanation": {
+    "ar": "رسم ليوناردو دا فينشي لوحة «الموناليزا» في بداية القرن السادس عشر.",
+    "en": "Leonardo da Vinci painted the \"Mona Lisa\" in the early 16th century.",
+    "fr": "Léonard de Vinci a peint la « Joconde » au début du XVIe siècle."
+   },
+   "options": [
+    {
+     "ar": "بابلو بيكاسو",
+     "en": "Pablo Picasso",
+     "fr": "Pablo Picasso"
+    },
+    {
+     "ar": "ليوناردو دا فينشي",
+     "en": "Leonardo da Vinci",
+     "fr": "Léonard de Vinci"
+    },
+    {
+     "ar": "كلود مونيه",
+     "en": "Claude Monet",
+     "fr": "Claude Monet"
+    },
+    {
+     "ar": "سلفادور دالي",
+     "en": "Salvador Dalí",
+     "fr": "Salvador Dalí"
+    }
+   ],
+   "q": {
+    "ar": "من رسم لوحة «الموناليزا»؟",
+    "en": "Who painted the \"Mona Lisa\"?",
+    "fr": "Qui a peint la « Joconde » ?"
+   }
+  },
+  {
+   "answer": 2,
+   "explanation": {
+    "ar": "خلط الطلاء الأزرق مع الأصفر يعطي اللون الأخضر.",
+    "en": "Mixing blue and yellow paint gives green.",
+    "fr": "Mélanger de la peinture bleue et jaune donne du vert."
+   },
+   "options": [
+    {
+     "ar": "الأحمر",
+     "en": "Red",
+     "fr": "Le rouge"
+    },
+    {
+     "ar": "البنفسجي",
+     "en": "Purple",
+     "fr": "Le violet"
+    },
+    {
+     "ar": "الأخضر",
+     "en": "Green",
+     "fr": "Le vert"
+    },
+    {
+     "ar": "البرتقالي",
+     "en": "Orange",
+     "fr": "L'orange"
+    }
+   ],
+   "q": {
+    "ar": "ما اللون الذي نحصل عليه عند خلط الأزرق والأصفر في الطلاء؟",
+    "en": "What color do you get when you mix blue and yellow paint?",
+    "fr": "Quelle couleur obtient-on en mélangeant du bleu et du jaune en peinture ?"
+   }
+  },
+  {
+   "answer": 3,
+   "explanation": {
+    "ar": "للعناكب ثماني أرجل، وهذا ما يميزها عن الحشرات ذات الأرجل الست.",
+    "en": "Spiders have eight legs, which sets them apart from six-legged insects.",
+    "fr": "Les araignées ont huit pattes, ce qui les distingue des insectes qui en ont six."
+   },
+   "options": [
+    {
+     "ar": "ست أرجل",
+     "en": "Six legs",
+     "fr": "Six pattes"
+    },
+    {
+     "ar": "عشر أرجل",
+     "en": "Ten legs",
+     "fr": "Dix pattes"
+    },
+    {
+     "ar": "أربع أرجل",
+     "en": "Four legs",
+     "fr": "Quatre pattes"
+    },
+    {
+     "ar": "ثماني أرجل",
+     "en": "Eight legs",
+     "fr": "Huit pattes"
+    }
+   ],
+   "q": {
+    "ar": "كم عدد أرجل العنكبوت؟",
+    "en": "How many legs does a spider have?",
+    "fr": "Combien de pattes a une araignée ?"
+   }
+  },
+  {
+   "answer": 0,
+   "explanation": {
+    "ar": "السوشي طبق ياباني تقليدي يُحضَّر عادة بالأرز المتبل والسمك النيئ.",
+    "en": "Sushi is a traditional Japanese dish usually made with seasoned rice and raw fish.",
+    "fr": "Le sushi est un plat traditionnel japonais préparé en général avec du riz vinaigré et du poisson cru."
+   },
+   "options": [
+    {
+     "ar": "اليابان",
+     "en": "Japan",
+     "fr": "Le Japon"
+    },
+    {
+     "ar": "الصين",
+     "en": "China",
+     "fr": "La Chine"
+    },
+    {
+     "ar": "تايلاند",
+     "en": "Thailand",
+     "fr": "La Thaïlande"
+    },
+    {
+     "ar": "الهند",
+     "en": "India",
+     "fr": "L'Inde"
+    }
+   ],
+   "q": {
+    "ar": "من أي بلد جاء طبق السوشي؟",
+    "en": "Which country does sushi come from?",
+    "fr": "De quel pays vient le sushi ?"
+   }
+  },
+  {
+   "answer": 2,
+   "explanation": {
+    "ar": "كتب ويليام شكسبير مسرحية «روميو وجولييت» في أواخر القرن السادس عشر.",
+    "en": "William Shakespeare wrote \"Romeo and Juliet\" in the late 16th century.",
+    "fr": "William Shakespeare a écrit « Roméo et Juliette » à la fin du XVIe siècle."
+   },
+   "options": [
+    {
+     "ar": "تشارلز ديكنز",
+     "en": "Charles Dickens",
+     "fr": "Charles Dickens"
+    },
+    {
+     "ar": "فيكتور هوغو",
+     "en": "Victor Hugo",
+     "fr": "Victor Hugo"
+    },
+    {
+     "ar": "ويليام شكسبير",
+     "en": "William Shakespeare",
+     "fr": "William Shakespeare"
+    },
+    {
+     "ar": "مارك توين",
+     "en": "Mark Twain",
+     "fr": "Mark Twain"
+    }
+   ],
+   "q": {
+    "ar": "من كتب مسرحية «روميو وجولييت»؟",
+    "en": "Who wrote the play \"Romeo and Juliet\"?",
+    "fr": "Qui a écrit la pièce « Roméo et Juliette » ?"
+   }
+  },
+  {
+   "answer": 1,
+   "explanation": {
+    "ar": "تحمل أنثى الكنغر صغيرها في جيب على بطنها حتى يكبر.",
+    "en": "A female kangaroo carries her baby in a belly pouch until it grows.",
+    "fr": "La femelle kangourou porte son petit dans une poche ventrale jusqu'à ce qu'il grandisse."
+   },
+   "options": [
+    {
+     "ar": "الفيل",
+     "en": "The elephant",
+     "fr": "L'éléphant"
+    },
+    {
+     "ar": "الكنغر",
+     "en": "The kangaroo",
+     "fr": "Le kangourou"
+    },
+    {
+     "ar": "الحصان",
+     "en": "The horse",
+     "fr": "Le cheval"
+    },
+    {
+     "ar": "الذئب",
+     "en": "The wolf",
+     "fr": "Le loup"
+    }
+   ],
+   "q": {
+    "ar": "أي حيوان يحمل صغيره في جيب على بطنه؟",
+    "en": "Which animal carries its baby in a pouch on its belly?",
+    "fr": "Quel animal porte son petit dans une poche sur son ventre ?"
+   }
+  },
+  {
+   "answer": 3,
+   "explanation": {
+    "ar": "يُقسَّم قوس قزح تقليديًا إلى سبعة ألوان، من الأحمر إلى البنفسجي.",
+    "en": "A rainbow is traditionally divided into seven colors, from red to violet.",
+    "fr": "On divise traditionnellement l'arc-en-ciel en sept couleurs, du rouge au violet."
+   },
+   "options": [
+    {
+     "ar": "خمسة ألوان",
+     "en": "Five colors",
+     "fr": "Cinq couleurs"
+    },
+    {
+     "ar": "ستة ألوان",
+     "en": "Six colors",
+     "fr": "Six couleurs"
+    },
+    {
+     "ar": "ثمانية ألوان",
+     "en": "Eight colors",
+     "fr": "Huit couleurs"
+    },
+    {
+     "ar": "سبعة ألوان",
+     "en": "Seven colors",
+     "fr": "Sept couleurs"
+    }
+   ],
+   "q": {
+    "ar": "كم عدد ألوان قوس قزح تقليديًا؟",
+    "en": "How many colors does a rainbow traditionally have?",
+    "fr": "Combien de couleurs compte traditionnellement un arc-en-ciel ?"
+   }
+  },
+  {
+   "answer": 2,
+   "explanation": {
+    "ar": "رمز الذهب Au مأخوذ من اسمه اللاتيني «aurum».",
+    "en": "Gold's symbol Au comes from its Latin name \"aurum\".",
+    "fr": "Le symbole de l'or, Au, vient de son nom latin « aurum »."
+   },
+   "options": [
+    {
+     "ar": "Ag",
+     "en": "Ag",
+     "fr": "Ag"
+    },
+    {
+     "ar": "Fe",
+     "en": "Fe",
+     "fr": "Fe"
+    },
+    {
+     "ar": "Au",
+     "en": "Au",
+     "fr": "Au"
+    },
+    {
+     "ar": "Pb",
+     "en": "Pb",
+     "fr": "Pb"
+    }
+   ],
+   "q": {
+    "ar": "ما الرمز الكيميائي للذهب؟",
+    "en": "What is the chemical symbol for gold?",
+    "fr": "Quel est le symbole chimique de l'or ?"
+   }
+  },
+  {
+   "answer": 0,
+   "explanation": {
+    "ar": "رسم فنسنت فان غوخ لوحة «ليلة النجوم» سنة 1889.",
+    "en": "Vincent van Gogh painted \"The Starry Night\" in 1889.",
+    "fr": "Vincent van Gogh a peint « La Nuit étoilée » en 1889."
+   },
+   "options": [
+    {
+     "ar": "فنسنت فان غوخ",
+     "en": "Vincent van Gogh",
+     "fr": "Vincent van Gogh"
+    },
+    {
+     "ar": "بول سيزان",
+     "en": "Paul Cézanne",
+     "fr": "Paul Cézanne"
+    },
+    {
+     "ar": "هنري ماتيس",
+     "en": "Henri Matisse",
+     "fr": "Henri Matisse"
+    },
+    {
+     "ar": "إدفارد مونك",
+     "en": "Edvard Munch",
+     "fr": "Edvard Munch"
+    }
+   ],
+   "q": {
+    "ar": "من رسم لوحة «ليلة النجوم»؟",
+    "en": "Who painted \"The Starry Night\"?",
+    "fr": "Qui a peint « La Nuit étoilée » ?"
+   }
+  },
+  {
+   "answer": 3,
+   "explanation": {
+    "ar": "الغواكامولي صلصة مكسيكية تُحضَّر أساسًا من الأفوكادو المهروس.",
+    "en": "Guacamole is a Mexican sauce made mainly from mashed avocado.",
+    "fr": "Le guacamole est une sauce mexicaine préparée principalement à base d'avocat écrasé."
+   },
+   "options": [
+    {
+     "ar": "الطماطم",
+     "en": "Tomato",
+     "fr": "La tomate"
+    },
+    {
+     "ar": "البطاطس",
+     "en": "Potato",
+     "fr": "La pomme de terre"
+    },
+    {
+     "ar": "الذرة",
+     "en": "Corn",
+     "fr": "Le maïs"
+    },
+    {
+     "ar": "الأفوكادو",
+     "en": "Avocado",
+     "fr": "L'avocat"
+    }
+   ],
+   "q": {
+    "ar": "ما المكوّن الرئيسي في صلصة الغواكامولي؟",
+    "en": "What is the main ingredient in guacamole?",
+    "fr": "Quel est l'ingrédient principal du guacamole ?"
+   }
+  },
+  {
+   "answer": 1,
+   "explanation": {
+    "ar": "طوّر يوهانس غوتنبرغ الطباعة بالحروف المتحركة في أوروبا في القرن الخامس عشر.",
+    "en": "Johannes Gutenberg developed movable-type printing in Europe in the 15th century.",
+    "fr": "Johannes Gutenberg a développé l'imprimerie à caractères mobiles en Europe au XVe siècle."
+   },
+   "options": [
+    {
+     "ar": "إسحاق نيوتن",
+     "en": "Isaac Newton",
+     "fr": "Isaac Newton"
+    },
+    {
+     "ar": "يوهانس غوتنبرغ",
+     "en": "Johannes Gutenberg",
+     "fr": "Johannes Gutenberg"
+    },
+    {
+     "ar": "غاليلو غاليلي",
+     "en": "Galileo Galilei",
+     "fr": "Galilée"
+    },
+    {
+     "ar": "ليوناردو دا فينشي",
+     "en": "Leonardo da Vinci",
+     "fr": "Léonard de Vinci"
+    }
+   ],
+   "q": {
+    "ar": "من يُنسب إليه تطوير الطباعة بالحروف المتحركة في أوروبا؟",
+    "en": "Who is credited with developing movable-type printing in Europe?",
+    "fr": "À qui attribue-t-on le développement de l'imprimerie à caractères mobiles en Europe ?"
+   }
+  },
+  {
+   "answer": 2,
+   "explanation": {
+    "ar": "كتب الإسباني ميغيل دي سيرفانتس رواية «دون كيخوتي» في بداية القرن السابع عشر.",
+    "en": "The Spaniard Miguel de Cervantes wrote \"Don Quixote\" in the early 17th century.",
+    "fr": "L'Espagnol Miguel de Cervantes a écrit « Don Quichotte » au début du XVIIe siècle."
+   },
+   "options": [
+    {
+     "ar": "غابرييل غارسيا ماركيز",
+     "en": "Gabriel García Márquez",
+     "fr": "Gabriel García Márquez"
+    },
+    {
+     "ar": "هوميروس",
+     "en": "Homer",
+     "fr": "Homère"
+    },
+    {
+     "ar": "ميغيل دي سيرفانتس",
+     "en": "Miguel de Cervantes",
+     "fr": "Miguel de Cervantes"
+    },
+    {
+     "ar": "دانتي أليغييري",
+     "en": "Dante Alighieri",
+     "fr": "Dante Alighieri"
+    }
+   ],
+   "q": {
+    "ar": "من كتب رواية «دون كيخوتي»؟",
+    "en": "Who wrote the novel \"Don Quixote\"?",
+    "fr": "Qui a écrit le roman « Don Quichotte » ?"
+   }
+  },
+  {
+   "answer": 0,
+   "explanation": {
+    "ar": "البطريق طائر لا يطير، لكنه سبّاح ماهر يستعمل جناحيه كزعانف.",
+    "en": "The penguin is a flightless bird, but an excellent swimmer that uses its wings as flippers.",
+    "fr": "Le manchot est un oiseau qui ne vole pas, mais c'est un excellent nageur qui utilise ses ailes comme des nageoires."
+   },
+   "options": [
+    {
+     "ar": "البطريق",
+     "en": "The penguin",
+     "fr": "Le manchot"
+    },
+    {
+     "ar": "النسر",
+     "en": "The eagle",
+     "fr": "L'aigle"
+    },
+    {
+     "ar": "البومة",
+     "en": "The owl",
+     "fr": "Le hibou"
+    },
+    {
+     "ar": "النورس",
+     "en": "The seagull",
+     "fr": "La mouette"
+    }
+   ],
+   "q": {
+    "ar": "أي من هذه الطيور لا يستطيع الطيران؟",
+    "en": "Which of these birds cannot fly?",
+    "fr": "Lequel de ces oiseaux ne peut pas voler ?"
+   }
+  },
+  {
+   "answer": 3,
+   "explanation": {
+    "ar": "ألّف لودفيغ فان بيتهوفن «سوناتا ضوء القمر» سنة 1801.",
+    "en": "Ludwig van Beethoven composed the \"Moonlight Sonata\" in 1801.",
+    "fr": "Ludwig van Beethoven a composé la « Sonate au clair de lune » en 1801."
+   },
+   "options": [
+    {
+     "ar": "يوهان سيباستيان باخ",
+     "en": "Johann Sebastian Bach",
+     "fr": "Jean-Sébastien Bach"
+    },
+    {
+     "ar": "فولفغانغ أماديوس موتسارت",
+     "en": "Wolfgang Amadeus Mozart",
+     "fr": "Wolfgang Amadeus Mozart"
+    },
+    {
+     "ar": "فريديريك شوبان",
+     "en": "Frédéric Chopin",
+     "fr": "Frédéric Chopin"
+    },
+    {
+     "ar": "لودفيغ فان بيتهوفن",
+     "en": "Ludwig van Beethoven",
+     "fr": "Ludwig van Beethoven"
+    }
+   ],
+   "q": {
+    "ar": "من ألّف مقطوعة «سوناتا ضوء القمر» للبيانو؟",
+    "en": "Who composed the \"Moonlight Sonata\" for piano?",
+    "fr": "Qui a composé la « Sonate au clair de lune » pour piano ?"
+   }
+  },
+  {
+   "answer": 1,
+   "explanation": {
+    "ar": "فازت ماري كوري بجائزة نوبل في الفيزياء سنة 1903، فكانت أول امرأة تنال جائزة نوبل.",
+    "en": "Marie Curie won the Nobel Prize in Physics in 1903, becoming the first woman to win a Nobel Prize.",
+    "fr": "Marie Curie a reçu le prix Nobel de physique en 1903, devenant la première femme lauréate d'un prix Nobel."
+   },
+   "options": [
+    {
+     "ar": "روزاليند فرانكلين",
+     "en": "Rosalind Franklin",
+     "fr": "Rosalind Franklin"
+    },
+    {
+     "ar": "ماري كوري",
+     "en": "Marie Curie",
+     "fr": "Marie Curie"
+    },
+    {
+     "ar": "آدا لوفلايس",
+     "en": "Ada Lovelace",
+     "fr": "Ada Lovelace"
+    },
+    {
+     "ar": "إيمي نويثر",
+     "en": "Emmy Noether",
+     "fr": "Emmy Noether"
+    }
+   ],
+   "q": {
+    "ar": "من كانت أول امرأة تفوز بجائزة نوبل؟",
+    "en": "Who was the first woman to win a Nobel Prize?",
+    "fr": "Qui fut la première femme à recevoir un prix Nobel ?"
+   }
+  },
+  {
+   "answer": 3,
+   "explanation": {
+    "ar": "بنى الإنكا مدينة ماتشو بيتشو في القرن الخامس عشر في ما يُعرف اليوم بالبيرو.",
+    "en": "The Inca built Machu Picchu in the 15th century, in present-day Peru.",
+    "fr": "Les Incas ont construit Machu Picchu au XVe siècle, dans l'actuel Pérou."
+   },
+   "options": [
+    {
+     "ar": "المايا",
+     "en": "The Maya",
+     "fr": "Les Mayas"
+    },
+    {
+     "ar": "الأزتيك",
+     "en": "The Aztecs",
+     "fr": "Les Aztèques"
+    },
+    {
+     "ar": "الفراعنة",
+     "en": "The ancient Egyptians",
+     "fr": "Les anciens Égyptiens"
+    },
+    {
+     "ar": "الإنكا",
+     "en": "The Inca",
+     "fr": "Les Incas"
+    }
+   ],
+   "q": {
+    "ar": "أي حضارة قديمة بنت مدينة ماتشو بيتشو في جبال الأنديز؟",
+    "en": "Which ancient civilization built the city of Machu Picchu in the Andes?",
+    "fr": "Quelle civilisation ancienne a construit la cité de Machu Picchu dans les Andes ?"
+   }
+  },
+  {
+   "answer": 0,
+   "explanation": {
+    "ar": "كتب الروسي ليو تولستوي رواية «الحرب والسلم» ونُشرت سنة 1869.",
+    "en": "The Russian Leo Tolstoy wrote \"War and Peace\", published in 1869.",
+    "fr": "Le Russe Léon Tolstoï a écrit « Guerre et Paix », publié en 1869."
+   },
+   "options": [
+    {
+     "ar": "ليو تولستوي",
+     "en": "Leo Tolstoy",
+     "fr": "Léon Tolstoï"
+    },
+    {
+     "ar": "فيودور دوستويفسكي",
+     "en": "Fyodor Dostoevsky",
+     "fr": "Fiodor Dostoïevski"
+    },
+    {
+     "ar": "أنطون تشيخوف",
+     "en": "Anton Chekhov",
+     "fr": "Anton Tchekhov"
+    },
+    {
+     "ar": "إيفان تورغينيف",
+     "en": "Ivan Turgenev",
+     "fr": "Ivan Tourgueniev"
+    }
+   ],
+   "q": {
+    "ar": "من كتب رواية «الحرب والسلم»؟",
+    "en": "Who wrote the novel \"War and Peace\"?",
+    "fr": "Qui a écrit le roman « Guerre et Paix » ?"
+   }
+  },
+  {
+   "answer": 2,
+   "explanation": {
+    "ar": "الزئبق معدن سائل في درجة حرارة الغرفة، على عكس أغلب المعادن.",
+    "en": "Mercury is a metal that is liquid at room temperature, unlike most metals.",
+    "fr": "Le mercure est un métal liquide à température ambiante, contrairement à la plupart des métaux."
+   },
+   "options": [
+    {
+     "ar": "الألمنيوم",
+     "en": "Aluminium",
+     "fr": "L'aluminium"
+    },
+    {
+     "ar": "النحاس",
+     "en": "Copper",
+     "fr": "Le cuivre"
+    },
+    {
+     "ar": "الزئبق",
+     "en": "Mercury",
+     "fr": "Le mercure"
+    },
+    {
+     "ar": "القصدير",
+     "en": "Tin",
+     "fr": "L'étain"
+    }
+   ],
+   "q": {
+    "ar": "أي معدن يكون سائلًا في درجة حرارة الغرفة؟",
+    "en": "Which metal is liquid at room temperature?",
+    "fr": "Quel métal est liquide à température ambiante ?"
+   }
+  },
+  {
+   "answer": 1,
+   "explanation": {
+    "ar": "أخرج أورسون ويلز فيلم «المواطن كين» سنة 1941 وقام أيضًا بدور البطولة فيه.",
+    "en": "Orson Welles directed \"Citizen Kane\" in 1941 and also played the leading role.",
+    "fr": "Orson Welles a réalisé « Citizen Kane » en 1941 et y tient aussi le rôle principal."
+   },
+   "options": [
+    {
+     "ar": "ألفريد هيتشكوك",
+     "en": "Alfred Hitchcock",
+     "fr": "Alfred Hitchcock"
+    },
+    {
+     "ar": "أورسون ويلز",
+     "en": "Orson Welles",
+     "fr": "Orson Welles"
+    },
+    {
+     "ar": "جون فورد",
+     "en": "John Ford",
+     "fr": "John Ford"
+    },
+    {
+     "ar": "فرانك كابرا",
+     "en": "Frank Capra",
+     "fr": "Frank Capra"
+    }
+   ],
+   "q": {
+    "ar": "من أخرج الفيلم الكلاسيكي «المواطن كين» سنة 1941؟",
+    "en": "Who directed the classic film \"Citizen Kane\" in 1941?",
+    "fr": "Qui a réalisé le film classique « Citizen Kane » en 1941 ?"
+   }
+  },
+  {
+   "answer": 2,
+   "explanation": {
+    "ar": "كتب الكولومبي غابرييل غارسيا ماركيز رواية «مئة عام من العزلة» ونُشرت سنة 1967.",
+    "en": "The Colombian Gabriel García Márquez wrote \"One Hundred Years of Solitude\", published in 1967.",
+    "fr": "Le Colombien Gabriel García Márquez a écrit « Cent ans de solitude », publié en 1967."
+   },
+   "options": [
+    {
+     "ar": "خورخي لويس بورخيس",
+     "en": "Jorge Luis Borges",
+     "fr": "Jorge Luis Borges"
+    },
+    {
+     "ar": "بابلو نيرودا",
+     "en": "Pablo Neruda",
+     "fr": "Pablo Neruda"
+    },
+    {
+     "ar": "غابرييل غارسيا ماركيز",
+     "en": "Gabriel García Márquez",
+     "fr": "Gabriel García Márquez"
+    },
+    {
+     "ar": "ماريو فارغاس يوسا",
+     "en": "Mario Vargas Llosa",
+     "fr": "Mario Vargas Llosa"
+    }
+   ],
+   "q": {
+    "ar": "من كتب رواية «مئة عام من العزلة»؟",
+    "en": "Who wrote the novel \"One Hundred Years of Solitude\"?",
+    "fr": "Qui a écrit le roman « Cent ans de solitude » ?"
+   }
+  },
+  {
+   "q": {
+    "ar": "من كتب رواية «كبرياء وتحامل»؟",
+    "fr": "Qui a écrit le roman « Orgueil et Préjugés » ?",
+    "en": "Who wrote the novel \"Pride and Prejudice\"?"
+   },
+   "options": [
+    {
+     "ar": "شارلوت برونتي",
+     "fr": "Charlotte Brontë",
+     "en": "Charlotte Brontë"
+    },
+    {
+     "ar": "جين أوستن",
+     "fr": "Jane Austen",
+     "en": "Jane Austen"
+    },
+    {
+     "ar": "إميلي برونتي",
+     "fr": "Emily Brontë",
+     "en": "Emily Brontë"
+    },
+    {
+     "ar": "ماري شيلي",
+     "fr": "Mary Shelley",
+     "en": "Mary Shelley"
+    }
+   ],
+   "answer": 1,
+   "explanation": {
+    "ar": "نشرت جين أوستن رواية «كبرياء وتحامل» سنة 1813.",
+    "fr": "Jane Austen a publié « Orgueil et Préjugés » en 1813.",
+    "en": "Jane Austen published \"Pride and Prejudice\" in 1813."
+   }
+  },
+  {
+   "q": {
+    "ar": "كم عدد مفاتيح البيانو القياسي الحديث؟",
+    "fr": "Combien de touches compte un piano moderne standard ?",
+    "en": "How many keys does a modern standard piano have?"
+   },
+   "options": [
+    {
+     "ar": "76 مفتاحًا",
+     "fr": "76 touches",
+     "en": "76 keys"
+    },
+    {
+     "ar": "96 مفتاحًا",
+     "fr": "96 touches",
+     "en": "96 keys"
+    },
+    {
+     "ar": "61 مفتاحًا",
+     "fr": "61 touches",
+     "en": "61 keys"
+    },
+    {
+     "ar": "88 مفتاحًا",
+     "fr": "88 touches",
+     "en": "88 keys"
+    }
+   ],
+   "answer": 3,
+   "explanation": {
+    "ar": "يضم البيانو القياسي 88 مفتاحًا: 52 أبيض و36 أسود.",
+    "fr": "Un piano standard compte 88 touches : 52 blanches et 36 noires.",
+    "en": "A standard piano has 88 keys: 52 white and 36 black."
+   }
+  },
+  {
+   "q": {
+    "ar": "في أي مدينة إيطالية نشأت البيتزا الحديثة؟",
+    "fr": "Dans quelle ville italienne la pizza moderne est-elle née ?",
+    "en": "In which Italian city did modern pizza originate?"
+   },
+   "options": [
+    {
+     "ar": "نابولي",
+     "fr": "Naples",
+     "en": "Naples"
+    },
+    {
+     "ar": "روما",
+     "fr": "Rome",
+     "en": "Rome"
+    },
+    {
+     "ar": "ميلانو",
+     "fr": "Milan",
+     "en": "Milan"
+    },
+    {
+     "ar": "فلورنسا",
+     "fr": "Florence",
+     "en": "Florence"
+    }
+   ],
+   "answer": 0,
+   "explanation": {
+    "ar": "نشأت البيتزا الحديثة في نابولي في القرن الثامن عشر.",
+    "fr": "La pizza moderne est née à Naples au XVIIIe siècle.",
+    "en": "Modern pizza originated in Naples in the 18th century."
+   }
+  },
+  {
+   "q": {
+    "ar": "من ألّف موسيقى باليه «بحيرة البجع»؟",
+    "fr": "Qui a composé la musique du ballet « Le Lac des cygnes » ?",
+    "en": "Who composed the music for the ballet \"Swan Lake\"?"
+   },
+   "options": [
+    {
+     "ar": "إيغور سترافينسكي",
+     "fr": "Igor Stravinsky",
+     "en": "Igor Stravinsky"
+    },
+    {
+     "ar": "سيرغي بروكوفييف",
+     "fr": "Sergueï Prokofiev",
+     "en": "Sergei Prokofiev"
+    },
+    {
+     "ar": "بيوتر إيليتش تشايكوفسكي",
+     "fr": "Piotr Ilitch Tchaïkovski",
+     "en": "Pyotr Ilyich Tchaikovsky"
+    },
+    {
+     "ar": "كلود ديبوسي",
+     "fr": "Claude Debussy",
+     "en": "Claude Debussy"
+    }
+   ],
+   "answer": 2,
+   "explanation": {
+    "ar": "ألّف تشايكوفسكي «بحيرة البجع» وعُرضت أول مرة سنة 1877.",
+    "fr": "Tchaïkovski a composé « Le Lac des cygnes », créé en 1877.",
+    "en": "Tchaikovsky composed \"Swan Lake\", first performed in 1877."
+   }
+  },
+  {
+   "q": {
+    "ar": "من ابتكر شخصية المحقق شيرلوك هولمز؟",
+    "fr": "Qui a créé le personnage du détective Sherlock Holmes ?",
+    "en": "Who created the detective character Sherlock Holmes?"
+   },
+   "options": [
+    {
+     "ar": "أغاثا كريستي",
+     "fr": "Agatha Christie",
+     "en": "Agatha Christie"
+    },
+    {
+     "ar": "إدغار آلان بو",
+     "fr": "Edgar Allan Poe",
+     "en": "Edgar Allan Poe"
+    },
+    {
+     "ar": "آرثر كونان دويل",
+     "fr": "Arthur Conan Doyle",
+     "en": "Arthur Conan Doyle"
+    },
+    {
+     "ar": "جيلبرت كيث تشسترتون",
+     "fr": "G. K. Chesterton",
+     "en": "G. K. Chesterton"
+    }
+   ],
+   "answer": 2,
+   "explanation": {
+    "ar": "ظهر شيرلوك هولمز أول مرة في رواية آرثر كونان دويل «دراسة في القرمزي» سنة 1887.",
+    "fr": "Sherlock Holmes est apparu pour la première fois dans « Une étude en rouge » d'Arthur Conan Doyle, en 1887.",
+    "en": "Sherlock Holmes first appeared in Arthur Conan Doyle's \"A Study in Scarlet\" in 1887."
+   }
+  },
+  {
+   "q": {
+    "ar": "كم عدد أوتار الغيتار الكلاسيكي القياسي؟",
+    "fr": "Combien de cordes compte une guitare classique standard ?",
+    "en": "How many strings does a standard classical guitar have?"
+   },
+   "options": [
+    {
+     "ar": "ستة أوتار",
+     "fr": "Six cordes",
+     "en": "Six strings"
+    },
+    {
+     "ar": "أربعة أوتار",
+     "fr": "Quatre cordes",
+     "en": "Four strings"
+    },
+    {
+     "ar": "خمسة أوتار",
+     "fr": "Cinq cordes",
+     "en": "Five strings"
+    },
+    {
+     "ar": "اثنا عشر وترًا",
+     "fr": "Douze cordes",
+     "en": "Twelve strings"
+    }
+   ],
+   "answer": 0,
+   "explanation": {
+    "ar": "للغيتار الكلاسيكي القياسي ستة أوتار.",
+    "fr": "Une guitare classique standard possède six cordes.",
+    "en": "A standard classical guitar has six strings."
+   }
+  },
+  {
+   "q": {
+    "ar": "من رسم لوحة «الصرخة»؟",
+    "fr": "Qui a peint le tableau « Le Cri » ?",
+    "en": "Who painted \"The Scream\"?"
+   },
+   "options": [
+    {
+     "ar": "غوستاف كليمت",
+     "fr": "Gustav Klimt",
+     "en": "Gustav Klimt"
+    },
+    {
+     "ar": "أميديو موديلياني",
+     "fr": "Amedeo Modigliani",
+     "en": "Amedeo Modigliani"
+    },
+    {
+     "ar": "فاسيلي كاندينسكي",
+     "fr": "Vassily Kandinsky",
+     "en": "Wassily Kandinsky"
+    },
+    {
+     "ar": "إدفارد مونك",
+     "fr": "Edvard Munch",
+     "en": "Edvard Munch"
+    }
+   ],
+   "answer": 3,
+   "explanation": {
+    "ar": "رسم النرويجي إدفارد مونك النسخة الأشهر من «الصرخة» سنة 1893.",
+    "fr": "Le Norvégien Edvard Munch a peint la version la plus célèbre du « Cri » en 1893.",
+    "en": "The Norwegian Edvard Munch painted the best-known version of \"The Scream\" in 1893."
+   }
+  },
+  {
+   "q": {
+    "ar": "ماذا تعني كلمة «gracias» بالإسبانية؟",
+    "fr": "Que signifie le mot espagnol « gracias » ?",
+    "en": "What does the Spanish word \"gracias\" mean?"
+   },
+   "options": [
+    {
+     "ar": "صباح الخير",
+     "fr": "Bonjour",
+     "en": "Good morning"
+    },
+    {
+     "ar": "شكرًا",
+     "fr": "Merci",
+     "en": "Thank you"
+    },
+    {
+     "ar": "إلى اللقاء",
+     "fr": "Au revoir",
+     "en": "Goodbye"
+    },
+    {
+     "ar": "من فضلك",
+     "fr": "S'il vous plaît",
+     "en": "Please"
+    }
+   ],
+   "answer": 1,
+   "explanation": {
+    "ar": "«gracias» هي كلمة الشكر بالإسبانية.",
+    "fr": "« Gracias » est le mot espagnol pour dire merci.",
+    "en": "\"Gracias\" is the Spanish word for thank you."
+   }
+  },
+  {
+   "q": {
+    "ar": "من يُنسب إليه عادةً اختراع الهاتف العملي الأول؟",
+    "fr": "À qui attribue-t-on généralement l'invention du premier téléphone pratique ?",
+    "en": "Who is generally credited with inventing the first practical telephone?"
+   },
+   "options": [
+    {
+     "ar": "توماس إديسون",
+     "fr": "Thomas Edison",
+     "en": "Thomas Edison"
+    },
+    {
+     "ar": "ألكسندر غراهام بيل",
+     "fr": "Alexander Graham Bell",
+     "en": "Alexander Graham Bell"
+    },
+    {
+     "ar": "نيكولا تسلا",
+     "fr": "Nikola Tesla",
+     "en": "Nikola Tesla"
+    },
+    {
+     "ar": "غولييلمو ماركوني",
+     "fr": "Guglielmo Marconi",
+     "en": "Guglielmo Marconi"
+    }
+   ],
+   "answer": 1,
+   "explanation": {
+    "ar": "حصل ألكسندر غراهام بيل على براءة الهاتف سنة 1876.",
+    "fr": "Alexander Graham Bell a obtenu le brevet du téléphone en 1876.",
+    "en": "Alexander Graham Bell received the telephone patent in 1876."
+   }
+  },
+  {
+   "q": {
+    "ar": "ما عنوان أول كتاب في سلسلة «هاري بوتر»؟",
+    "fr": "Quel est le titre du premier livre de la série « Harry Potter » ?",
+    "en": "What is the title of the first book in the \"Harry Potter\" series?"
+   },
+   "options": [
+    {
+     "ar": "هاري بوتر وحجرة الأسرار",
+     "fr": "Harry Potter et la Chambre des secrets",
+     "en": "Harry Potter and the Chamber of Secrets"
+    },
+    {
+     "ar": "هاري بوتر وكأس النار",
+     "fr": "Harry Potter et la Coupe de feu",
+     "en": "Harry Potter and the Goblet of Fire"
+    },
+    {
+     "ar": "هاري بوتر وسجين أزكابان",
+     "fr": "Harry Potter et le Prisonnier d'Azkaban",
+     "en": "Harry Potter and the Prisoner of Azkaban"
+    },
+    {
+     "ar": "هاري بوتر وحجر الفيلسوف",
+     "fr": "Harry Potter à l'école des sorciers",
+     "en": "Harry Potter and the Philosopher's Stone"
+    }
+   ],
+   "answer": 3,
+   "explanation": {
+    "ar": "صدر «هاري بوتر وحجر الفيلسوف» سنة 1997، وعنوانه الفرنسي «هاري بوتر في مدرسة السحرة».",
+    "fr": "« Harry Potter à l'école des sorciers » est paru en 1997.",
+    "en": "\"Harry Potter and the Philosopher's Stone\" was published in 1997."
+   }
+  },
+  {
+   "q": {
+    "ar": "من ألّف أوبرا «كارمن»؟",
+    "fr": "Qui a composé l'opéra « Carmen » ?",
+    "en": "Who composed the opera \"Carmen\"?"
+   },
+   "options": [
+    {
+     "ar": "جورج بيزيه",
+     "fr": "Georges Bizet",
+     "en": "Georges Bizet"
+    },
+    {
+     "ar": "جوزيبي فيردي",
+     "fr": "Giuseppe Verdi",
+     "en": "Giuseppe Verdi"
+    },
+    {
+     "ar": "ريتشارد فاغنر",
+     "fr": "Richard Wagner",
+     "en": "Richard Wagner"
+    },
+    {
+     "ar": "جياكومو بوتشيني",
+     "fr": "Giacomo Puccini",
+     "en": "Giacomo Puccini"
+    }
+   ],
+   "answer": 0,
+   "explanation": {
+    "ar": "عُرضت أوبرا «كارمن» لجورج بيزيه أول مرة في باريس سنة 1875.",
+    "fr": "« Carmen » de Georges Bizet a été créé à Paris en 1875.",
+    "en": "Georges Bizet's \"Carmen\" premiered in Paris in 1875."
+   }
+  },
+  {
+   "q": {
+    "ar": "ما اسم شخصية تشارلي تشابلن الشهيرة ذات القبعة والعصا؟",
+    "fr": "Comment s'appelle le célèbre personnage de Charlie Chaplin au chapeau melon et à la canne ?",
+    "en": "What is Charlie Chaplin's famous bowler-hat-and-cane character called?"
+   },
+   "options": [
+    {
+     "ar": "المهرج الحزين",
+     "fr": "Le clown triste",
+     "en": "The Sad Clown"
+    },
+    {
+     "ar": "رجل المدينة",
+     "fr": "L'homme de la ville",
+     "en": "The City Man"
+    },
+    {
+     "ar": "الصعلوك",
+     "fr": "Charlot",
+     "en": "The Tramp"
+    },
+    {
+     "ar": "المتشرد الأنيق",
+     "fr": "Le vagabond élégant",
+     "en": "The Elegant Vagabond"
+    }
+   ],
+   "answer": 2,
+   "explanation": {
+    "ar": "شخصية تشابلن الشهيرة هي «الصعلوك»، وتُعرف في فرنسا باسم «شارلو».",
+    "fr": "Le personnage célèbre de Chaplin est le vagabond, appelé Charlot en France.",
+    "en": "Chaplin's famous character is the Tramp, known as Charlot in France."
+   }
+  },
+  {
+   "q": {
+    "ar": "من كتب رواية «البؤساء»؟",
+    "fr": "Qui a écrit le roman « Les Misérables » ?",
+    "en": "Who wrote the novel \"Les Misérables\"?"
+   },
+   "options": [
+    {
+     "ar": "أونوريه دي بلزاك",
+     "fr": "Honoré de Balzac",
+     "en": "Honoré de Balzac"
+    },
+    {
+     "ar": "ألكسندر دوما",
+     "fr": "Alexandre Dumas",
+     "en": "Alexandre Dumas"
+    },
+    {
+     "ar": "غوستاف فلوبير",
+     "fr": "Gustave Flaubert",
+     "en": "Gustave Flaubert"
+    },
+    {
+     "ar": "فيكتور هوغو",
+     "fr": "Victor Hugo",
+     "en": "Victor Hugo"
+    }
+   ],
+   "answer": 3,
+   "explanation": {
+    "ar": "نشر فيكتور هوغو «البؤساء» سنة 1862.",
+    "fr": "Victor Hugo a publié « Les Misérables » en 1862.",
+    "en": "Victor Hugo published \"Les Misérables\" in 1862."
+   }
+  },
+  {
+   "q": {
+    "ar": "ما أكبر آلة في عائلة الكمان؟",
+    "fr": "Quel est le plus grand instrument de la famille du violon ?",
+    "en": "What is the largest instrument in the violin family?"
+   },
+   "options": [
+    {
+     "ar": "التشيلو",
+     "fr": "Le violoncelle",
+     "en": "The cello"
+    },
+    {
+     "ar": "الكونترباس",
+     "fr": "La contrebasse",
+     "en": "The double bass"
+    },
+    {
+     "ar": "الفيولا",
+     "fr": "L'alto",
+     "en": "The viola"
+    },
+    {
+     "ar": "الهارب",
+     "fr": "La harpe",
+     "en": "The harp"
+    }
+   ],
+   "answer": 1,
+   "explanation": {
+    "ar": "الكونترباس أكبر آلات عائلة الكمان وأعمقها صوتًا.",
+    "fr": "La contrebasse est le plus grand instrument de la famille du violon et le plus grave.",
+    "en": "The double bass is the largest and lowest-pitched instrument in the violin family."
+   }
+  },
+  {
+   "q": {
+    "ar": "من ابتكر نظام الكتابة البارزة للمكفوفين المعروف باسمه؟",
+    "fr": "Qui a inventé le système d'écriture en relief pour les aveugles qui porte son nom ?",
+    "en": "Who invented the raised-dot writing system for blind people that bears his name?"
+   },
+   "options": [
+    {
+     "ar": "صموئيل مورس",
+     "fr": "Samuel Morse",
+     "en": "Samuel Morse"
+    },
+    {
+     "ar": "هيلين كيلر",
+     "fr": "Helen Keller",
+     "en": "Helen Keller"
+    },
+    {
+     "ar": "لويس برايل",
+     "fr": "Louis Braille",
+     "en": "Louis Braille"
+    },
+    {
+     "ar": "توماس إديسون",
+     "fr": "Thomas Edison",
+     "en": "Thomas Edison"
+    }
+   ],
+   "answer": 2,
+   "explanation": {
+    "ar": "ابتكر الفرنسي لويس برايل نظامه النقطي في القرن التاسع عشر.",
+    "fr": "Le Français Louis Braille a inventé son système de points en relief au XIXe siècle.",
+    "en": "The Frenchman Louis Braille invented his raised-dot system in the 19th century."
+   }
+  },
+  {
+   "q": {
+    "ar": "من أي بلد جاء طبق الكيمتشي المخمّر؟",
+    "fr": "De quel pays vient le kimchi, plat de légumes fermentés ?",
+    "en": "Which country does the fermented dish kimchi come from?"
+   },
+   "options": [
+    {
+     "ar": "كوريا",
+     "fr": "La Corée",
+     "en": "Korea"
+    },
+    {
+     "ar": "فيتنام",
+     "fr": "Le Viêt Nam",
+     "en": "Vietnam"
+    },
+    {
+     "ar": "منغوليا",
+     "fr": "La Mongolie",
+     "en": "Mongolia"
+    },
+    {
+     "ar": "تايلاند",
+     "fr": "La Thaïlande",
+     "en": "Thailand"
+    }
+   ],
+   "answer": 0,
+   "explanation": {
+    "ar": "الكيمتشي طبق كوري تقليدي من الخضار المخمّرة، غالبًا الملفوف.",
+    "fr": "Le kimchi est un plat coréen traditionnel de légumes fermentés, souvent du chou.",
+    "en": "Kimchi is a traditional Korean dish of fermented vegetables, often cabbage."
+   }
+  },
+  {
+   "q": {
+    "ar": "من كان عازف الطبول في فرقة البيتلز؟",
+    "fr": "Qui était le batteur des Beatles ?",
+    "en": "Who was the drummer of the Beatles?"
+   },
+   "options": [
+    {
+     "ar": "رينغو ستار",
+     "fr": "Ringo Starr",
+     "en": "Ringo Starr"
+    },
+    {
+     "ar": "جون لينون",
+     "fr": "John Lennon",
+     "en": "John Lennon"
+    },
+    {
+     "ar": "بول مكارتني",
+     "fr": "Paul McCartney",
+     "en": "Paul McCartney"
+    },
+    {
+     "ar": "جورج هاريسون",
+     "fr": "George Harrison",
+     "en": "George Harrison"
+    }
+   ],
+   "answer": 0,
+   "explanation": {
+    "ar": "انضم رينغو ستار إلى البيتلز عازفَ طبول سنة 1962.",
+    "fr": "Ringo Starr a rejoint les Beatles comme batteur en 1962.",
+    "en": "Ringo Starr joined the Beatles as drummer in 1962."
+   }
+  },
+  {
+   "q": {
+    "ar": "من كتب رواية «غاتسبي العظيم»؟",
+    "fr": "Qui a écrit le roman « Gatsby le Magnifique » ?",
+    "en": "Who wrote the novel \"The Great Gatsby\"?"
+   },
+   "options": [
+    {
+     "ar": "إرنست همنغواي",
+     "fr": "Ernest Hemingway",
+     "en": "Ernest Hemingway"
+    },
+    {
+     "ar": "جون شتاينبك",
+     "fr": "John Steinbeck",
+     "en": "John Steinbeck"
+    },
+    {
+     "ar": "فرنسيس سكوت فيتزجيرالد",
+     "fr": "F. Scott Fitzgerald",
+     "en": "F. Scott Fitzgerald"
+    },
+    {
+     "ar": "ويليام فوكنر",
+     "fr": "William Faulkner",
+     "en": "William Faulkner"
+    }
+   ],
+   "answer": 2,
+   "explanation": {
+    "ar": "نشر فرنسيس سكوت فيتزجيرالد «غاتسبي العظيم» سنة 1925.",
+    "fr": "F. Scott Fitzgerald a publié « Gatsby le Magnifique » en 1925.",
+    "en": "F. Scott Fitzgerald published \"The Great Gatsby\" in 1925."
+   }
+  },
+  {
+   "q": {
+    "ar": "من رسم لوحة «الفتاة ذات القرط اللؤلؤي»؟",
+    "fr": "Qui a peint « La Jeune Fille à la perle » ?",
+    "en": "Who painted \"Girl with a Pearl Earring\"?"
+   },
+   "options": [
+    {
+     "ar": "رامبرانت",
+     "fr": "Rembrandt",
+     "en": "Rembrandt"
+    },
+    {
+     "ar": "يوهانس فيرمير",
+     "fr": "Johannes Vermeer",
+     "en": "Johannes Vermeer"
+    },
+    {
+     "ar": "بيتر بول روبنز",
+     "fr": "Pierre Paul Rubens",
+     "en": "Peter Paul Rubens"
+    },
+    {
+     "ar": "كارافاجيو",
+     "fr": "Le Caravage",
+     "en": "Caravaggio"
+    }
+   ],
+   "answer": 1,
+   "explanation": {
+    "ar": "رسم الهولندي يوهانس فيرمير اللوحة حوالي سنة 1665.",
+    "fr": "Le Néerlandais Johannes Vermeer a peint ce tableau vers 1665.",
+    "en": "The Dutch painter Johannes Vermeer painted it around 1665."
+   }
+  },
+  {
+   "q": {
+    "ar": "ما المكوّن الأساسي في صلصة البشاميل؟",
+    "fr": "Quel est l'ingrédient de base de la sauce béchamel ?",
+    "en": "What is the base ingredient of béchamel sauce?"
+   },
+   "options": [
+    {
+     "ar": "صلصة الطماطم",
+     "fr": "La sauce tomate",
+     "en": "Tomato sauce"
+    },
+    {
+     "ar": "البيض المخفوق",
+     "fr": "Les œufs battus",
+     "en": "Beaten eggs"
+    },
+    {
+     "ar": "مرق اللحم",
+     "fr": "Le bouillon de viande",
+     "en": "Meat stock"
+    },
+    {
+     "ar": "الحليب",
+     "fr": "Le lait",
+     "en": "Milk"
+    }
+   ],
+   "answer": 3,
+   "explanation": {
+    "ar": "تُصنع البشاميل من الرو (زبدة ودقيق) مضافًا إليه الحليب.",
+    "fr": "La béchamel se fait avec un roux (beurre et farine) additionné de lait.",
+    "en": "Béchamel is made from a roux of butter and flour with milk added."
+   }
+  },
+  {
+   "q": {
+    "ar": "من كتب رواية «الجريمة والعقاب»؟",
+    "fr": "Qui a écrit le roman « Crime et Châtiment » ?",
+    "en": "Who wrote the novel \"Crime and Punishment\"?"
+   },
+   "options": [
+    {
+     "ar": "ليو تولستوي",
+     "fr": "Léon Tolstoï",
+     "en": "Leo Tolstoy"
+    },
+    {
+     "ar": "أنطون تشيخوف",
+     "fr": "Anton Tchekhov",
+     "en": "Anton Chekhov"
+    },
+    {
+     "ar": "فيودور دوستويفسكي",
+     "fr": "Fiodor Dostoïevski",
+     "en": "Fyodor Dostoevsky"
+    },
+    {
+     "ar": "نيكولاي غوغول",
+     "fr": "Nicolas Gogol",
+     "en": "Nikolai Gogol"
+    }
+   ],
+   "answer": 2,
+   "explanation": {
+    "ar": "نشر دوستويفسكي «الجريمة والعقاب» سنة 1866.",
+    "fr": "Dostoïevski a publié « Crime et Châtiment » en 1866.",
+    "en": "Dostoevsky published \"Crime and Punishment\" in 1866."
+   }
+  },
+  {
+   "q": {
+    "ar": "من أي لوحة جاء اسم الحركة الانطباعية في الرسم؟",
+    "fr": "De quel tableau vient le nom du mouvement impressionniste en peinture ?",
+    "en": "From which painting did the Impressionist art movement take its name?"
+   },
+   "options": [
+    {
+     "ar": "انطباع، شروق الشمس",
+     "fr": "Impression, soleil levant",
+     "en": "Impression, Sunrise"
+    },
+    {
+     "ar": "زنابق الماء",
+     "fr": "Les Nymphéas",
+     "en": "Water Lilies"
+    },
+    {
+     "ar": "الغداء على العشب",
+     "fr": "Le Déjeuner sur l'herbe",
+     "en": "Luncheon on the Grass"
+    },
+    {
+     "ar": "مقهى الليل",
+     "fr": "Le Café de nuit",
+     "en": "The Night Café"
+    }
+   ],
+   "answer": 0,
+   "explanation": {
+    "ar": "لوحة كلود مونيه «انطباع، شروق الشمس» (1872) أعطت الانطباعية اسمها.",
+    "fr": "« Impression, soleil levant » de Claude Monet (1872) a donné son nom à l'impressionnisme.",
+    "en": "Claude Monet's \"Impression, Sunrise\" (1872) gave Impressionism its name."
+   }
+  },
+  {
+   "q": {
+    "ar": "من كتب قصيدة «نشيد الفرح» التي لحّنها بيتهوفن في سيمفونيته التاسعة؟",
+    "fr": "Qui a écrit le poème « Ode à la joie » mis en musique par Beethoven dans sa Neuvième Symphonie ?",
+    "en": "Who wrote the poem \"Ode to Joy\" that Beethoven set in his Ninth Symphony?"
+   },
+   "options": [
+    {
+     "ar": "يوهان فولفغانغ فون غوته",
+     "fr": "Johann Wolfgang von Goethe",
+     "en": "Johann Wolfgang von Goethe"
+    },
+    {
+     "ar": "هاينريش هاينه",
+     "fr": "Heinrich Heine",
+     "en": "Heinrich Heine"
+    },
+    {
+     "ar": "غوتهولد ليسينغ",
+     "fr": "Gotthold Lessing",
+     "en": "Gotthold Lessing"
+    },
+    {
+     "ar": "فريدريش شيلر",
+     "fr": "Friedrich Schiller",
+     "en": "Friedrich Schiller"
+    }
+   ],
+   "answer": 3,
+   "explanation": {
+    "ar": "كتب فريدريش شيلر «نشيد الفرح» سنة 1785.",
+    "fr": "Friedrich Schiller a écrit l'« Ode à la joie » en 1785.",
+    "en": "Friedrich Schiller wrote \"Ode to Joy\" in 1785."
+   }
+  },
+  {
+   "q": {
+    "ar": "من ابتكر لغة الإسبرانتو العالمية؟",
+    "fr": "Qui a créé la langue internationale espéranto ?",
+    "en": "Who created the international language Esperanto?"
+   },
+   "options": [
+    {
+     "ar": "يوهان مارتن شلاير",
+     "fr": "Johann Martin Schleyer",
+     "en": "Johann Martin Schleyer"
+    },
+    {
+     "ar": "لودفيك زامنهوف",
+     "fr": "Ludwik Zamenhof",
+     "en": "L. L. Zamenhof"
+    },
+    {
+     "ar": "أوتو يسبرسن",
+     "fr": "Otto Jespersen",
+     "en": "Otto Jespersen"
+    },
+    {
+     "ar": "إدغار دي فال",
+     "fr": "Edgar de Wahl",
+     "en": "Edgar de Wahl"
+    }
+   ],
+   "answer": 1,
+   "explanation": {
+    "ar": "نشر الطبيب البولندي لودفيك زامنهوف الإسبرانتو سنة 1887.",
+    "fr": "Le médecin polonais Ludwik Zamenhof a publié l'espéranto en 1887.",
+    "en": "The Polish physician L. L. Zamenhof published Esperanto in 1887."
+   }
+  },
+  {
+   "q": {
+    "ar": "ما أول فيلم رسوم متحركة طويل بتقنية السيلولويد؟",
+    "fr": "Quel fut le premier long métrage d'animation en celluloïd ?",
+    "en": "What was the first cel-animated feature film?"
+   },
+   "options": [
+    {
+     "ar": "بينوكيو",
+     "fr": "Pinocchio",
+     "en": "Pinocchio"
+    },
+    {
+     "ar": "فانتازيا",
+     "fr": "Fantasia",
+     "en": "Fantasia"
+    },
+    {
+     "ar": "دامبو",
+     "fr": "Dumbo",
+     "en": "Dumbo"
+    },
+    {
+     "ar": "بياض الثلج والأقزام السبعة",
+     "fr": "Blanche-Neige et les Sept Nains",
+     "en": "Snow White and the Seven Dwarfs"
+    }
+   ],
+   "answer": 3,
+   "explanation": {
+    "ar": "صدر فيلم ديزني «بياض الثلج والأقزام السبعة» سنة 1937.",
+    "fr": "« Blanche-Neige et les Sept Nains » de Disney est sorti en 1937.",
+    "en": "Disney's \"Snow White and the Seven Dwarfs\" was released in 1937."
+   }
+  },
+  {
+   "q": {
+    "ar": "ما نوع الجبن الأساسي في حلوى التيراميسو الإيطالية؟",
+    "fr": "Quel fromage est à la base du tiramisu italien ?",
+    "en": "What cheese is the base of Italian tiramisu?"
+   },
+   "options": [
+    {
+     "ar": "الريكوتا",
+     "fr": "La ricotta",
+     "en": "Ricotta"
+    },
+    {
+     "ar": "الموزاريلا",
+     "fr": "La mozzarella",
+     "en": "Mozzarella"
+    },
+    {
+     "ar": "الماسكاربوني",
+     "fr": "Le mascarpone",
+     "en": "Mascarpone"
+    },
+    {
+     "ar": "البارميزان",
+     "fr": "Le parmesan",
+     "en": "Parmesan"
+    }
+   ],
+   "answer": 2,
+   "explanation": {
+    "ar": "يُحضَّر التيراميسو بكريمة الماسكاربوني مع القهوة والكاكاو.",
+    "fr": "Le tiramisu se prépare avec une crème au mascarpone, du café et du cacao.",
+    "en": "Tiramisu is made with mascarpone cream, coffee and cocoa."
+   }
+  },
+  {
+   "q": {
+    "ar": "في أي فصل من مسرحية «هاملت» يأتي مونولوغ «أكون أو لا أكون»؟",
+    "fr": "Dans quel acte d'« Hamlet » se trouve le monologue « Être ou ne pas être » ?",
+    "en": "In which act of \"Hamlet\" does the \"To be, or not to be\" soliloquy appear?"
+   },
+   "options": [
+    {
+     "ar": "الفصل الثاني",
+     "fr": "L'acte II",
+     "en": "Act II"
+    },
+    {
+     "ar": "الفصل الثالث",
+     "fr": "L'acte III",
+     "en": "Act III"
+    },
+    {
+     "ar": "الفصل الرابع",
+     "fr": "L'acte IV",
+     "en": "Act IV"
+    },
+    {
+     "ar": "الفصل الخامس",
+     "fr": "L'acte V",
+     "en": "Act V"
+    }
+   ],
+   "answer": 1,
+   "explanation": {
+    "ar": "يأتي المونولوغ الشهير في المشهد الأول من الفصل الثالث.",
+    "fr": "Le célèbre monologue se trouve à la première scène de l'acte III.",
+    "en": "The famous soliloquy is in Act III, scene 1."
+   }
+  },
+  {
+   "q": {
+    "ar": "في أي مدينة تدور أحداث رواية «يوليسيس» لجيمس جويس؟",
+    "fr": "Dans quelle ville se déroule le roman « Ulysse » de James Joyce ?",
+    "en": "In which city is James Joyce's novel \"Ulysses\" set?"
+   },
+   "options": [
+    {
+     "ar": "دبلن",
+     "fr": "Dublin",
+     "en": "Dublin"
+    },
+    {
+     "ar": "لندن",
+     "fr": "Londres",
+     "en": "London"
+    },
+    {
+     "ar": "باريس",
+     "fr": "Paris",
+     "en": "Paris"
+    },
+    {
+     "ar": "ترييستي",
+     "fr": "Trieste",
+     "en": "Trieste"
+    }
+   ],
+   "answer": 0,
+   "explanation": {
+    "ar": "تدور «يوليسيس» في دبلن خلال يوم واحد هو 16 جوان 1904.",
+    "fr": "« Ulysse » se déroule à Dublin en une seule journée, le 16 juin 1904.",
+    "en": "\"Ulysses\" is set in Dublin over a single day, 16 June 1904."
+   }
+  },
+  {
+   "q": {
+    "ar": "في أي مدينة أمريكية وُلدت موسيقى الجاز؟",
+    "fr": "Dans quelle ville américaine le jazz est-il né ?",
+    "en": "In which American city was jazz born?"
+   },
+   "options": [
+    {
+     "ar": "نيو أورلينز",
+     "fr": "La Nouvelle-Orléans",
+     "en": "New Orleans"
+    },
+    {
+     "ar": "شيكاغو",
+     "fr": "Chicago",
+     "en": "Chicago"
+    },
+    {
+     "ar": "نيويورك",
+     "fr": "New York",
+     "en": "New York"
+    },
+    {
+     "ar": "ممفيس",
+     "fr": "Memphis",
+     "en": "Memphis"
+    }
+   ],
+   "answer": 0,
+   "explanation": {
+    "ar": "نشأ الجاز في نيو أورلينز في أواخر القرن التاسع عشر وبداية العشرين.",
+    "fr": "Le jazz est né à La Nouvelle-Orléans à la fin du XIXe siècle et au début du XXe.",
+    "en": "Jazz emerged in New Orleans in the late 19th and early 20th centuries."
+   }
+  },
+  {
+   "q": {
+    "ar": "كيف تُكتب إشارة الاستغاثة SOS بشيفرة مورس؟",
+    "fr": "Comment s'écrit le signal de détresse SOS en code Morse ?",
+    "en": "How is the SOS distress signal written in Morse code?"
+   },
+   "options": [
+    {
+     "ar": "---...---",
+     "fr": "---...---",
+     "en": "---...---"
+    },
+    {
+     "ar": "...-...-...",
+     "fr": "...-...-...",
+     "en": "...-...-..."
+    },
+    {
+     "ar": "--..--..--",
+     "fr": "--..--..--",
+     "en": "--..--..--"
+    },
+    {
+     "ar": "...---...",
+     "fr": "...---...",
+     "en": "...---..."
+    }
+   ],
+   "answer": 3,
+   "explanation": {
+    "ar": "SOS في مورس هي ثلاث نقاط، ثلاث شرطات، ثلاث نقاط.",
+    "fr": "En Morse, SOS s'écrit trois points, trois traits, trois points.",
+    "en": "In Morse code, SOS is three dots, three dashes, three dots."
+   }
+  },
+  {
+   "q": {
+    "ar": "رسم بيكاسو لوحة «غيرنيكا» ردًا على قصف خلال أي حرب؟",
+    "fr": "Picasso a peint « Guernica » en réaction à un bombardement pendant quelle guerre ?",
+    "en": "Picasso painted \"Guernica\" in response to a bombing during which war?"
+   },
+   "options": [
+    {
+     "ar": "الحرب العالمية الأولى",
+     "fr": "La Première Guerre mondiale",
+     "en": "The First World War"
+    },
+    {
+     "ar": "الحرب العالمية الثانية",
+     "fr": "La Seconde Guerre mondiale",
+     "en": "The Second World War"
+    },
+    {
+     "ar": "الحرب الأهلية الإسبانية",
+     "fr": "La guerre civile espagnole",
+     "en": "The Spanish Civil War"
+    },
+    {
+     "ar": "الحروب النابليونية",
+     "fr": "Les guerres napoléoniennes",
+     "en": "The Napoleonic Wars"
+    }
+   ],
+   "answer": 2,
+   "explanation": {
+    "ar": "رسم بيكاسو «غيرنيكا» سنة 1937 بعد قصف البلدة خلال الحرب الأهلية الإسبانية.",
+    "fr": "Picasso a peint « Guernica » en 1937, après le bombardement de la ville pendant la guerre civile espagnole.",
+    "en": "Picasso painted \"Guernica\" in 1937 after the town was bombed during the Spanish Civil War."
+   }
+  },
+  {
+   "q": {
+    "ar": "ما بنية مقاطع قصيدة الهايكو اليابانية التقليدية؟",
+    "fr": "Quelle est la structure syllabique traditionnelle du haïku japonais ?",
+    "en": "What is the traditional syllable structure of a Japanese haiku?"
+   },
+   "options": [
+    {
+     "ar": "7-5-7",
+     "fr": "7-5-7",
+     "en": "7-5-7"
+    },
+    {
+     "ar": "5-7-5",
+     "fr": "5-7-5",
+     "en": "5-7-5"
+    },
+    {
+     "ar": "5-5-7",
+     "fr": "5-5-7",
+     "en": "5-5-7"
+    },
+    {
+     "ar": "7-7-5",
+     "fr": "7-7-5",
+     "en": "7-7-5"
+    }
+   ],
+   "answer": 1,
+   "explanation": {
+    "ar": "يتكون الهايكو تقليديًا من ثلاثة أسطر بمقاطع 5 ثم 7 ثم 5.",
+    "fr": "Le haïku traditionnel compte trois vers de 5, 7 puis 5 syllabes.",
+    "en": "A traditional haiku has three lines of 5, 7 and 5 syllables."
+   }
+  },
+  {
+   "q": {
+    "ar": "من أخرج فيلم «كازابلانكا» سنة 1942؟",
+    "fr": "Qui a réalisé le film « Casablanca » en 1942 ?",
+    "en": "Who directed the film \"Casablanca\" in 1942?"
+   },
+   "options": [
+    {
+     "ar": "ألفريد هيتشكوك",
+     "fr": "Alfred Hitchcock",
+     "en": "Alfred Hitchcock"
+    },
+    {
+     "ar": "مايكل كورتيز",
+     "fr": "Michael Curtiz",
+     "en": "Michael Curtiz"
+    },
+    {
+     "ar": "جون فورد",
+     "fr": "John Ford",
+     "en": "John Ford"
+    },
+    {
+     "ar": "فرانك كابرا",
+     "fr": "Frank Capra",
+     "en": "Frank Capra"
+    }
+   ],
+   "answer": 1,
+   "explanation": {
+    "ar": "أخرج مايكل كورتيز «كازابلانكا» وفاز عنه بأوسكار أفضل مخرج.",
+    "fr": "Michael Curtiz a réalisé « Casablanca » et remporté l'Oscar du meilleur réalisateur.",
+    "en": "Michael Curtiz directed \"Casablanca\" and won the Academy Award for Best Director for it."
+   }
+  },
+  {
+   "q": {
+    "ar": "أي آلات موسيقية صنعها أنطونيو ستراديفاري أساسًا؟",
+    "fr": "Quels instruments Antonio Stradivari fabriquait-il principalement ?",
+    "en": "What instruments did Antonio Stradivari mainly make?"
+   },
+   "options": [
+    {
+     "ar": "البيانو",
+     "fr": "Des pianos",
+     "en": "Pianos"
+    },
+    {
+     "ar": "الغيتارات",
+     "fr": "Des guitares",
+     "en": "Guitars"
+    },
+    {
+     "ar": "الكمانات",
+     "fr": "Des violons",
+     "en": "Violins"
+    },
+    {
+     "ar": "الأبواق",
+     "fr": "Des trompettes",
+     "en": "Trumpets"
+    }
+   ],
+   "answer": 2,
+   "explanation": {
+    "ar": "اشتهر ستراديفاري في كريمونا بصناعة الكمانات في القرنين السابع عشر والثامن عشر.",
+    "fr": "Stradivari s'est rendu célèbre à Crémone par ses violons, aux XVIIe et XVIIIe siècles.",
+    "en": "Stradivari became famous in Cremona for his violins in the 17th and 18th centuries."
+   }
+  },
+  {
+   "q": {
+    "ar": "ماذا يعني اختصار ISBN على الكتب؟",
+    "fr": "Que signifie le sigle ISBN sur les livres ?",
+    "en": "What does the abbreviation ISBN on books stand for?"
+   },
+   "options": [
+    {
+     "ar": "رقم التسلسل الدولي للكتاب",
+     "fr": "Numéro de série international du livre",
+     "en": "International Serial Book Number"
+    },
+    {
+     "ar": "نظام الفهرسة الدولي للكتب",
+     "fr": "Système international de catalogage des livres",
+     "en": "International System for Book Cataloguing"
+    },
+    {
+     "ar": "شبكة المكتبات الدولية",
+     "fr": "Réseau international des bibliothèques",
+     "en": "International Standard Library Network"
+    },
+    {
+     "ar": "الرقم الدولي المعياري للكتاب",
+     "fr": "Numéro international normalisé du livre",
+     "en": "International Standard Book Number"
+    }
+   ],
+   "answer": 3,
+   "explanation": {
+    "ar": "ISBN هو الرقم الدولي المعياري الذي يعرّف كل طبعة كتاب.",
+    "fr": "L'ISBN est le numéro international normalisé qui identifie chaque édition d'un livre.",
+    "en": "The ISBN is the International Standard Book Number identifying each book edition."
+   }
+  },
+  {
+   "q": {
+    "ar": "من أي منطقة إسبانية جاء طبق الباييا؟",
+    "fr": "De quelle région espagnole vient la paella ?",
+    "en": "From which Spanish region does paella come?"
+   },
+   "options": [
+    {
+     "ar": "فالنسيا",
+     "fr": "Valence",
+     "en": "Valencia"
+    },
+    {
+     "ar": "الأندلس",
+     "fr": "L'Andalousie",
+     "en": "Andalusia"
+    },
+    {
+     "ar": "كتالونيا",
+     "fr": "La Catalogne",
+     "en": "Catalonia"
+    },
+    {
+     "ar": "غاليسيا",
+     "fr": "La Galice",
+     "en": "Galicia"
+    }
+   ],
+   "answer": 0,
+   "explanation": {
+    "ar": "نشأت الباييا في منطقة فالنسيا حول بحيرة ألبوفيرا.",
+    "fr": "La paella est née dans la région de Valence, autour du lac de l'Albufera.",
+    "en": "Paella originated in the Valencia region, around the Albufera lagoon."
+   }
+  },
+  {
+   "q": {
+    "ar": "من أين أُخذت رموز الكانجي في الكتابة اليابانية؟",
+    "fr": "D'où viennent les caractères kanji de l'écriture japonaise ?",
+    "en": "Where did the kanji characters in Japanese writing come from?"
+   },
+   "options": [
+    {
+     "ar": "الهيروغليفية المصرية",
+     "fr": "Des hiéroglyphes égyptiens",
+     "en": "Egyptian hieroglyphs"
+    },
+    {
+     "ar": "الهانغول الكوري",
+     "fr": "Du hangeul coréen",
+     "en": "Korean hangul"
+    },
+    {
+     "ar": "الحروف الصينية",
+     "fr": "Des caractères chinois",
+     "en": "Chinese characters"
+    },
+    {
+     "ar": "السنسكريتية",
+     "fr": "Du sanskrit",
+     "en": "Sanskrit"
+    }
+   ],
+   "answer": 2,
+   "explanation": {
+    "ar": "الكانجي حروف صينية تبنّتها اليابان لكتابة لغتها.",
+    "fr": "Les kanji sont des caractères chinois adoptés par le Japon pour écrire sa langue.",
+    "en": "Kanji are Chinese characters adopted by Japan to write its language."
+   }
+  },
+  {
+   "q": {
+    "ar": "من ألّف أوبرا «عايدة»؟",
+    "fr": "Qui a composé l'opéra « Aïda » ?",
+    "en": "Who composed the opera \"Aida\"?"
+   },
+   "options": [
+    {
+     "ar": "جياكومو بوتشيني",
+     "fr": "Giacomo Puccini",
+     "en": "Giacomo Puccini"
+    },
+    {
+     "ar": "جوزيبي فيردي",
+     "fr": "Giuseppe Verdi",
+     "en": "Giuseppe Verdi"
+    },
+    {
+     "ar": "جواكينو روسيني",
+     "fr": "Gioachino Rossini",
+     "en": "Gioachino Rossini"
+    },
+    {
+     "ar": "غايتانو دونيزيتي",
+     "fr": "Gaetano Donizetti",
+     "en": "Gaetano Donizetti"
+    }
+   ],
+   "answer": 1,
+   "explanation": {
+    "ar": "عُرضت «عايدة» لفيردي أول مرة في القاهرة سنة 1871.",
+    "fr": "« Aïda » de Verdi a été créé au Caire en 1871.",
+    "en": "Verdi's \"Aida\" premiered in Cairo in 1871."
+   }
+  },
+  {
+   "q": {
+    "ar": "من راوي رواية «موبي ديك» الذي يفتتحها بقوله «نادوني إسماعيل»؟",
+    "fr": "Qui est le narrateur de « Moby Dick », qui commence par « Appelez-moi Ismaël » ?",
+    "en": "Who is the narrator of \"Moby-Dick\", who opens with \"Call me Ishmael\"?"
+   },
+   "options": [
+    {
+     "ar": "إسماعيل",
+     "fr": "Ismaël",
+     "en": "Ishmael"
+    },
+    {
+     "ar": "القبطان أهاب",
+     "fr": "Le capitaine Achab",
+     "en": "Captain Ahab"
+    },
+    {
+     "ar": "كويكويغ",
+     "fr": "Queequeg",
+     "en": "Queequeg"
+    },
+    {
+     "ar": "ستارباك",
+     "fr": "Starbuck",
+     "en": "Starbuck"
+    }
+   ],
+   "answer": 0,
+   "explanation": {
+    "ar": "يروي إسماعيل أحداث رواية هيرمان ملفيل «موبي ديك» (1851).",
+    "fr": "Ismaël raconte les événements de « Moby Dick » d'Herman Melville (1851).",
+    "en": "Ishmael narrates Herman Melville's \"Moby-Dick\" (1851)."
+   }
+  },
+  {
+   "q": {
+    "ar": "من كتب رواية «مدام بوفاري»؟",
+    "fr": "Qui a écrit le roman « Madame Bovary » ?",
+    "en": "Who wrote the novel \"Madame Bovary\"?"
+   },
+   "options": [
+    {
+     "ar": "أونوريه دي بلزاك",
+     "fr": "Honoré de Balzac",
+     "en": "Honoré de Balzac"
+    },
+    {
+     "ar": "فيكتور هوغو",
+     "fr": "Victor Hugo",
+     "en": "Victor Hugo"
+    },
+    {
+     "ar": "إميل زولا",
+     "fr": "Émile Zola",
+     "en": "Émile Zola"
+    },
+    {
+     "ar": "غوستاف فلوبير",
+     "fr": "Gustave Flaubert",
+     "en": "Gustave Flaubert"
+    }
+   ],
+   "answer": 3,
+   "explanation": {
+    "ar": "نشر غوستاف فلوبير «مدام بوفاري» سنة 1857 وحُوكم بسببها بتهمة الإخلال بالآداب ثم بُرّئ.",
+    "fr": "Gustave Flaubert a publié « Madame Bovary » en 1857 ; poursuivi pour outrage aux bonnes mœurs, il fut acquitté.",
+    "en": "Gustave Flaubert published \"Madame Bovary\" in 1857; tried for obscenity, he was acquitted."
+   }
+  },
+  {
+   "q": {
+    "ar": "من أسّس مدرسة الباوهاوس للفن والتصميم سنة 1919؟",
+    "fr": "Qui a fondé l'école d'art et de design du Bauhaus en 1919 ?",
+    "en": "Who founded the Bauhaus school of art and design in 1919?"
+   },
+   "options": [
+    {
+     "ar": "لو كوربوزييه",
+     "fr": "Le Corbusier",
+     "en": "Le Corbusier"
+    },
+    {
+     "ar": "لودفيغ ميس فان دير روه",
+     "fr": "Ludwig Mies van der Rohe",
+     "en": "Ludwig Mies van der Rohe"
+    },
+    {
+     "ar": "فاسيلي كاندينسكي",
+     "fr": "Vassily Kandinsky",
+     "en": "Wassily Kandinsky"
+    },
+    {
+     "ar": "فالتر غروبيوس",
+     "fr": "Walter Gropius",
+     "en": "Walter Gropius"
+    }
+   ],
+   "answer": 3,
+   "explanation": {
+    "ar": "أسّس المعماري فالتر غروبيوس الباوهاوس في فايمار سنة 1919.",
+    "fr": "L'architecte Walter Gropius a fondé le Bauhaus à Weimar en 1919.",
+    "en": "The architect Walter Gropius founded the Bauhaus in Weimar in 1919."
+   }
+  },
+  {
+   "q": {
+    "ar": "من أخرج الفيلم الياباني «راشومون» سنة 1950؟",
+    "fr": "Qui a réalisé le film japonais « Rashômon » en 1950 ?",
+    "en": "Who directed the Japanese film \"Rashomon\" in 1950?"
+   },
+   "options": [
+    {
+     "ar": "ياسوجيرو أوزو",
+     "fr": "Yasujirō Ozu",
+     "en": "Yasujirō Ozu"
+    },
+    {
+     "ar": "أكيرا كوروساوا",
+     "fr": "Akira Kurosawa",
+     "en": "Akira Kurosawa"
+    },
+    {
+     "ar": "كينجي ميزوغوشي",
+     "fr": "Kenji Mizoguchi",
+     "en": "Kenji Mizoguchi"
+    },
+    {
+     "ar": "ميكيو ناروسي",
+     "fr": "Mikio Naruse",
+     "en": "Mikio Naruse"
+    }
+   ],
+   "answer": 1,
+   "explanation": {
+    "ar": "فاز «راشومون» لأكيرا كوروساوا بالأسد الذهبي في البندقية سنة 1951.",
+    "fr": "« Rashômon » d'Akira Kurosawa a remporté le Lion d'or à Venise en 1951.",
+    "en": "Akira Kurosawa's \"Rashomon\" won the Golden Lion at Venice in 1951."
+   }
+  },
+  {
+   "q": {
+    "ar": "كم عدد أوبرات دورة «خاتم النيبلونغ» لفاغنر؟",
+    "fr": "Combien d'opéras compte le cycle de « L'Anneau du Nibelung » de Wagner ?",
+    "en": "How many operas make up Wagner's \"Ring of the Nibelung\" cycle?"
+   },
+   "options": [
+    {
+     "ar": "ثلاث أوبرات",
+     "fr": "Trois opéras",
+     "en": "Three operas"
+    },
+    {
+     "ar": "خمس أوبرات",
+     "fr": "Cinq opéras",
+     "en": "Five operas"
+    },
+    {
+     "ar": "أربع أوبرات",
+     "fr": "Quatre opéras",
+     "en": "Four operas"
+    },
+    {
+     "ar": "ست أوبرات",
+     "fr": "Six opéras",
+     "en": "Six operas"
+    }
+   ],
+   "answer": 2,
+   "explanation": {
+    "ar": "تتكون الدورة من أربع أوبرات، من «ذهب الراين» إلى «غسق الآلهة».",
+    "fr": "Le cycle compte quatre opéras, de « L'Or du Rhin » au « Crépuscule des dieux ».",
+    "en": "The cycle consists of four operas, from \"Das Rheingold\" to \"Götterdämmerung\"."
+   }
+  },
+  {
+   "q": {
+    "ar": "أي لغة لها أكبر عدد من الناطقين الأصليين في العالم؟",
+    "fr": "Quelle langue compte le plus de locuteurs natifs dans le monde ?",
+    "en": "Which language has the most native speakers in the world?"
+   },
+   "options": [
+    {
+     "ar": "الصينية الماندرين",
+     "fr": "Le chinois mandarin",
+     "en": "Mandarin Chinese"
+    },
+    {
+     "ar": "الإسبانية",
+     "fr": "L'espagnol",
+     "en": "Spanish"
+    },
+    {
+     "ar": "الإنجليزية",
+     "fr": "L'anglais",
+     "en": "English"
+    },
+    {
+     "ar": "الهندية",
+     "fr": "L'hindi",
+     "en": "Hindi"
+    }
+   ],
+   "answer": 0,
+   "explanation": {
+    "ar": "الماندرين أكثر لغات العالم ناطقين أصليين، رغم أن الإنجليزية أوسع انتشارًا إجمالًا.",
+    "fr": "Le mandarin compte le plus de locuteurs natifs, même si l'anglais est plus répandu au total.",
+    "en": "Mandarin has the most native speakers, although English is more widely spoken overall."
+   }
+  },
+  {
+   "q": {
+    "ar": "من اكتشف عملية فلكنة المطاط التي جعلته صالحًا للاستعمال الصناعي؟",
+    "fr": "Qui a découvert la vulcanisation du caoutchouc, qui l'a rendu utilisable dans l'industrie ?",
+    "en": "Who discovered the vulcanization of rubber, making it industrially useful?"
+   },
+   "options": [
+    {
+     "ar": "جون بويد دنلوب",
+     "fr": "John Boyd Dunlop",
+     "en": "John Boyd Dunlop"
+    },
+    {
+     "ar": "تشارلز غوديير",
+     "fr": "Charles Goodyear",
+     "en": "Charles Goodyear"
+    },
+    {
+     "ar": "أندريه ميشلان",
+     "fr": "André Michelin",
+     "en": "André Michelin"
+    },
+    {
+     "ar": "هارفي فايرستون",
+     "fr": "Harvey Firestone",
+     "en": "Harvey Firestone"
+    }
+   ],
+   "answer": 1,
+   "explanation": {
+    "ar": "اكتشف الأمريكي تشارلز غوديير الفلكنة بالكبريت سنة 1839.",
+    "fr": "L'Américain Charles Goodyear a découvert la vulcanisation au soufre en 1839.",
+    "en": "The American Charles Goodyear discovered sulfur vulcanization in 1839."
+   }
+  },
+  {
+   "q": {
+    "ar": "من حليب أي حيوان يُصنع جبن الروكفور الفرنسي؟",
+    "fr": "Avec le lait de quel animal fabrique-t-on le roquefort ?",
+    "en": "From which animal's milk is Roquefort cheese made?"
+   },
+   "options": [
+    {
+     "ar": "البقرة",
+     "fr": "La vache",
+     "en": "The cow"
+    },
+    {
+     "ar": "الماعز",
+     "fr": "La chèvre",
+     "en": "The goat"
+    },
+    {
+     "ar": "الجاموس",
+     "fr": "La bufflonne",
+     "en": "The buffalo"
+    },
+    {
+     "ar": "النعجة",
+     "fr": "La brebis",
+     "en": "The sheep"
+    }
+   ],
+   "answer": 3,
+   "explanation": {
+    "ar": "يُصنع الروكفور من حليب النعاج ويُعتَّق في كهوف روكفور سور سولزون.",
+    "fr": "Le roquefort est fait au lait de brebis et affiné dans les caves de Roquefort-sur-Soulzon.",
+    "en": "Roquefort is made from sheep's milk and aged in the caves of Roquefort-sur-Soulzon."
+   }
+  },
+  {
+   "q": {
+    "ar": "بأي لغة كتب صموئيل بيكيت مسرحية «في انتظار غودو» أصلًا؟",
+    "fr": "Dans quelle langue Samuel Beckett a-t-il d'abord écrit « En attendant Godot » ?",
+    "en": "In which language did Samuel Beckett originally write \"Waiting for Godot\"?"
+   },
+   "options": [
+    {
+     "ar": "الفرنسية",
+     "fr": "Le français",
+     "en": "French"
+    },
+    {
+     "ar": "الإنجليزية",
+     "fr": "L'anglais",
+     "en": "English"
+    },
+    {
+     "ar": "الأيرلندية",
+     "fr": "L'irlandais",
+     "en": "Irish"
+    },
+    {
+     "ar": "الألمانية",
+     "fr": "L'allemand",
+     "en": "German"
+    }
+   ],
+   "answer": 0,
+   "explanation": {
+    "ar": "كتب الأيرلندي بيكيت المسرحية بالفرنسية ثم ترجمها بنفسه إلى الإنجليزية.",
+    "fr": "L'Irlandais Beckett a écrit la pièce en français, puis l'a traduite lui-même en anglais.",
+    "en": "The Irish Beckett wrote the play in French, then translated it into English himself."
+   }
+  },
+  {
+   "q": {
+    "ar": "تمثال «المفكر» لرودان كان في الأصل جزءًا من أي عمل؟",
+    "fr": "« Le Penseur » de Rodin faisait à l'origine partie de quelle œuvre ?",
+    "en": "Rodin's \"The Thinker\" was originally part of which work?"
+   },
+   "options": [
+    {
+     "ar": "برجوازيو كاليه",
+     "fr": "Les Bourgeois de Calais",
+     "en": "The Burghers of Calais"
+    },
+    {
+     "ar": "القبلة",
+     "fr": "Le Baiser",
+     "en": "The Kiss"
+    },
+    {
+     "ar": "بوابات الجحيم",
+     "fr": "La Porte de l'Enfer",
+     "en": "The Gates of Hell"
+    },
+    {
+     "ar": "نصب بلزاك",
+     "fr": "Le monument à Balzac",
+     "en": "The Monument to Balzac"
+    }
+   ],
+   "answer": 2,
+   "explanation": {
+    "ar": "صُمم «المفكر» ضمن «بوابات الجحيم» المستوحاة من «الكوميديا الإلهية» لدانتي.",
+    "fr": "« Le Penseur » a été conçu pour « La Porte de l'Enfer », inspirée de la « Divine Comédie » de Dante.",
+    "en": "\"The Thinker\" was designed for \"The Gates of Hell\", inspired by Dante's \"Divine Comedy\"."
+   }
+  },
+  {
+   "q": {
+    "ar": "من مؤلفة «حكاية غينجي» اليابانية، من أقدم الروايات في العالم؟",
+    "fr": "Qui est l'auteure du « Dit du Genji », l'un des plus anciens romans du monde ?",
+    "en": "Who wrote Japan's \"The Tale of Genji\", one of the world's oldest novels?"
+   },
+   "options": [
+    {
+     "ar": "سي شوناغون",
+     "fr": "Sei Shōnagon",
+     "en": "Sei Shōnagon"
+    },
+    {
+     "ar": "إيزومي شيكيبو",
+     "fr": "Izumi Shikibu",
+     "en": "Izumi Shikibu"
+    },
+    {
+     "ar": "موراساكي شيكيبو",
+     "fr": "Murasaki Shikibu",
+     "en": "Murasaki Shikibu"
+    },
+    {
+     "ar": "أونو نو كوماتشي",
+     "fr": "Ono no Komachi",
+     "en": "Ono no Komachi"
+    }
+   ],
+   "answer": 2,
+   "explanation": {
+    "ar": "كتبت موراساكي شيكيبو «حكاية غينجي» في بداية القرن الحادي عشر.",
+    "fr": "Murasaki Shikibu a écrit « Le Dit du Genji » au début du XIe siècle.",
+    "en": "Murasaki Shikibu wrote \"The Tale of Genji\" in the early 11th century."
+   }
+  },
+  {
+   "q": {
+    "ar": "في أي سنة أقام الأخوان لوميير أول عرض سينمائي عام مدفوع؟",
+    "fr": "En quelle année les frères Lumière ont-ils donné la première projection cinématographique publique payante ?",
+    "en": "In which year did the Lumière brothers hold the first paid public film screening?"
+   },
+   "options": [
+    {
+     "ar": "1895",
+     "fr": "1895",
+     "en": "1895"
+    },
+    {
+     "ar": "1905",
+     "fr": "1905",
+     "en": "1905"
+    },
+    {
+     "ar": "1885",
+     "fr": "1885",
+     "en": "1885"
+    },
+    {
+     "ar": "1915",
+     "fr": "1915",
+     "en": "1915"
+    }
+   ],
+   "answer": 0,
+   "explanation": {
+    "ar": "كان العرض الأول في باريس يوم 28 ديسمبر 1895.",
+    "fr": "La première projection a eu lieu à Paris le 28 décembre 1895.",
+    "en": "The first screening took place in Paris on 28 December 1895."
+   }
+  },
+  {
+   "q": {
+    "ar": "ماذا يعني الغناء «a cappella»؟",
+    "fr": "Que signifie chanter « a cappella » ?",
+    "en": "What does singing \"a cappella\" mean?"
+   },
+   "options": [
+    {
+     "ar": "الغناء بصوت خافت",
+     "fr": "Chanter à voix basse",
+     "en": "Singing softly"
+    },
+    {
+     "ar": "الغناء منفردًا دون جوقة",
+     "fr": "Chanter seul, sans chœur",
+     "en": "Singing solo, without a choir"
+    },
+    {
+     "ar": "الغناء بلغة أجنبية",
+     "fr": "Chanter dans une langue étrangère",
+     "en": "Singing in a foreign language"
+    },
+    {
+     "ar": "الغناء دون مرافقة آلات موسيقية",
+     "fr": "Chanter sans accompagnement instrumental",
+     "en": "Singing without instrumental accompaniment"
+    }
+   ],
+   "answer": 3,
+   "explanation": {
+    "ar": "«a cappella» تعني الغناء بالأصوات فقط دون آلات.",
+    "fr": "« A cappella » signifie chanter avec les voix seules, sans instruments.",
+    "en": "\"A cappella\" means singing with voices only, without instruments."
+   }
+  },
+  {
+   "q": {
+    "ar": "علامة «&» أصلها دمج حرفين من أي كلمة لاتينية؟",
+    "fr": "Le signe « & » est né de la fusion des lettres de quel mot latin ?",
+    "en": "The \"&\" symbol comes from merging the letters of which Latin word?"
+   },
+   "options": [
+    {
+     "ar": "ex",
+     "fr": "ex",
+     "en": "ex"
+    },
+    {
+     "ar": "et",
+     "fr": "et",
+     "en": "et"
+    },
+    {
+     "ar": "ad",
+     "fr": "ad",
+     "en": "ad"
+    },
+    {
+     "ar": "per",
+     "fr": "per",
+     "en": "per"
+    }
+   ],
+   "answer": 1,
+   "explanation": {
+    "ar": "علامة & دمج لحرفي e وt من الكلمة اللاتينية et بمعنى «و».",
+    "fr": "Le signe & fusionne les lettres e et t du mot latin et, qui signifie « et ».",
+    "en": "The & sign merges the letters e and t of the Latin word et, meaning \"and\"."
+   }
+  },
+  {
+   "q": {
+    "ar": "ما الاسم الحقيقي للكاتبة التي نشرت باسم «جورج إليوت»؟",
+    "fr": "Quel est le vrai nom de l'écrivaine qui publiait sous le nom de George Eliot ?",
+    "en": "What was the real name of the writer who published as George Eliot?"
+   },
+   "options": [
+    {
+     "ar": "ماري آن إيفانز",
+     "fr": "Mary Ann Evans",
+     "en": "Mary Ann Evans"
+    },
+    {
+     "ar": "إليزابيث غاسكل",
+     "fr": "Elizabeth Gaskell",
+     "en": "Elizabeth Gaskell"
+    },
+    {
+     "ar": "هارييت بيتشر ستو",
+     "fr": "Harriet Beecher Stowe",
+     "en": "Harriet Beecher Stowe"
+    },
+    {
+     "ar": "جورج صاند",
+     "fr": "George Sand",
+     "en": "George Sand"
+    }
+   ],
+   "answer": 0,
+   "explanation": {
+    "ar": "نشرت ماري آن إيفانز رواياتها باسم مستعار مذكر هو جورج إليوت.",
+    "fr": "Mary Ann Evans publiait ses romans sous le pseudonyme masculin de George Eliot.",
+    "en": "Mary Ann Evans published her novels under the male pen name George Eliot."
+   }
+  },
+  {
+   "q": {
+    "ar": "من رسم لوحة «الوصيفات» (Las Meninas)؟",
+    "fr": "Qui a peint « Les Ménines » (Las Meninas) ?",
+    "en": "Who painted \"Las Meninas\"?"
+   },
+   "options": [
+    {
+     "ar": "فرانسيسكو غويا",
+     "fr": "Francisco de Goya",
+     "en": "Francisco Goya"
+    },
+    {
+     "ar": "بارتولومي إستيبان موريو",
+     "fr": "Bartolomé Esteban Murillo",
+     "en": "Bartolomé Esteban Murillo"
+    },
+    {
+     "ar": "دييغو فيلاسكيز",
+     "fr": "Diego Vélasquez",
+     "en": "Diego Velázquez"
+    },
+    {
+     "ar": "إل غريكو",
+     "fr": "Le Greco",
+     "en": "El Greco"
+    }
+   ],
+   "answer": 2,
+   "explanation": {
+    "ar": "رسم فيلاسكيز «الوصيفات» سنة 1656 ووضع نفسه داخل اللوحة.",
+    "fr": "Vélasquez a peint « Les Ménines » en 1656 et s'y est représenté lui-même.",
+    "en": "Velázquez painted \"Las Meninas\" in 1656 and included himself in the picture."
+   }
+  },
+  {
+   "q": {
+    "ar": "من أي جزء من النبات يُستخرج الزعفران؟",
+    "fr": "De quelle partie de la plante tire-t-on le safran ?",
+    "en": "From which part of the plant is saffron obtained?"
+   },
+   "options": [
+    {
+     "ar": "بتلات الورد",
+     "fr": "Des pétales de rose",
+     "en": "Rose petals"
+    },
+    {
+     "ar": "مياسم زهرة الزعفران (الكروكس)",
+     "fr": "Des stigmates de la fleur de crocus",
+     "en": "The stigmas of the crocus flower"
+    },
+    {
+     "ar": "جذور الأوركيد",
+     "fr": "Des racines d'orchidée",
+     "en": "Orchid roots"
+    },
+    {
+     "ar": "بصيلات التوليب",
+     "fr": "Des bulbes de tulipe",
+     "en": "Tulip bulbs"
+    }
+   ],
+   "answer": 1,
+   "explanation": {
+    "ar": "الزعفران مياسم مجففة لزهرة الكروكس، ولهذا هو أغلى التوابل.",
+    "fr": "Le safran est fait des stigmates séchés du crocus, ce qui en fait l'épice la plus chère.",
+    "en": "Saffron is the dried stigmas of the crocus flower, making it the most expensive spice."
+   }
+  },
+  {
+   "q": {
+    "ar": "أي لغة أوروبية تُعد لغة معزولة لا أقارب معروفين لها؟",
+    "fr": "Quelle langue européenne est un isolat, sans parent connu ?",
+    "en": "Which European language is an isolate with no known relatives?"
+   },
+   "options": [
+    {
+     "ar": "الفنلندية",
+     "fr": "Le finnois",
+     "en": "Finnish"
+    },
+    {
+     "ar": "المجرية",
+     "fr": "Le hongrois",
+     "en": "Hungarian"
+    },
+    {
+     "ar": "الجورجية",
+     "fr": "Le géorgien",
+     "en": "Georgian"
+    },
+    {
+     "ar": "الباسكية",
+     "fr": "Le basque",
+     "en": "Basque"
+    }
+   ],
+   "answer": 3,
+   "explanation": {
+    "ar": "الباسكية لغة معزولة، بينما الفنلندية والمجرية من العائلة الأورالية.",
+    "fr": "Le basque est un isolat, alors que le finnois et le hongrois appartiennent à la famille ouralienne.",
+    "en": "Basque is an isolate, while Finnish and Hungarian belong to the Uralic family."
+   }
+  },
+  {
+   "q": {
+    "ar": "من يُنسب إليه تحسين صناعة الورق في الصين القديمة؟",
+    "fr": "À qui attribue-t-on l'amélioration de la fabrication du papier dans la Chine ancienne ?",
+    "en": "Who is credited with improving papermaking in ancient China?"
+   },
+   "options": [
+    {
+     "ar": "بي شنغ",
+     "fr": "Bi Sheng",
+     "en": "Bi Sheng"
+    },
+    {
+     "ar": "تشانغ هنغ",
+     "fr": "Zhang Heng",
+     "en": "Zhang Heng"
+    },
+    {
+     "ar": "شن كوو",
+     "fr": "Shen Kuo",
+     "en": "Shen Kuo"
+    },
+    {
+     "ar": "تساي لون",
+     "fr": "Cai Lun",
+     "en": "Cai Lun"
+    }
+   ],
+   "answer": 3,
+   "explanation": {
+    "ar": "قدّم تساي لون عملية محسّنة لصنع الورق إلى البلاط سنة 105 ميلادية.",
+    "fr": "Cai Lun a présenté un procédé amélioré de fabrication du papier à la cour en l'an 105.",
+    "en": "Cai Lun presented an improved papermaking process to the court in 105 AD."
+   }
+  },
+  {
+   "q": {
+    "ar": "في أي مدينة تقع دار أوبرا «لا سكالا» الشهيرة؟",
+    "fr": "Dans quelle ville se trouve le célèbre opéra de la Scala ?",
+    "en": "In which city is the famous La Scala opera house?"
+   },
+   "options": [
+    {
+     "ar": "ميلانو",
+     "fr": "Milan",
+     "en": "Milan"
+    },
+    {
+     "ar": "روما",
+     "fr": "Rome",
+     "en": "Rome"
+    },
+    {
+     "ar": "نابولي",
+     "fr": "Naples",
+     "en": "Naples"
+    },
+    {
+     "ar": "البندقية",
+     "fr": "Venise",
+     "en": "Venice"
+    }
+   ],
+   "answer": 0,
+   "explanation": {
+    "ar": "افتُتحت لا سكالا في ميلانو سنة 1778.",
+    "fr": "La Scala a ouvert à Milan en 1778.",
+    "en": "La Scala opened in Milan in 1778."
+   }
+  },
+  {
+   "q": {
+    "ar": "من بطل رواية «1984» لجورج أورويل؟",
+    "fr": "Qui est le héros du roman « 1984 » de George Orwell ?",
+    "en": "Who is the protagonist of George Orwell's novel \"1984\"?"
+   },
+   "options": [
+    {
+     "ar": "برنارد ماركس",
+     "fr": "Bernard Marx",
+     "en": "Bernard Marx"
+    },
+    {
+     "ar": "غاي مونتاغ",
+     "fr": "Guy Montag",
+     "en": "Guy Montag"
+    },
+    {
+     "ar": "ونستون سميث",
+     "fr": "Winston Smith",
+     "en": "Winston Smith"
+    },
+    {
+     "ar": "جوزيف ك.",
+     "fr": "Joseph K.",
+     "en": "Joseph K."
+    }
+   ],
+   "answer": 2,
+   "explanation": {
+    "ar": "ونستون سميث موظف يعمل على تزوير السجلات في وزارة الحقيقة.",
+    "fr": "Winston Smith est un employé chargé de falsifier les archives au ministère de la Vérité.",
+    "en": "Winston Smith is a clerk who falsifies records at the Ministry of Truth."
+   }
+  },
+  {
+   "q": {
+    "ar": "من أول فائز بجائزة نوبل في الأدب سنة 1901؟",
+    "fr": "Qui fut le premier lauréat du prix Nobel de littérature, en 1901 ?",
+    "en": "Who was the first winner of the Nobel Prize in Literature, in 1901?"
+   },
+   "options": [
+    {
+     "ar": "ليو تولستوي",
+     "fr": "Léon Tolstoï",
+     "en": "Leo Tolstoy"
+    },
+    {
+     "ar": "سولي برودوم",
+     "fr": "Sully Prudhomme",
+     "en": "Sully Prudhomme"
+    },
+    {
+     "ar": "فريديريك ميسترال",
+     "fr": "Frédéric Mistral",
+     "en": "Frédéric Mistral"
+    },
+    {
+     "ar": "بيورنستيرن بيورنسون",
+     "fr": "Bjørnstjerne Bjørnson",
+     "en": "Bjørnstjerne Bjørnson"
+    }
+   ],
+   "answer": 1,
+   "explanation": {
+    "ar": "فاز الشاعر الفرنسي سولي برودوم بأول نوبل أدب سنة 1901.",
+    "fr": "Le poète français Sully Prudhomme a reçu le premier Nobel de littérature en 1901.",
+    "en": "The French poet Sully Prudhomme won the first Nobel Prize in Literature in 1901."
+   }
+  },
+  {
+   "q": {
+    "ar": "من رسم «بورتريه أرنولفيني» سنة 1434؟",
+    "fr": "Qui a peint le « Portrait des époux Arnolfini » en 1434 ?",
+    "en": "Who painted the \"Arnolfini Portrait\" in 1434?"
+   },
+   "options": [
+    {
+     "ar": "يان فان آيك",
+     "fr": "Jan van Eyck",
+     "en": "Jan van Eyck"
+    },
+    {
+     "ar": "روخير فان دير فايدن",
+     "fr": "Rogier van der Weyden",
+     "en": "Rogier van der Weyden"
+    },
+    {
+     "ar": "هانس ميملينغ",
+     "fr": "Hans Memling",
+     "en": "Hans Memling"
+    },
+    {
+     "ar": "روبرت كامبين",
+     "fr": "Robert Campin",
+     "en": "Robert Campin"
+    }
+   ],
+   "answer": 0,
+   "explanation": {
+    "ar": "وقّع يان فان آيك اللوحة على الجدار الخلفي بعبارة «كان يان فان آيك هنا».",
+    "fr": "Jan van Eyck a signé le tableau sur le mur du fond : « Jan van Eyck fut ici ».",
+    "en": "Jan van Eyck signed the painting on the back wall: \"Jan van Eyck was here\"."
+   }
+  },
+  {
+   "q": {
+    "ar": "من ألّف أوبرا «فوتسيك» (Wozzeck)؟",
+    "fr": "Qui a composé l'opéra « Wozzeck » ?",
+    "en": "Who composed the opera \"Wozzeck\"?"
+   },
+   "options": [
+    {
+     "ar": "أرنولد شونبرغ",
+     "fr": "Arnold Schönberg",
+     "en": "Arnold Schoenberg"
+    },
+    {
+     "ar": "أنتون فيبرن",
+     "fr": "Anton Webern",
+     "en": "Anton Webern"
+    },
+    {
+     "ar": "ألبان بيرغ",
+     "fr": "Alban Berg",
+     "en": "Alban Berg"
+    },
+    {
+     "ar": "بول هيندميث",
+     "fr": "Paul Hindemith",
+     "en": "Paul Hindemith"
+    }
+   ],
+   "answer": 2,
+   "explanation": {
+    "ar": "عُرضت «فوتسيك» لألبان بيرغ أول مرة في برلين سنة 1925.",
+    "fr": "« Wozzeck » d'Alban Berg a été créé à Berlin en 1925.",
+    "en": "Alban Berg's \"Wozzeck\" premiered in Berlin in 1925."
+   }
+  },
+  {
+   "q": {
+    "ar": "من أخرج الفيلم السوفياتي الصامت «رجل مع كاميرا سينمائية» سنة 1929؟",
+    "fr": "Qui a réalisé le film muet soviétique « L'Homme à la caméra » en 1929 ?",
+    "en": "Who directed the Soviet silent film \"Man with a Movie Camera\" in 1929?"
+   },
+   "options": [
+    {
+     "ar": "سيرغي آيزنشتاين",
+     "fr": "Sergueï Eisenstein",
+     "en": "Sergei Eisenstein"
+    },
+    {
+     "ar": "دزيغا فيرتوف",
+     "fr": "Dziga Vertov",
+     "en": "Dziga Vertov"
+    },
+    {
+     "ar": "فسيفولود بودوفكين",
+     "fr": "Vsevolod Poudovkine",
+     "en": "Vsevolod Pudovkin"
+    },
+    {
+     "ar": "ألكسندر دوفجينكو",
+     "fr": "Alexandre Dovjenko",
+     "en": "Alexander Dovzhenko"
+    }
+   ],
+   "answer": 1,
+   "explanation": {
+    "ar": "فيلم دزيغا فيرتوف وثائقي تجريبي بلا حبكة ولا عناوين داخلية.",
+    "fr": "Le film de Dziga Vertov est un documentaire expérimental sans intrigue ni intertitres.",
+    "en": "Dziga Vertov's film is an experimental documentary with no plot and no intertitles."
+   }
+  },
+  {
+   "q": {
+    "ar": "من كتب الرواية المكسيكية «بيدرو بارامو»؟",
+    "fr": "Qui a écrit le roman mexicain « Pedro Páramo » ?",
+    "en": "Who wrote the Mexican novel \"Pedro Páramo\"?"
+   },
+   "options": [
+    {
+     "ar": "كارلوس فوينتس",
+     "fr": "Carlos Fuentes",
+     "en": "Carlos Fuentes"
+    },
+    {
+     "ar": "أوكتافيو باث",
+     "fr": "Octavio Paz",
+     "en": "Octavio Paz"
+    },
+    {
+     "ar": "خوان خوسيه أريولا",
+     "fr": "Juan José Arreola",
+     "en": "Juan José Arreola"
+    },
+    {
+     "ar": "خوان رولفو",
+     "fr": "Juan Rulfo",
+     "en": "Juan Rulfo"
+    }
+   ],
+   "answer": 3,
+   "explanation": {
+    "ar": "نشر خوان رولفو «بيدرو بارامو» سنة 1955، وهي من روائع الأدب المكسيكي.",
+    "fr": "Juan Rulfo a publié « Pedro Páramo » en 1955, chef-d'œuvre de la littérature mexicaine.",
+    "en": "Juan Rulfo published \"Pedro Páramo\" in 1955, a masterpiece of Mexican literature."
+   }
+  },
+  {
+   "q": {
+    "ar": "أي لغة مشهورة بأصوات النقر (الكليك) في نطقها؟",
+    "fr": "Quelle langue est célèbre pour ses consonnes à clics ?",
+    "en": "Which language is famous for its click consonants?"
+   },
+   "options": [
+    {
+     "ar": "الويلزية",
+     "fr": "Le gallois",
+     "en": "Welsh"
+    },
+    {
+     "ar": "الفنلندية",
+     "fr": "Le finnois",
+     "en": "Finnish"
+    },
+    {
+     "ar": "الخوسا",
+     "fr": "Le xhosa",
+     "en": "Xhosa"
+    },
+    {
+     "ar": "اليابانية",
+     "fr": "Le japonais",
+     "en": "Japanese"
+    }
+   ],
+   "answer": 2,
+   "explanation": {
+    "ar": "لغة الخوسا في جنوب أفريقيا تضم ثلاثة أنواع من أصوات النقر.",
+    "fr": "Le xhosa, parlé en Afrique du Sud, possède trois types de clics.",
+    "en": "Xhosa, spoken in South Africa, has three types of click consonants."
+   }
+  },
+  {
+   "q": {
+    "ar": "من صمّم «المحرك التحليلي»، أول تصميم لحاسوب قابل للبرمجة؟",
+    "fr": "Qui a conçu la « machine analytique », premier projet d'ordinateur programmable ?",
+    "en": "Who designed the Analytical Engine, the first design for a programmable computer?"
+   },
+   "options": [
+    {
+     "ar": "آلان تورينغ",
+     "fr": "Alan Turing",
+     "en": "Alan Turing"
+    },
+    {
+     "ar": "بليز باسكال",
+     "fr": "Blaise Pascal",
+     "en": "Blaise Pascal"
+    },
+    {
+     "ar": "غوتفريد لايبنتز",
+     "fr": "Gottfried Leibniz",
+     "en": "Gottfried Leibniz"
+    },
+    {
+     "ar": "تشارلز باباج",
+     "fr": "Charles Babbage",
+     "en": "Charles Babbage"
+    }
+   ],
+   "answer": 3,
+   "explanation": {
+    "ar": "صمّم تشارلز باباج المحرك التحليلي في القرن التاسع عشر ولم يُبنَ كاملًا في حياته.",
+    "fr": "Charles Babbage a conçu la machine analytique au XIXe siècle ; elle ne fut pas achevée de son vivant.",
+    "en": "Charles Babbage designed the Analytical Engine in the 19th century; it was never completed in his lifetime."
+   }
+  },
+  {
+   "q": {
+    "ar": "ما الغاروم الذي كان الرومان القدامى يضيفونه إلى أطعمتهم؟",
+    "fr": "Qu'était le garum que les Romains ajoutaient à leurs plats ?",
+    "en": "What was the garum that ancient Romans added to their food?"
+   },
+   "options": [
+    {
+     "ar": "صلصة سمك مخمّرة",
+     "fr": "Une sauce de poisson fermenté",
+     "en": "A fermented fish sauce"
+    },
+    {
+     "ar": "معجون زيتون",
+     "fr": "Une pâte d'olives",
+     "en": "An olive paste"
+    },
+    {
+     "ar": "عصير عنب مركز",
+     "fr": "Un moût de raisin concentré",
+     "en": "Concentrated grape must"
+    },
+    {
+     "ar": "نبيذ بالعسل",
+     "fr": "Un vin au miel",
+     "en": "A honey wine"
+    }
+   ],
+   "answer": 0,
+   "explanation": {
+    "ar": "الغاروم صلصة مالحة من أحشاء السمك المخمّرة، وكان أساسيًا في المطبخ الروماني.",
+    "fr": "Le garum était une sauce salée d'entrailles de poisson fermentées, essentielle à la cuisine romaine.",
+    "en": "Garum was a salty sauce of fermented fish innards, essential to Roman cooking."
+   }
+  },
+  {
+   "q": {
+    "ar": "من كتب «فوشيكادن»، أقدم رسالة نظرية في مسرح النو الياباني؟",
+    "fr": "Qui a écrit le « Fūshikaden », plus ancien traité théorique du théâtre nô ?",
+    "en": "Who wrote the \"Fūshikaden\", the oldest theoretical treatise on Japanese Noh theatre?"
+   },
+   "options": [
+    {
+     "ar": "كانامي موتوكيو",
+     "fr": "Kan'ami Motokiyo",
+     "en": "Kan'ami Motokiyo"
+    },
+    {
+     "ar": "زيامي موتوكيو",
+     "fr": "Zeami Motokiyo",
+     "en": "Zeami Motokiyo"
+    },
+    {
+     "ar": "تشيكاماسو مونزايمون",
+     "fr": "Chikamatsu Monzaemon",
+     "en": "Chikamatsu Monzaemon"
+    },
+    {
+     "ar": "ماتسوو باشو",
+     "fr": "Matsuo Bashō",
+     "en": "Matsuo Bashō"
+    }
+   ],
+   "answer": 1,
+   "explanation": {
+    "ar": "كتب زيامي، ابن كانامي، «فوشيكادن» في بداية القرن الخامس عشر.",
+    "fr": "Zeami, fils de Kan'ami, a écrit le « Fūshikaden » au début du XVe siècle.",
+    "en": "Zeami, son of Kan'ami, wrote the \"Fūshikaden\" in the early 15th century."
+   }
+  },
+  {
+   "q": {
+    "ar": "أي آلة موسيقية إلكترونية تُعزف دون لمسها أبدًا؟",
+    "fr": "Quel instrument de musique électronique se joue sans jamais le toucher ?",
+    "en": "Which electronic musical instrument is played without ever touching it?"
+   },
+   "options": [
+    {
+     "ar": "أوند مارتينو",
+     "fr": "Les ondes Martenot",
+     "en": "The ondes Martenot"
+    },
+    {
+     "ar": "الثريمين",
+     "fr": "Le thérémine",
+     "en": "The theremin"
+    },
+    {
+     "ar": "الهارمونيكا الزجاجية",
+     "fr": "L'harmonica de verre",
+     "en": "The glass harmonica"
+    },
+    {
+     "ar": "المنشار الموسيقي",
+     "fr": "La scie musicale",
+     "en": "The musical saw"
+    }
+   ],
+   "answer": 1,
+   "explanation": {
+    "ar": "يتحكم عازف الثريمين في النغمة وقوة الصوت بتحريك يديه قرب هوائيين دون لمس.",
+    "fr": "Le théréministe contrôle la hauteur et le volume en bougeant les mains près de deux antennes, sans contact.",
+    "en": "A theremin player controls pitch and volume by moving their hands near two antennas, without contact."
+   }
+  },
+  {
+   "q": {
+    "ar": "اسم حركة «الوحشية» (الفوفية) في الرسم جاء من وصف ناقد للرسامين بأنهم «وحوش». من هو؟",
+    "fr": "Le nom du fauvisme vient d'un critique qui a qualifié les peintres de « fauves ». Lequel ?",
+    "en": "The name Fauvism came from a critic calling the painters \"wild beasts\". Who was he?"
+   },
+   "options": [
+    {
+     "ar": "لوي فوكسيل",
+     "fr": "Louis Vauxcelles",
+     "en": "Louis Vauxcelles"
+    },
+    {
+     "ar": "شارل بودلير",
+     "fr": "Charles Baudelaire",
+     "en": "Charles Baudelaire"
+    },
+    {
+     "ar": "غيوم أبولينير",
+     "fr": "Guillaume Apollinaire",
+     "en": "Guillaume Apollinaire"
+    },
+    {
+     "ar": "أندريه بريتون",
+     "fr": "André Breton",
+     "en": "André Breton"
+    }
+   ],
+   "answer": 0,
+   "explanation": {
+    "ar": "وصف لوي فوكسيل معرض 1905 بأن الرسامين «وحوش» (fauves) فالتصق الاسم بالحركة.",
+    "fr": "Louis Vauxcelles a traité les peintres du Salon de 1905 de « fauves », et le nom est resté.",
+    "en": "Louis Vauxcelles called the painters at the 1905 exhibition \"fauves\" (wild beasts), and the name stuck."
+   }
+  },
+  {
+   "q": {
+    "ar": "في رواية بروست «البحث عن الزمن المفقود»، في ماذا غمس الراوي كعكة المادلين فعادت إليه الذكريات؟",
+    "fr": "Dans « À la recherche du temps perdu » de Proust, dans quoi le narrateur trempe-t-il sa madeleine, ce qui réveille ses souvenirs ?",
+    "en": "In Proust's \"In Search of Lost Time\", what does the narrator dip his madeleine into, awakening his memories?"
+   },
+   "options": [
+    {
+     "ar": "القهوة",
+     "fr": "Du café",
+     "en": "Coffee"
+    },
+    {
+     "ar": "النبيذ الأحمر",
+     "fr": "Du vin rouge",
+     "en": "Red wine"
+    },
+    {
+     "ar": "الحليب الساخن",
+     "fr": "Du lait chaud",
+     "en": "Hot milk"
+    },
+    {
+     "ar": "شاي زهر الزيزفون",
+     "fr": "Une infusion de tilleul",
+     "en": "Linden-blossom tea"
+    }
+   ],
+   "answer": 3,
+   "explanation": {
+    "ar": "طعم المادلين المغموسة في شاي الزيزفون أيقظ ذكريات طفولة الراوي في كومبريه.",
+    "fr": "Le goût de la madeleine trempée dans le tilleul réveille les souvenirs d'enfance du narrateur à Combray.",
+    "en": "The taste of the madeleine dipped in linden tea awakens the narrator's childhood memories of Combray."
+   }
+  },
+  {
+   "q": {
+    "ar": "من أخرج فيلم «سارقو الدراجات» سنة 1948، رمز الواقعية الجديدة الإيطالية؟",
+    "fr": "Qui a réalisé « Le Voleur de bicyclette » (1948), emblème du néoréalisme italien ?",
+    "en": "Who directed \"Bicycle Thieves\" (1948), an emblem of Italian neorealism?"
+   },
+   "options": [
+    {
+     "ar": "روبرتو روسيليني",
+     "fr": "Roberto Rossellini",
+     "en": "Roberto Rossellini"
+    },
+    {
+     "ar": "لوكينو فيسكونتي",
+     "fr": "Luchino Visconti",
+     "en": "Luchino Visconti"
+    },
+    {
+     "ar": "فيتوريو دي سيكا",
+     "fr": "Vittorio De Sica",
+     "en": "Vittorio De Sica"
+    },
+    {
+     "ar": "جوزيبي دي سانتيس",
+     "fr": "Giuseppe De Santis",
+     "en": "Giuseppe De Santis"
+    }
+   ],
+   "answer": 2,
+   "explanation": {
+    "ar": "أخرج فيتوريو دي سيكا الفيلم بممثلين غير محترفين في شوارع روما.",
+    "fr": "Vittorio De Sica a tourné le film avec des acteurs non professionnels dans les rues de Rome.",
+    "en": "Vittorio De Sica shot the film with non-professional actors on the streets of Rome."
+   }
+  },
+  {
+   "q": {
+    "ar": "المفتاح الموسيقي «صول» يُعرف أيضًا بمفتاح أي حرف؟",
+    "fr": "La clé de sol est aussi appelée clé de quelle lettre ?",
+    "en": "The treble clef is also known as the clef of which letter?"
+   },
+   "options": [
+    {
+     "ar": "G",
+     "fr": "G",
+     "en": "G"
+    },
+    {
+     "ar": "F",
+     "fr": "F",
+     "en": "F"
+    },
+    {
+     "ar": "C",
+     "fr": "C",
+     "en": "C"
+    },
+    {
+     "ar": "D",
+     "fr": "D",
+     "en": "D"
+    }
+   ],
+   "answer": 0,
+   "explanation": {
+    "ar": "مفتاح الصول هو مفتاح G، لأن لولبه يحيط بسطر النغمة صول (G).",
+    "fr": "La clé de sol est la clé de G, car sa spirale entoure la ligne du sol (G).",
+    "en": "The treble clef is the G clef, because its spiral wraps around the G line."
+   }
+  },
+  {
+   "q": {
+    "ar": "كلمة «روبوت» ظهرت أول مرة في مسرحية «R.U.R.» سنة 1920. من مؤلفها؟",
+    "fr": "Le mot « robot » est apparu pour la première fois dans la pièce « R.U.R. » en 1920. Qui en est l'auteur ?",
+    "en": "The word \"robot\" first appeared in the 1920 play \"R.U.R.\". Who wrote it?"
+   },
+   "options": [
+    {
+     "ar": "ياروسلاف هاشيك",
+     "fr": "Jaroslav Hašek",
+     "en": "Jaroslav Hašek"
+    },
+    {
+     "ar": "فرانتس كافكا",
+     "fr": "Franz Kafka",
+     "en": "Franz Kafka"
+    },
+    {
+     "ar": "ميلان كونديرا",
+     "fr": "Milan Kundera",
+     "en": "Milan Kundera"
+    },
+    {
+     "ar": "كاريل تشابيك",
+     "fr": "Karel Čapek",
+     "en": "Karel Čapek"
+    }
+   ],
+   "answer": 3,
+   "explanation": {
+    "ar": "المسرحية للتشيكي كاريل تشابيك، وكلمة روبوت من «روبوتا» أي العمل القسري.",
+    "fr": "La pièce est du Tchèque Karel Čapek ; « robot » vient de « robota », le travail forcé.",
+    "en": "The play is by the Czech Karel Čapek; \"robot\" comes from \"robota\", forced labour."
+   }
+  },
+  {
+   "q": {
+    "ar": "من اخترع شفرة الحلاقة الآمنة ذات الشفرات القابلة للتبديل؟",
+    "fr": "Qui a inventé le rasoir de sûreté à lames jetables ?",
+    "en": "Who invented the safety razor with disposable blades?"
+   },
+   "options": [
+    {
+     "ar": "جاكوب شيك",
+     "fr": "Jacob Schick",
+     "en": "Jacob Schick"
+    },
+    {
+     "ar": "كينغ كامب جيليت",
+     "fr": "King Camp Gillette",
+     "en": "King Camp Gillette"
+    },
+    {
+     "ar": "توماس ويلكنسون",
+     "fr": "Thomas Wilkinson",
+     "en": "Thomas Wilkinson"
+    },
+    {
+     "ar": "مارسيل بيك",
+     "fr": "Marcel Bich",
+     "en": "Marcel Bich"
+    }
+   ],
+   "answer": 1,
+   "explanation": {
+    "ar": "طرح كينغ كامب جيليت شفرته الآمنة في السوق سنة 1903.",
+    "fr": "King Camp Gillette a lancé son rasoir de sûreté sur le marché en 1903.",
+    "en": "King Camp Gillette launched his safety razor on the market in 1903."
+   }
+  },
+  {
+   "q": {
+    "ar": "من اكتشف مذاق «الأومامي» وسمّاه سنة 1908؟",
+    "fr": "Qui a découvert et nommé le goût « umami » en 1908 ?",
+    "en": "Who discovered and named the \"umami\" taste in 1908?"
+   },
+   "options": [
+    {
+     "ar": "بريا سافاران",
+     "fr": "Brillat-Savarin",
+     "en": "Brillat-Savarin"
+    },
+    {
+     "ar": "أوغوست إسكوفييه",
+     "fr": "Auguste Escoffier",
+     "en": "Auguste Escoffier"
+    },
+    {
+     "ar": "كيكوناي إيكيدا",
+     "fr": "Kikunae Ikeda",
+     "en": "Kikunae Ikeda"
+    },
+    {
+     "ar": "أنطونين كاريم",
+     "fr": "Antonin Carême",
+     "en": "Antonin Carême"
+    }
+   ],
+   "answer": 2,
+   "explanation": {
+    "ar": "عزل الكيميائي الياباني كيكوناي إيكيدا الغلوتامات من الكومبو وسمّى المذاق أومامي.",
+    "fr": "Le chimiste japonais Kikunae Ikeda a isolé le glutamate du kombu et nommé ce goût umami.",
+    "en": "The Japanese chemist Kikunae Ikeda isolated glutamate from kombu and named the taste umami."
+   }
+  },
+  {
+   "q": {
+    "ar": "ما الكتب التي تُسمى «إنكونابولا» (incunabula)؟",
+    "fr": "Quels livres appelle-t-on des « incunables » ?",
+    "en": "Which books are called \"incunabula\"?"
+   },
+   "options": [
+    {
+     "ar": "الكتب المطبوعة قبل سنة 1401",
+     "fr": "Les livres imprimés avant 1401",
+     "en": "Books printed before 1401"
+    },
+    {
+     "ar": "المخطوطات اليدوية قبل الطباعة",
+     "fr": "Les manuscrits écrits à la main avant l'imprimerie",
+     "en": "Handwritten manuscripts from before printing"
+    },
+    {
+     "ar": "الكتب المطبوعة قبل سنة 1501",
+     "fr": "Les livres imprimés avant 1501",
+     "en": "Books printed before 1501"
+    },
+    {
+     "ar": "الكتب المطبوعة باللاتينية فقط",
+     "fr": "Les livres imprimés uniquement en latin",
+     "en": "Books printed only in Latin"
+    }
+   ],
+   "answer": 2,
+   "explanation": {
+    "ar": "الإنكونابولا كتب طُبعت في أوروبا قبل سنة 1501، في «مهد» الطباعة.",
+    "fr": "Les incunables sont les livres imprimés en Europe avant 1501, au « berceau » de l'imprimerie.",
+    "en": "Incunabula are books printed in Europe before 1501, in the \"cradle\" of printing."
+   }
+  },
+  {
+   "q": {
+    "ar": "من ألّف أوبرا «بيلياس وميليزاند»؟",
+    "fr": "Qui a composé l'opéra « Pelléas et Mélisande » ?",
+    "en": "Who composed the opera \"Pelléas et Mélisande\"?"
+   },
+   "options": [
+    {
+     "ar": "موريس رافيل",
+     "fr": "Maurice Ravel",
+     "en": "Maurice Ravel"
+    },
+    {
+     "ar": "كلود ديبوسي",
+     "fr": "Claude Debussy",
+     "en": "Claude Debussy"
+    },
+    {
+     "ar": "غابرييل فوريه",
+     "fr": "Gabriel Fauré",
+     "en": "Gabriel Fauré"
+    },
+    {
+     "ar": "بول دوكاس",
+     "fr": "Paul Dukas",
+     "en": "Paul Dukas"
+    }
+   ],
+   "answer": 1,
+   "explanation": {
+    "ar": "عُرضت أوبرا ديبوسي الوحيدة المكتملة سنة 1902 عن مسرحية ميترلينك.",
+    "fr": "L'unique opéra achevé de Debussy, d'après Maeterlinck, a été créé en 1902.",
+    "en": "Debussy's only completed opera, after Maeterlinck's play, premiered in 1902."
+   }
+  },
+  {
+   "q": {
+    "ar": "ما أول كتاب طُبع باللغة الإنجليزية؟",
+    "fr": "Quel fut le premier livre imprimé en anglais ?",
+    "en": "What was the first book printed in English?"
+   },
+   "options": [
+    {
+     "ar": "حكايات كانتربري لتشوسر",
+     "fr": "Les Contes de Canterbury de Chaucer",
+     "en": "Chaucer's Canterbury Tales"
+    },
+    {
+     "ar": "موت آرثر لمالوري",
+     "fr": "Le Morte d'Arthur de Malory",
+     "en": "Malory's Le Morte d'Arthur"
+    },
+    {
+     "ar": "إنجيل ويكليف",
+     "fr": "La Bible de Wycliffe",
+     "en": "The Wycliffe Bible"
+    },
+    {
+     "ar": "مجموعة تواريخ طروادة لكاكستون",
+     "fr": "Le Recueil des histoires de Troie de Caxton",
+     "en": "Caxton's Recuyell of the Histories of Troy"
+    }
+   ],
+   "answer": 3,
+   "explanation": {
+    "ar": "طبع ويليام كاكستون «مجموعة تواريخ طروادة» في بروج حوالي سنة 1473.",
+    "fr": "William Caxton a imprimé le « Recueil des histoires de Troie » à Bruges vers 1473.",
+    "en": "William Caxton printed the \"Recuyell of the Histories of Troy\" in Bruges around 1473."
+   }
+  },
+  {
+   "q": {
+    "ar": "إلى من أهدى ت. س. إليوت قصيدته «الأرض اليباب» واصفًا إياه بـ«الحرفي الأفضل»؟",
+    "fr": "À qui T. S. Eliot a-t-il dédié « La Terre vaine », le qualifiant de « meilleur artisan » ?",
+    "en": "To whom did T. S. Eliot dedicate \"The Waste Land\", calling him \"the better craftsman\"?"
+   },
+   "options": [
+    {
+     "ar": "عزرا باوند",
+     "fr": "Ezra Pound",
+     "en": "Ezra Pound"
+    },
+    {
+     "ar": "ويليام بتلر ييتس",
+     "fr": "William Butler Yeats",
+     "en": "William Butler Yeats"
+    },
+    {
+     "ar": "جيمس جويس",
+     "fr": "James Joyce",
+     "en": "James Joyce"
+    },
+    {
+     "ar": "فيرجينيا وولف",
+     "fr": "Virginia Woolf",
+     "en": "Virginia Woolf"
+    }
+   ],
+   "answer": 0,
+   "explanation": {
+    "ar": "حرّر عزرا باوند القصيدة واختصرها كثيرًا قبل نشرها سنة 1922.",
+    "fr": "Ezra Pound avait édité et fortement raccourci le poème avant sa publication en 1922.",
+    "en": "Ezra Pound had edited and heavily cut the poem before its publication in 1922."
+   }
+  }
+ ]
+}

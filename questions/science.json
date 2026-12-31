@@ -1,1 +1,3505 @@
-{"category":"science","questions":[{"answer":1,"explanation":{"ar":"عطارد هو أقرب كوكب إلى الشمس في المجموعة الشمسية.","en":"Mercury is the planet closest to the Sun in the solar system.","fr":"Mercure est la planète la plus proche du Soleil dans le système solaire."},"options":[{"ar":"الزهرة","en":"Venus","fr":"Vénus"},{"ar":"عطارد","en":"Mercury","fr":"Mercure"},{"ar":"الأرض","en":"Earth","fr":"La Terre"},{"ar":"المريخ","en":"Mars","fr":"Mars"}],"q":{"ar":"ما هو أقرب كوكب إلى الشمس؟","en":"Which planet is closest to the Sun?","fr":"Quelle est la planète la plus proche du Soleil ?"}},{"answer":2,"explanation":{"ar":"يتكوّن جزيء الماء من ذرّتي هيدروجين وذرّة أكسجين واحدة.","en":"A water molecule consists of two hydrogen atoms and one oxygen atom.","fr":"Une molécule d'eau est composée de deux atomes d'hydrogène et d'un atome d'oxygène."},"options":[{"ar":"CO₂","en":"CO₂","fr":"CO₂"},{"ar":"O₂","en":"O₂","fr":"O₂"},{"ar":"H₂O","en":"H₂O","fr":"H₂O"},{"ar":"NaCl","en":"NaCl","fr":"NaCl"}],"q":{"ar":"ما هي الصيغة الكيميائية للماء؟","en":"What is the chemical formula of water?","fr":"Quelle est la formule chimique de l'eau ?"}},{"answer":0,"explanation":{"ar":"القلب عضلة تضخّ الدم إلى جميع أنحاء الجسم عبر الأوعية الدموية.","en":"The heart is a muscle that pumps blood throughout the body through blood vessels.","fr":"Le cœur est un muscle qui pompe le sang dans tout le corps par les vaisseaux sanguins."},"options":[{"ar":"القلب","en":"The heart","fr":"Le cœur"},{"ar":"الكبد","en":"The liver","fr":"Le foie"},{"ar":"الرئة","en":"The lung","fr":"Le poumon"},{"ar":"الكلية","en":"The kidney","fr":"Le rein"}],"q":{"ar":"ما هو العضو الذي يضخّ الدم في جسم الإنسان؟","en":"Which organ pumps blood through the human body?","fr":"Quel organe pompe le sang dans le corps humain ?"}},{"answer":3,"explanation":{"ar":"تمتصّ النباتات ثاني أكسيد الكربون وتستعمله في عملية التركيب الضوئي.","en":"Plants absorb carbon dioxide and use it in photosynthesis.","fr":"Les plantes absorbent le dioxyde de carbone et l'utilisent lors de la photosynthèse."},"options":[{"ar":"الأكسجين","en":"Oxygen","fr":"L'oxygène"},{"ar":"النيتروجين","en":"Nitrogen","fr":"L'azote"},{"ar":"الهيدروجين","en":"Hydrogen","fr":"L'hydrogène"},{"ar":"ثاني أكسيد الكربون","en":"Carbon dioxide","fr":"Le dioxyde de carbone"}],"q":{"ar":"ما هو الغاز الذي تمتصّه النباتات من الهواء لصنع غذائها؟","en":"Which gas do plants absorb from the air to make their food?","fr":"Quel gaz les plantes absorbent-elles de l'air pour fabriquer leur nourriture ?"}},{"answer":1,"explanation":{"ar":"للعنكبوت ثماني أرجل، وهو ما يميّزه عن الحشرات ذات الأرجل الست.","en":"A spider has eight legs, which distinguishes it from insects, which have six.","fr":"L'araignée possède huit pattes, ce qui la distingue des insectes qui en ont six."},"options":[{"ar":"6 أرجل","en":"6 legs","fr":"6 pattes"},{"ar":"8 أرجل","en":"8 legs","fr":"8 pattes"},{"ar":"10 أرجل","en":"10 legs","fr":"10 pattes"},{"ar":"4 أرجل","en":"4 legs","fr":"4 pattes"}],"q":{"ar":"كم عدد أرجل العنكبوت؟","en":"How many legs does a spider have?","fr":"Combien de pattes possède une araignée ?"}},{"answer":3,"explanation":{"ar":"تُقاس درجة الحرارة عادة بالدرجة المئوية في النظام المتري الشائع.","en":"Temperature is commonly measured in degrees Celsius in the metric system.","fr":"La température se mesure couramment en degrés Celsius dans le système métrique."},"options":[{"ar":"المتر","en":"The metre","fr":"Le mètre"},{"ar":"اللتر","en":"The litre","fr":"Le litre"},{"ar":"الكيلوغرام","en":"The kilogram","fr":"Le kilogramme"},{"ar":"الدرجة المئوية","en":"The degree Celsius","fr":"Le degré Celsius"}],"q":{"ar":"ما هي وحدة قياس درجة الحرارة في النظام المتري الشائع؟","en":"What is the common metric unit for measuring temperature?","fr":"Quelle est l'unité de mesure de la température dans le système métrique courant ?"}},{"answer":2,"explanation":{"ar":"المشتري هو أكبر كواكب المجموعة الشمسية حجمًا وكتلة.","en":"Jupiter is the largest planet in the solar system in both size and mass.","fr":"Jupiter est la plus grande planète du système solaire en taille et en masse."},"options":[{"ar":"زحل","en":"Saturn","fr":"Saturne"},{"ar":"نبتون","en":"Neptune","fr":"Neptune"},{"ar":"المشتري","en":"Jupiter","fr":"Jupiter"},{"ar":"الأرض","en":"Earth","fr":"La Terre"}],"q":{"ar":"ما هو أكبر كوكب في المجموعة الشمسية؟","en":"Which is the largest planet in the solar system?","fr":"Quelle est la plus grande planète du système solaire ?"}},{"answer":3,"explanation":{"ar":"الرمز الكيميائي للذهب هو Au، وهو مشتق من اسمه اللاتيني Aurum.","en":"The chemical symbol for gold is Au, derived from its Latin name Aurum.","fr":"Le symbole chimique de l'or est Au, dérivé de son nom latin Aurum."},"options":[{"ar":"Ag","en":"Ag","fr":"Ag"},{"ar":"Fe","en":"Fe","fr":"Fe"},{"ar":"Pb","en":"Pb","fr":"Pb"},{"ar":"Au","en":"Au","fr":"Au"}],"q":{"ar":"ما هو الرمز الكيميائي للذهب؟","en":"What is the chemical symbol for gold?","fr":"Quel est le symbole chimique de l'or ?"}},{"answer":0,"explanation":{"ar":"جاذبية الشمس تجذب الكواكب نحوها وتُبقيها في مداراتها.","en":"The Sun's gravity attracts the planets and keeps them in their orbits.","fr":"La gravité du Soleil attire les planètes et les maintient sur leur orbite."},"options":[{"ar":"الجاذبية","en":"Gravity","fr":"La gravité"},{"ar":"المغناطيسية","en":"Magnetism","fr":"Le magnétisme"},{"ar":"الاحتكاك","en":"Friction","fr":"Le frottement"},{"ar":"الكهرباء الساكنة","en":"Static electricity","fr":"L'électricité statique"}],"q":{"ar":"ما هي القوة التي تُبقي الكواكب في مداراتها حول الشمس؟","en":"Which force keeps the planets in orbit around the Sun?","fr":"Quelle force maintient les planètes sur leur orbite autour du Soleil ?"}},{"answer":1,"explanation":{"ar":"تنتج الميتوكوندريا معظم طاقة الخلية على شكل جزيئات ATP.","en":"The mitochondrion produces most of the cell's energy in the form of ATP molecules.","fr":"La mitochondrie produit la majeure partie de l'énergie de la cellule sous forme de molécules d'ATP."},"options":[{"ar":"النواة","en":"The nucleus","fr":"Le noyau"},{"ar":"الميتوكوندريا","en":"The mitochondrion","fr":"La mitochondrie"},{"ar":"الغشاء الخلوي","en":"The cell membrane","fr":"La membrane cellulaire"},{"ar":"الريبوسوم","en":"The ribosome","fr":"Le ribosome"}],"q":{"ar":"ما هو الجزء من الخلية الذي ينتج معظم طاقتها؟","en":"Which part of the cell produces most of its energy?","fr":"Quelle partie de la cellule produit la majeure partie de son énergie ?"}},{"answer":3,"explanation":{"ar":"ينتقل الضوء في الفراغ بسرعة تقارب 300,000 كيلومتر في الثانية.","en":"Light travels in a vacuum at about 300,000 kilometres per second.","fr":"La lumière se déplace dans le vide à environ 300 000 kilomètres par seconde."},"options":[{"ar":"300 كيلومتر في الثانية","en":"300 kilometres per second","fr":"300 kilomètres par seconde"},{"ar":"3,000 كيلومتر في الثانية","en":"3,000 kilometres per second","fr":"3 000 kilomètres par seconde"},{"ar":"30,000 كيلومتر في الثانية","en":"30,000 kilometres per second","fr":"30 000 kilomètres par seconde"},{"ar":"300,000 كيلومتر في الثانية","en":"300,000 kilometres per second","fr":"300 000 kilomètres par seconde"}],"q":{"ar":"ما هي سرعة الضوء في الفراغ تقريبًا؟","en":"What is the approximate speed of light in a vacuum?","fr":"Quelle est approximativement la vitesse de la lumière dans le vide ?"}},{"answer":1,"explanation":{"ar":"المحلول المتعادل له أس هيدروجيني يساوي 7، مثل الماء النقي.","en":"A neutral solution has a pH of 7, like pure water.","fr":"Une solution neutre a un pH égal à 7, comme l'eau pure."},"options":[{"ar":"0","en":"0","fr":"0"},{"ar":"7","en":"7","fr":"7"},{"ar":"14","en":"14","fr":"14"},{"ar":"1","en":"1","fr":"1"}],"q":{"ar":"ما هي قيمة الأس الهيدروجيني pH للمحلول المتعادل؟","en":"What is the pH value of a neutral solution?","fr":"Quelle est la valeur du pH d'une solution neutre ?"}},{"answer":2,"explanation":{"ar":"يرتبط الهيموغلوبين بالأكسجين في الرئتين وينقله إلى أنسجة الجسم.","en":"Haemoglobin binds to oxygen in the lungs and carries it to the body's tissues.","fr":"L'hémoglobine se lie à l'oxygène dans les poumons et le transporte vers les tissus du corps."},"options":[{"ar":"الأنسولين","en":"Insulin","fr":"L'insuline"},{"ar":"الكولاجين","en":"Collagen","fr":"Le collagène"},{"ar":"الهيموغلوبين","en":"Haemoglobin","fr":"L'hémoglobine"},{"ar":"الأدرينالين","en":"Adrenaline","fr":"L'adrénaline"}],"q":{"ar":"ما هي المادة الموجودة في كريات الدم الحمراء وتنقل الأكسجين؟","en":"Which substance in red blood cells carries oxygen?","fr":"Quelle substance présente dans les globules rouges transporte l'oxygène ?"}},{"answer":3,"explanation":{"ar":"ينتج الجلد فيتامين D عند تعرّضه للأشعة فوق البنفسجية من الشمس.","en":"The skin produces vitamin D when exposed to ultraviolet rays from the Sun.","fr":"La peau produit de la vitamine D lorsqu'elle est exposée aux rayons ultraviolets du soleil."},"options":[{"ar":"فيتامين C","en":"Vitamin C","fr":"La vitamine C"},{"ar":"فيتامين B12","en":"Vitamin B12","fr":"La vitamine B12"},{"ar":"فيتامين A","en":"Vitamin A","fr":"La vitamine A"},{"ar":"فيتامين D","en":"Vitamin D","fr":"La vitamine D"}],"q":{"ar":"ما هو الفيتامين الذي ينتجه جلد الإنسان عند تعرّضه لأشعة الشمس؟","en":"Which vitamin does human skin produce when exposed to sunlight?","fr":"Quelle vitamine la peau humaine produit-elle lorsqu'elle est exposée au soleil ?"}},{"answer":2,"explanation":{"ar":"الهيدروجين هو أبسط العناصر وأكثرها وفرة في الكون.","en":"Hydrogen is the simplest element and the most abundant in the universe.","fr":"L'hydrogène est l'élément le plus simple et le plus abondant dans l'univers."},"options":[{"ar":"الأكسجين","en":"Oxygen","fr":"L'oxygène"},{"ar":"الكربون","en":"Carbon","fr":"Le carbone"},{"ar":"الهيدروجين","en":"Hydrogen","fr":"L'hydrogène"},{"ar":"الحديد","en":"Iron","fr":"Le fer"}],"q":{"ar":"ما هو العنصر الأكثر وفرة في الكون؟","en":"Which element is the most abundant in the universe?","fr":"Quel est l'élément le plus abondant dans l'univers ?"}},{"answer":0,"explanation":{"ar":"العدد الذري للكربون هو 6، أي أن نواته تحتوي على ستة بروتونات.","en":"Carbon's atomic number is 6, meaning its nucleus contains six protons.","fr":"Le numéro atomique du carbone est 6, ce qui signifie que son noyau contient six protons."},"options":[{"ar":"6","en":"6","fr":"6"},{"ar":"8","en":"8","fr":"8"},{"ar":"12","en":"12","fr":"12"},{"ar":"14","en":"14","fr":"14"}],"q":{"ar":"ما هو العدد الذري لعنصر الكربون؟","en":"What is the atomic number of carbon?","fr":"Quel est le numéro atomique du carbone ?"}},{"answer":2,"explanation":{"ar":"تحتوي البلاستيدات الخضراء على الكلوروفيل الذي يمتصّ ضوء الشمس للتركيب الضوئي.","en":"Chloroplasts contain chlorophyll, which absorbs sunlight for photosynthesis.","fr":"Les chloroplastes contiennent la chlorophylle qui absorbe la lumière du soleil pour la photosynthèse."},"options":[{"ar":"النواة","en":"The nucleus","fr":"Le noyau"},{"ar":"الفجوة","en":"The vacuole","fr":"La vacuole"},{"ar":"البلاستيدة الخضراء","en":"The chloroplast","fr":"Le chloroplaste"},{"ar":"جدار الخلية","en":"The cell wall","fr":"La paroi cellulaire"}],"q":{"ar":"في أي جزء من الخلية النباتية تحدث عملية التركيب الضوئي؟","en":"In which part of a plant cell does photosynthesis take place?","fr":"Dans quelle partie de la cellule végétale se déroule la photosynthèse ?"}},{"answer":1,"explanation":{"ar":"تُقاس المقاومة الكهربائية بوحدة الأوم.","en":"Electrical resistance is measured in ohms.","fr":"La résistance électrique se mesure en ohms."},"options":[{"ar":"الفولت","en":"The volt","fr":"Le volt"},{"ar":"الأوم","en":"The ohm","fr":"L'ohm"},{"ar":"الأمبير","en":"The ampere","fr":"L'ampère"},{"ar":"الواط","en":"The watt","fr":"Le watt"}],"q":{"ar":"ما هي وحدة قياس المقاومة الكهربائية؟","en":"What is the unit used to measure electrical resistance?","fr":"Quelle est l'unité de mesure de la résistance électrique ?"}},{"answer":2,"explanation":{"ar":"النيوترون جسيم متعادل كهربائيًا يوجد في نواة الذرة إلى جانب البروتونات.","en":"The neutron is an electrically neutral particle found in the atom's nucleus alongside protons.","fr":"Le neutron est une particule électriquement neutre présente dans le noyau de l'atome aux côtés des protons."},"options":[{"ar":"البروتون","en":"The proton","fr":"Le proton"},{"ar":"الإلكترون","en":"The electron","fr":"L'électron"},{"ar":"النيوترون","en":"The neutron","fr":"Le neutron"},{"ar":"الفوتون","en":"The photon","fr":"Le photon"}],"q":{"ar":"ما هو الجسيم الموجود في نواة الذرة وليس له شحنة كهربائية؟","en":"Which particle in the nucleus of an atom has no electric charge?","fr":"Quelle particule présente dans le noyau de l'atome n'a pas de charge électrique ?"}},{"answer":3,"explanation":{"ar":"في الرابطة التساهمية تتشارك الذرّتان في زوج أو أكثر من الإلكترونات.","en":"In a covalent bond, two atoms share one or more pairs of electrons.","fr":"Dans une liaison covalente, deux atomes partagent une ou plusieurs paires d'électrons."},"options":[{"ar":"الرابطة الأيونية","en":"The ionic bond","fr":"La liaison ionique"},{"ar":"الرابطة المعدنية","en":"The metallic bond","fr":"La liaison métallique"},{"ar":"الرابطة الهيدروجينية","en":"The hydrogen bond","fr":"La liaison hydrogène"},{"ar":"الرابطة التساهمية","en":"The covalent bond","fr":"La liaison covalente"}],"q":{"ar":"ما نوع الرابطة الكيميائية التي تتشارك فيها ذرّتان في الإلكترونات؟","en":"Which type of chemical bond involves two atoms sharing electrons?","fr":"Quel type de liaison chimique implique le partage d'électrons entre deux atomes ?"}}]}
+{
+ "category": "science",
+ "questions": [
+  {
+   "answer": 1,
+   "explanation": {
+    "ar": "عطارد هو أقرب كوكب إلى الشمس في المجموعة الشمسية.",
+    "en": "Mercury is the planet closest to the Sun in the solar system.",
+    "fr": "Mercure est la planète la plus proche du Soleil dans le système solaire."
+   },
+   "options": [
+    {
+     "ar": "الزهرة",
+     "en": "Venus",
+     "fr": "Vénus"
+    },
+    {
+     "ar": "عطارد",
+     "en": "Mercury",
+     "fr": "Mercure"
+    },
+    {
+     "ar": "الأرض",
+     "en": "Earth",
+     "fr": "La Terre"
+    },
+    {
+     "ar": "المريخ",
+     "en": "Mars",
+     "fr": "Mars"
+    }
+   ],
+   "q": {
+    "ar": "ما هو أقرب كوكب إلى الشمس؟",
+    "en": "Which planet is closest to the Sun?",
+    "fr": "Quelle est la planète la plus proche du Soleil ?"
+   }
+  },
+  {
+   "answer": 2,
+   "explanation": {
+    "ar": "يتكوّن جزيء الماء من ذرّتي هيدروجين وذرّة أكسجين واحدة.",
+    "en": "A water molecule consists of two hydrogen atoms and one oxygen atom.",
+    "fr": "Une molécule d'eau est composée de deux atomes d'hydrogène et d'un atome d'oxygène."
+   },
+   "options": [
+    {
+     "ar": "CO₂",
+     "en": "CO₂",
+     "fr": "CO₂"
+    },
+    {
+     "ar": "O₂",
+     "en": "O₂",
+     "fr": "O₂"
+    },
+    {
+     "ar": "H₂O",
+     "en": "H₂O",
+     "fr": "H₂O"
+    },
+    {
+     "ar": "NaCl",
+     "en": "NaCl",
+     "fr": "NaCl"
+    }
+   ],
+   "q": {
+    "ar": "ما هي الصيغة الكيميائية للماء؟",
+    "en": "What is the chemical formula of water?",
+    "fr": "Quelle est la formule chimique de l'eau ?"
+   }
+  },
+  {
+   "answer": 0,
+   "explanation": {
+    "ar": "القلب عضلة تضخّ الدم إلى جميع أنحاء الجسم عبر الأوعية الدموية.",
+    "en": "The heart is a muscle that pumps blood throughout the body through blood vessels.",
+    "fr": "Le cœur est un muscle qui pompe le sang dans tout le corps par les vaisseaux sanguins."
+   },
+   "options": [
+    {
+     "ar": "القلب",
+     "en": "The heart",
+     "fr": "Le cœur"
+    },
+    {
+     "ar": "الكبد",
+     "en": "The liver",
+     "fr": "Le foie"
+    },
+    {
+     "ar": "الرئة",
+     "en": "The lung",
+     "fr": "Le poumon"
+    },
+    {
+     "ar": "الكلية",
+     "en": "The kidney",
+     "fr": "Le rein"
+    }
+   ],
+   "q": {
+    "ar": "ما هو العضو الذي يضخّ الدم في جسم الإنسان؟",
+    "en": "Which organ pumps blood through the human body?",
+    "fr": "Quel organe pompe le sang dans le corps humain ?"
+   }
+  },
+  {
+   "answer": 3,
+   "explanation": {
+    "ar": "تمتصّ النباتات ثاني أكسيد الكربون وتستعمله في عملية التركيب الضوئي.",
+    "en": "Plants absorb carbon dioxide and use it in photosynthesis.",
+    "fr": "Les plantes absorbent le dioxyde de carbone et l'utilisent lors de la photosynthèse."
+   },
+   "options": [
+    {
+     "ar": "الأكسجين",
+     "en": "Oxygen",
+     "fr": "L'oxygène"
+    },
+    {
+     "ar": "النيتروجين",
+     "en": "Nitrogen",
+     "fr": "L'azote"
+    },
+    {
+     "ar": "الهيدروجين",
+     "en": "Hydrogen",
+     "fr": "L'hydrogène"
+    },
+    {
+     "ar": "ثاني أكسيد الكربون",
+     "en": "Carbon dioxide",
+     "fr": "Le dioxyde de carbone"
+    }
+   ],
+   "q": {
+    "ar": "ما هو الغاز الذي تمتصّه النباتات من الهواء لصنع غذائها؟",
+    "en": "Which gas do plants absorb from the air to make their food?",
+    "fr": "Quel gaz les plantes absorbent-elles de l'air pour fabriquer leur nourriture ?"
+   }
+  },
+  {
+   "answer": 1,
+   "explanation": {
+    "ar": "للعنكبوت ثماني أرجل، وهو ما يميّزه عن الحشرات ذات الأرجل الست.",
+    "en": "A spider has eight legs, which distinguishes it from insects, which have six.",
+    "fr": "L'araignée possède huit pattes, ce qui la distingue des insectes qui en ont six."
+   },
+   "options": [
+    {
+     "ar": "6 أرجل",
+     "en": "6 legs",
+     "fr": "6 pattes"
+    },
+    {
+     "ar": "8 أرجل",
+     "en": "8 legs",
+     "fr": "8 pattes"
+    },
+    {
+     "ar": "10 أرجل",
+     "en": "10 legs",
+     "fr": "10 pattes"
+    },
+    {
+     "ar": "4 أرجل",
+     "en": "4 legs",
+     "fr": "4 pattes"
+    }
+   ],
+   "q": {
+    "ar": "كم عدد أرجل العنكبوت؟",
+    "en": "How many legs does a spider have?",
+    "fr": "Combien de pattes possède une araignée ?"
+   }
+  },
+  {
+   "answer": 3,
+   "explanation": {
+    "ar": "تُقاس درجة الحرارة عادة بالدرجة المئوية في النظام المتري الشائع.",
+    "en": "Temperature is commonly measured in degrees Celsius in the metric system.",
+    "fr": "La température se mesure couramment en degrés Celsius dans le système métrique."
+   },
+   "options": [
+    {
+     "ar": "المتر",
+     "en": "The metre",
+     "fr": "Le mètre"
+    },
+    {
+     "ar": "اللتر",
+     "en": "The litre",
+     "fr": "Le litre"
+    },
+    {
+     "ar": "الكيلوغرام",
+     "en": "The kilogram",
+     "fr": "Le kilogramme"
+    },
+    {
+     "ar": "الدرجة المئوية",
+     "en": "The degree Celsius",
+     "fr": "Le degré Celsius"
+    }
+   ],
+   "q": {
+    "ar": "ما هي وحدة قياس درجة الحرارة في النظام المتري الشائع؟",
+    "en": "What is the common metric unit for measuring temperature?",
+    "fr": "Quelle est l'unité de mesure de la température dans le système métrique courant ?"
+   }
+  },
+  {
+   "answer": 2,
+   "explanation": {
+    "ar": "المشتري هو أكبر كواكب المجموعة الشمسية حجمًا وكتلة.",
+    "en": "Jupiter is the largest planet in the solar system in both size and mass.",
+    "fr": "Jupiter est la plus grande planète du système solaire en taille et en masse."
+   },
+   "options": [
+    {
+     "ar": "زحل",
+     "en": "Saturn",
+     "fr": "Saturne"
+    },
+    {
+     "ar": "نبتون",
+     "en": "Neptune",
+     "fr": "Neptune"
+    },
+    {
+     "ar": "المشتري",
+     "en": "Jupiter",
+     "fr": "Jupiter"
+    },
+    {
+     "ar": "الأرض",
+     "en": "Earth",
+     "fr": "La Terre"
+    }
+   ],
+   "q": {
+    "ar": "ما هو أكبر كوكب في المجموعة الشمسية؟",
+    "en": "Which is the largest planet in the solar system?",
+    "fr": "Quelle est la plus grande planète du système solaire ?"
+   }
+  },
+  {
+   "answer": 3,
+   "explanation": {
+    "ar": "الرمز الكيميائي للذهب هو Au، وهو مشتق من اسمه اللاتيني Aurum.",
+    "en": "The chemical symbol for gold is Au, derived from its Latin name Aurum.",
+    "fr": "Le symbole chimique de l'or est Au, dérivé de son nom latin Aurum."
+   },
+   "options": [
+    {
+     "ar": "Ag",
+     "en": "Ag",
+     "fr": "Ag"
+    },
+    {
+     "ar": "Fe",
+     "en": "Fe",
+     "fr": "Fe"
+    },
+    {
+     "ar": "Pb",
+     "en": "Pb",
+     "fr": "Pb"
+    },
+    {
+     "ar": "Au",
+     "en": "Au",
+     "fr": "Au"
+    }
+   ],
+   "q": {
+    "ar": "ما هو الرمز الكيميائي للذهب؟",
+    "en": "What is the chemical symbol for gold?",
+    "fr": "Quel est le symbole chimique de l'or ?"
+   }
+  },
+  {
+   "answer": 0,
+   "explanation": {
+    "ar": "جاذبية الشمس تجذب الكواكب نحوها وتُبقيها في مداراتها.",
+    "en": "The Sun's gravity attracts the planets and keeps them in their orbits.",
+    "fr": "La gravité du Soleil attire les planètes et les maintient sur leur orbite."
+   },
+   "options": [
+    {
+     "ar": "الجاذبية",
+     "en": "Gravity",
+     "fr": "La gravité"
+    },
+    {
+     "ar": "المغناطيسية",
+     "en": "Magnetism",
+     "fr": "Le magnétisme"
+    },
+    {
+     "ar": "الاحتكاك",
+     "en": "Friction",
+     "fr": "Le frottement"
+    },
+    {
+     "ar": "الكهرباء الساكنة",
+     "en": "Static electricity",
+     "fr": "L'électricité statique"
+    }
+   ],
+   "q": {
+    "ar": "ما هي القوة التي تُبقي الكواكب في مداراتها حول الشمس؟",
+    "en": "Which force keeps the planets in orbit around the Sun?",
+    "fr": "Quelle force maintient les planètes sur leur orbite autour du Soleil ?"
+   }
+  },
+  {
+   "answer": 1,
+   "explanation": {
+    "ar": "تنتج الميتوكوندريا معظم طاقة الخلية على شكل جزيئات ATP.",
+    "en": "The mitochondrion produces most of the cell's energy in the form of ATP molecules.",
+    "fr": "La mitochondrie produit la majeure partie de l'énergie de la cellule sous forme de molécules d'ATP."
+   },
+   "options": [
+    {
+     "ar": "النواة",
+     "en": "The nucleus",
+     "fr": "Le noyau"
+    },
+    {
+     "ar": "الميتوكوندريا",
+     "en": "The mitochondrion",
+     "fr": "La mitochondrie"
+    },
+    {
+     "ar": "الغشاء الخلوي",
+     "en": "The cell membrane",
+     "fr": "La membrane cellulaire"
+    },
+    {
+     "ar": "الريبوسوم",
+     "en": "The ribosome",
+     "fr": "Le ribosome"
+    }
+   ],
+   "q": {
+    "ar": "ما هو الجزء من الخلية الذي ينتج معظم طاقتها؟",
+    "en": "Which part of the cell produces most of its energy?",
+    "fr": "Quelle partie de la cellule produit la majeure partie de son énergie ?"
+   }
+  },
+  {
+   "answer": 3,
+   "explanation": {
+    "ar": "ينتقل الضوء في الفراغ بسرعة تقارب 300,000 كيلومتر في الثانية.",
+    "en": "Light travels in a vacuum at about 300,000 kilometres per second.",
+    "fr": "La lumière se déplace dans le vide à environ 300 000 kilomètres par seconde."
+   },
+   "options": [
+    {
+     "ar": "300 كيلومتر في الثانية",
+     "en": "300 kilometres per second",
+     "fr": "300 kilomètres par seconde"
+    },
+    {
+     "ar": "3,000 كيلومتر في الثانية",
+     "en": "3,000 kilometres per second",
+     "fr": "3 000 kilomètres par seconde"
+    },
+    {
+     "ar": "30,000 كيلومتر في الثانية",
+     "en": "30,000 kilometres per second",
+     "fr": "30 000 kilomètres par seconde"
+    },
+    {
+     "ar": "300,000 كيلومتر في الثانية",
+     "en": "300,000 kilometres per second",
+     "fr": "300 000 kilomètres par seconde"
+    }
+   ],
+   "q": {
+    "ar": "ما هي سرعة الضوء في الفراغ تقريبًا؟",
+    "en": "What is the approximate speed of light in a vacuum?",
+    "fr": "Quelle est approximativement la vitesse de la lumière dans le vide ?"
+   }
+  },
+  {
+   "answer": 1,
+   "explanation": {
+    "ar": "المحلول المتعادل له أس هيدروجيني يساوي 7، مثل الماء النقي.",
+    "en": "A neutral solution has a pH of 7, like pure water.",
+    "fr": "Une solution neutre a un pH égal à 7, comme l'eau pure."
+   },
+   "options": [
+    {
+     "ar": "0",
+     "en": "0",
+     "fr": "0"
+    },
+    {
+     "ar": "7",
+     "en": "7",
+     "fr": "7"
+    },
+    {
+     "ar": "14",
+     "en": "14",
+     "fr": "14"
+    },
+    {
+     "ar": "1",
+     "en": "1",
+     "fr": "1"
+    }
+   ],
+   "q": {
+    "ar": "ما هي قيمة الأس الهيدروجيني pH للمحلول المتعادل؟",
+    "en": "What is the pH value of a neutral solution?",
+    "fr": "Quelle est la valeur du pH d'une solution neutre ?"
+   }
+  },
+  {
+   "answer": 2,
+   "explanation": {
+    "ar": "يرتبط الهيموغلوبين بالأكسجين في الرئتين وينقله إلى أنسجة الجسم.",
+    "en": "Haemoglobin binds to oxygen in the lungs and carries it to the body's tissues.",
+    "fr": "L'hémoglobine se lie à l'oxygène dans les poumons et le transporte vers les tissus du corps."
+   },
+   "options": [
+    {
+     "ar": "الأنسولين",
+     "en": "Insulin",
+     "fr": "L'insuline"
+    },
+    {
+     "ar": "الكولاجين",
+     "en": "Collagen",
+     "fr": "Le collagène"
+    },
+    {
+     "ar": "الهيموغلوبين",
+     "en": "Haemoglobin",
+     "fr": "L'hémoglobine"
+    },
+    {
+     "ar": "الأدرينالين",
+     "en": "Adrenaline",
+     "fr": "L'adrénaline"
+    }
+   ],
+   "q": {
+    "ar": "ما هي المادة الموجودة في كريات الدم الحمراء وتنقل الأكسجين؟",
+    "en": "Which substance in red blood cells carries oxygen?",
+    "fr": "Quelle substance présente dans les globules rouges transporte l'oxygène ?"
+   }
+  },
+  {
+   "answer": 3,
+   "explanation": {
+    "ar": "ينتج الجلد فيتامين D عند تعرّضه للأشعة فوق البنفسجية من الشمس.",
+    "en": "The skin produces vitamin D when exposed to ultraviolet rays from the Sun.",
+    "fr": "La peau produit de la vitamine D lorsqu'elle est exposée aux rayons ultraviolets du soleil."
+   },
+   "options": [
+    {
+     "ar": "فيتامين C",
+     "en": "Vitamin C",
+     "fr": "La vitamine C"
+    },
+    {
+     "ar": "فيتامين B12",
+     "en": "Vitamin B12",
+     "fr": "La vitamine B12"
+    },
+    {
+     "ar": "فيتامين A",
+     "en": "Vitamin A",
+     "fr": "La vitamine A"
+    },
+    {
+     "ar": "فيتامين D",
+     "en": "Vitamin D",
+     "fr": "La vitamine D"
+    }
+   ],
+   "q": {
+    "ar": "ما هو الفيتامين الذي ينتجه جلد الإنسان عند تعرّضه لأشعة الشمس؟",
+    "en": "Which vitamin does human skin produce when exposed to sunlight?",
+    "fr": "Quelle vitamine la peau humaine produit-elle lorsqu'elle est exposée au soleil ?"
+   }
+  },
+  {
+   "answer": 2,
+   "explanation": {
+    "ar": "الهيدروجين هو أبسط العناصر وأكثرها وفرة في الكون.",
+    "en": "Hydrogen is the simplest element and the most abundant in the universe.",
+    "fr": "L'hydrogène est l'élément le plus simple et le plus abondant dans l'univers."
+   },
+   "options": [
+    {
+     "ar": "الأكسجين",
+     "en": "Oxygen",
+     "fr": "L'oxygène"
+    },
+    {
+     "ar": "الكربون",
+     "en": "Carbon",
+     "fr": "Le carbone"
+    },
+    {
+     "ar": "الهيدروجين",
+     "en": "Hydrogen",
+     "fr": "L'hydrogène"
+    },
+    {
+     "ar": "الحديد",
+     "en": "Iron",
+     "fr": "Le fer"
+    }
+   ],
+   "q": {
+    "ar": "ما هو العنصر الأكثر وفرة في الكون؟",
+    "en": "Which element is the most abundant in the universe?",
+    "fr": "Quel est l'élément le plus abondant dans l'univers ?"
+   }
+  },
+  {
+   "answer": 0,
+   "explanation": {
+    "ar": "العدد الذري للكربون هو 6، أي أن نواته تحتوي على ستة بروتونات.",
+    "en": "Carbon's atomic number is 6, meaning its nucleus contains six protons.",
+    "fr": "Le numéro atomique du carbone est 6, ce qui signifie que son noyau contient six protons."
+   },
+   "options": [
+    {
+     "ar": "6",
+     "en": "6",
+     "fr": "6"
+    },
+    {
+     "ar": "8",
+     "en": "8",
+     "fr": "8"
+    },
+    {
+     "ar": "12",
+     "en": "12",
+     "fr": "12"
+    },
+    {
+     "ar": "14",
+     "en": "14",
+     "fr": "14"
+    }
+   ],
+   "q": {
+    "ar": "ما هو العدد الذري لعنصر الكربون؟",
+    "en": "What is the atomic number of carbon?",
+    "fr": "Quel est le numéro atomique du carbone ?"
+   }
+  },
+  {
+   "answer": 2,
+   "explanation": {
+    "ar": "تحتوي البلاستيدات الخضراء على الكلوروفيل الذي يمتصّ ضوء الشمس للتركيب الضوئي.",
+    "en": "Chloroplasts contain chlorophyll, which absorbs sunlight for photosynthesis.",
+    "fr": "Les chloroplastes contiennent la chlorophylle qui absorbe la lumière du soleil pour la photosynthèse."
+   },
+   "options": [
+    {
+     "ar": "النواة",
+     "en": "The nucleus",
+     "fr": "Le noyau"
+    },
+    {
+     "ar": "الفجوة",
+     "en": "The vacuole",
+     "fr": "La vacuole"
+    },
+    {
+     "ar": "البلاستيدة الخضراء",
+     "en": "The chloroplast",
+     "fr": "Le chloroplaste"
+    },
+    {
+     "ar": "جدار الخلية",
+     "en": "The cell wall",
+     "fr": "La paroi cellulaire"
+    }
+   ],
+   "q": {
+    "ar": "في أي جزء من الخلية النباتية تحدث عملية التركيب الضوئي؟",
+    "en": "In which part of a plant cell does photosynthesis take place?",
+    "fr": "Dans quelle partie de la cellule végétale se déroule la photosynthèse ?"
+   }
+  },
+  {
+   "answer": 1,
+   "explanation": {
+    "ar": "تُقاس المقاومة الكهربائية بوحدة الأوم.",
+    "en": "Electrical resistance is measured in ohms.",
+    "fr": "La résistance électrique se mesure en ohms."
+   },
+   "options": [
+    {
+     "ar": "الفولت",
+     "en": "The volt",
+     "fr": "Le volt"
+    },
+    {
+     "ar": "الأوم",
+     "en": "The ohm",
+     "fr": "L'ohm"
+    },
+    {
+     "ar": "الأمبير",
+     "en": "The ampere",
+     "fr": "L'ampère"
+    },
+    {
+     "ar": "الواط",
+     "en": "The watt",
+     "fr": "Le watt"
+    }
+   ],
+   "q": {
+    "ar": "ما هي وحدة قياس المقاومة الكهربائية؟",
+    "en": "What is the unit used to measure electrical resistance?",
+    "fr": "Quelle est l'unité de mesure de la résistance électrique ?"
+   }
+  },
+  {
+   "answer": 2,
+   "explanation": {
+    "ar": "النيوترون جسيم متعادل كهربائيًا يوجد في نواة الذرة إلى جانب البروتونات.",
+    "en": "The neutron is an electrically neutral particle found in the atom's nucleus alongside protons.",
+    "fr": "Le neutron est une particule électriquement neutre présente dans le noyau de l'atome aux côtés des protons."
+   },
+   "options": [
+    {
+     "ar": "البروتون",
+     "en": "The proton",
+     "fr": "Le proton"
+    },
+    {
+     "ar": "الإلكترون",
+     "en": "The electron",
+     "fr": "L'électron"
+    },
+    {
+     "ar": "النيوترون",
+     "en": "The neutron",
+     "fr": "Le neutron"
+    },
+    {
+     "ar": "الفوتون",
+     "en": "The photon",
+     "fr": "Le photon"
+    }
+   ],
+   "q": {
+    "ar": "ما هو الجسيم الموجود في نواة الذرة وليس له شحنة كهربائية؟",
+    "en": "Which particle in the nucleus of an atom has no electric charge?",
+    "fr": "Quelle particule présente dans le noyau de l'atome n'a pas de charge électrique ?"
+   }
+  },
+  {
+   "answer": 3,
+   "explanation": {
+    "ar": "في الرابطة التساهمية تتشارك الذرّتان في زوج أو أكثر من الإلكترونات.",
+    "en": "In a covalent bond, two atoms share one or more pairs of electrons.",
+    "fr": "Dans une liaison covalente, deux atomes partagent une ou plusieurs paires d'électrons."
+   },
+   "options": [
+    {
+     "ar": "الرابطة الأيونية",
+     "en": "The ionic bond",
+     "fr": "La liaison ionique"
+    },
+    {
+     "ar": "الرابطة المعدنية",
+     "en": "The metallic bond",
+     "fr": "La liaison métallique"
+    },
+    {
+     "ar": "الرابطة الهيدروجينية",
+     "en": "The hydrogen bond",
+     "fr": "La liaison hydrogène"
+    },
+    {
+     "ar": "الرابطة التساهمية",
+     "en": "The covalent bond",
+     "fr": "La liaison covalente"
+    }
+   ],
+   "q": {
+    "ar": "ما نوع الرابطة الكيميائية التي تتشارك فيها ذرّتان في الإلكترونات؟",
+    "en": "Which type of chemical bond involves two atoms sharing electrons?",
+    "fr": "Quel type de liaison chimique implique le partage d'électrons entre deux atomes ?"
+   }
+  },
+  {
+   "q": {
+    "ar": "ما درجة غليان الماء النقي عند مستوى سطح البحر؟",
+    "fr": "À quelle température l'eau pure bout-elle au niveau de la mer ?",
+    "en": "At what temperature does pure water boil at sea level?"
+   },
+   "options": [
+    {
+     "ar": "80 درجة مئوية",
+     "fr": "80 degrés Celsius",
+     "en": "80 degrees Celsius"
+    },
+    {
+     "ar": "90 درجة مئوية",
+     "fr": "90 degrés Celsius",
+     "en": "90 degrees Celsius"
+    },
+    {
+     "ar": "120 درجة مئوية",
+     "fr": "120 degrés Celsius",
+     "en": "120 degrees Celsius"
+    },
+    {
+     "ar": "100 درجة مئوية",
+     "fr": "100 degrés Celsius",
+     "en": "100 degrees Celsius"
+    }
+   ],
+   "answer": 3,
+   "explanation": {
+    "ar": "عند الضغط الجوي القياسي عند مستوى سطح البحر يغلي الماء النقي عند 100 درجة مئوية.",
+    "fr": "À la pression atmosphérique standard au niveau de la mer, l'eau pure bout à 100 degrés Celsius.",
+    "en": "At standard atmospheric pressure at sea level, pure water boils at 100 degrees Celsius."
+   }
+  },
+  {
+   "q": {
+    "ar": "ما شكل جزيء الحمض النووي DNA؟",
+    "fr": "Quelle est la forme de la molécule d'ADN ?",
+    "en": "What is the shape of the DNA molecule?"
+   },
+   "options": [
+    {
+     "ar": "لولب واحد مستقيم",
+     "fr": "Une hélice simple droite",
+     "en": "A single straight helix"
+    },
+    {
+     "ar": "كرة مغلقة",
+     "fr": "Une sphère fermée",
+     "en": "A closed sphere"
+    },
+    {
+     "ar": "لولب مزدوج",
+     "fr": "Une double hélice",
+     "en": "A double helix"
+    },
+    {
+     "ar": "سلسلة مثلثة",
+     "fr": "Une chaîne triangulaire",
+     "en": "A triangular chain"
+    }
+   ],
+   "answer": 2,
+   "explanation": {
+    "ar": "يتكوّن DNA من شريطين ملتفّين حول بعضهما في شكل لولب مزدوج.",
+    "fr": "L'ADN est formé de deux brins enroulés l'un autour de l'autre en double hélice.",
+    "en": "DNA consists of two strands twisted around each other in a double helix."
+   }
+  },
+  {
+   "q": {
+    "ar": "ما أكبر عضو في جسم الإنسان؟",
+    "fr": "Quel est le plus grand organe du corps humain ?",
+    "en": "What is the largest organ of the human body?"
+   },
+   "options": [
+    {
+     "ar": "الجلد",
+     "fr": "La peau",
+     "en": "The skin"
+    },
+    {
+     "ar": "الكبد",
+     "fr": "Le foie",
+     "en": "The liver"
+    },
+    {
+     "ar": "القلب",
+     "fr": "Le cœur",
+     "en": "The heart"
+    },
+    {
+     "ar": "الرئة",
+     "fr": "Le poumon",
+     "en": "The lung"
+    }
+   ],
+   "answer": 0,
+   "explanation": {
+    "ar": "الجلد هو أكبر أعضاء الجسم من حيث المساحة والكتلة.",
+    "fr": "La peau est le plus grand organe du corps en surface et en masse.",
+    "en": "The skin is the body's largest organ by both surface area and mass."
+   }
+  },
+  {
+   "q": {
+    "ar": "ما الكوكب المعروف بالكوكب الأحمر؟",
+    "fr": "Quelle planète est surnommée la planète rouge ?",
+    "en": "Which planet is known as the Red Planet?"
+   },
+   "options": [
+    {
+     "ar": "المريخ",
+     "fr": "Mars",
+     "en": "Mars"
+    },
+    {
+     "ar": "الزهرة",
+     "fr": "Vénus",
+     "en": "Venus"
+    },
+    {
+     "ar": "زحل",
+     "fr": "Saturne",
+     "en": "Saturn"
+    },
+    {
+     "ar": "عطارد",
+     "fr": "Mercure",
+     "en": "Mercury"
+    }
+   ],
+   "answer": 0,
+   "explanation": {
+    "ar": "يبدو المريخ أحمر بسبب أكاسيد الحديد المنتشرة على سطحه.",
+    "fr": "Mars paraît rouge à cause des oxydes de fer répandus à sa surface.",
+    "en": "Mars looks red because of iron oxides spread across its surface."
+   }
+  },
+  {
+   "q": {
+    "ar": "ما الأداة المستعملة لقياس الضغط الجوي؟",
+    "fr": "Quel instrument sert à mesurer la pression atmosphérique ?",
+    "en": "Which instrument is used to measure atmospheric pressure?"
+   },
+   "options": [
+    {
+     "ar": "الترمومتر",
+     "fr": "Le thermomètre",
+     "en": "The thermometer"
+    },
+    {
+     "ar": "البارومتر",
+     "fr": "Le baromètre",
+     "en": "The barometer"
+    },
+    {
+     "ar": "الأنيمومتر",
+     "fr": "L'anémomètre",
+     "en": "The anemometer"
+    },
+    {
+     "ar": "الهيدرومتر",
+     "fr": "L'hydromètre",
+     "en": "The hydrometer"
+    }
+   ],
+   "answer": 1,
+   "explanation": {
+    "ar": "يقيس البارومتر الضغط الجوي، ويُستعمل في التنبؤ بالطقس.",
+    "fr": "Le baromètre mesure la pression atmosphérique et sert aux prévisions météorologiques.",
+    "en": "A barometer measures atmospheric pressure and is used in weather forecasting."
+   }
+  },
+  {
+   "q": {
+    "ar": "ما خلايا الدم المسؤولة أساسًا عن محاربة العدوى؟",
+    "fr": "Quelles cellules sanguines combattent principalement les infections ?",
+    "en": "Which blood cells mainly fight infections?"
+   },
+   "options": [
+    {
+     "ar": "كريات الدم البيضاء",
+     "fr": "Les globules blancs",
+     "en": "White blood cells"
+    },
+    {
+     "ar": "كريات الدم الحمراء",
+     "fr": "Les globules rouges",
+     "en": "Red blood cells"
+    },
+    {
+     "ar": "الصفائح الدموية",
+     "fr": "Les plaquettes",
+     "en": "Platelets"
+    },
+    {
+     "ar": "خلايا البلازما الدهنية",
+     "fr": "Les cellules graisseuses du plasma",
+     "en": "Fat cells in the plasma"
+    }
+   ],
+   "answer": 0,
+   "explanation": {
+    "ar": "تتعرّف كريات الدم البيضاء على الميكروبات وتهاجمها ضمن جهاز المناعة.",
+    "fr": "Les globules blancs reconnaissent et attaquent les microbes dans le cadre du système immunitaire.",
+    "en": "White blood cells recognize and attack microbes as part of the immune system."
+   }
+  },
+  {
+   "q": {
+    "ar": "ما الجذر التربيعي للعدد 144؟",
+    "fr": "Quelle est la racine carrée de 144 ?",
+    "en": "What is the square root of 144?"
+   },
+   "options": [
+    {
+     "ar": "14",
+     "fr": "14",
+     "en": "14"
+    },
+    {
+     "ar": "16",
+     "fr": "16",
+     "en": "16"
+    },
+    {
+     "ar": "12",
+     "fr": "12",
+     "en": "12"
+    },
+    {
+     "ar": "24",
+     "fr": "24",
+     "en": "24"
+    }
+   ],
+   "answer": 2,
+   "explanation": {
+    "ar": "12 × 12 = 144، لذلك الجذر التربيعي لـ144 هو 12.",
+    "fr": "12 × 12 = 144, donc la racine carrée de 144 est 12.",
+    "en": "12 × 12 = 144, so the square root of 144 is 12."
+   }
+  },
+  {
+   "q": {
+    "ar": "ما المعدن السائل في درجة حرارة الغرفة؟",
+    "fr": "Quel métal est liquide à température ambiante ?",
+    "en": "Which metal is liquid at room temperature?"
+   },
+   "options": [
+    {
+     "ar": "الحديد",
+     "fr": "Le fer",
+     "en": "Iron"
+    },
+    {
+     "ar": "الزئبق",
+     "fr": "Le mercure",
+     "en": "Mercury"
+    },
+    {
+     "ar": "النحاس",
+     "fr": "Le cuivre",
+     "en": "Copper"
+    },
+    {
+     "ar": "الألمنيوم",
+     "fr": "L'aluminium",
+     "en": "Aluminium"
+    }
+   ],
+   "answer": 1,
+   "explanation": {
+    "ar": "الزئبق معدن يبقى سائلًا في درجة حرارة الغرفة العادية.",
+    "fr": "Le mercure est un métal qui reste liquide à température ambiante ordinaire.",
+    "en": "Mercury is a metal that remains liquid at ordinary room temperature."
+   }
+  },
+  {
+   "q": {
+    "ar": "ما المصدر الرئيسي للطاقة لمعظم أشكال الحياة على الأرض؟",
+    "fr": "Quelle est la principale source d'énergie pour la plupart des formes de vie sur Terre ?",
+    "en": "What is the main source of energy for most life on Earth?"
+   },
+   "options": [
+    {
+     "ar": "القمر",
+     "fr": "La Lune",
+     "en": "The Moon"
+    },
+    {
+     "ar": "الرياح",
+     "fr": "Le vent",
+     "en": "The wind"
+    },
+    {
+     "ar": "حرارة باطن الأرض",
+     "fr": "La chaleur interne de la Terre",
+     "en": "Earth's internal heat"
+    },
+    {
+     "ar": "الشمس",
+     "fr": "Le Soleil",
+     "en": "The Sun"
+    }
+   ],
+   "answer": 3,
+   "explanation": {
+    "ar": "تمدّ الشمس النباتات بالطاقة اللازمة للتركيب الضوئي، أساس معظم السلاسل الغذائية.",
+    "fr": "Le Soleil fournit aux plantes l'énergie de la photosynthèse, base de la plupart des chaînes alimentaires.",
+    "en": "The Sun supplies plants with energy for photosynthesis, the basis of most food chains."
+   }
+  },
+  {
+   "q": {
+    "ar": "كم عدد الكروموسومات في الخلية البشرية الجسدية العادية؟",
+    "fr": "Combien de chromosomes contient une cellule somatique humaine normale ?",
+    "en": "How many chromosomes does a normal human body cell contain?"
+   },
+   "options": [
+    {
+     "ar": "46",
+     "fr": "46",
+     "en": "46"
+    },
+    {
+     "ar": "23",
+     "fr": "23",
+     "en": "23"
+    },
+    {
+     "ar": "44",
+     "fr": "44",
+     "en": "44"
+    },
+    {
+     "ar": "48",
+     "fr": "48",
+     "en": "48"
+    }
+   ],
+   "answer": 0,
+   "explanation": {
+    "ar": "تحتوي الخلية البشرية الجسدية على 46 كروموسومًا مرتّبة في 23 زوجًا.",
+    "fr": "Une cellule somatique humaine contient 46 chromosomes organisés en 23 paires.",
+    "en": "A human body cell contains 46 chromosomes arranged in 23 pairs."
+   }
+  },
+  {
+   "q": {
+    "ar": "في أي وسط ينتقل الصوت بأسرع ما يمكن من بين هذه الأوساط؟",
+    "fr": "Dans lequel de ces milieux le son se propage-t-il le plus vite ?",
+    "en": "Through which of these media does sound travel fastest?"
+   },
+   "options": [
+    {
+     "ar": "الماء",
+     "fr": "L'eau",
+     "en": "Water"
+    },
+    {
+     "ar": "الهواء",
+     "fr": "L'air",
+     "en": "Air"
+    },
+    {
+     "ar": "الفولاذ",
+     "fr": "L'acier",
+     "en": "Steel"
+    },
+    {
+     "ar": "الفراغ",
+     "fr": "Le vide",
+     "en": "A vacuum"
+    }
+   ],
+   "answer": 2,
+   "explanation": {
+    "ar": "ينتقل الصوت في المواد الصلبة كالفولاذ أسرع منه في الماء والهواء، ولا ينتقل في الفراغ.",
+    "fr": "Le son se propage plus vite dans les solides comme l'acier que dans l'eau et l'air, et ne se propage pas dans le vide.",
+    "en": "Sound travels faster through solids such as steel than through water or air, and does not travel through a vacuum."
+   }
+  },
+  {
+   "q": {
+    "ar": "إلى أي لون يحوّل الحمض ورق عبّاد الشمس الأزرق؟",
+    "fr": "En quelle couleur un acide transforme-t-il le papier de tournesol bleu ?",
+    "en": "What colour does an acid turn blue litmus paper?"
+   },
+   "options": [
+    {
+     "ar": "الأخضر",
+     "fr": "Le vert",
+     "en": "Green"
+    },
+    {
+     "ar": "الأصفر",
+     "fr": "Le jaune",
+     "en": "Yellow"
+    },
+    {
+     "ar": "يبقى أزرق",
+     "fr": "Il reste bleu",
+     "en": "It stays blue"
+    },
+    {
+     "ar": "الأحمر",
+     "fr": "Le rouge",
+     "en": "Red"
+    }
+   ],
+   "answer": 3,
+   "explanation": {
+    "ar": "تُحوّل الأحماض ورق عبّاد الشمس الأزرق إلى اللون الأحمر.",
+    "fr": "Les acides font virer le papier de tournesol bleu au rouge.",
+    "en": "Acids turn blue litmus paper red."
+   }
+  },
+  {
+   "q": {
+    "ar": "ما العضوان اللذان يرشّحان الدم وينتجان البول؟",
+    "fr": "Quels organes filtrent le sang et produisent l'urine ?",
+    "en": "Which organs filter the blood and produce urine?"
+   },
+   "options": [
+    {
+     "ar": "الكليتان",
+     "fr": "Les reins",
+     "en": "The kidneys"
+    },
+    {
+     "ar": "الرئتان",
+     "fr": "Les poumons",
+     "en": "The lungs"
+    },
+    {
+     "ar": "الكبد والطحال",
+     "fr": "Le foie et la rate",
+     "en": "The liver and spleen"
+    },
+    {
+     "ar": "الغدتان الكظريتان",
+     "fr": "Les glandes surrénales",
+     "en": "The adrenal glands"
+    }
+   ],
+   "answer": 0,
+   "explanation": {
+    "ar": "ترشّح الكليتان الفضلات والماء الزائد من الدم وتنتجان البول.",
+    "fr": "Les reins filtrent les déchets et l'excès d'eau du sang et produisent l'urine.",
+    "en": "The kidneys filter waste and excess water from the blood and produce urine."
+   }
+  },
+  {
+   "q": {
+    "ar": "أيّ غاز من هذه الغازات هو غاز دفيئة؟",
+    "fr": "Lequel de ces gaz est un gaz à effet de serre ?",
+    "en": "Which of these gases is a greenhouse gas?"
+   },
+   "options": [
+    {
+     "ar": "الأكسجين",
+     "fr": "L'oxygène",
+     "en": "Oxygen"
+    },
+    {
+     "ar": "الميثان",
+     "fr": "Le méthane",
+     "en": "Methane"
+    },
+    {
+     "ar": "النيتروجين",
+     "fr": "L'azote",
+     "en": "Nitrogen"
+    },
+    {
+     "ar": "الأرغون",
+     "fr": "L'argon",
+     "en": "Argon"
+    }
+   ],
+   "answer": 1,
+   "explanation": {
+    "ar": "الميثان غاز دفيئة يحبس الحرارة في الغلاف الجوي.",
+    "fr": "Le méthane est un gaz à effet de serre qui retient la chaleur dans l'atmosphère.",
+    "en": "Methane is a greenhouse gas that traps heat in the atmosphere."
+   }
+  },
+  {
+   "q": {
+    "ar": "ما المرحلة التي تلي اليرقة في التحول الكامل للفراشة؟",
+    "fr": "Quelle étape suit la larve dans la métamorphose complète du papillon ?",
+    "en": "Which stage follows the larva in a butterfly's complete metamorphosis?"
+   },
+   "options": [
+    {
+     "ar": "البيضة",
+     "fr": "L'œuf",
+     "en": "The egg"
+    },
+    {
+     "ar": "الفراشة البالغة مباشرة",
+     "fr": "Le papillon adulte directement",
+     "en": "The adult butterfly directly"
+    },
+    {
+     "ar": "الخادرة",
+     "fr": "La chrysalide",
+     "en": "The pupa"
+    },
+    {
+     "ar": "الشرنقة اليرقية الثانية",
+     "fr": "Une seconde larve",
+     "en": "A second larva"
+    }
+   ],
+   "answer": 2,
+   "explanation": {
+    "ar": "تمرّ الفراشة بمراحل البيضة ثم اليرقة ثم الخادرة ثم البالغة.",
+    "fr": "Le papillon passe par l'œuf, la larve, la chrysalide, puis l'adulte.",
+    "en": "A butterfly passes through egg, larva, pupa, and then adult stages."
+   }
+  },
+  {
+   "q": {
+    "ar": "ما مجموع زوايا المثلث الداخلية؟",
+    "fr": "Quelle est la somme des angles intérieurs d'un triangle ?",
+    "en": "What is the sum of the interior angles of a triangle?"
+   },
+   "options": [
+    {
+     "ar": "90 درجة",
+     "fr": "90 degrés",
+     "en": "90 degrees"
+    },
+    {
+     "ar": "270 درجة",
+     "fr": "270 degrés",
+     "en": "270 degrees"
+    },
+    {
+     "ar": "180 درجة",
+     "fr": "180 degrés",
+     "en": "180 degrees"
+    },
+    {
+     "ar": "360 درجة",
+     "fr": "360 degrés",
+     "en": "360 degrees"
+    }
+   ],
+   "answer": 2,
+   "explanation": {
+    "ar": "مجموع الزوايا الداخلية لأي مثلث في الهندسة الإقليدية يساوي 180 درجة.",
+    "fr": "La somme des angles intérieurs de tout triangle en géométrie euclidienne vaut 180 degrés.",
+    "en": "The interior angles of any triangle in Euclidean geometry sum to 180 degrees."
+   }
+  },
+  {
+   "q": {
+    "ar": "ما القوة التي تعارض انزلاق جسم على سطح؟",
+    "fr": "Quelle force s'oppose au glissement d'un objet sur une surface ?",
+    "en": "Which force opposes an object sliding over a surface?"
+   },
+   "options": [
+    {
+     "ar": "الاحتكاك",
+     "fr": "Le frottement",
+     "en": "Friction"
+    },
+    {
+     "ar": "الجاذبية",
+     "fr": "La gravité",
+     "en": "Gravity"
+    },
+    {
+     "ar": "الطفو",
+     "fr": "La poussée d'Archimède",
+     "en": "Buoyancy"
+    },
+    {
+     "ar": "القصور الذاتي",
+     "fr": "L'inertie",
+     "en": "Inertia"
+    }
+   ],
+   "answer": 0,
+   "explanation": {
+    "ar": "يعمل الاحتكاك في اتجاه معاكس للحركة النسبية بين السطحين المتلامسين.",
+    "fr": "Le frottement agit en sens opposé au mouvement relatif des deux surfaces en contact.",
+    "en": "Friction acts opposite to the relative motion of the two surfaces in contact."
+   }
+  },
+  {
+   "q": {
+    "ar": "ما وظيفة جذور النبات الأساسية؟",
+    "fr": "Quelle est la fonction principale des racines d'une plante ?",
+    "en": "What is the main function of a plant's roots?"
+   },
+   "options": [
+    {
+     "ar": "صنع البذور",
+     "fr": "Fabriquer les graines",
+     "en": "Making seeds"
+    },
+    {
+     "ar": "إنتاج حبوب اللقاح",
+     "fr": "Produire le pollen",
+     "en": "Producing pollen"
+    },
+    {
+     "ar": "فتح الأزهار",
+     "fr": "Ouvrir les fleurs",
+     "en": "Opening the flowers"
+    },
+    {
+     "ar": "امتصاص الماء والأملاح المعدنية",
+     "fr": "Absorber l'eau et les sels minéraux",
+     "en": "Absorbing water and mineral salts"
+    }
+   ],
+   "answer": 3,
+   "explanation": {
+    "ar": "تمتصّ الجذور الماء والأملاح المعدنية من التربة وتثبّت النبات.",
+    "fr": "Les racines absorbent l'eau et les sels minéraux du sol et ancrent la plante.",
+    "en": "Roots absorb water and mineral salts from the soil and anchor the plant."
+   }
+  },
+  {
+   "q": {
+    "ar": "متى يحدث كسوف الشمس؟",
+    "fr": "Quand se produit une éclipse de Soleil ?",
+    "en": "When does a solar eclipse occur?"
+   },
+   "options": [
+    {
+     "ar": "عندما يقع القمر بين الشمس والأرض",
+     "fr": "Lorsque la Lune se place entre le Soleil et la Terre",
+     "en": "When the Moon passes between the Sun and Earth"
+    },
+    {
+     "ar": "عندما تقع الأرض بين الشمس والقمر",
+     "fr": "Lorsque la Terre se place entre le Soleil et la Lune",
+     "en": "When Earth passes between the Sun and the Moon"
+    },
+    {
+     "ar": "عندما يكون القمر بدرًا",
+     "fr": "Lorsque la Lune est pleine",
+     "en": "When the Moon is full"
+    },
+    {
+     "ar": "عندما تبتعد الأرض عن الشمس",
+     "fr": "Lorsque la Terre s'éloigne du Soleil",
+     "en": "When Earth moves away from the Sun"
+    }
+   ],
+   "answer": 0,
+   "explanation": {
+    "ar": "في كسوف الشمس يحجب القمر ضوء الشمس عن جزء من الأرض.",
+    "fr": "Lors d'une éclipse de Soleil, la Lune bloque la lumière du Soleil pour une partie de la Terre.",
+    "en": "During a solar eclipse, the Moon blocks the Sun's light from part of Earth."
+   }
+  },
+  {
+   "q": {
+    "ar": "أيّ مصدر من هذه المصادر يُعدّ طاقة متجددة؟",
+    "fr": "Laquelle de ces sources est une énergie renouvelable ?",
+    "en": "Which of these sources is a renewable energy source?"
+   },
+   "options": [
+    {
+     "ar": "الفحم",
+     "fr": "Le charbon",
+     "en": "Coal"
+    },
+    {
+     "ar": "النفط",
+     "fr": "Le pétrole",
+     "en": "Oil"
+    },
+    {
+     "ar": "الطاقة الشمسية",
+     "fr": "L'énergie solaire",
+     "en": "Solar energy"
+    },
+    {
+     "ar": "الغاز الطبيعي",
+     "fr": "Le gaz naturel",
+     "en": "Natural gas"
+    }
+   ],
+   "answer": 2,
+   "explanation": {
+    "ar": "الطاقة الشمسية متجددة لأن الشمس تمدّنا بها باستمرار، بخلاف الوقود الأحفوري.",
+    "fr": "L'énergie solaire est renouvelable car le Soleil la fournit en continu, contrairement aux combustibles fossiles.",
+    "en": "Solar energy is renewable because the Sun supplies it continuously, unlike fossil fuels."
+   }
+  },
+  {
+   "q": {
+    "ar": "ما قيمة تسارع الجاذبية على سطح الأرض تقريبًا؟",
+    "fr": "Quelle est approximativement l'accélération de la pesanteur à la surface de la Terre ?",
+    "en": "What is the approximate acceleration due to gravity at Earth's surface?"
+   },
+   "options": [
+    {
+     "ar": "1.6 متر/ثانية²",
+     "fr": "1,6 mètre par seconde carrée",
+     "en": "1.6 metres per second squared"
+    },
+    {
+     "ar": "9.8 متر/ثانية²",
+     "fr": "9,8 mètres par seconde carrée",
+     "en": "9.8 metres per second squared"
+    },
+    {
+     "ar": "3.7 متر/ثانية²",
+     "fr": "3,7 mètres par seconde carrée",
+     "en": "3.7 metres per second squared"
+    },
+    {
+     "ar": "25 متر/ثانية²",
+     "fr": "25 mètres par seconde carrée",
+     "en": "25 metres per second squared"
+    }
+   ],
+   "answer": 1,
+   "explanation": {
+    "ar": "تسارع الجاذبية على سطح الأرض يقارب 9.8 متر/ثانية².",
+    "fr": "L'accélération de la pesanteur à la surface de la Terre vaut environ 9,8 m/s².",
+    "en": "The acceleration due to gravity at Earth's surface is about 9.8 m/s²."
+   }
+  },
+  {
+   "q": {
+    "ar": "ما عضيّة الخلية المسؤولة عن تركيب البروتينات؟",
+    "fr": "Quel organite cellulaire est responsable de la synthèse des protéines ?",
+    "en": "Which cell organelle is responsible for protein synthesis?"
+   },
+   "options": [
+    {
+     "ar": "جهاز غولجي",
+     "fr": "L'appareil de Golgi",
+     "en": "The Golgi apparatus"
+    },
+    {
+     "ar": "الليسوسوم",
+     "fr": "Le lysosome",
+     "en": "The lysosome"
+    },
+    {
+     "ar": "الفجوة العصارية",
+     "fr": "La vacuole",
+     "en": "The vacuole"
+    },
+    {
+     "ar": "الريبوسوم",
+     "fr": "Le ribosome",
+     "en": "The ribosome"
+    }
+   ],
+   "answer": 3,
+   "explanation": {
+    "ar": "يترجم الريبوسوم تعليمات الحمض النووي الرسول إلى سلاسل بروتينية.",
+    "fr": "Le ribosome traduit les instructions de l'ARN messager en chaînes protéiques.",
+    "en": "The ribosome translates messenger RNA instructions into protein chains."
+   }
+  },
+  {
+   "q": {
+    "ar": "ما النظائر؟",
+    "fr": "Que sont les isotopes ?",
+    "en": "What are isotopes?"
+   },
+   "options": [
+    {
+     "ar": "ذرات للعنصر نفسه تختلف في عدد النيوترونات",
+     "fr": "Des atomes d'un même élément différant par leur nombre de neutrons",
+     "en": "Atoms of the same element differing in neutron number"
+    },
+    {
+     "ar": "ذرات تختلف في عدد البروتونات",
+     "fr": "Des atomes différant par leur nombre de protons",
+     "en": "Atoms differing in proton number"
+    },
+    {
+     "ar": "جزيئات تختلف في عدد الروابط",
+     "fr": "Des molécules différant par leur nombre de liaisons",
+     "en": "Molecules differing in number of bonds"
+    },
+    {
+     "ar": "أيونات لها الشحنة نفسها",
+     "fr": "Des ions ayant la même charge",
+     "en": "Ions with the same charge"
+    }
+   ],
+   "answer": 0,
+   "explanation": {
+    "ar": "للنظائر عدد البروتونات نفسه لكنها تختلف في عدد النيوترونات والكتلة.",
+    "fr": "Les isotopes ont le même nombre de protons mais diffèrent par le nombre de neutrons et la masse.",
+    "en": "Isotopes have the same number of protons but differ in neutron number and mass."
+   }
+  },
+  {
+   "q": {
+    "ar": "ما عدد أفوجادرو تقريبًا؟",
+    "fr": "Quelle est approximativement la valeur du nombre d'Avogadro ?",
+    "en": "What is the approximate value of Avogadro's number?"
+   },
+   "options": [
+    {
+     "ar": "3.00 × 10⁸",
+     "fr": "3,00 × 10⁸",
+     "en": "3.00 × 10⁸"
+    },
+    {
+     "ar": "1.602 × 10⁻¹⁹",
+     "fr": "1,602 × 10⁻¹⁹",
+     "en": "1.602 × 10⁻¹⁹"
+    },
+    {
+     "ar": "6.022 × 10²³",
+     "fr": "6,022 × 10²³",
+     "en": "6.022 × 10²³"
+    },
+    {
+     "ar": "9.81 × 10²³",
+     "fr": "9,81 × 10²³",
+     "en": "9.81 × 10²³"
+    }
+   ],
+   "answer": 2,
+   "explanation": {
+    "ar": "يحتوي المول الواحد على نحو 6.022 × 10²³ جسيمًا.",
+    "fr": "Une mole contient environ 6,022 × 10²³ particules.",
+    "en": "One mole contains about 6.022 × 10²³ particles."
+   }
+  },
+  {
+   "q": {
+    "ar": "ما الغدة التي تنتج هرمون الأنسولين؟",
+    "fr": "Quelle glande produit l'insuline ?",
+    "en": "Which gland produces insulin?"
+   },
+   "options": [
+    {
+     "ar": "الغدة الدرقية",
+     "fr": "La thyroïde",
+     "en": "The thyroid"
+    },
+    {
+     "ar": "البنكرياس",
+     "fr": "Le pancréas",
+     "en": "The pancreas"
+    },
+    {
+     "ar": "الغدة النخامية",
+     "fr": "L'hypophyse",
+     "en": "The pituitary gland"
+    },
+    {
+     "ar": "الغدة الكظرية",
+     "fr": "La glande surrénale",
+     "en": "The adrenal gland"
+    }
+   ],
+   "answer": 1,
+   "explanation": {
+    "ar": "تنتج خلايا بيتا في جزر لانغرهانس بالبنكرياس هرمون الأنسولين.",
+    "fr": "Les cellules bêta des îlots de Langerhans du pancréas produisent l'insuline.",
+    "en": "Beta cells in the pancreatic islets of Langerhans produce insulin."
+   }
+  },
+  {
+   "q": {
+    "ar": "ممّا تتكوّن حلقات زحل أساسًا؟",
+    "fr": "De quoi les anneaux de Saturne sont-ils principalement composés ?",
+    "en": "What are Saturn's rings mainly made of?"
+   },
+   "options": [
+    {
+     "ar": "غاز الهيدروجين",
+     "fr": "Du gaz hydrogène",
+     "en": "Hydrogen gas"
+    },
+    {
+     "ar": "جسيمات جليد مائي",
+     "fr": "Des particules de glace d'eau",
+     "en": "Water-ice particles"
+    },
+    {
+     "ar": "حمم بركانية",
+     "fr": "De la lave volcanique",
+     "en": "Volcanic lava"
+    },
+    {
+     "ar": "سحب من الميثان",
+     "fr": "Des nuages de méthane",
+     "en": "Methane clouds"
+    }
+   ],
+   "answer": 1,
+   "explanation": {
+    "ar": "تتكوّن حلقات زحل أساسًا من جسيمات جليد مائي بأحجام مختلفة مع قليل من الغبار الصخري.",
+    "fr": "Les anneaux de Saturne sont surtout faits de particules de glace d'eau de tailles variées, avec un peu de poussière rocheuse.",
+    "en": "Saturn's rings consist mainly of water-ice particles of various sizes with some rocky dust."
+   }
+  },
+  {
+   "q": {
+    "ar": "مع أيّ قاعدة يقترن الأدينين في جزيء DNA؟",
+    "fr": "Avec quelle base l'adénine s'apparie-t-elle dans l'ADN ?",
+    "en": "Which base does adenine pair with in DNA?"
+   },
+   "options": [
+    {
+     "ar": "الغوانين",
+     "fr": "La guanine",
+     "en": "Guanine"
+    },
+    {
+     "ar": "الثايمين",
+     "fr": "La thymine",
+     "en": "Thymine"
+    },
+    {
+     "ar": "السيتوزين",
+     "fr": "La cytosine",
+     "en": "Cytosine"
+    },
+    {
+     "ar": "اليوراسيل",
+     "fr": "L'uracile",
+     "en": "Uracil"
+    }
+   ],
+   "answer": 1,
+   "explanation": {
+    "ar": "في DNA يقترن الأدينين بالثايمين برابطتين هيدروجينيتين.",
+    "fr": "Dans l'ADN, l'adénine s'apparie à la thymine par deux liaisons hydrogène.",
+    "en": "In DNA, adenine pairs with thymine through two hydrogen bonds."
+   }
+  },
+  {
+   "q": {
+    "ar": "ما وظيفة المكثّف الكهربائي؟",
+    "fr": "Quelle est la fonction d'un condensateur électrique ?",
+    "en": "What is the function of an electrical capacitor?"
+   },
+   "options": [
+    {
+     "ar": "تحويل التيار المتردد إلى مستمر",
+     "fr": "Convertir le courant alternatif en continu",
+     "en": "Converting alternating current to direct current"
+    },
+    {
+     "ar": "قياس شدة التيار",
+     "fr": "Mesurer l'intensité du courant",
+     "en": "Measuring electric current"
+    },
+    {
+     "ar": "توليد المجال المغناطيسي الأرضي",
+     "fr": "Générer le champ magnétique terrestre",
+     "en": "Generating Earth's magnetic field"
+    },
+    {
+     "ar": "تخزين الشحنة والطاقة الكهربائية",
+     "fr": "Stocker la charge et l'énergie électrique",
+     "en": "Storing electric charge and energy"
+    }
+   ],
+   "answer": 3,
+   "explanation": {
+    "ar": "يخزّن المكثّف الشحنة على لوحيه والطاقة في المجال الكهربائي بينهما.",
+    "fr": "Le condensateur stocke la charge sur ses armatures et l'énergie dans le champ électrique entre elles.",
+    "en": "A capacitor stores charge on its plates and energy in the electric field between them."
+   }
+  },
+  {
+   "q": {
+    "ar": "في أيّ طبقة من طبقات الأرض توجد الصفائح التكتونية؟",
+    "fr": "Dans quelle couche de la Terre se trouvent les plaques tectoniques ?",
+    "en": "In which layer of Earth are the tectonic plates located?"
+   },
+   "options": [
+    {
+     "ar": "النواة الداخلية",
+     "fr": "Le noyau interne",
+     "en": "The inner core"
+    },
+    {
+     "ar": "النواة الخارجية",
+     "fr": "Le noyau externe",
+     "en": "The outer core"
+    },
+    {
+     "ar": "الغلاف الصخري",
+     "fr": "La lithosphère",
+     "en": "The lithosphere"
+    },
+    {
+     "ar": "الغلاف الجوي",
+     "fr": "L'atmosphère",
+     "en": "The atmosphere"
+    }
+   ],
+   "answer": 2,
+   "explanation": {
+    "ar": "الصفائح التكتونية قطع صلبة من الغلاف الصخري تتحرك فوق طبقة أكثر ليونة من الوشاح.",
+    "fr": "Les plaques tectoniques sont des fragments rigides de la lithosphère qui se déplacent sur une couche plus ductile du manteau.",
+    "en": "Tectonic plates are rigid pieces of the lithosphere moving over a more ductile layer of the mantle."
+   }
+  },
+  {
+   "q": {
+    "ar": "ما سرعة الصوت في الهواء عند 20 درجة مئوية تقريبًا؟",
+    "fr": "Quelle est approximativement la vitesse du son dans l'air à 20 °C ?",
+    "en": "What is the approximate speed of sound in air at 20 °C?"
+   },
+   "options": [
+    {
+     "ar": "150 مترًا في الثانية",
+     "fr": "150 mètres par seconde",
+     "en": "150 metres per second"
+    },
+    {
+     "ar": "1,000 متر في الثانية",
+     "fr": "1 000 mètres par seconde",
+     "en": "1,000 metres per second"
+    },
+    {
+     "ar": "3,000 متر في الثانية",
+     "fr": "3 000 mètres par seconde",
+     "en": "3,000 metres per second"
+    },
+    {
+     "ar": "343 مترًا في الثانية",
+     "fr": "343 mètres par seconde",
+     "en": "343 metres per second"
+    }
+   ],
+   "answer": 3,
+   "explanation": {
+    "ar": "تبلغ سرعة الصوت في الهواء عند 20 درجة مئوية نحو 343 مترًا في الثانية.",
+    "fr": "La vitesse du son dans l'air à 20 °C est d'environ 343 mètres par seconde.",
+    "en": "The speed of sound in air at 20 °C is about 343 metres per second."
+   }
+  },
+  {
+   "q": {
+    "ar": "أيّ معدن من هذه المعادن طريّ ويتفاعل بعنف مع الماء؟",
+    "fr": "Lequel de ces métaux est mou et réagit violemment avec l'eau ?",
+    "en": "Which of these metals is soft and reacts violently with water?"
+   },
+   "options": [
+    {
+     "ar": "الحديد",
+     "fr": "Le fer",
+     "en": "Iron"
+    },
+    {
+     "ar": "النحاس",
+     "fr": "Le cuivre",
+     "en": "Copper"
+    },
+    {
+     "ar": "الصوديوم",
+     "fr": "Le sodium",
+     "en": "Sodium"
+    },
+    {
+     "ar": "الألمنيوم",
+     "fr": "L'aluminium",
+     "en": "Aluminium"
+    }
+   ],
+   "answer": 2,
+   "explanation": {
+    "ar": "الصوديوم معدن قلوي طريّ يتفاعل بشدة مع الماء منتجًا الهيدروجين وهيدروكسيد الصوديوم.",
+    "fr": "Le sodium est un métal alcalin mou qui réagit fortement avec l'eau en produisant de l'hydrogène et de l'hydroxyde de sodium.",
+    "en": "Sodium is a soft alkali metal that reacts strongly with water, producing hydrogen and sodium hydroxide."
+   }
+  },
+  {
+   "q": {
+    "ar": "ما الأوعية الدموية التي تحمل الدم بعيدًا عن القلب؟",
+    "fr": "Quels vaisseaux sanguins transportent le sang loin du cœur ?",
+    "en": "Which blood vessels carry blood away from the heart?"
+   },
+   "options": [
+    {
+     "ar": "الأوردة",
+     "fr": "Les veines",
+     "en": "Veins"
+    },
+    {
+     "ar": "الشعيرات الدموية فقط",
+     "fr": "Uniquement les capillaires",
+     "en": "Only capillaries"
+    },
+    {
+     "ar": "الأوعية اللمفاوية",
+     "fr": "Les vaisseaux lymphatiques",
+     "en": "Lymphatic vessels"
+    },
+    {
+     "ar": "الشرايين",
+     "fr": "Les artères",
+     "en": "Arteries"
+    }
+   ],
+   "answer": 3,
+   "explanation": {
+    "ar": "تحمل الشرايين الدم من القلب إلى أنسجة الجسم، بينما تعيده الأوردة إليه.",
+    "fr": "Les artères transportent le sang du cœur vers les tissus, tandis que les veines le ramènent au cœur.",
+    "en": "Arteries carry blood from the heart to the tissues, while veins return it to the heart."
+   }
+  },
+  {
+   "q": {
+    "ar": "أيّ عدد من هذه الأعداد عدد أولي؟",
+    "fr": "Lequel de ces nombres est un nombre premier ?",
+    "en": "Which of these numbers is a prime number?"
+   },
+   "options": [
+    {
+     "ar": "21",
+     "fr": "21",
+     "en": "21"
+    },
+    {
+     "ar": "29",
+     "fr": "29",
+     "en": "29"
+    },
+    {
+     "ar": "27",
+     "fr": "27",
+     "en": "27"
+    },
+    {
+     "ar": "33",
+     "fr": "33",
+     "en": "33"
+    }
+   ],
+   "answer": 1,
+   "explanation": {
+    "ar": "العدد 29 لا يقبل القسمة إلا على 1 وعلى نفسه، فهو أولي.",
+    "fr": "29 n'est divisible que par 1 et par lui-même : c'est un nombre premier.",
+    "en": "29 is divisible only by 1 and itself, so it is prime."
+   }
+  },
+  {
+   "q": {
+    "ar": "ما العملية الكيميائية المسؤولة عن صدأ الحديد؟",
+    "fr": "Quel processus chimique est responsable de la rouille du fer ?",
+    "en": "Which chemical process causes iron to rust?"
+   },
+   "options": [
+    {
+     "ar": "التبخر",
+     "fr": "L'évaporation",
+     "en": "Evaporation"
+    },
+    {
+     "ar": "الأكسدة بوجود الأكسجين والماء",
+     "fr": "L'oxydation en présence d'oxygène et d'eau",
+     "en": "Oxidation in the presence of oxygen and water"
+    },
+    {
+     "ar": "الانصهار",
+     "fr": "La fusion",
+     "en": "Melting"
+    },
+    {
+     "ar": "التسامي",
+     "fr": "La sublimation",
+     "en": "Sublimation"
+    }
+   ],
+   "answer": 1,
+   "explanation": {
+    "ar": "يصدأ الحديد عندما يتأكسد بوجود الأكسجين والماء مكوّنًا أكاسيد حديد مائية.",
+    "fr": "Le fer rouille lorsqu'il s'oxyde en présence d'oxygène et d'eau, formant des oxydes de fer hydratés.",
+    "en": "Iron rusts when it oxidizes in the presence of oxygen and water, forming hydrated iron oxides."
+   }
+  },
+  {
+   "q": {
+    "ar": "ما جزء العين الذي يركّز الضوء على الشبكية بضبط قوته؟",
+    "fr": "Quelle partie de l'œil focalise la lumière sur la rétine en ajustant sa puissance ?",
+    "en": "Which part of the eye focuses light onto the retina by adjusting its power?"
+   },
+   "options": [
+    {
+     "ar": "القزحية",
+     "fr": "L'iris",
+     "en": "The iris"
+    },
+    {
+     "ar": "العدسة",
+     "fr": "Le cristallin",
+     "en": "The lens"
+    },
+    {
+     "ar": "القرنية وحدها",
+     "fr": "La cornée seule",
+     "en": "The cornea alone"
+    },
+    {
+     "ar": "العصب البصري",
+     "fr": "Le nerf optique",
+     "en": "The optic nerve"
+    }
+   ],
+   "answer": 1,
+   "explanation": {
+    "ar": "تغيّر عدسة العين شكلها لتركيز الضوء على الشبكية بحسب بُعد الجسم.",
+    "fr": "Le cristallin change de forme pour focaliser la lumière sur la rétine selon la distance de l'objet.",
+    "en": "The eye's lens changes shape to focus light on the retina depending on the object's distance."
+   }
+  },
+  {
+   "q": {
+    "ar": "في أيّ طبقة من الغلاف الجوي توجد طبقة الأوزون أساسًا؟",
+    "fr": "Dans quelle couche de l'atmosphère se trouve principalement la couche d'ozone ?",
+    "en": "In which atmospheric layer is the ozone layer mainly found?"
+   },
+   "options": [
+    {
+     "ar": "التروبوسفير",
+     "fr": "La troposphère",
+     "en": "The troposphere"
+    },
+    {
+     "ar": "الستراتوسفير",
+     "fr": "La stratosphère",
+     "en": "The stratosphere"
+    },
+    {
+     "ar": "الميزوسفير",
+     "fr": "La mésosphère",
+     "en": "The mesosphere"
+    },
+    {
+     "ar": "الإكزوسفير",
+     "fr": "L'exosphère",
+     "en": "The exosphere"
+    }
+   ],
+   "answer": 1,
+   "explanation": {
+    "ar": "يتركّز معظم أوزون الغلاف الجوي في الستراتوسفير حيث يمتص الأشعة فوق البنفسجية.",
+    "fr": "La majeure partie de l'ozone atmosphérique se trouve dans la stratosphère, où il absorbe les ultraviolets.",
+    "en": "Most atmospheric ozone is in the stratosphere, where it absorbs ultraviolet radiation."
+   }
+  },
+  {
+   "q": {
+    "ar": "ما فصيلة الدم التي تُعدّ مانحًا عامًا لكريات الدم الحمراء؟",
+    "fr": "Quel groupe sanguin est le donneur universel de globules rouges ?",
+    "en": "Which blood type is the universal donor for red blood cells?"
+   },
+   "options": [
+    {
+     "ar": "O موجب",
+     "fr": "O positif",
+     "en": "O positive"
+    },
+    {
+     "ar": "O سالب",
+     "fr": "O négatif",
+     "en": "O negative"
+    },
+    {
+     "ar": "AB موجب",
+     "fr": "AB positif",
+     "en": "AB positive"
+    },
+    {
+     "ar": "A سالب",
+     "fr": "A négatif",
+     "en": "A negative"
+    }
+   ],
+   "answer": 1,
+   "explanation": {
+    "ar": "كريات الدم الحمراء من فصيلة O سالب لا تحمل مستضدات A أو B أو عامل ريسوس.",
+    "fr": "Les globules rouges O négatif ne portent ni antigènes A ou B ni facteur Rhésus.",
+    "en": "O negative red blood cells carry neither A nor B antigens nor the Rh factor."
+   }
+  },
+  {
+   "q": {
+    "ar": "ماذا ينصّ قانون نيوتن الثالث للحركة؟",
+    "fr": "Qu'énonce la troisième loi du mouvement de Newton ?",
+    "en": "What does Newton's third law of motion state?"
+   },
+   "options": [
+    {
+     "ar": "يبقى الجسم ساكنًا ما لم تؤثر فيه قوة",
+     "fr": "Un corps reste au repos sans force extérieure",
+     "en": "A body remains at rest unless acted on by a force"
+    },
+    {
+     "ar": "القوة تساوي الكتلة في التسارع",
+     "fr": "La force égale la masse multipliée par l'accélération",
+     "en": "Force equals mass times acceleration"
+    },
+    {
+     "ar": "لكل فعل ردّ فعل مساوٍ له في المقدار ومعاكس في الاتجاه",
+     "fr": "À toute action correspond une réaction égale et opposée",
+     "en": "For every action there is an equal and opposite reaction"
+    },
+    {
+     "ar": "الطاقة لا تفنى ولا تُستحدث",
+     "fr": "L'énergie ne se crée ni ne se perd",
+     "en": "Energy is neither created nor destroyed"
+    }
+   ],
+   "answer": 2,
+   "explanation": {
+    "ar": "ينص القانون الثالث على أن القوى تظهر في أزواج متساوية ومتعاكسة بين جسمين.",
+    "fr": "La troisième loi énonce que les forces apparaissent en paires égales et opposées entre deux corps.",
+    "en": "The third law states that forces occur in equal and opposite pairs between two bodies."
+   }
+  },
+  {
+   "q": {
+    "ar": "ما نتيجة الانقسام المتساوي (الميتوز) في خلية جسدية عادية؟",
+    "fr": "Quel est le résultat de la mitose dans une cellule somatique normale ?",
+    "en": "What is the result of mitosis in a normal body cell?"
+   },
+   "options": [
+    {
+     "ar": "خليتان متماثلتان وراثيًا مع الخلية الأم",
+     "fr": "Deux cellules génétiquement identiques à la cellule mère",
+     "en": "Two cells genetically identical to the parent cell"
+    },
+    {
+     "ar": "أربع خلايا بنصف عدد الكروموسومات",
+     "fr": "Quatre cellules avec moitié moins de chromosomes",
+     "en": "Four cells with half the chromosome number"
+    },
+    {
+     "ar": "خلية واحدة مضاعفة الحجم",
+     "fr": "Une seule cellule de taille doublée",
+     "en": "One cell of double size"
+    },
+    {
+     "ar": "خليتان مختلفتان تمامًا وراثيًا",
+     "fr": "Deux cellules génétiquement très différentes",
+     "en": "Two genetically very different cells"
+    }
+   ],
+   "answer": 0,
+   "explanation": {
+    "ar": "ينتج الانقسام المتساوي خليتين بنتين تحملان العدد نفسه من الكروموسومات كالخلية الأم.",
+    "fr": "La mitose produit deux cellules filles ayant le même nombre de chromosomes que la cellule mère.",
+    "en": "Mitosis produces two daughter cells with the same chromosome number as the parent cell."
+   }
+  },
+  {
+   "q": {
+    "ar": "إلى أيّ مجموعة في الجدول الدوري تنتمي الغازات النبيلة؟",
+    "fr": "À quel groupe du tableau périodique appartiennent les gaz nobles ?",
+    "en": "To which group of the periodic table do the noble gases belong?"
+   },
+   "options": [
+    {
+     "ar": "المجموعة 18",
+     "fr": "Le groupe 18",
+     "en": "Group 18"
+    },
+    {
+     "ar": "المجموعة 1",
+     "fr": "Le groupe 1",
+     "en": "Group 1"
+    },
+    {
+     "ar": "المجموعة 2",
+     "fr": "Le groupe 2",
+     "en": "Group 2"
+    },
+    {
+     "ar": "المجموعة 17",
+     "fr": "Le groupe 17",
+     "en": "Group 17"
+    }
+   ],
+   "answer": 0,
+   "explanation": {
+    "ar": "الغازات النبيلة كالهيليوم والنيون تقع في المجموعة 18 من الجدول الدوري.",
+    "fr": "Les gaz nobles comme l'hélium et le néon se trouvent dans le groupe 18 du tableau périodique.",
+    "en": "Noble gases such as helium and neon are in group 18 of the periodic table."
+   }
+  },
+  {
+   "q": {
+    "ar": "ما قيمة ثابت بلانك تقريبًا؟",
+    "fr": "Quelle est approximativement la valeur de la constante de Planck ?",
+    "en": "What is the approximate value of Planck's constant?"
+   },
+   "options": [
+    {
+     "ar": "6.626 × 10⁻²³ جول·ثانية",
+     "fr": "6,626 × 10⁻²³ joule-seconde",
+     "en": "6.626 × 10⁻²³ joule-seconds"
+    },
+    {
+     "ar": "1.381 × 10⁻²³ جول·ثانية",
+     "fr": "1,381 × 10⁻²³ joule-seconde",
+     "en": "1.381 × 10⁻²³ joule-seconds"
+    },
+    {
+     "ar": "6.022 × 10²³ جول·ثانية",
+     "fr": "6,022 × 10²³ joule-seconde",
+     "en": "6.022 × 10²³ joule-seconds"
+    },
+    {
+     "ar": "6.626 × 10⁻³⁴ جول·ثانية",
+     "fr": "6,626 × 10⁻³⁴ joule-seconde",
+     "en": "6.626 × 10⁻³⁴ joule-seconds"
+    }
+   ],
+   "answer": 3,
+   "explanation": {
+    "ar": "ثابت بلانك h يساوي نحو 6.626 × 10⁻³⁴ جول·ثانية ويربط طاقة الفوتون بتردده.",
+    "fr": "La constante de Planck h vaut environ 6,626 × 10⁻³⁴ J·s et relie l'énergie d'un photon à sa fréquence.",
+    "en": "Planck's constant h is about 6.626 × 10⁻³⁴ J·s and relates a photon's energy to its frequency."
+   }
+  },
+  {
+   "q": {
+    "ar": "أين تحدث عملية تحلّل الغلوكوز (الغليكوليز) في الخلية؟",
+    "fr": "Où se déroule la glycolyse dans la cellule ?",
+    "en": "Where does glycolysis take place in the cell?"
+   },
+   "options": [
+    {
+     "ar": "في نواة الخلية",
+     "fr": "Dans le noyau",
+     "en": "In the nucleus"
+    },
+    {
+     "ar": "داخل جهاز غولجي",
+     "fr": "Dans l'appareil de Golgi",
+     "en": "Inside the Golgi apparatus"
+    },
+    {
+     "ar": "في السيتوبلازم",
+     "fr": "Dans le cytoplasme",
+     "en": "In the cytoplasm"
+    },
+    {
+     "ar": "في الليسوسومات",
+     "fr": "Dans les lysosomes",
+     "en": "In the lysosomes"
+    }
+   ],
+   "answer": 2,
+   "explanation": {
+    "ar": "يحدث تحلّل الغلوكوز في السيتوبلازم ولا يحتاج مباشرة إلى الأكسجين.",
+    "fr": "La glycolyse se déroule dans le cytoplasme et ne nécessite pas directement d'oxygène.",
+    "en": "Glycolysis occurs in the cytoplasm and does not directly require oxygen."
+   }
+  },
+  {
+   "q": {
+    "ar": "ما العنصر الأعلى كهرسلبية؟",
+    "fr": "Quel est l'élément le plus électronégatif ?",
+    "en": "Which element is the most electronegative?"
+   },
+   "options": [
+    {
+     "ar": "الفلور",
+     "fr": "Le fluor",
+     "en": "Fluorine"
+    },
+    {
+     "ar": "الأكسجين",
+     "fr": "L'oxygène",
+     "en": "Oxygen"
+    },
+    {
+     "ar": "الكلور",
+     "fr": "Le chlore",
+     "en": "Chlorine"
+    },
+    {
+     "ar": "النيتروجين",
+     "fr": "L'azote",
+     "en": "Nitrogen"
+    }
+   ],
+   "answer": 0,
+   "explanation": {
+    "ar": "الفلور هو الأعلى كهرسلبية بين العناصر وفق مقياس باولنغ.",
+    "fr": "Le fluor est l'élément le plus électronégatif selon l'échelle de Pauling.",
+    "en": "Fluorine is the most electronegative element on the Pauling scale."
+   }
+  },
+  {
+   "q": {
+    "ar": "ماذا ينصّ مبدأ هايزنبرغ لعدم اليقين؟",
+    "fr": "Qu'énonce le principe d'incertitude de Heisenberg ?",
+    "en": "What does Heisenberg's uncertainty principle state?"
+   },
+   "options": [
+    {
+     "ar": "لا يمكن قياس سرعة الضوء",
+     "fr": "On ne peut pas mesurer la vitesse de la lumière",
+     "en": "The speed of light cannot be measured"
+    },
+    {
+     "ar": "لا يمكن تحديد موضع الجسيم وزخمه معًا بدقة مطلقة",
+     "fr": "On ne peut connaître simultanément avec une précision absolue la position et la quantité de mouvement d'une particule",
+     "en": "A particle's position and momentum cannot both be known with absolute precision"
+    },
+    {
+     "ar": "كتلة الإلكترون تتغير عشوائيًا",
+     "fr": "La masse de l'électron varie au hasard",
+     "en": "The electron's mass changes randomly"
+    },
+    {
+     "ar": "الطاقة تختفي في الفراغ",
+     "fr": "L'énergie disparaît dans le vide",
+     "en": "Energy disappears in a vacuum"
+    }
+   ],
+   "answer": 1,
+   "explanation": {
+    "ar": "يضع المبدأ حدًا أساسيًا لدقة معرفة الموضع والزخم معًا في الوقت نفسه.",
+    "fr": "Le principe fixe une limite fondamentale à la précision simultanée de la position et de la quantité de mouvement.",
+    "en": "The principle sets a fundamental limit on how precisely position and momentum can be known together."
+   }
+  },
+  {
+   "q": {
+    "ar": "ما الشكل المميز للمدار الذري p؟",
+    "fr": "Quelle est la forme caractéristique d'une orbitale atomique p ?",
+    "en": "What is the characteristic shape of a p orbital?"
+   },
+   "options": [
+    {
+     "ar": "شكل دمبل بفصّين",
+     "fr": "Une forme en haltère à deux lobes",
+     "en": "A dumbbell shape with two lobes"
+    },
+    {
+     "ar": "شكل كروي",
+     "fr": "Une forme sphérique",
+     "en": "A spherical shape"
+    },
+    {
+     "ar": "شكل حلقي مسطّح",
+     "fr": "Une forme d'anneau plat",
+     "en": "A flat ring shape"
+    },
+    {
+     "ar": "شكل مكعّب",
+     "fr": "Une forme cubique",
+     "en": "A cubic shape"
+    }
+   ],
+   "answer": 0,
+   "explanation": {
+    "ar": "لكل مدار p فصّان على جانبي النواة، بينما المدار s كروي.",
+    "fr": "Chaque orbitale p possède deux lobes de part et d'autre du noyau, tandis que l'orbitale s est sphérique.",
+    "en": "Each p orbital has two lobes on opposite sides of the nucleus, whereas an s orbital is spherical."
+   }
+  },
+  {
+   "q": {
+    "ar": "ما الهرمون الذي يرفع مستوى الكالسيوم في الدم؟",
+    "fr": "Quelle hormone augmente le taux de calcium dans le sang ?",
+    "en": "Which hormone raises blood calcium levels?"
+   },
+   "options": [
+    {
+     "ar": "الأنسولين",
+     "fr": "L'insuline",
+     "en": "Insulin"
+    },
+    {
+     "ar": "الأدرينالين",
+     "fr": "L'adrénaline",
+     "en": "Adrenaline"
+    },
+    {
+     "ar": "الميلاتونين",
+     "fr": "La mélatonine",
+     "en": "Melatonin"
+    },
+    {
+     "ar": "هرمون الغدة الجار درقية",
+     "fr": "L'hormone parathyroïdienne",
+     "en": "Parathyroid hormone"
+    }
+   ],
+   "answer": 3,
+   "explanation": {
+    "ar": "يحرّر هرمون الغدة الجار درقية الكالسيوم من العظام ويزيد امتصاصه واحتجازه.",
+    "fr": "L'hormone parathyroïdienne libère le calcium des os et augmente son absorption et sa rétention.",
+    "en": "Parathyroid hormone releases calcium from bones and increases its absorption and retention."
+   }
+  },
+  {
+   "q": {
+    "ar": "ما أفق الحدث في الثقب الأسود؟",
+    "fr": "Qu'est-ce que l'horizon des événements d'un trou noir ?",
+    "en": "What is the event horizon of a black hole?"
+   },
+   "options": [
+    {
+     "ar": "سطح صلب في مركز الثقب",
+     "fr": "Une surface solide au centre du trou",
+     "en": "A solid surface at the centre of the hole"
+    },
+    {
+     "ar": "قرص الغاز الدوّار حوله",
+     "fr": "Le disque de gaz en rotation autour de lui",
+     "en": "The rotating gas disc around it"
+    },
+    {
+     "ar": "نقطة انعدام الجاذبية",
+     "fr": "Le point où la gravité est nulle",
+     "en": "The point where gravity is zero"
+    },
+    {
+     "ar": "الحدّ الذي لا يستطيع بعده أيّ شيء الإفلات، حتى الضوء",
+     "fr": "La limite au-delà de laquelle rien ne peut s'échapper, pas même la lumière",
+     "en": "The boundary beyond which nothing can escape, not even light"
+    }
+   ],
+   "answer": 3,
+   "explanation": {
+    "ar": "أفق الحدث هو الحدّ الذي تتجاوز عنده سرعة الإفلات سرعة الضوء.",
+    "fr": "L'horizon des événements est la limite où la vitesse de libération dépasse celle de la lumière.",
+    "en": "The event horizon is the boundary where the escape velocity exceeds the speed of light."
+   }
+  },
+  {
+   "q": {
+    "ar": "ما النفق الكمومي؟",
+    "fr": "Qu'est-ce que l'effet tunnel quantique ?",
+    "en": "What is quantum tunnelling?"
+   },
+   "options": [
+    {
+     "ar": "حفر نفق في باطن الأرض",
+     "fr": "Le creusement d'un tunnel sous terre",
+     "en": "Digging a tunnel underground"
+    },
+    {
+     "ar": "مرور جسيم عبر حاجز طاقة لا يستطيع تجاوزه كلاسيكيًا",
+     "fr": "Le passage d'une particule à travers une barrière d'énergie infranchissable classiquement",
+     "en": "A particle passing through an energy barrier it could not cross classically"
+    },
+    {
+     "ar": "انتقال الضوء في الألياف البصرية",
+     "fr": "La propagation de la lumière dans les fibres optiques",
+     "en": "Light travelling through optical fibres"
+    },
+    {
+     "ar": "انهيار نواة ذرية",
+     "fr": "L'effondrement d'un noyau atomique",
+     "en": "The collapse of an atomic nucleus"
+    }
+   ],
+   "answer": 1,
+   "explanation": {
+    "ar": "بسبب الطبيعة الموجية، توجد احتمالية لعبور الجسيم حاجزًا أعلى من طاقته.",
+    "fr": "En raison de sa nature ondulatoire, une particule a une probabilité de traverser une barrière plus haute que son énergie.",
+    "en": "Because of its wave nature, a particle has a probability of crossing a barrier higher than its energy."
+   }
+  },
+  {
+   "q": {
+    "ar": "ماذا يفترض مبدأ هاردي-واينبرغ في جماعة ما؟",
+    "fr": "Que suppose le principe de Hardy-Weinberg dans une population ?",
+    "en": "What does the Hardy-Weinberg principle assume in a population?"
+   },
+   "options": [
+    {
+     "ar": "تتغير الأليلات كل جيل حتمًا",
+     "fr": "Les allèles changent forcément à chaque génération",
+     "en": "Alleles must change every generation"
+    },
+    {
+     "ar": "لا تحدث طفرات أبدًا في الطبيعة",
+     "fr": "Les mutations n'arrivent jamais dans la nature",
+     "en": "Mutations never occur in nature"
+    },
+    {
+     "ar": "كل الأفراد متماثلو الزيجوت",
+     "fr": "Tous les individus sont homozygotes",
+     "en": "All individuals are homozygous"
+    },
+    {
+     "ar": "تبقى ترددات الأليلات ثابتة دون قوى تطورية مؤثرة",
+     "fr": "Les fréquences alléliques restent constantes sans forces évolutives",
+     "en": "Allele frequencies stay constant in the absence of evolutionary forces"
+    }
+   ],
+   "answer": 3,
+   "explanation": {
+    "ar": "في غياب الانتقاء والطفرة والانجراف والهجرة تبقى ترددات الأليلات ثابتة عبر الأجيال.",
+    "fr": "Sans sélection, mutation, dérive ni migration, les fréquences alléliques restent constantes au fil des générations.",
+    "en": "Without selection, mutation, drift, or migration, allele frequencies remain constant across generations."
+   }
+  },
+  {
+   "q": {
+    "ar": "ما الإنزيم الذي يهضم النشا في الفم؟",
+    "fr": "Quelle enzyme digère l'amidon dans la bouche ?",
+    "en": "Which enzyme digests starch in the mouth?"
+   },
+   "options": [
+    {
+     "ar": "الليباز",
+     "fr": "La lipase",
+     "en": "Lipase"
+    },
+    {
+     "ar": "الببسين",
+     "fr": "La pepsine",
+     "en": "Pepsin"
+    },
+    {
+     "ar": "الأميليز اللعابي",
+     "fr": "L'amylase salivaire",
+     "en": "Salivary amylase"
+    },
+    {
+     "ar": "التربسين",
+     "fr": "La trypsine",
+     "en": "Trypsin"
+    }
+   ],
+   "answer": 2,
+   "explanation": {
+    "ar": "يكسّر الأميليز اللعابي النشا إلى سكريات أصغر كالمالتوز.",
+    "fr": "L'amylase salivaire décompose l'amidon en sucres plus petits comme le maltose.",
+    "en": "Salivary amylase breaks starch down into smaller sugars such as maltose."
+   }
+  },
+  {
+   "q": {
+    "ar": "ما وظيفة المحلول المنظّم (البفر) كيميائيًا؟",
+    "fr": "Quelle est la fonction chimique d'une solution tampon ?",
+    "en": "What is the chemical function of a buffer solution?"
+   },
+   "options": [
+    {
+     "ar": "مقاومة تغيّر الأس الهيدروجيني عند إضافة حمض أو قاعدة",
+     "fr": "Résister aux variations de pH lors de l'ajout d'un acide ou d'une base",
+     "en": "Resisting pH change when acid or base is added"
+    },
+    {
+     "ar": "تسريع كل التفاعلات",
+     "fr": "Accélérer toutes les réactions",
+     "en": "Speeding up all reactions"
+    },
+    {
+     "ar": "إذابة المعادن النبيلة",
+     "fr": "Dissoudre les métaux nobles",
+     "en": "Dissolving noble metals"
+    },
+    {
+     "ar": "إنتاج غاز الهيدروجين",
+     "fr": "Produire du gaz hydrogène",
+     "en": "Producing hydrogen gas"
+    }
+   ],
+   "answer": 0,
+   "explanation": {
+    "ar": "يحتوي البفر على حمض ضعيف وقاعدته المرافقة فيمتصّ كميات صغيرة من الحمض أو القاعدة.",
+    "fr": "Un tampon contient un acide faible et sa base conjuguée, qui absorbent de petites quantités d'acide ou de base.",
+    "en": "A buffer contains a weak acid and its conjugate base, absorbing small amounts of added acid or base."
+   }
+  },
+  {
+   "q": {
+    "ar": "ماذا تعبّر معادلة أينشتاين E = mc²؟",
+    "fr": "Qu'exprime l'équation d'Einstein E = mc² ?",
+    "en": "What does Einstein's equation E = mc² express?"
+   },
+   "options": [
+    {
+     "ar": "حفظ الشحنة الكهربائية",
+     "fr": "La conservation de la charge électrique",
+     "en": "Conservation of electric charge"
+    },
+    {
+     "ar": "قانون الجذب العام",
+     "fr": "La loi de la gravitation universelle",
+     "en": "The law of universal gravitation"
+    },
+    {
+     "ar": "تكافؤ الكتلة والطاقة",
+     "fr": "L'équivalence entre masse et énergie",
+     "en": "The equivalence of mass and energy"
+    },
+    {
+     "ar": "ازدواجية الموجة والجسيم",
+     "fr": "La dualité onde-particule",
+     "en": "Wave-particle duality"
+    }
+   ],
+   "answer": 2,
+   "explanation": {
+    "ar": "تربط المعادلة الطاقة E بكتلة الجسم m مضروبة في مربع سرعة الضوء.",
+    "fr": "L'équation relie l'énergie E à la masse m multipliée par le carré de la vitesse de la lumière.",
+    "en": "The equation relates energy E to mass m multiplied by the square of the speed of light."
+   }
+  },
+  {
+   "q": {
+    "ar": "ما دور بروتين Cas9 في تقنية كريسبر؟",
+    "fr": "Quel est le rôle de la protéine Cas9 dans la technique CRISPR ?",
+    "en": "What is the role of the Cas9 protein in CRISPR technology?"
+   },
+   "options": [
+    {
+     "ar": "نسخ البروتينات",
+     "fr": "Copier les protéines",
+     "en": "Copying proteins"
+    },
+    {
+     "ar": "نقل الأكسجين",
+     "fr": "Transporter l'oxygène",
+     "en": "Carrying oxygen"
+    },
+    {
+     "ar": "إنتاج الطاقة في الخلية",
+     "fr": "Produire l'énergie cellulaire",
+     "en": "Producing cellular energy"
+    },
+    {
+     "ar": "قطع الحمض النووي في موضع محدد",
+     "fr": "Couper l'ADN à un endroit précis",
+     "en": "Cutting DNA at a specific site"
+    }
+   ],
+   "answer": 3,
+   "explanation": {
+    "ar": "Cas9 إنزيم نوكلياز يوجّهه دليل RNA ليقطع DNA في الموضع المستهدف.",
+    "fr": "Cas9 est une nucléase guidée par un ARN guide pour couper l'ADN au site ciblé.",
+    "en": "Cas9 is a nuclease guided by a guide RNA to cut DNA at the target site."
+   }
+  },
+  {
+   "q": {
+    "ar": "ما الخلايا التي تكوّن غمد الميالين في الجهاز العصبي المحيطي؟",
+    "fr": "Quelles cellules forment la gaine de myéline dans le système nerveux périphérique ?",
+    "en": "Which cells form the myelin sheath in the peripheral nervous system?"
+   },
+   "options": [
+    {
+     "ar": "خلايا شوان",
+     "fr": "Les cellules de Schwann",
+     "en": "Schwann cells"
+    },
+    {
+     "ar": "الخلايا النجمية",
+     "fr": "Les astrocytes",
+     "en": "Astrocytes"
+    },
+    {
+     "ar": "الخلايا الدبقية الصغيرة",
+     "fr": "La microglie",
+     "en": "Microglia"
+    },
+    {
+     "ar": "خلايا بيتا",
+     "fr": "Les cellules bêta",
+     "en": "Beta cells"
+    }
+   ],
+   "answer": 0,
+   "explanation": {
+    "ar": "تلفّ خلايا شوان حول محاور الأعصاب المحيطية مكوّنة الميالين العازل.",
+    "fr": "Les cellules de Schwann s'enroulent autour des axones périphériques en formant la myéline isolante.",
+    "en": "Schwann cells wrap around peripheral nerve axons, forming insulating myelin."
+   }
+  },
+  {
+   "q": {
+    "ar": "ماذا ينصّ مبدأ لوشاتلييه؟",
+    "fr": "Qu'énonce le principe de Le Chatelier ?",
+    "en": "What does Le Chatelier's principle state?"
+   },
+   "options": [
+    {
+     "ar": "تتوقف التفاعلات عند الاتزان نهائيًا",
+     "fr": "Les réactions s'arrêtent définitivement à l'équilibre",
+     "en": "Reactions stop completely at equilibrium"
+    },
+    {
+     "ar": "يتغيّر موضع الاتزان بما يعاكس التغيّر المفروض عليه",
+     "fr": "L'équilibre se déplace de manière à s'opposer au changement imposé",
+     "en": "An equilibrium shifts so as to counteract an imposed change"
+    },
+    {
+     "ar": "الحرارة تسرّع التفاعلات الطاردة للحرارة دائمًا نحو النواتج",
+     "fr": "La chaleur déplace toujours les réactions exothermiques vers les produits",
+     "en": "Heat always shifts exothermic reactions toward products"
+    },
+    {
+     "ar": "الضغط لا يؤثر في الغازات",
+     "fr": "La pression n'a aucun effet sur les gaz",
+     "en": "Pressure has no effect on gases"
+    }
+   ],
+   "answer": 1,
+   "explanation": {
+    "ar": "عند إزعاج اتزان كيميائي ينزاح النظام في الاتجاه الذي يخفف أثر الإزعاج.",
+    "fr": "Lorsqu'un équilibre chimique est perturbé, le système se déplace dans le sens qui atténue la perturbation.",
+    "en": "When a chemical equilibrium is disturbed, the system shifts in the direction that reduces the disturbance."
+   }
+  },
+  {
+   "q": {
+    "ar": "ماذا ينصّ القانون الثاني للديناميكا الحرارية؟",
+    "fr": "Qu'énonce la deuxième loi de la thermodynamique ?",
+    "en": "What does the second law of thermodynamics state?"
+   },
+   "options": [
+    {
+     "ar": "الطاقة تُخلق من العدم",
+     "fr": "L'énergie se crée à partir de rien",
+     "en": "Energy is created from nothing"
+    },
+    {
+     "ar": "الحرارة تنتقل تلقائيًا من البارد إلى الساخن",
+     "fr": "La chaleur passe spontanément du froid au chaud",
+     "en": "Heat flows spontaneously from cold to hot"
+    },
+    {
+     "ar": "إنتروبيا النظام المعزول تميل إلى الازدياد",
+     "fr": "L'entropie d'un système isolé tend à augmenter",
+     "en": "The entropy of an isolated system tends to increase"
+    },
+    {
+     "ar": "كل العمليات قابلة للعكس تمامًا",
+     "fr": "Tous les processus sont parfaitement réversibles",
+     "en": "All processes are perfectly reversible"
+    }
+   ],
+   "answer": 2,
+   "explanation": {
+    "ar": "في أي عملية تلقائية تزداد الإنتروبيا الكلية للنظام المعزول أو تبقى ثابتة في الحالة المثالية.",
+    "fr": "Dans tout processus spontané, l'entropie totale d'un système isolé augmente, ou reste constante dans le cas idéal.",
+    "en": "In any spontaneous process, the total entropy of an isolated system increases, or stays constant in the ideal case."
+   }
+  },
+  {
+   "q": {
+    "ar": "على ماذا يدلّ الانزياح الأحمر في أطياف المجرات البعيدة؟",
+    "fr": "Qu'indique le décalage vers le rouge dans les spectres des galaxies lointaines ?",
+    "en": "What does the redshift in the spectra of distant galaxies indicate?"
+   },
+   "options": [
+    {
+     "ar": "اقتراب كل المجرات من الأرض",
+     "fr": "Le rapprochement de toutes les galaxies vers la Terre",
+     "en": "All galaxies approaching Earth"
+    },
+    {
+     "ar": "برودة نجوم المجرات",
+     "fr": "Le refroidissement des étoiles des galaxies",
+     "en": "The cooling of the galaxies' stars"
+    },
+    {
+     "ar": "توقف الضوء في الفضاء",
+     "fr": "L'arrêt de la lumière dans l'espace",
+     "en": "Light stopping in space"
+    },
+    {
+     "ar": "ابتعاد المجرات ضمن تمدّد الكون",
+     "fr": "L'éloignement des galaxies dans l'expansion de l'univers",
+     "en": "Galaxies receding as the universe expands"
+    }
+   ],
+   "answer": 3,
+   "explanation": {
+    "ar": "ينزاح ضوء المجرات البعيدة نحو الأحمر لأن الفضاء يتمدد أثناء سفر الضوء إلينا.",
+    "fr": "La lumière des galaxies lointaines est décalée vers le rouge car l'espace se dilate pendant son trajet jusqu'à nous.",
+    "en": "Light from distant galaxies is redshifted because space expands while the light travels to us."
+   }
+  },
+  {
+   "q": {
+    "ar": "من اكتشف الأثر المضاد للبكتيريا للبنسلين؟",
+    "fr": "Qui a découvert l'effet antibactérien de la pénicilline ?",
+    "en": "Who discovered the antibacterial effect of penicillin?"
+   },
+   "options": [
+    {
+     "ar": "ألكسندر فليمنغ",
+     "fr": "Alexander Fleming",
+     "en": "Alexander Fleming"
+    },
+    {
+     "ar": "لويس باستور",
+     "fr": "Louis Pasteur",
+     "en": "Louis Pasteur"
+    },
+    {
+     "ar": "ماري كوري",
+     "fr": "Marie Curie",
+     "en": "Marie Curie"
+    },
+    {
+     "ar": "تشارلز داروين",
+     "fr": "Charles Darwin",
+     "en": "Charles Darwin"
+    }
+   ],
+   "answer": 0,
+   "explanation": {
+    "ar": "لاحظ فليمنغ سنة 1928 أن عفن البنسيليوم يقتل البكتيريا حوله.",
+    "fr": "En 1928, Fleming observa qu'une moisissure Penicillium tuait les bactéries autour d'elle.",
+    "en": "In 1928 Fleming observed that a Penicillium mould killed bacteria around it."
+   }
+  },
+  {
+   "q": {
+    "ar": "ما الإنزيم الذي يفكّ التفاف شريطي DNA أثناء التضاعف؟",
+    "fr": "Quelle enzyme déroule les deux brins d'ADN pendant la réplication ?",
+    "en": "Which enzyme unwinds the two DNA strands during replication?"
+   },
+   "options": [
+    {
+     "ar": "الليغاز",
+     "fr": "La ligase",
+     "en": "Ligase"
+    },
+    {
+     "ar": "الأميليز",
+     "fr": "L'amylase",
+     "en": "Amylase"
+    },
+    {
+     "ar": "الهليكاز",
+     "fr": "L'hélicase",
+     "en": "Helicase"
+    },
+    {
+     "ar": "البوليميراز وحده دون فكّ الالتفاف",
+     "fr": "La polymérase seule, sans déroulement",
+     "en": "Polymerase alone, without unwinding"
+    }
+   ],
+   "answer": 2,
+   "explanation": {
+    "ar": "يفصل الهليكاز شريطي DNA بكسر الروابط الهيدروجينية بين القواعد.",
+    "fr": "L'hélicase sépare les brins d'ADN en rompant les liaisons hydrogène entre les bases.",
+    "en": "Helicase separates the DNA strands by breaking the hydrogen bonds between bases."
+   }
+  },
+  {
+   "q": {
+    "ar": "كيف يتغيّر نصف القطر الذري عمومًا عبر الدورة في الجدول الدوري من اليسار إلى اليمين؟",
+    "fr": "Comment le rayon atomique évolue-t-il généralement le long d'une période, de gauche à droite ?",
+    "en": "How does atomic radius generally change across a period from left to right?"
+   },
+   "options": [
+    {
+     "ar": "يزداد باستمرار",
+     "fr": "Il augmente continuellement",
+     "en": "It steadily increases"
+    },
+    {
+     "ar": "ينقص",
+     "fr": "Il diminue",
+     "en": "It decreases"
+    },
+    {
+     "ar": "يبقى ثابتًا تمامًا",
+     "fr": "Il reste parfaitement constant",
+     "en": "It stays exactly constant"
+    },
+    {
+     "ar": "يزداد ثم ينقص إلى الصفر",
+     "fr": "Il augmente puis tombe à zéro",
+     "en": "It increases then falls to zero"
+    }
+   ],
+   "answer": 1,
+   "explanation": {
+    "ar": "ازدياد الشحنة النووية الفعّالة يجذب الإلكترونات أقرب إلى النواة فينقص نصف القطر.",
+    "fr": "L'augmentation de la charge nucléaire effective attire les électrons plus près du noyau, réduisant le rayon.",
+    "en": "Increasing effective nuclear charge pulls electrons closer to the nucleus, reducing the radius."
+   }
+  },
+  {
+   "q": {
+    "ar": "ماذا تصف الدالة الموجية في معادلة شرودنغر؟",
+    "fr": "Que décrit la fonction d'onde dans l'équation de Schrödinger ?",
+    "en": "What does the wavefunction in the Schrödinger equation describe?"
+   },
+   "options": [
+    {
+     "ar": "مسار الجسيم الدقيق في كل لحظة",
+     "fr": "La trajectoire exacte de la particule à chaque instant",
+     "en": "The particle's exact trajectory at every instant"
+    },
+    {
+     "ar": "درجة حرارة النظام",
+     "fr": "La température du système",
+     "en": "The temperature of the system"
+    },
+    {
+     "ar": "الحالة الكمومية للنظام، ويعطي مربع قيمتها المطلقة كثافة الاحتمال",
+     "fr": "L'état quantique du système ; son module au carré donne la densité de probabilité",
+     "en": "The quantum state of the system; its squared magnitude gives probability density"
+    },
+    {
+     "ar": "شحنة الجسيم الكهربائية",
+     "fr": "La charge électrique de la particule",
+     "en": "The particle's electric charge"
+    }
+   ],
+   "answer": 2,
+   "explanation": {
+    "ar": "وفق تفسير بورن، |ψ|² هي كثافة احتمال وجود الجسيم في موضع معيّن.",
+    "fr": "Selon l'interprétation de Born, |ψ|² est la densité de probabilité de présence de la particule.",
+    "en": "Under the Born interpretation, |ψ|² is the probability density for finding the particle at a position."
+   }
+  },
+  {
+   "q": {
+    "ar": "ما قيمة السبين (اللفّ الذاتي) لبوزون هيغز؟",
+    "fr": "Quelle est la valeur du spin du boson de Higgs ?",
+    "en": "What is the spin of the Higgs boson?"
+   },
+   "options": [
+    {
+     "ar": "نصف",
+     "fr": "Un demi",
+     "en": "One half"
+    },
+    {
+     "ar": "واحد",
+     "fr": "Un",
+     "en": "One"
+    },
+    {
+     "ar": "صفر",
+     "fr": "Zéro",
+     "en": "Zero"
+    },
+    {
+     "ar": "اثنان",
+     "fr": "Deux",
+     "en": "Two"
+    }
+   ],
+   "answer": 2,
+   "explanation": {
+    "ar": "بوزون هيغز جسيم عديم السبين، أي سبينه يساوي صفرًا.",
+    "fr": "Le boson de Higgs est une particule de spin nul, c'est-à-dire de spin zéro.",
+    "en": "The Higgs boson is a spinless particle, with spin equal to zero."
+   }
+  },
+  {
+   "q": {
+    "ar": "ما الإنزيم الذي يثبّت ثاني أكسيد الكربون في دورة كالفن؟",
+    "fr": "Quelle enzyme fixe le dioxyde de carbone dans le cycle de Calvin ?",
+    "en": "Which enzyme fixes carbon dioxide in the Calvin cycle?"
+   },
+   "options": [
+    {
+     "ar": "روبيسكو",
+     "fr": "La RuBisCO",
+     "en": "RuBisCO"
+    },
+    {
+     "ar": "الأميليز",
+     "fr": "L'amylase",
+     "en": "Amylase"
+    },
+    {
+     "ar": "الهليكاز",
+     "fr": "L'hélicase",
+     "en": "Helicase"
+    },
+    {
+     "ar": "الليباز",
+     "fr": "La lipase",
+     "en": "Lipase"
+    }
+   ],
+   "answer": 0,
+   "explanation": {
+    "ar": "يحفّز روبيسكو ارتباط CO₂ بسكر ريبولوز-1,5-ثنائي الفوسفات في بداية دورة كالفن.",
+    "fr": "La RuBisCO catalyse la fixation du CO₂ sur le ribulose-1,5-bisphosphate au début du cycle de Calvin.",
+    "en": "RuBisCO catalyses the attachment of CO₂ to ribulose-1,5-bisphosphate at the start of the Calvin cycle."
+   }
+  },
+  {
+   "q": {
+    "ar": "ماذا يمثّل ثابت ميكايليس Km لإنزيم؟",
+    "fr": "Que représente la constante de Michaelis Km d'une enzyme ?",
+    "en": "What does an enzyme's Michaelis constant Km represent?"
+   },
+   "options": [
+    {
+     "ar": "تركيز الركيزة الذي تبلغ عنده السرعة نصف سرعتها القصوى",
+     "fr": "La concentration de substrat pour laquelle la vitesse vaut la moitié de la vitesse maximale",
+     "en": "The substrate concentration at which the rate is half its maximum"
+    },
+    {
+     "ar": "السرعة القصوى للتفاعل",
+     "fr": "La vitesse maximale de la réaction",
+     "en": "The maximum rate of the reaction"
+    },
+    {
+     "ar": "طاقة تنشيط التفاعل",
+     "fr": "L'énergie d'activation de la réaction",
+     "en": "The reaction's activation energy"
+    },
+    {
+     "ar": "عدد جزيئات الإنزيم",
+     "fr": "Le nombre de molécules d'enzyme",
+     "en": "The number of enzyme molecules"
+    }
+   ],
+   "answer": 0,
+   "explanation": {
+    "ar": "Km هو تركيز الركيزة عند نصف Vmax، ويعكس تقريبًا ألفة الإنزيم لركيزته.",
+    "fr": "Km est la concentration de substrat à Vmax/2 et reflète approximativement l'affinité de l'enzyme pour son substrat.",
+    "en": "Km is the substrate concentration at half Vmax and roughly reflects the enzyme's affinity for its substrate."
+   }
+  },
+  {
+   "q": {
+    "ar": "ما الوسيط المميز لتفاعل الاستبدال النوكليوفيلي SN1؟",
+    "fr": "Quel est l'intermédiaire caractéristique d'une substitution nucléophile SN1 ?",
+    "en": "What is the characteristic intermediate of an SN1 nucleophilic substitution?"
+   },
+   "options": [
+    {
+     "ar": "كربانيون",
+     "fr": "Un carbanion",
+     "en": "A carbanion"
+    },
+    {
+     "ar": "جذر حرّ",
+     "fr": "Un radical libre",
+     "en": "A free radical"
+    },
+    {
+     "ar": "كربين",
+     "fr": "Un carbène",
+     "en": "A carbene"
+    },
+    {
+     "ar": "كربوكاتيون",
+     "fr": "Un carbocation",
+     "en": "A carbocation"
+    }
+   ],
+   "answer": 3,
+   "explanation": {
+    "ar": "في SN1 تغادر المجموعة المغادرة أولًا مكوّنة كربوكاتيونًا مستويًا قبل هجوم النوكليوفيل.",
+    "fr": "En SN1, le groupe partant quitte d'abord la molécule en formant un carbocation plan avant l'attaque du nucléophile.",
+    "en": "In SN1 the leaving group departs first, forming a planar carbocation before nucleophilic attack."
+   }
+  },
+  {
+   "q": {
+    "ar": "ما المادة المرجعية الشائعة لمعايرة أطياف الرنين المغناطيسي النووي للبروتون عند 0 ppm؟",
+    "fr": "Quelle substance de référence sert couramment à étalonner les spectres RMN du proton à 0 ppm ?",
+    "en": "Which reference substance is commonly used to calibrate proton NMR spectra at 0 ppm?"
+   },
+   "options": [
+    {
+     "ar": "رباعي ميثيل السيلان (TMS)",
+     "fr": "Le tétraméthylsilane (TMS)",
+     "en": "Tetramethylsilane (TMS)"
+    },
+    {
+     "ar": "الماء المقطر",
+     "fr": "L'eau distillée",
+     "en": "Distilled water"
+    },
+    {
+     "ar": "الكلوروفورم وحده دائمًا",
+     "fr": "Le chloroforme seul, toujours",
+     "en": "Chloroform alone, always"
+    },
+    {
+     "ar": "البنزين",
+     "fr": "Le benzène",
+     "en": "Benzene"
+    }
+   ],
+   "answer": 0,
+   "explanation": {
+    "ar": "يُضبط إشارة TMS عند إزاحة كيميائية صفر في أطياف ¹H NMR.",
+    "fr": "Le signal du TMS est fixé à un déplacement chimique de zéro en RMN ¹H.",
+    "en": "The TMS signal is set to zero chemical shift in ¹H NMR spectra."
+   }
+  },
+  {
+   "q": {
+    "ar": "في أيّ سنة رُصدت الموجات الثقالية مباشرة لأول مرة بواسطة مرصد LIGO؟",
+    "fr": "En quelle année les ondes gravitationnelles ont-elles été détectées directement pour la première fois par LIGO ?",
+    "en": "In which year were gravitational waves first directly detected by LIGO?"
+   },
+   "options": [
+    {
+     "ar": "2005",
+     "fr": "2005",
+     "en": "2005"
+    },
+    {
+     "ar": "1995",
+     "fr": "1995",
+     "en": "1995"
+    },
+    {
+     "ar": "2015",
+     "fr": "2015",
+     "en": "2015"
+    },
+    {
+     "ar": "2020",
+     "fr": "2020",
+     "en": "2020"
+    }
+   ],
+   "answer": 2,
+   "explanation": {
+    "ar": "رصد LIGO أول إشارة موجات ثقالية من اندماج ثقبين أسودين في سبتمبر 2015 وأُعلن عنها سنة 2016.",
+    "fr": "LIGO a détecté le premier signal d'ondes gravitationnelles, issu de la fusion de deux trous noirs, en septembre 2015 ; l'annonce a eu lieu en 2016.",
+    "en": "LIGO detected the first gravitational-wave signal, from merging black holes, in September 2015; it was announced in 2016."
+   }
+  },
+  {
+   "q": {
+    "ar": "ماذا تختبر متباينات بلّ تجريبيًا؟",
+    "fr": "Que testent expérimentalement les inégalités de Bell ?",
+    "en": "What do Bell inequalities test experimentally?"
+   },
+   "options": [
+    {
+     "ar": "سرعة دوران الأرض",
+     "fr": "La vitesse de rotation de la Terre",
+     "en": "Earth's rotation speed"
+    },
+    {
+     "ar": "كتلة الإلكترون",
+     "fr": "La masse de l'électron",
+     "en": "The electron's mass"
+    },
+    {
+     "ar": "إمكانية تفسير الارتباطات الكمومية بمتغيرات خفية محلية",
+     "fr": "La possibilité d'expliquer les corrélations quantiques par des variables cachées locales",
+     "en": "Whether quantum correlations can be explained by local hidden variables"
+    },
+    {
+     "ar": "ثبات الشحنة الكهربائية",
+     "fr": "La constance de la charge électrique",
+     "en": "The constancy of electric charge"
+    }
+   ],
+   "answer": 2,
+   "explanation": {
+    "ar": "انتهاك متباينات بلّ يستبعد التفسيرات ذات المتغيرات الخفية المحلية للتشابك الكمومي.",
+    "fr": "La violation des inégalités de Bell exclut les explications à variables cachées locales de l'intrication quantique.",
+    "en": "Violation of Bell inequalities rules out local hidden-variable explanations of quantum entanglement."
+   }
+  },
+  {
+   "q": {
+    "ar": "لماذا يُستعمل إنزيم Taq بوليميراز في تفاعل PCR؟",
+    "fr": "Pourquoi utilise-t-on la Taq polymérase dans la PCR ?",
+    "en": "Why is Taq polymerase used in PCR?"
+   },
+   "options": [
+    {
+     "ar": "لأنه يعمل فقط في البرودة الشديدة",
+     "fr": "Parce qu'elle ne fonctionne qu'à très basse température",
+     "en": "Because it works only at very low temperature"
+    },
+    {
+     "ar": "لأنه يقطع DNA في مواضع محددة",
+     "fr": "Parce qu'elle coupe l'ADN à des endroits précis",
+     "en": "Because it cuts DNA at specific sites"
+    },
+    {
+     "ar": "لأنه ينتج البروتينات مباشرة",
+     "fr": "Parce qu'elle produit directement des protéines",
+     "en": "Because it produces proteins directly"
+    },
+    {
+     "ar": "لأنه يتحمّل درجات الحرارة العالية المتكررة",
+     "fr": "Parce qu'elle résiste aux cycles répétés de haute température",
+     "en": "Because it withstands repeated high-temperature cycles"
+    }
+   ],
+   "answer": 3,
+   "explanation": {
+    "ar": "Taq بوليميراز مستقر حراريًا فيبقى نشطًا بعد خطوات فصل الشريطين بالحرارة.",
+    "fr": "La Taq polymérase est thermostable et reste active après les étapes de dénaturation par la chaleur.",
+    "en": "Taq polymerase is heat-stable and remains active after the heat-denaturation steps."
+   }
+  },
+  {
+   "q": {
+    "ar": "ما الحمض الأميني الذي يبدأ به عادة تركيب البروتين عند كودون البدء AUG؟",
+    "fr": "Quel acide aminé commence habituellement la synthèse protéique au codon d'initiation AUG ?",
+    "en": "Which amino acid usually starts protein synthesis at the AUG start codon?"
+   },
+   "options": [
+    {
+     "ar": "الليسين",
+     "fr": "La lysine",
+     "en": "Lysine"
+    },
+    {
+     "ar": "الميثيونين",
+     "fr": "La méthionine",
+     "en": "Methionine"
+    },
+    {
+     "ar": "التربتوفان",
+     "fr": "Le tryptophane",
+     "en": "Tryptophan"
+    },
+    {
+     "ar": "الغلايسين",
+     "fr": "La glycine",
+     "en": "Glycine"
+    }
+   ],
+   "answer": 1,
+   "explanation": {
+    "ar": "يُشفّر كودون البدء AUG الحمض الأميني ميثيونين في معظم الكائنات.",
+    "fr": "Le codon d'initiation AUG code la méthionine chez la plupart des organismes.",
+    "en": "The AUG start codon codes for methionine in most organisms."
+   }
+  },
+  {
+   "q": {
+    "ar": "ماذا تعني قيمة ΔG سالبة لتفاعل عند درجة حرارة وضغط ثابتين؟",
+    "fr": "Que signifie une valeur de ΔG négative pour une réaction à température et pression constantes ?",
+    "en": "What does a negative ΔG value mean for a reaction at constant temperature and pressure?"
+   },
+   "options": [
+    {
+     "ar": "التفاعل مستحيل تمامًا",
+     "fr": "La réaction est totalement impossible",
+     "en": "The reaction is completely impossible"
+    },
+    {
+     "ar": "التفاعل سريع حتمًا",
+     "fr": "La réaction est forcément rapide",
+     "en": "The reaction is necessarily fast"
+    },
+    {
+     "ar": "التفاعل في حالة اتزان",
+     "fr": "La réaction est à l'équilibre",
+     "en": "The reaction is at equilibrium"
+    },
+    {
+     "ar": "التفاعل تلقائي في الاتجاه المكتوب",
+     "fr": "La réaction est spontanée dans le sens écrit",
+     "en": "The reaction is spontaneous in the direction written"
+    }
+   ],
+   "answer": 3,
+   "explanation": {
+    "ar": "ΔG السالبة تعني أن العملية تلقائية، دون أن تخبرنا عن سرعتها.",
+    "fr": "Un ΔG négatif signifie que le processus est spontané, sans rien dire de sa vitesse.",
+    "en": "A negative ΔG means the process is spontaneous, without saying anything about its speed."
+   }
+  },
+  {
+   "q": {
+    "ar": "وفق قاعدة ماركوفنيكوف، أين يرتبط البروم عند إضافة HBr إلى البروبين دون بيروكسيدات؟",
+    "fr": "Selon la règle de Markovnikov, où se fixe le brome lors de l'addition de HBr au propène sans peroxydes ?",
+    "en": "According to Markovnikov's rule, where does bromine attach when HBr adds to propene without peroxides?"
+   },
+   "options": [
+    {
+     "ar": "على ذرة الكربون الأكثر استبدالًا في الرابطة المزدوجة",
+     "fr": "Sur le carbone le plus substitué de la double liaison",
+     "en": "On the more substituted carbon of the double bond"
+    },
+    {
+     "ar": "على ذرة الكربون الأقل استبدالًا",
+     "fr": "Sur le carbone le moins substitué",
+     "en": "On the less substituted carbon"
+    },
+    {
+     "ar": "على ذرة هيدروجين",
+     "fr": "Sur un atome d'hydrogène",
+     "en": "On a hydrogen atom"
+    },
+    {
+     "ar": "لا يرتبط البروم إطلاقًا",
+     "fr": "Le brome ne se fixe pas du tout",
+     "en": "Bromine does not attach at all"
+    }
+   ],
+   "answer": 0,
+   "explanation": {
+    "ar": "يذهب الهيدروجين إلى الكربون الأغنى بالهيدروجين والبروم إلى الكربون الأكثر استبدالًا، مكوّنًا 2-بروموبروبان.",
+    "fr": "L'hydrogène va sur le carbone le plus riche en hydrogènes et le brome sur le plus substitué, donnant le 2-bromopropane.",
+    "en": "Hydrogen goes to the carbon richer in hydrogens and bromine to the more substituted carbon, giving 2-bromopropane."
+   }
+  },
+  {
+   "q": {
+    "ar": "ما الجهد القياسي المُسند إلى قطب الهيدروجين القياسي؟",
+    "fr": "Quel potentiel standard est attribué à l'électrode standard à hydrogène ?",
+    "en": "What standard potential is assigned to the standard hydrogen electrode?"
+   },
+   "options": [
+    {
+     "ar": "0.00 فولت",
+     "fr": "0,00 volt",
+     "en": "0.00 volts"
+    },
+    {
+     "ar": "1.00 فولت",
+     "fr": "1,00 volt",
+     "en": "1.00 volt"
+    },
+    {
+     "ar": "-1.23 فولت",
+     "fr": "-1,23 volt",
+     "en": "-1.23 volts"
+    },
+    {
+     "ar": "0.76 فولت",
+     "fr": "0,76 volt",
+     "en": "0.76 volts"
+    }
+   ],
+   "answer": 0,
+   "explanation": {
+    "ar": "يُعرَّف جهد قطب الهيدروجين القياسي بأنه صفر فولت مرجعًا لجهود الأقطاب الأخرى.",
+    "fr": "Le potentiel de l'électrode standard à hydrogène est défini comme zéro volt, référence des autres potentiels.",
+    "en": "The standard hydrogen electrode potential is defined as zero volts, the reference for other electrode potentials."
+   }
+  },
+  {
+   "q": {
+    "ar": "ما التفاعل الجيني المعروف بالإبيستاز (التفوق الجيني)؟",
+    "fr": "Qu'est-ce que l'épistasie en génétique ?",
+    "en": "What is epistasis in genetics?"
+   },
+   "options": [
+    {
+     "ar": "انقسام الكروموسومات دون تضاعف",
+     "fr": "La division des chromosomes sans réplication",
+     "en": "Chromosomes dividing without replication"
+    },
+    {
+     "ar": "تبادل قطع بين الكروموسومات المتماثلة",
+     "fr": "L'échange de segments entre chromosomes homologues",
+     "en": "Exchange of segments between homologous chromosomes"
+    },
+    {
+     "ar": "تضاعف جين واحد مرات عديدة",
+     "fr": "La duplication répétée d'un seul gène",
+     "en": "Repeated duplication of a single gene"
+    },
+    {
+     "ar": "تأثير جين يحجب أو يعدّل تأثير جين آخر",
+     "fr": "L'effet d'un gène qui masque ou modifie celui d'un autre gène",
+     "en": "One gene masking or modifying the effect of another gene"
+    }
+   ],
+   "answer": 3,
+   "explanation": {
+    "ar": "في الإبيستاز يعتمد أثر جين ما على وجود جين آخر في موضع مختلف.",
+    "fr": "Dans l'épistasie, l'effet d'un gène dépend d'un autre gène situé à un locus différent.",
+    "en": "In epistasis, the effect of one gene depends on another gene at a different locus."
+   }
+  },
+  {
+   "q": {
+    "ar": "ما حدّ شاندراسيخار تقريبًا؟",
+    "fr": "Quelle est approximativement la limite de Chandrasekhar ?",
+    "en": "What is the approximate Chandrasekhar limit?"
+   },
+   "options": [
+    {
+     "ar": "0.5 كتلة شمسية",
+     "fr": "0,5 masse solaire",
+     "en": "0.5 solar masses"
+    },
+    {
+     "ar": "3 كتل شمسية",
+     "fr": "3 masses solaires",
+     "en": "3 solar masses"
+    },
+    {
+     "ar": "10 كتل شمسية",
+     "fr": "10 masses solaires",
+     "en": "10 solar masses"
+    },
+    {
+     "ar": "1.4 كتلة شمسية",
+     "fr": "1,4 masse solaire",
+     "en": "1.4 solar masses"
+    }
+   ],
+   "answer": 3,
+   "explanation": {
+    "ar": "فوق نحو 1.4 كتلة شمسية لا يستطيع ضغط انحلال الإلكترونات دعم قزم أبيض مستقر.",
+    "fr": "Au-delà d'environ 1,4 masse solaire, la pression de dégénérescence électronique ne peut plus soutenir une naine blanche stable.",
+    "en": "Above about 1.4 solar masses, electron degeneracy pressure can no longer support a stable white dwarf."
+   }
+  },
+  {
+   "q": {
+    "ar": "ماذا يثبت تذبذب النيوترينوات بين نكهاته؟",
+    "fr": "Que prouve l'oscillation des neutrinos entre leurs saveurs ?",
+    "en": "What does neutrino oscillation between flavours prove?"
+   },
+   "options": [
+    {
+     "ar": "أن النيوترينوات أسرع من الضوء",
+     "fr": "Que les neutrinos sont plus rapides que la lumière",
+     "en": "That neutrinos are faster than light"
+    },
+    {
+     "ar": "أن للنيوترينوات كتلة غير صفرية على الأقل لبعض حالاتها",
+     "fr": "Que les neutrinos ont une masse non nulle, au moins pour certains états",
+     "en": "That neutrinos have non-zero mass, at least for some states"
+    },
+    {
+     "ar": "أن النيوترينوات تحمل شحنة كهربائية",
+     "fr": "Que les neutrinos portent une charge électrique",
+     "en": "That neutrinos carry electric charge"
+    },
+    {
+     "ar": "أن النيوترينوات لا تتفاعل أبدًا",
+     "fr": "Que les neutrinos n'interagissent jamais",
+     "en": "That neutrinos never interact"
+    }
+   ],
+   "answer": 1,
+   "explanation": {
+    "ar": "لا يمكن للنيوترينو تغيير نكهته أثناء الانتشار إلا إذا كانت حالات كتلته مختلفة وغير صفرية لبعضها.",
+    "fr": "Un neutrino ne peut changer de saveur en se propageant que si ses états de masse diffèrent et sont non nuls pour certains.",
+    "en": "A neutrino can change flavour while propagating only if its mass states differ and are non-zero for some."
+   }
+  },
+  {
+   "q": {
+    "ar": "ما القوة الدافعة لتركيب ATP بواسطة إنزيم ATP سينثاز في الميتوكوندريا؟",
+    "fr": "Quelle est la force motrice de la synthèse d'ATP par l'ATP synthase mitochondriale ?",
+    "en": "What drives ATP synthesis by mitochondrial ATP synthase?"
+   },
+   "options": [
+    {
+     "ar": "ضوء الشمس مباشرة",
+     "fr": "Directement la lumière du soleil",
+     "en": "Direct sunlight"
+    },
+    {
+     "ar": "تدرّج البروتونات عبر الغشاء الداخلي",
+     "fr": "Le gradient de protons à travers la membrane interne",
+     "en": "The proton gradient across the inner membrane"
+    },
+    {
+     "ar": "تدرّج الصوديوم في الدم",
+     "fr": "Le gradient de sodium dans le sang",
+     "en": "The sodium gradient in blood"
+    },
+    {
+     "ar": "الحرارة وحدها",
+     "fr": "La chaleur seule",
+     "en": "Heat alone"
+    }
+   ],
+   "answer": 1,
+   "explanation": {
+    "ar": "يتدفق البروتونات عائدة عبر ATP سينثاز فيدير أجزاءه ويُركّب ATP، وهو مبدأ التناضح الكيميائي.",
+    "fr": "Les protons refluent à travers l'ATP synthase, faisant tourner ses parties et synthétisant l'ATP : c'est la chimiosmose.",
+    "en": "Protons flow back through ATP synthase, rotating its parts and synthesizing ATP: this is chemiosmosis."
+   }
+  },
+  {
+   "q": {
+    "ar": "ما الذي أضافه ماكسويل إلى قانون أمبير؟",
+    "fr": "Qu'a ajouté Maxwell à la loi d'Ampère ?",
+    "en": "What did Maxwell add to Ampère's law?"
+   },
+   "options": [
+    {
+     "ar": "قانون الجذب العام",
+     "fr": "La loi de la gravitation universelle",
+     "en": "The law of universal gravitation"
+    },
+    {
+     "ar": "تيار الإزاحة الناتج عن تغيّر المجال الكهربائي",
+     "fr": "Le courant de déplacement dû à la variation du champ électrique",
+     "en": "The displacement current from a changing electric field"
+    },
+    {
+     "ar": "ثابت بلانك",
+     "fr": "La constante de Planck",
+     "en": "Planck's constant"
+    },
+    {
+     "ar": "مفهوم الإنتروبيا",
+     "fr": "Le concept d'entropie",
+     "en": "The concept of entropy"
+    }
+   ],
+   "answer": 1,
+   "explanation": {
+    "ar": "أضاف ماكسويل حدّ تيار الإزاحة، فأصبح المجال الكهربائي المتغير مصدرًا لمجال مغناطيسي.",
+    "fr": "Maxwell a ajouté le terme de courant de déplacement : un champ électrique variable devient source de champ magnétique.",
+    "en": "Maxwell added the displacement-current term, making a changing electric field a source of magnetic field."
+   }
+  },
+  {
+   "q": {
+    "ar": "في أيّ جماعات يكون أثر الانجراف الجيني أقوى؟",
+    "fr": "Dans quelles populations l'effet de la dérive génétique est-il le plus fort ?",
+    "en": "In which populations is genetic drift strongest?"
+   },
+   "options": [
+    {
+     "ar": "الجماعات الضخمة جدًا",
+     "fr": "Les très grandes populations",
+     "en": "Very large populations"
+    },
+    {
+     "ar": "الجماعات دون تكاثر",
+     "fr": "Les populations sans reproduction",
+     "en": "Non-reproducing populations"
+    },
+    {
+     "ar": "الجماعات المنقرضة",
+     "fr": "Les populations éteintes",
+     "en": "Extinct populations"
+    },
+    {
+     "ar": "الجماعات الصغيرة",
+     "fr": "Les petites populations",
+     "en": "Small populations"
+    }
+   ],
+   "answer": 3,
+   "explanation": {
+    "ar": "في الجماعات الصغيرة تغيّر المصادفة ترددات الأليلات بسرعة أكبر من جيل إلى آخر.",
+    "fr": "Dans les petites populations, le hasard modifie les fréquences alléliques plus vite d'une génération à l'autre.",
+    "en": "In small populations, chance changes allele frequencies faster from one generation to the next."
+   }
+  },
+  {
+   "q": {
+    "ar": "ماذا تمثّل طاقة التنشيط Ea في معادلة أرهينيوس؟",
+    "fr": "Que représente l'énergie d'activation Ea dans l'équation d'Arrhenius ?",
+    "en": "What does the activation energy Ea represent in the Arrhenius equation?"
+   },
+   "options": [
+    {
+     "ar": "حرارة التفاعل الكلية",
+     "fr": "La chaleur totale de la réaction",
+     "en": "The total heat of reaction"
+    },
+    {
+     "ar": "سرعة التفاعل القصوى",
+     "fr": "La vitesse maximale de la réaction",
+     "en": "The maximum reaction rate"
+    },
+    {
+     "ar": "حاجز الطاقة الأدنى الذي يجب تجاوزه لحدوث التفاعل",
+     "fr": "La barrière d'énergie minimale à franchir pour que la réaction ait lieu",
+     "en": "The minimum energy barrier that must be overcome for the reaction to occur"
+    },
+    {
+     "ar": "تركيز المواد المتفاعلة",
+     "fr": "La concentration des réactifs",
+     "en": "The concentration of the reactants"
+    }
+   ],
+   "answer": 2,
+   "explanation": {
+    "ar": "تربط معادلة أرهينيوس ثابت السرعة بدرجة الحرارة وحاجز طاقة التنشيط.",
+    "fr": "L'équation d'Arrhenius relie la constante de vitesse à la température et à la barrière d'énergie d'activation.",
+    "en": "The Arrhenius equation relates the rate constant to temperature and the activation-energy barrier."
+   }
+  }
+ ]
+}

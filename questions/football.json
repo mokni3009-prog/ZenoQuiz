@@ -1,1 +1,3505 @@
-{"category":"football","questions":[{"answer":2,"explanation":{"ar":"يلعب كل فريق بأحد عشر لاعبًا، من بينهم حارس المرمى.","en":"Each team plays with eleven players, including the goalkeeper.","fr":"Chaque équipe joue avec onze joueurs, dont le gardien de but."},"options":[{"ar":"9 لاعبين","en":"9 players","fr":"9 joueurs"},{"ar":"10 لاعبين","en":"10 players","fr":"10 joueurs"},{"ar":"11 لاعبًا","en":"11 players","fr":"11 joueurs"},{"ar":"12 لاعبًا","en":"12 players","fr":"12 joueurs"}],"q":{"ar":"كم لاعبًا من كل فريق يكون في الملعب عند بداية مباراة كرة قدم؟","en":"How many players from each team are on the pitch at the start of a football match?","fr":"Combien de joueurs de chaque équipe sont sur le terrain au début d'un match de football ?"}},{"answer":0,"explanation":{"ar":"تتكون المباراة من شوطين، مدة كل منهما 45 دقيقة.","en":"A match consists of two halves of 45 minutes each.","fr":"Un match se compose de deux mi-temps de 45 minutes chacune."},"options":[{"ar":"90 دقيقة","en":"90 minutes","fr":"90 minutes"},{"ar":"80 دقيقة","en":"80 minutes","fr":"80 minutes"},{"ar":"100 دقيقة","en":"100 minutes","fr":"100 minutes"},{"ar":"120 دقيقة","en":"120 minutes","fr":"120 minutes"}],"q":{"ar":"كم تدوم مباراة كرة القدم في وقتها الأصلي؟","en":"How long is a football match in regulation time?","fr":"Combien de temps dure un match de football dans le temps réglementaire ?"}},{"answer":3,"explanation":{"ar":"تُقام بطولة كأس العالم مرة كل أربع سنوات.","en":"The World Cup takes place once every four years.","fr":"La Coupe du monde a lieu une fois tous les quatre ans."},"options":[{"ar":"كل سنتين","en":"Every two years","fr":"Tous les deux ans"},{"ar":"كل ثلاث سنوات","en":"Every three years","fr":"Tous les trois ans"},{"ar":"كل خمس سنوات","en":"Every five years","fr":"Tous les cinq ans"},{"ar":"كل أربع سنوات","en":"Every four years","fr":"Tous les quatre ans"}],"q":{"ar":"كل كم سنة تُقام بطولة كأس العالم لكرة القدم؟","en":"How often is the FIFA World Cup held?","fr":"Tous les combien d'années la Coupe du monde de football a-t-elle lieu ?"}},{"answer":1,"explanation":{"ar":"فازت الأوروغواي، البلد المنظم، بأول كأس عالم سنة 1930.","en":"Uruguay, the host country, won the first World Cup in 1930.","fr":"L'Uruguay, pays organisateur, a remporté la première Coupe du monde en 1930."},"options":[{"ar":"البرازيل","en":"Brazil","fr":"Le Brésil"},{"ar":"الأوروغواي","en":"Uruguay","fr":"L'Uruguay"},{"ar":"ألمانيا","en":"Germany","fr":"L'Allemagne"},{"ar":"إيطاليا","en":"Italy","fr":"L'Italie"}],"q":{"ar":"أي منتخب فاز بأول كأس عالم سنة 1930؟","en":"Which national team won the first World Cup in 1930?","fr":"Quelle équipe nationale a remporté la première Coupe du monde en 1930 ?"}},{"answer":2,"explanation":{"ar":"يسمح لحارس المرمى وحده بلمس الكرة بيديه داخل منطقة جزاء فريقه.","en":"Only the goalkeeper may handle the ball inside his own penalty area.","fr":"Seul le gardien de but peut toucher le ballon avec les mains dans sa surface de réparation."},"options":[{"ar":"المدافع","en":"The defender","fr":"Le défenseur"},{"ar":"المهاجم","en":"The striker","fr":"L'attaquant"},{"ar":"حارس المرمى","en":"The goalkeeper","fr":"Le gardien de but"},{"ar":"قائد الفريق","en":"The captain","fr":"Le capitaine"}],"q":{"ar":"من هو اللاعب الوحيد الذي يسمح له بلمس الكرة بيديه داخل منطقة جزاء فريقه؟","en":"Who is the only player allowed to handle the ball inside his own team's penalty area?","fr":"Quel est le seul joueur autorisé à toucher le ballon avec les mains dans la surface de réparation de son équipe ?"}},{"answer":3,"explanation":{"ar":"يحصل الفريق الفائز على ثلاث نقاط، ويحصل كل فريق على نقطة عند التعادل.","en":"The winning team gets three points, and each team gets one point for a draw.","fr":"L'équipe victorieuse obtient trois points, et chaque équipe en obtient un en cas de match nul."},"options":[{"ar":"نقطة واحدة","en":"One point","fr":"Un point"},{"ar":"نقطتان","en":"Two points","fr":"Deux points"},{"ar":"أربع نقاط","en":"Four points","fr":"Quatre points"},{"ar":"ثلاث نقاط","en":"Three points","fr":"Trois points"}],"q":{"ar":"كم نقطة يحصل عليها الفريق الفائز في مباراة دوري عادية؟","en":"How many points does a team get for a win in a standard league match?","fr":"Combien de points une équipe obtient-elle pour une victoire en championnat ?"}},{"answer":0,"explanation":{"ar":"تُنفَّذ ركلة الجزاء من نقطة تبعد نحو 11 مترًا عن المرمى.","en":"A penalty kick is taken from a spot about 11 metres from the goal.","fr":"Le penalty est tiré depuis un point situé à environ 11 mètres du but."},"options":[{"ar":"11 مترًا","en":"11 metres","fr":"11 mètres"},{"ar":"7 أمتار","en":"7 metres","fr":"7 mètres"},{"ar":"16 مترًا","en":"16 metres","fr":"16 mètres"},{"ar":"20 مترًا","en":"20 metres","fr":"20 mètres"}],"q":{"ar":"من أي مسافة تقريبًا تُنفَّذ ركلة الجزاء؟","en":"From approximately what distance is a penalty kick taken?","fr":"À quelle distance environ le penalty est-il tiré ?"}},{"answer":1,"explanation":{"ar":"كامب نو هو ملعب نادي برشلونة في مدينة برشلونة بإسبانيا.","en":"Camp Nou is the stadium of FC Barcelona in the city of Barcelona, Spain.","fr":"Le Camp Nou est le stade du FC Barcelone, dans la ville de Barcelone en Espagne."},"options":[{"ar":"ريال مدريد","en":"Real Madrid","fr":"Le Real Madrid"},{"ar":"نادي برشلونة","en":"FC Barcelona","fr":"Le FC Barcelone"},{"ar":"أتلتيكو مدريد","en":"Atlético Madrid","fr":"L'Atlético de Madrid"},{"ar":"فالنسيا","en":"Valencia","fr":"Valence"}],"q":{"ar":"ملعب كامب نو هو الملعب الرئيسي لأي نادٍ؟","en":"Camp Nou is the home stadium of which club?","fr":"Le Camp Nou est le stade principal de quel club ?"}},{"answer":2,"explanation":{"ar":"سجّل الأرجنتيني دييغو مارادونا هذا الهدف ضد إنجلترا في ربع نهائي كأس العالم 1986.","en":"Argentina's Diego Maradona scored that goal against England in the 1986 World Cup quarter-final.","fr":"L'Argentin Diego Maradona a marqué ce but contre l'Angleterre en quart de finale de la Coupe du monde 1986."},"options":[{"ar":"بيليه","en":"Pelé","fr":"Pelé"},{"ar":"ميشيل بلاتيني","en":"Michel Platini","fr":"Michel Platini"},{"ar":"دييغو مارادونا","en":"Diego Maradona","fr":"Diego Maradona"},{"ar":"يوهان كرويف","en":"Johan Cruyff","fr":"Johan Cruyff"}],"q":{"ar":"من سجّل هدف «يد الله» الشهير في كأس العالم 1986؟","en":"Who scored the famous 'Hand of God' goal at the 1986 World Cup?","fr":"Qui a marqué le célèbre but de la « main de Dieu » lors de la Coupe du monde 1986 ?"}},{"answer":0,"explanation":{"ar":"فازت فرنسا بكأس العالم 1998 على أرضها بعد تغلبها على البرازيل في النهائي.","en":"France won the 1998 World Cup on home soil by beating Brazil in the final.","fr":"La France a remporté la Coupe du monde 1998 à domicile en battant le Brésil en finale."},"options":[{"ar":"فرنسا","en":"France","fr":"La France"},{"ar":"البرازيل","en":"Brazil","fr":"Le Brésil"},{"ar":"إيطاليا","en":"Italy","fr":"L'Italie"},{"ar":"هولندا","en":"Netherlands","fr":"Les Pays-Bas"}],"q":{"ar":"أي منتخب فاز بكأس العالم سنة 1998؟","en":"Which national team won the World Cup in 1998?","fr":"Quelle équipe nationale a remporté la Coupe du monde en 1998 ?"}},{"answer":3,"explanation":{"ar":"فازت البرازيل على ألمانيا بهدفين لصفر في نهائي كأس العالم 2002.","en":"Brazil beat Germany 2-0 in the 2002 World Cup final.","fr":"Le Brésil a battu l'Allemagne deux buts à zéro en finale de la Coupe du monde 2002."},"options":[{"ar":"ألمانيا","en":"Germany","fr":"L'Allemagne"},{"ar":"تركيا","en":"Turkey","fr":"La Turquie"},{"ar":"كوريا الجنوبية","en":"South Korea","fr":"La Corée du Sud"},{"ar":"البرازيل","en":"Brazil","fr":"Le Brésil"}],"q":{"ar":"من فاز بنهائي كأس العالم سنة 2002؟","en":"Who won the 2002 World Cup final?","fr":"Qui a remporté la finale de la Coupe du monde en 2002 ?"}},{"answer":1,"explanation":{"ar":"البطاقتان الصفراوان في المباراة نفسها تعنيان بطاقة حمراء وطرد اللاعب.","en":"Two yellow cards in the same match mean a red card and the player is sent off.","fr":"Deux cartons jaunes dans le même match valent un carton rouge et l'expulsion du joueur."},"options":[{"ar":"يُستبدل بلاعب آخر","en":"He is substituted","fr":"Il est remplacé par un autre joueur"},{"ar":"يُطرد من الملعب","en":"He is sent off","fr":"Il est expulsé du terrain"},{"ar":"يخرج خمس دقائق ثم يعود","en":"He leaves for five minutes, then returns","fr":"Il sort cinq minutes puis revient"},{"ar":"لا يحدث شيء","en":"Nothing happens","fr":"Il ne se passe rien"}],"q":{"ar":"ماذا يحدث للاعب الذي يحصل على بطاقتين صفراوين في المباراة نفسها؟","en":"What happens to a player who receives two yellow cards in the same match?","fr":"Que se passe-t-il pour un joueur qui reçoit deux cartons jaunes dans le même match ?"}},{"answer":2,"explanation":{"ar":"كانت البطولة تُسمّى كأس أوروبا للأندية البطلة قبل أن تصبح دوري أبطال أوروبا سنة 1992.","en":"The competition was called the European Cup before becoming the Champions League in 1992.","fr":"La compétition s'appelait la Coupe d'Europe des clubs champions avant de devenir la Ligue des champions en 1992."},"options":[{"ar":"كأس الكؤوس الأوروبية","en":"The European Cup Winners' Cup","fr":"La Coupe des coupes"},{"ar":"كأس الاتحاد الأوروبي","en":"The UEFA Cup","fr":"La Coupe UEFA"},{"ar":"كأس أوروبا للأندية البطلة","en":"The European Cup","fr":"La Coupe d'Europe des clubs champions"},{"ar":"كأس الإنترتوتو","en":"The Intertoto Cup","fr":"La Coupe Intertoto"}],"q":{"ar":"ما الاسم القديم لبطولة دوري أبطال أوروبا؟","en":"What was the former name of the UEFA Champions League?","fr":"Quel était l'ancien nom de la Ligue des champions de l'UEFA ?"}},{"answer":3,"explanation":{"ar":"«الشياطين الحمر» هو اللقب الشهير لنادي مانشستر يونايتد.","en":"'The Red Devils' is the famous nickname of Manchester United.","fr":"« Les Diables rouges » est le surnom célèbre de Manchester United."},"options":[{"ar":"ليفربول","en":"Liverpool","fr":"Liverpool"},{"ar":"أرسنال","en":"Arsenal","fr":"Arsenal"},{"ar":"تشيلسي","en":"Chelsea","fr":"Chelsea"},{"ar":"مانشستر يونايتد","en":"Manchester United","fr":"Manchester United"}],"q":{"ar":"أي نادٍ إنجليزي يُلقَّب بـ«الشياطين الحمر»؟","en":"Which English club is nicknamed the 'Red Devils'?","fr":"Quel club anglais est surnommé les « Diables rouges » ?"}},{"answer":0,"explanation":{"ar":"فازت الأوروغواي على الأرجنتين بأربعة أهداف لهدفين في نهائي 1930.","en":"Uruguay beat Argentina 4-2 in the 1930 final.","fr":"L'Uruguay a battu l'Argentine quatre buts à deux en finale en 1930."},"options":[{"ar":"الأرجنتين","en":"Argentina","fr":"L'Argentine"},{"ar":"البرازيل","en":"Brazil","fr":"Le Brésil"},{"ar":"الولايات المتحدة","en":"United States","fr":"Les États-Unis"},{"ar":"يوغوسلافيا","en":"Yugoslavia","fr":"La Yougoslavie"}],"q":{"ar":"ضد من فازت الأوروغواي في نهائي أول كأس عالم سنة 1930؟","en":"Against which team did Uruguay win the final of the first World Cup in 1930?","fr":"Contre quelle équipe l'Uruguay a-t-il gagné la finale de la première Coupe du monde en 1930 ?"}},{"answer":1,"explanation":{"ar":"سجّل أندريس إنييستا هدف إسبانيا الوحيد ضد هولندا في الوقت الإضافي من نهائي 2010.","en":"Andrés Iniesta scored Spain's only goal against the Netherlands in extra time in the 2010 final.","fr":"Andrés Iniesta a marqué l'unique but de l'Espagne contre les Pays-Bas en prolongation de la finale 2010."},"options":[{"ar":"دافيد فيا","en":"David Villa","fr":"David Villa"},{"ar":"أندريس إنييستا","en":"Andrés Iniesta","fr":"Andrés Iniesta"},{"ar":"تشافي هيرنانديز","en":"Xavi Hernández","fr":"Xavi Hernández"},{"ar":"فرناندو توريس","en":"Fernando Torres","fr":"Fernando Torres"}],"q":{"ar":"من سجّل هدف الفوز في نهائي كأس العالم سنة 2010؟","en":"Who scored the winning goal in the 2010 World Cup final?","fr":"Qui a marqué le but de la victoire en finale de la Coupe du monde 2010 ?"}},{"answer":2,"explanation":{"ar":"سجّل الإنجليزي جيوف هيرست ثلاثة أهداف ضد ألمانيا الغربية في نهائي 1966.","en":"England's Geoff Hurst scored three goals against West Germany in the 1966 final.","fr":"L'Anglais Geoff Hurst a marqué trois buts contre l'Allemagne de l'Ouest en finale en 1966."},"options":[{"ar":"بوبي تشارلتون","en":"Bobby Charlton","fr":"Bobby Charlton"},{"ar":"فرانز بكنباور","en":"Franz Beckenbauer","fr":"Franz Beckenbauer"},{"ar":"جيوف هيرست","en":"Geoff Hurst","fr":"Geoff Hurst"},{"ar":"أوزه بيو","en":"Eusébio","fr":"Eusébio"}],"q":{"ar":"من سجّل ثلاثية (هاتريك) في نهائي كأس العالم سنة 1966؟","en":"Who scored a hat-trick in the 1966 World Cup final?","fr":"Qui a inscrit un triplé en finale de la Coupe du monde 1966 ?"}},{"answer":3,"explanation":{"ar":"يجب أن يكون محيط الكرة الرسمية بين 68 و70 سنتيمترًا.","en":"The official ball must have a circumference of between 68 and 70 centimetres.","fr":"La circonférence du ballon officiel doit être comprise entre 68 et 70 centimètres."},"options":[{"ar":"بين 58 و60 سنتيمترًا","en":"Between 58 and 60 centimetres","fr":"Entre 58 et 60 centimètres"},{"ar":"بين 63 و65 سنتيمترًا","en":"Between 63 and 65 centimetres","fr":"Entre 63 et 65 centimètres"},{"ar":"بين 73 و75 سنتيمترًا","en":"Between 73 and 75 centimetres","fr":"Entre 73 et 75 centimètres"},{"ar":"بين 68 و70 سنتيمترًا","en":"Between 68 and 70 centimetres","fr":"Entre 68 et 70 centimètres"}],"q":{"ar":"ما محيط كرة القدم الرسمية للكبار حسب القوانين؟","en":"What is the official circumference of an adult football under the Laws of the Game?","fr":"Quelle est la circonférence réglementaire d'un ballon de football pour adultes ?"}},{"answer":0,"explanation":{"ar":"أُقيمت كأس العالم 1970 في المكسيك، وفازت البرازيل على إيطاليا في النهائي.","en":"The 1970 World Cup was held in Mexico, where Brazil beat Italy in the final.","fr":"La Coupe du monde 1970 a eu lieu au Mexique, et le Brésil a battu l'Italie en finale."},"options":[{"ar":"المكسيك","en":"Mexico","fr":"Le Mexique"},{"ar":"إنجلترا","en":"England","fr":"L'Angleterre"},{"ar":"ألمانيا الغربية","en":"West Germany","fr":"L'Allemagne de l'Ouest"},{"ar":"تشيلي","en":"Chile","fr":"Le Chili"}],"q":{"ar":"في أي بلد أُقيمت كأس العالم سنة 1970 التي فازت بها البرازيل؟","en":"In which country was the 1970 World Cup, won by Brazil, held?","fr":"Dans quel pays a eu lieu la Coupe du monde 1970 remportée par le Brésil ?"}},{"answer":1,"explanation":{"ar":"عرض المرمى 7.32 أمتار، وارتفاعه 2.44 مترًا.","en":"A goal is 7.32 metres wide and 2.44 metres high.","fr":"Un but mesure 7,32 mètres de large et 2,44 mètres de haut."},"options":[{"ar":"6.40 أمتار","en":"6.40 metres","fr":"6,40 mètres"},{"ar":"7.32 أمتار","en":"7.32 metres","fr":"7,32 mètres"},{"ar":"8 أمتار","en":"8 metres","fr":"8 mètres"},{"ar":"5.50 أمتار","en":"5.50 metres","fr":"5,50 mètres"}],"q":{"ar":"ما عرض مرمى كرة القدم بين القائمتين؟","en":"How wide is a football goal between the two posts?","fr":"Quelle est la largeur d'un but de football entre les deux poteaux ?"}}]}
+{
+ "category": "football",
+ "questions": [
+  {
+   "answer": 2,
+   "explanation": {
+    "ar": "يلعب كل فريق بأحد عشر لاعبًا، من بينهم حارس المرمى.",
+    "en": "Each team plays with eleven players, including the goalkeeper.",
+    "fr": "Chaque équipe joue avec onze joueurs, dont le gardien de but."
+   },
+   "options": [
+    {
+     "ar": "9 لاعبين",
+     "en": "9 players",
+     "fr": "9 joueurs"
+    },
+    {
+     "ar": "10 لاعبين",
+     "en": "10 players",
+     "fr": "10 joueurs"
+    },
+    {
+     "ar": "11 لاعبًا",
+     "en": "11 players",
+     "fr": "11 joueurs"
+    },
+    {
+     "ar": "12 لاعبًا",
+     "en": "12 players",
+     "fr": "12 joueurs"
+    }
+   ],
+   "q": {
+    "ar": "كم لاعبًا من كل فريق يكون في الملعب عند بداية مباراة كرة قدم؟",
+    "en": "How many players from each team are on the pitch at the start of a football match?",
+    "fr": "Combien de joueurs de chaque équipe sont sur le terrain au début d'un match de football ?"
+   }
+  },
+  {
+   "answer": 0,
+   "explanation": {
+    "ar": "تتكون المباراة من شوطين، مدة كل منهما 45 دقيقة.",
+    "en": "A match consists of two halves of 45 minutes each.",
+    "fr": "Un match se compose de deux mi-temps de 45 minutes chacune."
+   },
+   "options": [
+    {
+     "ar": "90 دقيقة",
+     "en": "90 minutes",
+     "fr": "90 minutes"
+    },
+    {
+     "ar": "80 دقيقة",
+     "en": "80 minutes",
+     "fr": "80 minutes"
+    },
+    {
+     "ar": "100 دقيقة",
+     "en": "100 minutes",
+     "fr": "100 minutes"
+    },
+    {
+     "ar": "120 دقيقة",
+     "en": "120 minutes",
+     "fr": "120 minutes"
+    }
+   ],
+   "q": {
+    "ar": "كم تدوم مباراة كرة القدم في وقتها الأصلي؟",
+    "en": "How long is a football match in regulation time?",
+    "fr": "Combien de temps dure un match de football dans le temps réglementaire ?"
+   }
+  },
+  {
+   "answer": 3,
+   "explanation": {
+    "ar": "تُقام بطولة كأس العالم مرة كل أربع سنوات.",
+    "en": "The World Cup takes place once every four years.",
+    "fr": "La Coupe du monde a lieu une fois tous les quatre ans."
+   },
+   "options": [
+    {
+     "ar": "كل سنتين",
+     "en": "Every two years",
+     "fr": "Tous les deux ans"
+    },
+    {
+     "ar": "كل ثلاث سنوات",
+     "en": "Every three years",
+     "fr": "Tous les trois ans"
+    },
+    {
+     "ar": "كل خمس سنوات",
+     "en": "Every five years",
+     "fr": "Tous les cinq ans"
+    },
+    {
+     "ar": "كل أربع سنوات",
+     "en": "Every four years",
+     "fr": "Tous les quatre ans"
+    }
+   ],
+   "q": {
+    "ar": "كل كم سنة تُقام بطولة كأس العالم لكرة القدم؟",
+    "en": "How often is the FIFA World Cup held?",
+    "fr": "Tous les combien d'années la Coupe du monde de football a-t-elle lieu ?"
+   }
+  },
+  {
+   "answer": 1,
+   "explanation": {
+    "ar": "فازت الأوروغواي، البلد المنظم، بأول كأس عالم سنة 1930.",
+    "en": "Uruguay, the host country, won the first World Cup in 1930.",
+    "fr": "L'Uruguay, pays organisateur, a remporté la première Coupe du monde en 1930."
+   },
+   "options": [
+    {
+     "ar": "البرازيل",
+     "en": "Brazil",
+     "fr": "Le Brésil"
+    },
+    {
+     "ar": "الأوروغواي",
+     "en": "Uruguay",
+     "fr": "L'Uruguay"
+    },
+    {
+     "ar": "ألمانيا",
+     "en": "Germany",
+     "fr": "L'Allemagne"
+    },
+    {
+     "ar": "إيطاليا",
+     "en": "Italy",
+     "fr": "L'Italie"
+    }
+   ],
+   "q": {
+    "ar": "أي منتخب فاز بأول كأس عالم سنة 1930؟",
+    "en": "Which national team won the first World Cup in 1930?",
+    "fr": "Quelle équipe nationale a remporté la première Coupe du monde en 1930 ?"
+   }
+  },
+  {
+   "answer": 2,
+   "explanation": {
+    "ar": "يسمح لحارس المرمى وحده بلمس الكرة بيديه داخل منطقة جزاء فريقه.",
+    "en": "Only the goalkeeper may handle the ball inside his own penalty area.",
+    "fr": "Seul le gardien de but peut toucher le ballon avec les mains dans sa surface de réparation."
+   },
+   "options": [
+    {
+     "ar": "المدافع",
+     "en": "The defender",
+     "fr": "Le défenseur"
+    },
+    {
+     "ar": "المهاجم",
+     "en": "The striker",
+     "fr": "L'attaquant"
+    },
+    {
+     "ar": "حارس المرمى",
+     "en": "The goalkeeper",
+     "fr": "Le gardien de but"
+    },
+    {
+     "ar": "قائد الفريق",
+     "en": "The captain",
+     "fr": "Le capitaine"
+    }
+   ],
+   "q": {
+    "ar": "من هو اللاعب الوحيد الذي يسمح له بلمس الكرة بيديه داخل منطقة جزاء فريقه؟",
+    "en": "Who is the only player allowed to handle the ball inside his own team's penalty area?",
+    "fr": "Quel est le seul joueur autorisé à toucher le ballon avec les mains dans la surface de réparation de son équipe ?"
+   }
+  },
+  {
+   "answer": 3,
+   "explanation": {
+    "ar": "يحصل الفريق الفائز على ثلاث نقاط، ويحصل كل فريق على نقطة عند التعادل.",
+    "en": "The winning team gets three points, and each team gets one point for a draw.",
+    "fr": "L'équipe victorieuse obtient trois points, et chaque équipe en obtient un en cas de match nul."
+   },
+   "options": [
+    {
+     "ar": "نقطة واحدة",
+     "en": "One point",
+     "fr": "Un point"
+    },
+    {
+     "ar": "نقطتان",
+     "en": "Two points",
+     "fr": "Deux points"
+    },
+    {
+     "ar": "أربع نقاط",
+     "en": "Four points",
+     "fr": "Quatre points"
+    },
+    {
+     "ar": "ثلاث نقاط",
+     "en": "Three points",
+     "fr": "Trois points"
+    }
+   ],
+   "q": {
+    "ar": "كم نقطة يحصل عليها الفريق الفائز في مباراة دوري عادية؟",
+    "en": "How many points does a team get for a win in a standard league match?",
+    "fr": "Combien de points une équipe obtient-elle pour une victoire en championnat ?"
+   }
+  },
+  {
+   "answer": 0,
+   "explanation": {
+    "ar": "تُنفَّذ ركلة الجزاء من نقطة تبعد نحو 11 مترًا عن المرمى.",
+    "en": "A penalty kick is taken from a spot about 11 metres from the goal.",
+    "fr": "Le penalty est tiré depuis un point situé à environ 11 mètres du but."
+   },
+   "options": [
+    {
+     "ar": "11 مترًا",
+     "en": "11 metres",
+     "fr": "11 mètres"
+    },
+    {
+     "ar": "7 أمتار",
+     "en": "7 metres",
+     "fr": "7 mètres"
+    },
+    {
+     "ar": "16 مترًا",
+     "en": "16 metres",
+     "fr": "16 mètres"
+    },
+    {
+     "ar": "20 مترًا",
+     "en": "20 metres",
+     "fr": "20 mètres"
+    }
+   ],
+   "q": {
+    "ar": "من أي مسافة تقريبًا تُنفَّذ ركلة الجزاء؟",
+    "en": "From approximately what distance is a penalty kick taken?",
+    "fr": "À quelle distance environ le penalty est-il tiré ?"
+   }
+  },
+  {
+   "answer": 1,
+   "explanation": {
+    "ar": "كامب نو هو ملعب نادي برشلونة في مدينة برشلونة بإسبانيا.",
+    "en": "Camp Nou is the stadium of FC Barcelona in the city of Barcelona, Spain.",
+    "fr": "Le Camp Nou est le stade du FC Barcelone, dans la ville de Barcelone en Espagne."
+   },
+   "options": [
+    {
+     "ar": "ريال مدريد",
+     "en": "Real Madrid",
+     "fr": "Le Real Madrid"
+    },
+    {
+     "ar": "نادي برشلونة",
+     "en": "FC Barcelona",
+     "fr": "Le FC Barcelone"
+    },
+    {
+     "ar": "أتلتيكو مدريد",
+     "en": "Atlético Madrid",
+     "fr": "L'Atlético de Madrid"
+    },
+    {
+     "ar": "فالنسيا",
+     "en": "Valencia",
+     "fr": "Valence"
+    }
+   ],
+   "q": {
+    "ar": "ملعب كامب نو هو الملعب الرئيسي لأي نادٍ؟",
+    "en": "Camp Nou is the home stadium of which club?",
+    "fr": "Le Camp Nou est le stade principal de quel club ?"
+   }
+  },
+  {
+   "answer": 2,
+   "explanation": {
+    "ar": "سجّل الأرجنتيني دييغو مارادونا هذا الهدف ضد إنجلترا في ربع نهائي كأس العالم 1986.",
+    "en": "Argentina's Diego Maradona scored that goal against England in the 1986 World Cup quarter-final.",
+    "fr": "L'Argentin Diego Maradona a marqué ce but contre l'Angleterre en quart de finale de la Coupe du monde 1986."
+   },
+   "options": [
+    {
+     "ar": "بيليه",
+     "en": "Pelé",
+     "fr": "Pelé"
+    },
+    {
+     "ar": "ميشيل بلاتيني",
+     "en": "Michel Platini",
+     "fr": "Michel Platini"
+    },
+    {
+     "ar": "دييغو مارادونا",
+     "en": "Diego Maradona",
+     "fr": "Diego Maradona"
+    },
+    {
+     "ar": "يوهان كرويف",
+     "en": "Johan Cruyff",
+     "fr": "Johan Cruyff"
+    }
+   ],
+   "q": {
+    "ar": "من سجّل هدف «يد الله» الشهير في كأس العالم 1986؟",
+    "en": "Who scored the famous 'Hand of God' goal at the 1986 World Cup?",
+    "fr": "Qui a marqué le célèbre but de la « main de Dieu » lors de la Coupe du monde 1986 ?"
+   }
+  },
+  {
+   "answer": 0,
+   "explanation": {
+    "ar": "فازت فرنسا بكأس العالم 1998 على أرضها بعد تغلبها على البرازيل في النهائي.",
+    "en": "France won the 1998 World Cup on home soil by beating Brazil in the final.",
+    "fr": "La France a remporté la Coupe du monde 1998 à domicile en battant le Brésil en finale."
+   },
+   "options": [
+    {
+     "ar": "فرنسا",
+     "en": "France",
+     "fr": "La France"
+    },
+    {
+     "ar": "البرازيل",
+     "en": "Brazil",
+     "fr": "Le Brésil"
+    },
+    {
+     "ar": "إيطاليا",
+     "en": "Italy",
+     "fr": "L'Italie"
+    },
+    {
+     "ar": "هولندا",
+     "en": "Netherlands",
+     "fr": "Les Pays-Bas"
+    }
+   ],
+   "q": {
+    "ar": "أي منتخب فاز بكأس العالم سنة 1998؟",
+    "en": "Which national team won the World Cup in 1998?",
+    "fr": "Quelle équipe nationale a remporté la Coupe du monde en 1998 ?"
+   }
+  },
+  {
+   "answer": 3,
+   "explanation": {
+    "ar": "فازت البرازيل على ألمانيا بهدفين لصفر في نهائي كأس العالم 2002.",
+    "en": "Brazil beat Germany 2-0 in the 2002 World Cup final.",
+    "fr": "Le Brésil a battu l'Allemagne deux buts à zéro en finale de la Coupe du monde 2002."
+   },
+   "options": [
+    {
+     "ar": "ألمانيا",
+     "en": "Germany",
+     "fr": "L'Allemagne"
+    },
+    {
+     "ar": "تركيا",
+     "en": "Turkey",
+     "fr": "La Turquie"
+    },
+    {
+     "ar": "كوريا الجنوبية",
+     "en": "South Korea",
+     "fr": "La Corée du Sud"
+    },
+    {
+     "ar": "البرازيل",
+     "en": "Brazil",
+     "fr": "Le Brésil"
+    }
+   ],
+   "q": {
+    "ar": "من فاز بنهائي كأس العالم سنة 2002؟",
+    "en": "Who won the 2002 World Cup final?",
+    "fr": "Qui a remporté la finale de la Coupe du monde en 2002 ?"
+   }
+  },
+  {
+   "answer": 1,
+   "explanation": {
+    "ar": "البطاقتان الصفراوان في المباراة نفسها تعنيان بطاقة حمراء وطرد اللاعب.",
+    "en": "Two yellow cards in the same match mean a red card and the player is sent off.",
+    "fr": "Deux cartons jaunes dans le même match valent un carton rouge et l'expulsion du joueur."
+   },
+   "options": [
+    {
+     "ar": "يُستبدل بلاعب آخر",
+     "en": "He is substituted",
+     "fr": "Il est remplacé par un autre joueur"
+    },
+    {
+     "ar": "يُطرد من الملعب",
+     "en": "He is sent off",
+     "fr": "Il est expulsé du terrain"
+    },
+    {
+     "ar": "يخرج خمس دقائق ثم يعود",
+     "en": "He leaves for five minutes, then returns",
+     "fr": "Il sort cinq minutes puis revient"
+    },
+    {
+     "ar": "لا يحدث شيء",
+     "en": "Nothing happens",
+     "fr": "Il ne se passe rien"
+    }
+   ],
+   "q": {
+    "ar": "ماذا يحدث للاعب الذي يحصل على بطاقتين صفراوين في المباراة نفسها؟",
+    "en": "What happens to a player who receives two yellow cards in the same match?",
+    "fr": "Que se passe-t-il pour un joueur qui reçoit deux cartons jaunes dans le même match ?"
+   }
+  },
+  {
+   "answer": 2,
+   "explanation": {
+    "ar": "كانت البطولة تُسمّى كأس أوروبا للأندية البطلة قبل أن تصبح دوري أبطال أوروبا سنة 1992.",
+    "en": "The competition was called the European Cup before becoming the Champions League in 1992.",
+    "fr": "La compétition s'appelait la Coupe d'Europe des clubs champions avant de devenir la Ligue des champions en 1992."
+   },
+   "options": [
+    {
+     "ar": "كأس الكؤوس الأوروبية",
+     "en": "The European Cup Winners' Cup",
+     "fr": "La Coupe des coupes"
+    },
+    {
+     "ar": "كأس الاتحاد الأوروبي",
+     "en": "The UEFA Cup",
+     "fr": "La Coupe UEFA"
+    },
+    {
+     "ar": "كأس أوروبا للأندية البطلة",
+     "en": "The European Cup",
+     "fr": "La Coupe d'Europe des clubs champions"
+    },
+    {
+     "ar": "كأس الإنترتوتو",
+     "en": "The Intertoto Cup",
+     "fr": "La Coupe Intertoto"
+    }
+   ],
+   "q": {
+    "ar": "ما الاسم القديم لبطولة دوري أبطال أوروبا؟",
+    "en": "What was the former name of the UEFA Champions League?",
+    "fr": "Quel était l'ancien nom de la Ligue des champions de l'UEFA ?"
+   }
+  },
+  {
+   "answer": 3,
+   "explanation": {
+    "ar": "«الشياطين الحمر» هو اللقب الشهير لنادي مانشستر يونايتد.",
+    "en": "'The Red Devils' is the famous nickname of Manchester United.",
+    "fr": "« Les Diables rouges » est le surnom célèbre de Manchester United."
+   },
+   "options": [
+    {
+     "ar": "ليفربول",
+     "en": "Liverpool",
+     "fr": "Liverpool"
+    },
+    {
+     "ar": "أرسنال",
+     "en": "Arsenal",
+     "fr": "Arsenal"
+    },
+    {
+     "ar": "تشيلسي",
+     "en": "Chelsea",
+     "fr": "Chelsea"
+    },
+    {
+     "ar": "مانشستر يونايتد",
+     "en": "Manchester United",
+     "fr": "Manchester United"
+    }
+   ],
+   "q": {
+    "ar": "أي نادٍ إنجليزي يُلقَّب بـ«الشياطين الحمر»؟",
+    "en": "Which English club is nicknamed the 'Red Devils'?",
+    "fr": "Quel club anglais est surnommé les « Diables rouges » ?"
+   }
+  },
+  {
+   "answer": 0,
+   "explanation": {
+    "ar": "فازت الأوروغواي على الأرجنتين بأربعة أهداف لهدفين في نهائي 1930.",
+    "en": "Uruguay beat Argentina 4-2 in the 1930 final.",
+    "fr": "L'Uruguay a battu l'Argentine quatre buts à deux en finale en 1930."
+   },
+   "options": [
+    {
+     "ar": "الأرجنتين",
+     "en": "Argentina",
+     "fr": "L'Argentine"
+    },
+    {
+     "ar": "البرازيل",
+     "en": "Brazil",
+     "fr": "Le Brésil"
+    },
+    {
+     "ar": "الولايات المتحدة",
+     "en": "United States",
+     "fr": "Les États-Unis"
+    },
+    {
+     "ar": "يوغوسلافيا",
+     "en": "Yugoslavia",
+     "fr": "La Yougoslavie"
+    }
+   ],
+   "q": {
+    "ar": "ضد من فازت الأوروغواي في نهائي أول كأس عالم سنة 1930؟",
+    "en": "Against which team did Uruguay win the final of the first World Cup in 1930?",
+    "fr": "Contre quelle équipe l'Uruguay a-t-il gagné la finale de la première Coupe du monde en 1930 ?"
+   }
+  },
+  {
+   "answer": 1,
+   "explanation": {
+    "ar": "سجّل أندريس إنييستا هدف إسبانيا الوحيد ضد هولندا في الوقت الإضافي من نهائي 2010.",
+    "en": "Andrés Iniesta scored Spain's only goal against the Netherlands in extra time in the 2010 final.",
+    "fr": "Andrés Iniesta a marqué l'unique but de l'Espagne contre les Pays-Bas en prolongation de la finale 2010."
+   },
+   "options": [
+    {
+     "ar": "دافيد فيا",
+     "en": "David Villa",
+     "fr": "David Villa"
+    },
+    {
+     "ar": "أندريس إنييستا",
+     "en": "Andrés Iniesta",
+     "fr": "Andrés Iniesta"
+    },
+    {
+     "ar": "تشافي هيرنانديز",
+     "en": "Xavi Hernández",
+     "fr": "Xavi Hernández"
+    },
+    {
+     "ar": "فرناندو توريس",
+     "en": "Fernando Torres",
+     "fr": "Fernando Torres"
+    }
+   ],
+   "q": {
+    "ar": "من سجّل هدف الفوز في نهائي كأس العالم سنة 2010؟",
+    "en": "Who scored the winning goal in the 2010 World Cup final?",
+    "fr": "Qui a marqué le but de la victoire en finale de la Coupe du monde 2010 ?"
+   }
+  },
+  {
+   "answer": 2,
+   "explanation": {
+    "ar": "سجّل الإنجليزي جيوف هيرست ثلاثة أهداف ضد ألمانيا الغربية في نهائي 1966.",
+    "en": "England's Geoff Hurst scored three goals against West Germany in the 1966 final.",
+    "fr": "L'Anglais Geoff Hurst a marqué trois buts contre l'Allemagne de l'Ouest en finale en 1966."
+   },
+   "options": [
+    {
+     "ar": "بوبي تشارلتون",
+     "en": "Bobby Charlton",
+     "fr": "Bobby Charlton"
+    },
+    {
+     "ar": "فرانز بكنباور",
+     "en": "Franz Beckenbauer",
+     "fr": "Franz Beckenbauer"
+    },
+    {
+     "ar": "جيوف هيرست",
+     "en": "Geoff Hurst",
+     "fr": "Geoff Hurst"
+    },
+    {
+     "ar": "أوزه بيو",
+     "en": "Eusébio",
+     "fr": "Eusébio"
+    }
+   ],
+   "q": {
+    "ar": "من سجّل ثلاثية (هاتريك) في نهائي كأس العالم سنة 1966؟",
+    "en": "Who scored a hat-trick in the 1966 World Cup final?",
+    "fr": "Qui a inscrit un triplé en finale de la Coupe du monde 1966 ?"
+   }
+  },
+  {
+   "answer": 3,
+   "explanation": {
+    "ar": "يجب أن يكون محيط الكرة الرسمية بين 68 و70 سنتيمترًا.",
+    "en": "The official ball must have a circumference of between 68 and 70 centimetres.",
+    "fr": "La circonférence du ballon officiel doit être comprise entre 68 et 70 centimètres."
+   },
+   "options": [
+    {
+     "ar": "بين 58 و60 سنتيمترًا",
+     "en": "Between 58 and 60 centimetres",
+     "fr": "Entre 58 et 60 centimètres"
+    },
+    {
+     "ar": "بين 63 و65 سنتيمترًا",
+     "en": "Between 63 and 65 centimetres",
+     "fr": "Entre 63 et 65 centimètres"
+    },
+    {
+     "ar": "بين 73 و75 سنتيمترًا",
+     "en": "Between 73 and 75 centimetres",
+     "fr": "Entre 73 et 75 centimètres"
+    },
+    {
+     "ar": "بين 68 و70 سنتيمترًا",
+     "en": "Between 68 and 70 centimetres",
+     "fr": "Entre 68 et 70 centimètres"
+    }
+   ],
+   "q": {
+    "ar": "ما محيط كرة القدم الرسمية للكبار حسب القوانين؟",
+    "en": "What is the official circumference of an adult football under the Laws of the Game?",
+    "fr": "Quelle est la circonférence réglementaire d'un ballon de football pour adultes ?"
+   }
+  },
+  {
+   "answer": 0,
+   "explanation": {
+    "ar": "أُقيمت كأس العالم 1970 في المكسيك، وفازت البرازيل على إيطاليا في النهائي.",
+    "en": "The 1970 World Cup was held in Mexico, where Brazil beat Italy in the final.",
+    "fr": "La Coupe du monde 1970 a eu lieu au Mexique, et le Brésil a battu l'Italie en finale."
+   },
+   "options": [
+    {
+     "ar": "المكسيك",
+     "en": "Mexico",
+     "fr": "Le Mexique"
+    },
+    {
+     "ar": "إنجلترا",
+     "en": "England",
+     "fr": "L'Angleterre"
+    },
+    {
+     "ar": "ألمانيا الغربية",
+     "en": "West Germany",
+     "fr": "L'Allemagne de l'Ouest"
+    },
+    {
+     "ar": "تشيلي",
+     "en": "Chile",
+     "fr": "Le Chili"
+    }
+   ],
+   "q": {
+    "ar": "في أي بلد أُقيمت كأس العالم سنة 1970 التي فازت بها البرازيل؟",
+    "en": "In which country was the 1970 World Cup, won by Brazil, held?",
+    "fr": "Dans quel pays a eu lieu la Coupe du monde 1970 remportée par le Brésil ?"
+   }
+  },
+  {
+   "answer": 1,
+   "explanation": {
+    "ar": "عرض المرمى 7.32 أمتار، وارتفاعه 2.44 مترًا.",
+    "en": "A goal is 7.32 metres wide and 2.44 metres high.",
+    "fr": "Un but mesure 7,32 mètres de large et 2,44 mètres de haut."
+   },
+   "options": [
+    {
+     "ar": "6.40 أمتار",
+     "en": "6.40 metres",
+     "fr": "6,40 mètres"
+    },
+    {
+     "ar": "7.32 أمتار",
+     "en": "7.32 metres",
+     "fr": "7,32 mètres"
+    },
+    {
+     "ar": "8 أمتار",
+     "en": "8 metres",
+     "fr": "8 mètres"
+    },
+    {
+     "ar": "5.50 أمتار",
+     "en": "5.50 metres",
+     "fr": "5,50 mètres"
+    }
+   ],
+   "q": {
+    "ar": "ما عرض مرمى كرة القدم بين القائمتين؟",
+    "en": "How wide is a football goal between the two posts?",
+    "fr": "Quelle est la largeur d'un but de football entre les deux poteaux ?"
+   }
+  },
+  {
+   "q": {
+    "ar": "كم مرة فازت البرازيل بكأس العالم حتى نسخة 2022؟",
+    "fr": "Combien de fois le Brésil avait-il remporté la Coupe du monde jusqu'à l'édition 2022 ?",
+    "en": "How many times had Brazil won the World Cup up to the 2022 edition?"
+   },
+   "options": [
+    {
+     "ar": "ثلاث مرات",
+     "fr": "Trois fois",
+     "en": "Three times"
+    },
+    {
+     "ar": "أربع مرات",
+     "fr": "Quatre fois",
+     "en": "Four times"
+    },
+    {
+     "ar": "خمس مرات",
+     "fr": "Cinq fois",
+     "en": "Five times"
+    },
+    {
+     "ar": "ست مرات",
+     "fr": "Six fois",
+     "en": "Six times"
+    }
+   ],
+   "answer": 2,
+   "explanation": {
+    "ar": "فازت البرازيل باللقب في 1958 و1962 و1970 و1994 و2002.",
+    "fr": "Le Brésil a gagné le titre en 1958, 1962, 1970, 1994 et 2002.",
+    "en": "Brazil won the title in 1958, 1962, 1970, 1994 and 2002."
+   }
+  },
+  {
+   "q": {
+    "ar": "أي منتخب فاز بكأس العالم 2022 بعد نهائي ضد فرنسا؟",
+    "fr": "Quelle équipe a remporté la Coupe du monde 2022 après une finale contre la France ?",
+    "en": "Which team won the 2022 World Cup after a final against France?"
+   },
+   "options": [
+    {
+     "ar": "الأرجنتين",
+     "fr": "L'Argentine",
+     "en": "Argentina"
+    },
+    {
+     "ar": "كرواتيا",
+     "fr": "La Croatie",
+     "en": "Croatia"
+    },
+    {
+     "ar": "المغرب",
+     "fr": "Le Maroc",
+     "en": "Morocco"
+    },
+    {
+     "ar": "إنجلترا",
+     "fr": "L'Angleterre",
+     "en": "England"
+    }
+   ],
+   "answer": 0,
+   "explanation": {
+    "ar": "تعادلت الأرجنتين وفرنسا 3-3، ثم فازت الأرجنتين بركلات الترجيح.",
+    "fr": "L'Argentine et la France ont fait match nul 3-3, puis l'Argentine a gagné aux tirs au but.",
+    "en": "Argentina and France drew 3-3, then Argentina won on penalties."
+   }
+  },
+  {
+   "q": {
+    "ar": "من أي بلد كان الأسطورة بيليه؟",
+    "fr": "De quel pays venait la légende Pelé ?",
+    "en": "Which country did the legend Pelé come from?"
+   },
+   "options": [
+    {
+     "ar": "الأرجنتين",
+     "fr": "L'Argentine",
+     "en": "Argentina"
+    },
+    {
+     "ar": "البرازيل",
+     "fr": "Le Brésil",
+     "en": "Brazil"
+    },
+    {
+     "ar": "البرتغال",
+     "fr": "Le Portugal",
+     "en": "Portugal"
+    },
+    {
+     "ar": "أوروغواي",
+     "fr": "L'Uruguay",
+     "en": "Uruguay"
+    }
+   ],
+   "answer": 1,
+   "explanation": {
+    "ar": "بيليه برازيلي وفاز مع منتخب بلاده بثلاث كؤوس عالم.",
+    "fr": "Pelé était brésilien et a remporté trois Coupes du monde avec son pays.",
+    "en": "Pelé was Brazilian and won three World Cups with his country."
+   }
+  },
+  {
+   "q": {
+    "ar": "مع أي نادٍ قضى ليونيل ميسي أغلب مسيرته الاحترافية الأولى؟",
+    "fr": "Avec quel club Lionel Messi a-t-il passé la majeure partie du début de sa carrière professionnelle ?",
+    "en": "With which club did Lionel Messi spend most of his early senior career?"
+   },
+   "options": [
+    {
+     "ar": "ريال مدريد",
+     "fr": "Le Real Madrid",
+     "en": "Real Madrid"
+    },
+    {
+     "ar": "باريس سان جيرمان",
+     "fr": "Le Paris Saint-Germain",
+     "en": "Paris Saint-Germain"
+    },
+    {
+     "ar": "مانشستر سيتي",
+     "fr": "Manchester City",
+     "en": "Manchester City"
+    },
+    {
+     "ar": "برشلونة",
+     "fr": "Le FC Barcelone",
+     "en": "FC Barcelona"
+    }
+   ],
+   "answer": 3,
+   "explanation": {
+    "ar": "لعب ميسي للفريق الأول لبرشلونة من 2004 إلى 2021.",
+    "fr": "Messi a joué pour l'équipe première du FC Barcelone de 2004 à 2021.",
+    "en": "Messi played for Barcelona's first team from 2004 to 2021."
+   }
+  },
+  {
+   "q": {
+    "ar": "ما جنسية كريستيانو رونالدو؟",
+    "fr": "Quelle est la nationalité de Cristiano Ronaldo ?",
+    "en": "What is Cristiano Ronaldo's nationality?"
+   },
+   "options": [
+    {
+     "ar": "إسباني",
+     "fr": "Espagnole",
+     "en": "Spanish"
+    },
+    {
+     "ar": "برازيلي",
+     "fr": "Brésilienne",
+     "en": "Brazilian"
+    },
+    {
+     "ar": "برتغالي",
+     "fr": "Portugaise",
+     "en": "Portuguese"
+    },
+    {
+     "ar": "إيطالي",
+     "fr": "Italienne",
+     "en": "Italian"
+    }
+   ],
+   "answer": 2,
+   "explanation": {
+    "ar": "وُلد كريستيانو رونالدو في ماديرا بالبرتغال ويمثل منتخب البرتغال.",
+    "fr": "Cristiano Ronaldo est né à Madère, au Portugal, et représente la sélection portugaise.",
+    "en": "Cristiano Ronaldo was born in Madeira, Portugal, and represents Portugal."
+   }
+  },
+  {
+   "q": {
+    "ar": "الدوري الإنجليزي الممتاز (Premier League) هو دوري أي بلد؟",
+    "fr": "La Premier League est le championnat de quel pays ?",
+    "en": "The Premier League is the top league of which country?"
+   },
+   "options": [
+    {
+     "ar": "إنجلترا",
+     "fr": "L'Angleterre",
+     "en": "England"
+    },
+    {
+     "ar": "اسكتلندا",
+     "fr": "L'Écosse",
+     "en": "Scotland"
+    },
+    {
+     "ar": "ويلز",
+     "fr": "Le pays de Galles",
+     "en": "Wales"
+    },
+    {
+     "ar": "إيرلندا",
+     "fr": "L'Irlande",
+     "en": "Ireland"
+    }
+   ],
+   "answer": 0,
+   "explanation": {
+    "ar": "البريميرليغ هو دوري الدرجة الأولى في إنجلترا.",
+    "fr": "La Premier League est la première division anglaise.",
+    "en": "The Premier League is England's top division."
+   }
+  },
+  {
+   "q": {
+    "ar": "في أي بلد يُلعب دوري «لا ليغا»؟",
+    "fr": "Dans quel pays se joue la Liga ?",
+    "en": "In which country is La Liga played?"
+   },
+   "options": [
+    {
+     "ar": "البرتغال",
+     "fr": "Le Portugal",
+     "en": "Portugal"
+    },
+    {
+     "ar": "إسبانيا",
+     "fr": "L'Espagne",
+     "en": "Spain"
+    },
+    {
+     "ar": "المكسيك",
+     "fr": "Le Mexique",
+     "en": "Mexico"
+    },
+    {
+     "ar": "الأرجنتين",
+     "fr": "L'Argentine",
+     "en": "Argentina"
+    }
+   ],
+   "answer": 1,
+   "explanation": {
+    "ar": "لا ليغا هي بطولة الدرجة الأولى الإسبانية.",
+    "fr": "La Liga est le championnat de première division espagnol.",
+    "en": "La Liga is Spain's top-flight championship."
+   }
+  },
+  {
+   "q": {
+    "ar": "في أي بلد يُلعب دوري «سيري أ» (Serie A)؟",
+    "fr": "Dans quel pays se joue la Serie A ?",
+    "en": "In which country is Serie A played?"
+   },
+   "options": [
+    {
+     "ar": "فرنسا",
+     "fr": "La France",
+     "en": "France"
+    },
+    {
+     "ar": "ألمانيا",
+     "fr": "L'Allemagne",
+     "en": "Germany"
+    },
+    {
+     "ar": "هولندا",
+     "fr": "Les Pays-Bas",
+     "en": "The Netherlands"
+    },
+    {
+     "ar": "إيطاليا",
+     "fr": "L'Italie",
+     "en": "Italy"
+    }
+   ],
+   "answer": 3,
+   "explanation": {
+    "ar": "سيري أ هي بطولة الدرجة الأولى الإيطالية.",
+    "fr": "La Serie A est le championnat de première division italien.",
+    "en": "Serie A is Italy's top-flight championship."
+   }
+  },
+  {
+   "q": {
+    "ar": "في أي بلد يُلعب دوري «بوندسليغا»؟",
+    "fr": "Dans quel pays se joue la Bundesliga ?",
+    "en": "In which country is the Bundesliga played?"
+   },
+   "options": [
+    {
+     "ar": "النمسا",
+     "fr": "L'Autriche",
+     "en": "Austria"
+    },
+    {
+     "ar": "سويسرا",
+     "fr": "La Suisse",
+     "en": "Switzerland"
+    },
+    {
+     "ar": "ألمانيا",
+     "fr": "L'Allemagne",
+     "en": "Germany"
+    },
+    {
+     "ar": "بلجيكا",
+     "fr": "La Belgique",
+     "en": "Belgium"
+    }
+   ],
+   "answer": 2,
+   "explanation": {
+    "ar": "البوندسليغا هي بطولة الدرجة الأولى الألمانية.",
+    "fr": "La Bundesliga est le championnat de première division allemand.",
+    "en": "The Bundesliga is Germany's top-flight championship."
+   }
+  },
+  {
+   "q": {
+    "ar": "في أي بلد يُلعب دوري «ليغ 1» (Ligue 1)؟",
+    "fr": "Dans quel pays se joue la Ligue 1 ?",
+    "en": "In which country is Ligue 1 played?"
+   },
+   "options": [
+    {
+     "ar": "فرنسا",
+     "fr": "La France",
+     "en": "France"
+    },
+    {
+     "ar": "بلجيكا",
+     "fr": "La Belgique",
+     "en": "Belgium"
+    },
+    {
+     "ar": "سويسرا",
+     "fr": "La Suisse",
+     "en": "Switzerland"
+    },
+    {
+     "ar": "كندا",
+     "fr": "Le Canada",
+     "en": "Canada"
+    }
+   ],
+   "answer": 0,
+   "explanation": {
+    "ar": "ليغ 1 هي بطولة الدرجة الأولى الفرنسية.",
+    "fr": "La Ligue 1 est le championnat de première division français.",
+    "en": "Ligue 1 is France's top-flight championship."
+   }
+  },
+  {
+   "q": {
+    "ar": "ملعب سانتياغو برنابيو هو ملعب أي نادٍ؟",
+    "fr": "Le stade Santiago-Bernabéu est celui de quel club ?",
+    "en": "The Santiago Bernabéu Stadium is home to which club?"
+   },
+   "options": [
+    {
+     "ar": "أتلتيكو مدريد",
+     "fr": "L'Atlético de Madrid",
+     "en": "Atlético Madrid"
+    },
+    {
+     "ar": "ريال مدريد",
+     "fr": "Le Real Madrid",
+     "en": "Real Madrid"
+    },
+    {
+     "ar": "إشبيلية",
+     "fr": "Séville",
+     "en": "Sevilla"
+    },
+    {
+     "ar": "فالنسيا",
+     "fr": "Valence",
+     "en": "Valencia"
+    }
+   ],
+   "answer": 1,
+   "explanation": {
+    "ar": "سانتياغو برنابيو هو الملعب الرئيسي لريال مدريد.",
+    "fr": "Le Santiago-Bernabéu est le stade principal du Real Madrid.",
+    "en": "The Santiago Bernabéu is Real Madrid's home stadium."
+   }
+  },
+  {
+   "q": {
+    "ar": "ملعب أنفيلد هو الملعب الرئيسي لأي نادٍ إنجليزي؟",
+    "fr": "Anfield est le stade principal de quel club anglais ?",
+    "en": "Anfield is the home stadium of which English club?"
+   },
+   "options": [
+    {
+     "ar": "مانشستر يونايتد",
+     "fr": "Manchester United",
+     "en": "Manchester United"
+    },
+    {
+     "ar": "تشيلسي",
+     "fr": "Chelsea",
+     "en": "Chelsea"
+    },
+    {
+     "ar": "أرسنال",
+     "fr": "Arsenal",
+     "en": "Arsenal"
+    },
+    {
+     "ar": "ليفربول",
+     "fr": "Liverpool",
+     "en": "Liverpool"
+    }
+   ],
+   "answer": 3,
+   "explanation": {
+    "ar": "يلعب ليفربول مبارياته على أرضه في ملعب أنفيلد.",
+    "fr": "Liverpool joue ses matches à domicile à Anfield.",
+    "en": "Liverpool play their home matches at Anfield."
+   }
+  },
+  {
+   "q": {
+    "ar": "ما لقب منتخب تونس لكرة القدم؟",
+    "fr": "Quel est le surnom de l'équipe nationale de Tunisie ?",
+    "en": "What is the nickname of Tunisia's national football team?"
+   },
+   "options": [
+    {
+     "ar": "أسود الأطلس",
+     "fr": "Les Lions de l'Atlas",
+     "en": "The Atlas Lions"
+    },
+    {
+     "ar": "الفراعنة",
+     "fr": "Les Pharaons",
+     "en": "The Pharaohs"
+    },
+    {
+     "ar": "نسور قرطاج",
+     "fr": "Les Aigles de Carthage",
+     "en": "The Eagles of Carthage"
+    },
+    {
+     "ar": "الخضر",
+     "fr": "Les Verts",
+     "en": "The Greens"
+    }
+   ],
+   "answer": 2,
+   "explanation": {
+    "ar": "يُلقَّب منتخب تونس بنسور قرطاج.",
+    "fr": "La sélection tunisienne est surnommée les Aigles de Carthage.",
+    "en": "Tunisia's national team is nicknamed the Eagles of Carthage."
+   }
+  },
+  {
+   "q": {
+    "ar": "ما لقب منتخب مصر لكرة القدم؟",
+    "fr": "Quel est le surnom de l'équipe nationale d'Égypte ?",
+    "en": "What is the nickname of Egypt's national football team?"
+   },
+   "options": [
+    {
+     "ar": "الفراعنة",
+     "fr": "Les Pharaons",
+     "en": "The Pharaohs"
+    },
+    {
+     "ar": "نسور قرطاج",
+     "fr": "Les Aigles de Carthage",
+     "en": "The Eagles of Carthage"
+    },
+    {
+     "ar": "أسود التيرانغا",
+     "fr": "Les Lions de la Teranga",
+     "en": "The Lions of Teranga"
+    },
+    {
+     "ar": "محاربو الصحراء",
+     "fr": "Les Fennecs",
+     "en": "The Desert Foxes"
+    }
+   ],
+   "answer": 0,
+   "explanation": {
+    "ar": "يُلقَّب منتخب مصر بالفراعنة.",
+    "fr": "La sélection égyptienne est surnommée les Pharaons.",
+    "en": "Egypt's national team is nicknamed the Pharaohs."
+   }
+  },
+  {
+   "q": {
+    "ar": "أي منتخب أصبح أول منتخب أفريقي يبلغ نصف نهائي كأس العالم، سنة 2022؟",
+    "fr": "Quelle équipe est devenue la première équipe africaine à atteindre les demi-finales de la Coupe du monde, en 2022 ?",
+    "en": "Which team became the first African team to reach a World Cup semi-final, in 2022?"
+   },
+   "options": [
+    {
+     "ar": "السنغال",
+     "fr": "Le Sénégal",
+     "en": "Senegal"
+    },
+    {
+     "ar": "المغرب",
+     "fr": "Le Maroc",
+     "en": "Morocco"
+    },
+    {
+     "ar": "غانا",
+     "fr": "Le Ghana",
+     "en": "Ghana"
+    },
+    {
+     "ar": "الكاميرون",
+     "fr": "Le Cameroun",
+     "en": "Cameroon"
+    }
+   ],
+   "answer": 1,
+   "explanation": {
+    "ar": "بلغ المغرب نصف نهائي كأس العالم 2022 في قطر.",
+    "fr": "Le Maroc a atteint les demi-finales de la Coupe du monde 2022 au Qatar.",
+    "en": "Morocco reached the semi-finals of the 2022 World Cup in Qatar."
+   }
+  },
+  {
+   "q": {
+    "ar": "متى تُمنح ركلة ركنية للفريق المهاجم؟",
+    "fr": "Quand un corner est-il accordé à l'équipe qui attaque ?",
+    "en": "When is a corner kick awarded to the attacking team?"
+   },
+   "options": [
+    {
+     "ar": "عندما تخرج الكرة من خط التماس الجانبي",
+     "fr": "Quand le ballon sort par la ligne de touche",
+     "en": "When the ball goes out over the touchline"
+    },
+    {
+     "ar": "عندما يلمس المهاجم الكرة آخر مرة وتخرج خلف المرمى",
+     "fr": "Quand l'attaquant touche le ballon en dernier et qu'il sort derrière le but",
+     "en": "When the attacker touches the ball last and it goes behind the goal"
+    },
+    {
+     "ar": "عندما يلمس مدافع الكرة آخر مرة وتعبر خط مرماه دون هدف",
+     "fr": "Quand un défenseur touche le ballon en dernier et qu'il franchit sa ligne de but sans but",
+     "en": "When a defender touches the ball last and it crosses his goal line without a goal"
+    },
+    {
+     "ar": "بعد كل هدف",
+     "fr": "Après chaque but",
+     "en": "After every goal"
+    }
+   ],
+   "answer": 2,
+   "explanation": {
+    "ar": "إذا خرجت الكرة خلف المرمى بعد لمسة أخيرة من مدافع، تُمنح ركلة ركنية.",
+    "fr": "Si le ballon sort derrière le but après une dernière touche d'un défenseur, un corner est accordé.",
+    "en": "If the ball goes behind the goal after a defender's last touch, a corner is awarded."
+   }
+  },
+  {
+   "q": {
+    "ar": "كيف تُستأنف اللعبة عندما تعبر الكرة خط التماس الجانبي بكاملها؟",
+    "fr": "Comment le jeu reprend-il quand le ballon franchit entièrement la ligne de touche ?",
+    "en": "How does play restart when the whole ball crosses the touchline?"
+   },
+   "options": [
+    {
+     "ar": "بركلة مرمى",
+     "fr": "Par un six mètres",
+     "en": "With a goal kick"
+    },
+    {
+     "ar": "بركلة ركنية",
+     "fr": "Par un corner",
+     "en": "With a corner kick"
+    },
+    {
+     "ar": "بإسقاط الكرة",
+     "fr": "Par une balle à terre",
+     "en": "With a dropped ball"
+    },
+    {
+     "ar": "برمية تماس باليدين",
+     "fr": "Par une touche à la main",
+     "en": "With a throw-in by hand"
+    }
+   ],
+   "answer": 3,
+   "explanation": {
+    "ar": "تُرمى الكرة باليدين من مكان خروجها لصالح الفريق المنافس لآخر من لمسها.",
+    "fr": "Le ballon est remis en jeu à la main à l'endroit de sa sortie, pour l'équipe adverse du dernier joueur à l'avoir touché.",
+    "en": "The ball is thrown in by hand from where it went out, to the opponents of the player who touched it last."
+   }
+  },
+  {
+   "q": {
+    "ar": "ماذا تعني كلمة «هاتريك» في كرة القدم؟",
+    "fr": "Que signifie un « triplé » (hat-trick) au football ?",
+    "en": "What does a 'hat-trick' mean in football?"
+   },
+   "options": [
+    {
+     "ar": "تسجيل لاعب ثلاثة أهداف في مباراة واحدة",
+     "fr": "Un joueur marque trois buts dans un même match",
+     "en": "A player scores three goals in one match"
+    },
+    {
+     "ar": "الفوز بثلاث بطولات في موسم واحد",
+     "fr": "Gagner trois trophées en une saison",
+     "en": "Winning three trophies in one season"
+    },
+    {
+     "ar": "تسجيل ثلاثة أهداف من ركلات جزاء",
+     "fr": "Marquer trois buts sur penalty",
+     "en": "Scoring three goals from penalties"
+    },
+    {
+     "ar": "اللعب ثلاث مباريات متتالية دون خسارة",
+     "fr": "Jouer trois matches de suite sans perdre",
+     "en": "Playing three matches in a row without losing"
+    }
+   ],
+   "answer": 0,
+   "explanation": {
+    "ar": "الهاتريك هو تسجيل اللاعب نفسه ثلاثة أهداف في المباراة ذاتها.",
+    "fr": "Un triplé, c'est quand le même joueur marque trois buts dans le même match.",
+    "en": "A hat-trick is when the same player scores three goals in the same match."
+   }
+  },
+  {
+   "q": {
+    "ar": "لمن تُمنح جائزة الحذاء الذهبي في كأس العالم؟",
+    "fr": "À qui le Soulier d'or de la Coupe du monde est-il attribué ?",
+    "en": "Who receives the Golden Boot at the World Cup?"
+   },
+   "options": [
+    {
+     "ar": "لأفضل حارس مرمى",
+     "fr": "Au meilleur gardien de but",
+     "en": "To the best goalkeeper"
+    },
+    {
+     "ar": "لهداف البطولة",
+     "fr": "Au meilleur buteur du tournoi",
+     "en": "To the tournament's top scorer"
+    },
+    {
+     "ar": "لأفضل لاعب شاب",
+     "fr": "Au meilleur jeune joueur",
+     "en": "To the best young player"
+    },
+    {
+     "ar": "لقائد الفريق الفائز",
+     "fr": "Au capitaine de l'équipe vainqueur",
+     "en": "To the captain of the winning team"
+    }
+   ],
+   "answer": 1,
+   "explanation": {
+    "ar": "يُمنح الحذاء الذهبي لأفضل هداف في البطولة.",
+    "fr": "Le Soulier d'or récompense le meilleur buteur du tournoi.",
+    "en": "The Golden Boot goes to the tournament's top scorer."
+   }
+  },
+  {
+   "q": {
+    "ar": "يكون اللاعب في موقف تسلل أساسًا إذا كان، لحظة لعب الكرة إليه، أقرب إلى خط مرمى الخصم من…",
+    "fr": "Un joueur est en position de hors-jeu si, au moment où le ballon est joué vers lui, il est plus proche de la ligne de but adverse que…",
+    "en": "A player is in an offside position if, when the ball is played to him, he is nearer to the opponents' goal line than…"
+   },
+   "options": [
+    {
+     "ar": "الكرة فقط",
+     "fr": "Le ballon uniquement",
+     "en": "The ball only"
+    },
+    {
+     "ar": "حارس المرمى فقط",
+     "fr": "Le gardien de but uniquement",
+     "en": "The goalkeeper only"
+    },
+    {
+     "ar": "الكرة وثاني آخر خصم معًا",
+     "fr": "Le ballon et l'avant-dernier adversaire à la fois",
+     "en": "Both the ball and the second-last opponent"
+    },
+    {
+     "ar": "خط منتصف الملعب",
+     "fr": "La ligne médiane",
+     "en": "The halfway line"
+    }
+   ],
+   "answer": 2,
+   "explanation": {
+    "ar": "يُقارن موقف اللاعب بالكرة وبثاني آخر خصم، وغالبًا يكون الحارس أحدهما.",
+    "fr": "La position du joueur est comparée au ballon et à l'avant-dernier adversaire, dont le gardien fait souvent partie.",
+    "en": "The player's position is compared with the ball and the second-last opponent, often including the goalkeeper."
+   }
+  },
+  {
+   "q": {
+    "ar": "من اللاعب الإيطالي الذي نطحه زين الدين زيدان في نهائي كأس العالم 2006؟",
+    "fr": "Quel joueur italien Zinédine Zidane a-t-il frappé d'un coup de tête en finale de la Coupe du monde 2006 ?",
+    "en": "Which Italian player did Zinedine Zidane headbutt in the 2006 World Cup final?"
+   },
+   "options": [
+    {
+     "ar": "أندريا بيرلو",
+     "fr": "Andrea Pirlo",
+     "en": "Andrea Pirlo"
+    },
+    {
+     "ar": "فرانشيسكو توتي",
+     "fr": "Francesco Totti",
+     "en": "Francesco Totti"
+    },
+    {
+     "ar": "ماركو ماتيراتزي",
+     "fr": "Marco Materazzi",
+     "en": "Marco Materazzi"
+    },
+    {
+     "ar": "فابيو كانافارو",
+     "fr": "Fabio Cannavaro",
+     "en": "Fabio Cannavaro"
+    }
+   ],
+   "answer": 2,
+   "explanation": {
+    "ar": "طُرد زيدان بعد نطحه ماركو ماتيراتزي في الوقت الإضافي.",
+    "fr": "Zidane a été expulsé après son coup de tête sur Marco Materazzi en prolongation.",
+    "en": "Zidane was sent off after headbutting Marco Materazzi in extra time."
+   }
+  },
+  {
+   "q": {
+    "ar": "بأي نتيجة فازت ألمانيا على البرازيل في نصف نهائي كأس العالم 2014؟",
+    "fr": "Sur quel score l'Allemagne a-t-elle battu le Brésil en demi-finale de la Coupe du monde 2014 ?",
+    "en": "By what score did Germany beat Brazil in the 2014 World Cup semi-final?"
+   },
+   "options": [
+    {
+     "ar": "7-1",
+     "fr": "7-1",
+     "en": "7-1"
+    },
+    {
+     "ar": "5-0",
+     "fr": "5-0",
+     "en": "5-0"
+    },
+    {
+     "ar": "4-2",
+     "fr": "4-2",
+     "en": "4-2"
+    },
+    {
+     "ar": "6-1",
+     "fr": "6-1",
+     "en": "6-1"
+    }
+   ],
+   "answer": 0,
+   "explanation": {
+    "ar": "فازت ألمانيا 7-1 في بيلو هوريزونتي، في واحدة من أشهر مباريات كأس العالم.",
+    "fr": "L'Allemagne a gagné 7-1 à Belo Horizonte, dans l'un des matches les plus célèbres de la Coupe du monde.",
+    "en": "Germany won 7-1 in Belo Horizonte, in one of the World Cup's most famous matches."
+   }
+  },
+  {
+   "q": {
+    "ar": "أي نادٍ فاجأ الجميع وفاز بالدوري الإنجليزي الممتاز موسم 2015-2016؟",
+    "fr": "Quel club a créé la surprise en remportant la Premier League lors de la saison 2015-2016 ?",
+    "en": "Which club shocked everyone by winning the Premier League in the 2015-16 season?"
+   },
+   "options": [
+    {
+     "ar": "توتنهام هوتسبير",
+     "fr": "Tottenham Hotspur",
+     "en": "Tottenham Hotspur"
+    },
+    {
+     "ar": "ليستر سيتي",
+     "fr": "Leicester City",
+     "en": "Leicester City"
+    },
+    {
+     "ar": "وست هام يونايتد",
+     "fr": "West Ham United",
+     "en": "West Ham United"
+    },
+    {
+     "ar": "ساوثهامبتون",
+     "fr": "Southampton",
+     "en": "Southampton"
+    }
+   ],
+   "answer": 1,
+   "explanation": {
+    "ar": "فاز ليستر سيتي بقيادة كلاوديو رانييري باللقب رغم ترشيحه للهبوط قبل الموسم.",
+    "fr": "Leicester City, entraîné par Claudio Ranieri, a gagné le titre alors qu'il était pressenti pour la relégation.",
+    "en": "Leicester City, managed by Claudio Ranieri, won the title despite being tipped for relegation."
+   }
+  },
+  {
+   "q": {
+    "ar": "في أي موسم فاز أرسنال بالدوري الإنجليزي دون أي هزيمة، فلقّب بـ«اللا يُقهرون»؟",
+    "fr": "Lors de quelle saison Arsenal a-t-il remporté le championnat d'Angleterre sans aucune défaite, d'où le surnom des « Invincibles » ?",
+    "en": "In which season did Arsenal win the English league unbeaten, earning the nickname 'the Invincibles'?"
+   },
+   "options": [
+    {
+     "ar": "1998-1999",
+     "fr": "1998-1999",
+     "en": "1998-99"
+    },
+    {
+     "ar": "2001-2002",
+     "fr": "2001-2002",
+     "en": "2001-02"
+    },
+    {
+     "ar": "2004-2005",
+     "fr": "2004-2005",
+     "en": "2004-05"
+    },
+    {
+     "ar": "2003-2004",
+     "fr": "2003-2004",
+     "en": "2003-04"
+    }
+   ],
+   "answer": 3,
+   "explanation": {
+    "ar": "أنهى أرسنال موسم 2003-2004 بـ26 فوزًا و12 تعادلًا ودون هزيمة.",
+    "fr": "Arsenal a terminé la saison 2003-2004 avec 26 victoires, 12 nuls et aucune défaite.",
+    "en": "Arsenal finished 2003-04 with 26 wins, 12 draws and no defeats."
+   }
+  },
+  {
+   "q": {
+    "ar": "ضد أي نادٍ عاد ليفربول من تأخره 0-3 ليفوز بدوري أبطال أوروبا 2005 في إسطنبول؟",
+    "fr": "Contre quel club Liverpool est-il revenu de 0-3 pour gagner la Ligue des champions 2005 à Istanbul ?",
+    "en": "Against which club did Liverpool come back from 0-3 down to win the 2005 Champions League in Istanbul?"
+   },
+   "options": [
+    {
+     "ar": "يوفنتوس",
+     "fr": "La Juventus",
+     "en": "Juventus"
+    },
+    {
+     "ar": "ريال مدريد",
+     "fr": "Le Real Madrid",
+     "en": "Real Madrid"
+    },
+    {
+     "ar": "ميلان",
+     "fr": "L'AC Milan",
+     "en": "AC Milan"
+    },
+    {
+     "ar": "بايرن ميونخ",
+     "fr": "Le Bayern Munich",
+     "en": "Bayern Munich"
+    }
+   ],
+   "answer": 2,
+   "explanation": {
+    "ar": "عادل ليفربول ميلان 3-3 في الشوط الثاني ثم فاز بركلات الترجيح.",
+    "fr": "Liverpool a égalisé à 3-3 contre Milan en seconde période, puis a gagné aux tirs au but.",
+    "en": "Liverpool levelled at 3-3 against Milan in the second half, then won on penalties."
+   }
+  },
+  {
+   "q": {
+    "ar": "في أي سنة فاز رونالدينيو بالكرة الذهبية؟",
+    "fr": "En quelle année Ronaldinho a-t-il remporté le Ballon d'or ?",
+    "en": "In which year did Ronaldinho win the Ballon d'Or?"
+   },
+   "options": [
+    {
+     "ar": "2005",
+     "fr": "2005",
+     "en": "2005"
+    },
+    {
+     "ar": "2002",
+     "fr": "2002",
+     "en": "2002"
+    },
+    {
+     "ar": "2007",
+     "fr": "2007",
+     "en": "2007"
+    },
+    {
+     "ar": "2004",
+     "fr": "2004",
+     "en": "2004"
+    }
+   ],
+   "answer": 0,
+   "explanation": {
+    "ar": "فاز رونالدينيو بالكرة الذهبية سنة 2005 وهو لاعب في برشلونة.",
+    "fr": "Ronaldinho a remporté le Ballon d'or en 2005 alors qu'il jouait au FC Barcelone.",
+    "en": "Ronaldinho won the Ballon d'Or in 2005 while playing for Barcelona."
+   }
+  },
+  {
+   "q": {
+    "ar": "من أي بلد كان يوهان كرويف، نجم «الكرة الشاملة»؟",
+    "fr": "De quel pays venait Johan Cruyff, la star du « football total » ?",
+    "en": "Which country did Johan Cruyff, the star of 'Total Football', come from?"
+   },
+   "options": [
+    {
+     "ar": "بلجيكا",
+     "fr": "La Belgique",
+     "en": "Belgium"
+    },
+    {
+     "ar": "هولندا",
+     "fr": "Les Pays-Bas",
+     "en": "The Netherlands"
+    },
+    {
+     "ar": "ألمانيا",
+     "fr": "L'Allemagne",
+     "en": "Germany"
+    },
+    {
+     "ar": "الدنمارك",
+     "fr": "Le Danemark",
+     "en": "Denmark"
+    }
+   ],
+   "answer": 1,
+   "explanation": {
+    "ar": "قاد كرويف منتخب هولندا إلى نهائي كأس العالم 1974.",
+    "fr": "Cruyff a mené les Pays-Bas en finale de la Coupe du monde 1974.",
+    "en": "Cruyff led the Netherlands to the 1974 World Cup final."
+   }
+  },
+  {
+   "q": {
+    "ar": "ما لقب المدافع الألماني الأسطوري فرانز بكنباور؟",
+    "fr": "Quel était le surnom du défenseur allemand légendaire Franz Beckenbauer ?",
+    "en": "What was the nickname of legendary German defender Franz Beckenbauer?"
+   },
+   "options": [
+    {
+     "ar": "القيصر",
+     "fr": "Le Kaiser",
+     "en": "Der Kaiser (the Emperor)"
+    },
+    {
+     "ar": "الملك",
+     "fr": "Le Roi",
+     "en": "The King"
+    },
+    {
+     "ar": "الجدار",
+     "fr": "Le Mur",
+     "en": "The Wall"
+    },
+    {
+     "ar": "القناص",
+     "fr": "Le Sniper",
+     "en": "The Sniper"
+    }
+   ],
+   "answer": 0,
+   "explanation": {
+    "ar": "لُقّب بكنباور بـ«القيصر» (Der Kaiser) لقيادته وأناقته في اللعب.",
+    "fr": "Beckenbauer était surnommé « le Kaiser » pour son autorité et son élégance.",
+    "en": "Beckenbauer was nicknamed 'Der Kaiser' (the Emperor) for his authority and elegance."
+   }
+  },
+  {
+   "q": {
+    "ar": "كم هدفًا سجّل ميشيل بلاتيني في بطولة أوروبا 1984 التي فازت بها فرنسا؟",
+    "fr": "Combien de buts Michel Platini a-t-il marqués lors de l'Euro 1984 remporté par la France ?",
+    "en": "How many goals did Michel Platini score at Euro 1984, which France won?"
+   },
+   "options": [
+    {
+     "ar": "خمسة أهداف",
+     "fr": "Cinq buts",
+     "en": "Five goals"
+    },
+    {
+     "ar": "سبعة أهداف",
+     "fr": "Sept buts",
+     "en": "Seven goals"
+    },
+    {
+     "ar": "تسعة أهداف",
+     "fr": "Neuf buts",
+     "en": "Nine goals"
+    },
+    {
+     "ar": "أحد عشر هدفًا",
+     "fr": "Onze buts",
+     "en": "Eleven goals"
+    }
+   ],
+   "answer": 2,
+   "explanation": {
+    "ar": "سجّل بلاتيني تسعة أهداف في خمس مباريات في يورو 1984.",
+    "fr": "Platini a marqué neuf buts en cinq matches lors de l'Euro 1984.",
+    "en": "Platini scored nine goals in five matches at Euro 1984."
+   }
+  },
+  {
+   "q": {
+    "ar": "ضد أي منتخب حققت تونس أول فوز لمنتخب أفريقي في كأس العالم، سنة 1978؟",
+    "fr": "Contre quelle équipe la Tunisie a-t-elle obtenu la première victoire d'une équipe africaine en Coupe du monde, en 1978 ?",
+    "en": "Against which team did Tunisia achieve the first win by an African team at the World Cup, in 1978?"
+   },
+   "options": [
+    {
+     "ar": "بولندا",
+     "fr": "La Pologne",
+     "en": "Poland"
+    },
+    {
+     "ar": "ألمانيا الغربية",
+     "fr": "L'Allemagne de l'Ouest",
+     "en": "West Germany"
+    },
+    {
+     "ar": "الأرجنتين",
+     "fr": "L'Argentine",
+     "en": "Argentina"
+    },
+    {
+     "ar": "المكسيك",
+     "fr": "Le Mexique",
+     "en": "Mexico"
+    }
+   ],
+   "answer": 3,
+   "explanation": {
+    "ar": "فازت تونس على المكسيك 3-1 في روساريو في كأس العالم 1978.",
+    "fr": "La Tunisie a battu le Mexique 3-1 à Rosario lors de la Coupe du monde 1978.",
+    "en": "Tunisia beat Mexico 3-1 in Rosario at the 1978 World Cup."
+   }
+  },
+  {
+   "q": {
+    "ar": "أي منتخب عربي فاز على ألمانيا الغربية 2-1 في افتتاح مشواره بكأس العالم 1982؟",
+    "fr": "Quelle équipe arabe a battu l'Allemagne de l'Ouest 2-1 pour son premier match de la Coupe du monde 1982 ?",
+    "en": "Which Arab team beat West Germany 2-1 in its first match at the 1982 World Cup?"
+   },
+   "options": [
+    {
+     "ar": "الجزائر",
+     "fr": "L'Algérie",
+     "en": "Algeria"
+    },
+    {
+     "ar": "المغرب",
+     "fr": "Le Maroc",
+     "en": "Morocco"
+    },
+    {
+     "ar": "الكويت",
+     "fr": "Le Koweït",
+     "en": "Kuwait"
+    },
+    {
+     "ar": "تونس",
+     "fr": "La Tunisie",
+     "en": "Tunisia"
+    }
+   ],
+   "answer": 0,
+   "explanation": {
+    "ar": "فازت الجزائر على ألمانيا الغربية 2-1 في خيخون، لكنها خرجت رغم فوزين.",
+    "fr": "L'Algérie a battu l'Allemagne de l'Ouest 2-1 à Gijón, mais a été éliminée malgré deux victoires.",
+    "en": "Algeria beat West Germany 2-1 in Gijón, but went out despite two wins."
+   }
+  },
+  {
+   "q": {
+    "ar": "من المهاجم الكاميروني الشهير برقصته عند راية الركنية في كأس العالم 1990؟",
+    "fr": "Quel attaquant camerounais est célèbre pour sa danse au poteau de corner lors de la Coupe du monde 1990 ?",
+    "en": "Which Cameroonian striker is famous for his corner-flag dance at the 1990 World Cup?"
+   },
+   "options": [
+    {
+     "ar": "صامويل إيتو",
+     "fr": "Samuel Eto'o",
+     "en": "Samuel Eto'o"
+    },
+    {
+     "ar": "روجيه ميلا",
+     "fr": "Roger Milla",
+     "en": "Roger Milla"
+    },
+    {
+     "ar": "باتريك مبوما",
+     "fr": "Patrick Mboma",
+     "en": "Patrick Mboma"
+    },
+    {
+     "ar": "فرانسوا أومام بييك",
+     "fr": "François Omam-Biyik",
+     "en": "François Omam-Biyik"
+    }
+   ],
+   "answer": 1,
+   "explanation": {
+    "ar": "احتفل روجيه ميلا بأهدافه بالرقص عند راية الركنية، وبلغت الكاميرون ربع النهائي.",
+    "fr": "Roger Milla célébrait ses buts en dansant au poteau de corner, et le Cameroun a atteint les quarts de finale.",
+    "en": "Roger Milla celebrated his goals by dancing at the corner flag, and Cameroon reached the quarter-finals."
+   }
+  },
+  {
+   "q": {
+    "ar": "من سجّل هدف فوز السنغال على فرنسا حاملة اللقب في افتتاح كأس العالم 2002؟",
+    "fr": "Qui a marqué le but de la victoire du Sénégal contre la France, tenante du titre, en ouverture de la Coupe du monde 2002 ?",
+    "en": "Who scored Senegal's winning goal against defending champions France in the opening match of the 2002 World Cup?"
+   },
+   "options": [
+    {
+     "ar": "الحاج ضيوف",
+     "fr": "El Hadji Diouf",
+     "en": "El Hadji Diouf"
+    },
+    {
+     "ar": "هنري كامارا",
+     "fr": "Henri Camara",
+     "en": "Henri Camara"
+    },
+    {
+     "ar": "بابا بوبا ديوب",
+     "fr": "Papa Bouba Diop",
+     "en": "Papa Bouba Diop"
+    },
+    {
+     "ar": "خليلو فاديغا",
+     "fr": "Khalilou Fadiga",
+     "en": "Khalilou Fadiga"
+    }
+   ],
+   "answer": 2,
+   "explanation": {
+    "ar": "سجّل بابا بوبا ديوب الهدف الوحيد في فوز السنغال 1-0 على فرنسا.",
+    "fr": "Papa Bouba Diop a marqué l'unique but de la victoire 1-0 du Sénégal contre la France.",
+    "en": "Papa Bouba Diop scored the only goal in Senegal's 1-0 win over France."
+   }
+  },
+  {
+   "q": {
+    "ar": "من اللاعب الذي أبعد بيده كرة غانا من على خط المرمى في ربع نهائي كأس العالم 2010؟",
+    "fr": "Quel joueur a repoussé de la main un ballon ghanéen sur sa ligne de but en quart de finale de la Coupe du monde 2010 ?",
+    "en": "Which player handled Ghana's ball on the goal line in the 2010 World Cup quarter-final?"
+   },
+   "options": [
+    {
+     "ar": "دييغو فورلان",
+     "fr": "Diego Forlán",
+     "en": "Diego Forlán"
+    },
+    {
+     "ar": "إدينسون كافاني",
+     "fr": "Edinson Cavani",
+     "en": "Edinson Cavani"
+    },
+    {
+     "ar": "فرناندو موسليرا",
+     "fr": "Fernando Muslera",
+     "en": "Fernando Muslera"
+    },
+    {
+     "ar": "لويس سواريز",
+     "fr": "Luis Suárez",
+     "en": "Luis Suárez"
+    }
+   ],
+   "answer": 3,
+   "explanation": {
+    "ar": "طُرد سواريز، وأضاع غانا ركلة الجزاء ثم خسرت بركلات الترجيح أمام أوروغواي.",
+    "fr": "Suárez a été expulsé, le Ghana a manqué le penalty puis a perdu aux tirs au but contre l'Uruguay.",
+    "en": "Suárez was sent off, Ghana missed the penalty and then lost the shootout to Uruguay."
+   }
+  },
+  {
+   "q": {
+    "ar": "أي منتخب فاز بكأس أمم أفريقيا ثلاث مرات متتالية في 2006 و2008 و2010؟",
+    "fr": "Quelle équipe a remporté la Coupe d'Afrique des nations trois fois de suite, en 2006, 2008 et 2010 ?",
+    "en": "Which team won the Africa Cup of Nations three times in a row, in 2006, 2008 and 2010?"
+   },
+   "options": [
+    {
+     "ar": "مصر",
+     "fr": "L'Égypte",
+     "en": "Egypt"
+    },
+    {
+     "ar": "الكاميرون",
+     "fr": "Le Cameroun",
+     "en": "Cameroon"
+    },
+    {
+     "ar": "نيجيريا",
+     "fr": "Le Nigeria",
+     "en": "Nigeria"
+    },
+    {
+     "ar": "غانا",
+     "fr": "Le Ghana",
+     "en": "Ghana"
+    }
+   ],
+   "answer": 0,
+   "explanation": {
+    "ar": "حققت مصر ثلاثية تاريخية متتالية بقيادة المدرب حسن شحاتة.",
+    "fr": "L'Égypte a réalisé un triplé historique consécutif sous l'entraîneur Hassan Shehata.",
+    "en": "Egypt achieved a historic three-peat under coach Hassan Shehata."
+   }
+  },
+  {
+   "q": {
+    "ar": "من المدرب الذي قاد إنتر ميلان إلى ثلاثية الدوري والكأس ودوري الأبطال سنة 2010؟",
+    "fr": "Quel entraîneur a mené l'Inter Milan au triplé championnat-coupe-Ligue des champions en 2010 ?",
+    "en": "Which coach led Inter Milan to the league, cup and Champions League treble in 2010?"
+   },
+   "options": [
+    {
+     "ar": "كارلو أنشيلوتي",
+     "fr": "Carlo Ancelotti",
+     "en": "Carlo Ancelotti"
+    },
+    {
+     "ar": "جوزيه مورينيو",
+     "fr": "José Mourinho",
+     "en": "José Mourinho"
+    },
+    {
+     "ar": "روبرتو مانشيني",
+     "fr": "Roberto Mancini",
+     "en": "Roberto Mancini"
+    },
+    {
+     "ar": "أنطونيو كونتي",
+     "fr": "Antonio Conte",
+     "en": "Antonio Conte"
+    }
+   ],
+   "answer": 1,
+   "explanation": {
+    "ar": "قاد جوزيه مورينيو إنتر إلى ثلاثية تاريخية في موسم 2009-2010.",
+    "fr": "José Mourinho a mené l'Inter à un triplé historique lors de la saison 2009-2010.",
+    "en": "José Mourinho led Inter to a historic treble in the 2009-10 season."
+   }
+  },
+  {
+   "q": {
+    "ar": "ضد أي نادٍ فاز مانشستر سيتي بنهائي دوري أبطال أوروبا 2023؟",
+    "fr": "Contre quel club Manchester City a-t-il gagné la finale de la Ligue des champions 2023 ?",
+    "en": "Against which club did Manchester City win the 2023 Champions League final?"
+   },
+   "options": [
+    {
+     "ar": "ريال مدريد",
+     "fr": "Le Real Madrid",
+     "en": "Real Madrid"
+    },
+    {
+     "ar": "ميلان",
+     "fr": "L'AC Milan",
+     "en": "AC Milan"
+    },
+    {
+     "ar": "بايرن ميونخ",
+     "fr": "Le Bayern Munich",
+     "en": "Bayern Munich"
+    },
+    {
+     "ar": "إنتر ميلان",
+     "fr": "L'Inter Milan",
+     "en": "Inter Milan"
+    }
+   ],
+   "answer": 3,
+   "explanation": {
+    "ar": "فاز مانشستر سيتي على إنتر ميلان 1-0 بهدف رودري في إسطنبول.",
+    "fr": "Manchester City a battu l'Inter Milan 1-0 grâce à un but de Rodri, à Istanbul.",
+    "en": "Manchester City beat Inter Milan 1-0 through Rodri's goal in Istanbul."
+   }
+  },
+  {
+   "q": {
+    "ar": "أي نادٍ ألماني حقق السداسية (ستة ألقاب) عن موسم 2019-2020؟",
+    "fr": "Quel club allemand a réalisé le sextuplé (six trophées) pour la saison 2019-2020 ?",
+    "en": "Which German club completed the sextuple (six trophies) for the 2019-20 season?"
+   },
+   "options": [
+    {
+     "ar": "بوروسيا دورتموند",
+     "fr": "Le Borussia Dortmund",
+     "en": "Borussia Dortmund"
+    },
+    {
+     "ar": "لايبزيغ",
+     "fr": "Le RB Leipzig",
+     "en": "RB Leipzig"
+    },
+    {
+     "ar": "بايرن ميونخ",
+     "fr": "Le Bayern Munich",
+     "en": "Bayern Munich"
+    },
+    {
+     "ar": "باير ليفركوزن",
+     "fr": "Le Bayer Leverkusen",
+     "en": "Bayer Leverkusen"
+    }
+   ],
+   "answer": 2,
+   "explanation": {
+    "ar": "فاز بايرن ميونخ بكل البطولات الست التي شارك فيها عن ذلك الموسم.",
+    "fr": "Le Bayern Munich a remporté les six compétitions auxquelles il a participé cette saison-là.",
+    "en": "Bayern Munich won all six competitions they entered that season."
+   }
+  },
+  {
+   "q": {
+    "ar": "من سجّل هدف فوز أياكس على ميلان في نهائي دوري أبطال أوروبا 1995؟",
+    "fr": "Qui a marqué le but de la victoire de l'Ajax contre Milan en finale de la Ligue des champions 1995 ?",
+    "en": "Who scored Ajax's winning goal against Milan in the 1995 Champions League final?"
+   },
+   "options": [
+    {
+     "ar": "باتريك كلويفرت",
+     "fr": "Patrick Kluivert",
+     "en": "Patrick Kluivert"
+    },
+    {
+     "ar": "دينيس بيركامب",
+     "fr": "Dennis Bergkamp",
+     "en": "Dennis Bergkamp"
+    },
+    {
+     "ar": "كلارنس سيدورف",
+     "fr": "Clarence Seedorf",
+     "en": "Clarence Seedorf"
+    },
+    {
+     "ar": "إدغار دافيدز",
+     "fr": "Edgar Davids",
+     "en": "Edgar Davids"
+    }
+   ],
+   "answer": 0,
+   "explanation": {
+    "ar": "سجّل كلويفرت، وعمره 18 سنة، الهدف الوحيد بعد دخوله بديلًا.",
+    "fr": "Kluivert, âgé de 18 ans, a marqué l'unique but après son entrée en jeu.",
+    "en": "Kluivert, aged 18, scored the only goal after coming on as a substitute."
+   }
+  },
+  {
+   "q": {
+    "ar": "من أي بلد كان عبيدي بيليه، نجم مارسيليا الفائز بدوري الأبطال 1993؟",
+    "fr": "De quel pays venait Abedi Pelé, la star de Marseille vainqueur de la Ligue des champions 1993 ?",
+    "en": "Which country did Abedi Pelé, Marseille's star in their 1993 Champions League win, come from?"
+   },
+   "options": [
+    {
+     "ar": "نيجيريا",
+     "fr": "Le Nigeria",
+     "en": "Nigeria"
+    },
+    {
+     "ar": "غانا",
+     "fr": "Le Ghana",
+     "en": "Ghana"
+    },
+    {
+     "ar": "الكاميرون",
+     "fr": "Le Cameroun",
+     "en": "Cameroon"
+    },
+    {
+     "ar": "ساحل العاج",
+     "fr": "La Côte d'Ivoire",
+     "en": "Ivory Coast"
+    }
+   ],
+   "answer": 1,
+   "explanation": {
+    "ar": "عبيدي بيليه غاني، وصنع هدف فوز مارسيليا على ميلان في نهائي 1993.",
+    "fr": "Abedi Pelé est ghanéen et a offert le but de la victoire de Marseille contre Milan en finale 1993.",
+    "en": "Abedi Pelé is Ghanaian and set up Marseille's winning goal against Milan in the 1993 final."
+   }
+  },
+  {
+   "q": {
+    "ar": "كم هدفًا سجّل الفرنسي جوست فونتين في كأس العالم 1958 وحدها؟",
+    "fr": "Combien de buts le Français Just Fontaine a-t-il marqués lors de la seule Coupe du monde 1958 ?",
+    "en": "How many goals did France's Just Fontaine score at the 1958 World Cup alone?"
+   },
+   "options": [
+    {
+     "ar": "10 أهداف",
+     "fr": "10 buts",
+     "en": "10 goals"
+    },
+    {
+     "ar": "11 هدفًا",
+     "fr": "11 buts",
+     "en": "11 goals"
+    },
+    {
+     "ar": "13 هدفًا",
+     "fr": "13 buts",
+     "en": "13 goals"
+    },
+    {
+     "ar": "15 هدفًا",
+     "fr": "15 buts",
+     "en": "15 goals"
+    }
+   ],
+   "answer": 2,
+   "explanation": {
+    "ar": "سجّل فونتين 13 هدفًا في ست مباريات سنة 1958.",
+    "fr": "Fontaine a marqué 13 buts en six matches en 1958.",
+    "en": "Fontaine scored 13 goals in six matches in 1958."
+   }
+  },
+  {
+   "q": {
+    "ar": "كم هدفًا سجّل الألماني ميروسلاف كلوزه في مجموع مشاركاته بكأس العالم؟",
+    "fr": "Combien de buts l'Allemand Miroslav Klose a-t-il marqués au total en Coupe du monde ?",
+    "en": "How many goals did Germany's Miroslav Klose score in total at the World Cup?"
+   },
+   "options": [
+    {
+     "ar": "16 هدفًا",
+     "fr": "16 buts",
+     "en": "16 goals"
+    },
+    {
+     "ar": "14 هدفًا",
+     "fr": "14 buts",
+     "en": "14 goals"
+    },
+    {
+     "ar": "15 هدفًا",
+     "fr": "15 buts",
+     "en": "15 goals"
+    },
+    {
+     "ar": "18 هدفًا",
+     "fr": "18 buts",
+     "en": "18 goals"
+    }
+   ],
+   "answer": 0,
+   "explanation": {
+    "ar": "سجّل كلوزه 16 هدفًا في أربع نسخ من كأس العالم بين 2002 و2014.",
+    "fr": "Klose a marqué 16 buts lors de quatre Coupes du monde, entre 2002 et 2014.",
+    "en": "Klose scored 16 goals across four World Cups between 2002 and 2014."
+   }
+  },
+  {
+   "q": {
+    "ar": "كم مرة فاز بيليه بكأس العالم كلاعب؟",
+    "fr": "Combien de fois Pelé a-t-il remporté la Coupe du monde comme joueur ?",
+    "en": "How many times did Pelé win the World Cup as a player?"
+   },
+   "options": [
+    {
+     "ar": "مرتين",
+     "fr": "Deux fois",
+     "en": "Twice"
+    },
+    {
+     "ar": "ثلاث مرات",
+     "fr": "Trois fois",
+     "en": "Three times"
+    },
+    {
+     "ar": "أربع مرات",
+     "fr": "Quatre fois",
+     "en": "Four times"
+    },
+    {
+     "ar": "مرة واحدة",
+     "fr": "Une fois",
+     "en": "Once"
+    }
+   ],
+   "answer": 1,
+   "explanation": {
+    "ar": "فاز بيليه باللقب مع البرازيل في 1958 و1962 و1970.",
+    "fr": "Pelé a gagné le titre avec le Brésil en 1958, 1962 et 1970.",
+    "en": "Pelé won the title with Brazil in 1958, 1962 and 1970."
+   }
+  },
+  {
+   "q": {
+    "ar": "من الظهير البرازيلي الذي لعب ثلاثة نهائيات كأس عالم متتالية في 1994 و1998 و2002؟",
+    "fr": "Quel arrière latéral brésilien a disputé trois finales de Coupe du monde consécutives, en 1994, 1998 et 2002 ?",
+    "en": "Which Brazilian full-back played in three consecutive World Cup finals, in 1994, 1998 and 2002?"
+   },
+   "options": [
+    {
+     "ar": "روبرتو كارلوس",
+     "fr": "Roberto Carlos",
+     "en": "Roberto Carlos"
+    },
+    {
+     "ar": "جورجينيو",
+     "fr": "Jorginho",
+     "en": "Jorginho"
+    },
+    {
+     "ar": "مايكون",
+     "fr": "Maicon",
+     "en": "Maicon"
+    },
+    {
+     "ar": "كافو",
+     "fr": "Cafu",
+     "en": "Cafu"
+    }
+   ],
+   "answer": 3,
+   "explanation": {
+    "ar": "لعب كافو النهائيات الثلاثة، وكان قائد البرازيل الفائزة سنة 2002.",
+    "fr": "Cafu a disputé les trois finales et était le capitaine du Brésil vainqueur en 2002.",
+    "en": "Cafu played in all three finals and captained Brazil's winning team in 2002."
+   }
+  },
+  {
+   "q": {
+    "ar": "من حارس المرمى الوحيد الذي فاز بالكرة الذهبية حتى سنة 2024؟",
+    "fr": "Quel est le seul gardien de but à avoir remporté le Ballon d'or jusqu'en 2024 ?",
+    "en": "Who is the only goalkeeper to have won the Ballon d'Or up to 2024?"
+   },
+   "options": [
+    {
+     "ar": "دينو زوف",
+     "fr": "Dino Zoff",
+     "en": "Dino Zoff"
+    },
+    {
+     "ar": "أوليفر كان",
+     "fr": "Oliver Kahn",
+     "en": "Oliver Kahn"
+    },
+    {
+     "ar": "ليف ياشين",
+     "fr": "Lev Yachine",
+     "en": "Lev Yashin"
+    },
+    {
+     "ar": "بيتر شمايكل",
+     "fr": "Peter Schmeichel",
+     "en": "Peter Schmeichel"
+    }
+   ],
+   "answer": 2,
+   "explanation": {
+    "ar": "فاز السوفياتي ليف ياشين بالكرة الذهبية سنة 1963.",
+    "fr": "Le Soviétique Lev Yachine a remporté le Ballon d'or en 1963.",
+    "en": "The Soviet Lev Yashin won the Ballon d'Or in 1963."
+   }
+  },
+  {
+   "q": {
+    "ar": "من أي بلد كان جورج وياه، الفائز بالكرة الذهبية سنة 1995؟",
+    "fr": "De quel pays venait George Weah, Ballon d'or en 1995 ?",
+    "en": "Which country did George Weah, the 1995 Ballon d'Or winner, come from?"
+   },
+   "options": [
+    {
+     "ar": "ليبيريا",
+     "fr": "Le Liberia",
+     "en": "Liberia"
+    },
+    {
+     "ar": "غانا",
+     "fr": "Le Ghana",
+     "en": "Ghana"
+    },
+    {
+     "ar": "نيجيريا",
+     "fr": "Le Nigeria",
+     "en": "Nigeria"
+    },
+    {
+     "ar": "الكاميرون",
+     "fr": "Le Cameroun",
+     "en": "Cameroon"
+    }
+   ],
+   "answer": 0,
+   "explanation": {
+    "ar": "جورج وياه ليبيري، وفاز بالكرة الذهبية وهو لاعب في ميلان.",
+    "fr": "George Weah est libérien et a remporté le Ballon d'or alors qu'il jouait à Milan.",
+    "en": "George Weah is Liberian and won the Ballon d'Or while playing for Milan."
+   }
+  },
+  {
+   "q": {
+    "ar": "كم هدفًا سجّل البرتغالي أوزيبيو، هداف كأس العالم 1966؟",
+    "fr": "Combien de buts le Portugais Eusébio, meilleur buteur de la Coupe du monde 1966, a-t-il marqués ?",
+    "en": "How many goals did Portugal's Eusébio, top scorer at the 1966 World Cup, score?"
+   },
+   "options": [
+    {
+     "ar": "سبعة أهداف",
+     "fr": "Sept buts",
+     "en": "Seven goals"
+    },
+    {
+     "ar": "تسعة أهداف",
+     "fr": "Neuf buts",
+     "en": "Nine goals"
+    },
+    {
+     "ar": "ثمانية أهداف",
+     "fr": "Huit buts",
+     "en": "Eight goals"
+    },
+    {
+     "ar": "عشرة أهداف",
+     "fr": "Dix buts",
+     "en": "Ten goals"
+    }
+   ],
+   "answer": 1,
+   "explanation": {
+    "ar": "سجّل أوزيبيو تسعة أهداف وقاد البرتغال إلى المركز الثالث.",
+    "fr": "Eusébio a marqué neuf buts et mené le Portugal à la troisième place.",
+    "en": "Eusébio scored nine goals and led Portugal to third place."
+   }
+  },
+  {
+   "q": {
+    "ar": "كم نهائي كأس عالم خسرته هولندا حتى نسخة 2022؟",
+    "fr": "Combien de finales de Coupe du monde les Pays-Bas avaient-ils perdues jusqu'à l'édition 2022 ?",
+    "en": "How many World Cup finals had the Netherlands lost up to the 2022 edition?"
+   },
+   "options": [
+    {
+     "ar": "نهائيين",
+     "fr": "Deux finales",
+     "en": "Two finals"
+    },
+    {
+     "ar": "أربعة نهائيات",
+     "fr": "Quatre finales",
+     "en": "Four finals"
+    },
+    {
+     "ar": "نهائيًا واحدًا",
+     "fr": "Une finale",
+     "en": "One final"
+    },
+    {
+     "ar": "ثلاثة نهائيات",
+     "fr": "Trois finales",
+     "en": "Three finals"
+    }
+   ],
+   "answer": 3,
+   "explanation": {
+    "ar": "خسرت هولندا نهائيات 1974 و1978 و2010.",
+    "fr": "Les Pays-Bas ont perdu les finales de 1974, 1978 et 2010.",
+    "en": "The Netherlands lost the finals of 1974, 1978 and 2010."
+   }
+  },
+  {
+   "q": {
+    "ar": "أي منتخب حقق «معجزة بيرن» وفاز على المجر في نهائي كأس العالم 1954؟",
+    "fr": "Quelle équipe a réalisé le « miracle de Berne » en battant la Hongrie en finale de la Coupe du monde 1954 ?",
+    "en": "Which team achieved the 'Miracle of Bern' by beating Hungary in the 1954 World Cup final?"
+   },
+   "options": [
+    {
+     "ar": "النمسا",
+     "fr": "L'Autriche",
+     "en": "Austria"
+    },
+    {
+     "ar": "ألمانيا الغربية",
+     "fr": "L'Allemagne de l'Ouest",
+     "en": "West Germany"
+    },
+    {
+     "ar": "أوروغواي",
+     "fr": "L'Uruguay",
+     "en": "Uruguay"
+    },
+    {
+     "ar": "البرازيل",
+     "fr": "Le Brésil",
+     "en": "Brazil"
+    }
+   ],
+   "answer": 1,
+   "explanation": {
+    "ar": "عادت ألمانيا الغربية من تأخرها 0-2 وفازت على المجر 3-2.",
+    "fr": "L'Allemagne de l'Ouest, menée 0-2, a battu la Hongrie 3-2.",
+    "en": "West Germany came back from 0-2 down to beat Hungary 3-2."
+   }
+  },
+  {
+   "q": {
+    "ar": "أي منتخب فاز على البرازيل في ملعب ماراكانا وحسم كأس العالم 1950؟",
+    "fr": "Quelle équipe a battu le Brésil au Maracanã et remporté la Coupe du monde 1950 ?",
+    "en": "Which team beat Brazil at the Maracanã to win the 1950 World Cup?"
+   },
+   "options": [
+    {
+     "ar": "الأرجنتين",
+     "fr": "L'Argentine",
+     "en": "Argentina"
+    },
+    {
+     "ar": "إسبانيا",
+     "fr": "L'Espagne",
+     "en": "Spain"
+    },
+    {
+     "ar": "السويد",
+     "fr": "La Suède",
+     "en": "Sweden"
+    },
+    {
+     "ar": "أوروغواي",
+     "fr": "L'Uruguay",
+     "en": "Uruguay"
+    }
+   ],
+   "answer": 3,
+   "explanation": {
+    "ar": "فازت أوروغواي على البرازيل 2-1 في المباراة الحاسمة، في صدمة عُرفت بـ«ماراكانازو».",
+    "fr": "L'Uruguay a battu le Brésil 2-1 dans le match décisif, un choc connu sous le nom de « Maracanazo ».",
+    "en": "Uruguay beat Brazil 2-1 in the deciding match, a shock known as the 'Maracanazo'."
+   }
+  },
+  {
+   "q": {
+    "ar": "أي منتخب آسيوي أقصى إيطاليا من كأس العالم 1966 بفوز مفاجئ 1-0؟",
+    "fr": "Quelle équipe asiatique a éliminé l'Italie de la Coupe du monde 1966 par une victoire surprise 1-0 ?",
+    "en": "Which Asian team knocked Italy out of the 1966 World Cup with a shock 1-0 win?"
+   },
+   "options": [
+    {
+     "ar": "كوريا الجنوبية",
+     "fr": "La Corée du Sud",
+     "en": "South Korea"
+    },
+    {
+     "ar": "اليابان",
+     "fr": "Le Japon",
+     "en": "Japan"
+    },
+    {
+     "ar": "كوريا الشمالية",
+     "fr": "La Corée du Nord",
+     "en": "North Korea"
+    },
+    {
+     "ar": "إيران",
+     "fr": "L'Iran",
+     "en": "Iran"
+    }
+   ],
+   "answer": 2,
+   "explanation": {
+    "ar": "فازت كوريا الشمالية على إيطاليا بهدف باك دو إيك وبلغت ربع النهائي.",
+    "fr": "La Corée du Nord a battu l'Italie grâce à un but de Pak Doo-ik et a atteint les quarts de finale.",
+    "en": "North Korea beat Italy through Pak Doo-ik's goal and reached the quarter-finals."
+   }
+  },
+  {
+   "q": {
+    "ar": "أي منتخب دُعي في آخر لحظة لبطولة أوروبا 1992 بدل يوغوسلافيا ثم فاز باللقب؟",
+    "fr": "Quelle équipe, invitée au dernier moment à l'Euro 1992 à la place de la Yougoslavie, a ensuite remporté le titre ?",
+    "en": "Which team was invited at the last moment to Euro 1992 in place of Yugoslavia and then won the title?"
+   },
+   "options": [
+    {
+     "ar": "الدنمارك",
+     "fr": "Le Danemark",
+     "en": "Denmark"
+    },
+    {
+     "ar": "السويد",
+     "fr": "La Suède",
+     "en": "Sweden"
+    },
+    {
+     "ar": "النرويج",
+     "fr": "La Norvège",
+     "en": "Norway"
+    },
+    {
+     "ar": "فنلندا",
+     "fr": "La Finlande",
+     "en": "Finland"
+    }
+   ],
+   "answer": 0,
+   "explanation": {
+    "ar": "فازت الدنمارك على ألمانيا 2-0 في النهائي رغم غياب نجمها مايكل لاودروب.",
+    "fr": "Le Danemark a battu l'Allemagne 2-0 en finale malgré l'absence de sa star Michael Laudrup.",
+    "en": "Denmark beat Germany 2-0 in the final despite missing their star Michael Laudrup."
+   }
+  },
+  {
+   "q": {
+    "ar": "من سجّل هدف فوز اليونان على البرتغال في نهائي بطولة أوروبا 2004؟",
+    "fr": "Qui a marqué le but de la victoire de la Grèce contre le Portugal en finale de l'Euro 2004 ?",
+    "en": "Who scored Greece's winning goal against Portugal in the Euro 2004 final?"
+   },
+   "options": [
+    {
+     "ar": "ثيودوروس زاغوراكيس",
+     "fr": "Theodoros Zagorakis",
+     "en": "Theodoros Zagorakis"
+    },
+    {
+     "ar": "أنجليوس خاريستياس",
+     "fr": "Angelos Charisteas",
+     "en": "Angelos Charisteas"
+    },
+    {
+     "ar": "زيسيس فريزاس",
+     "fr": "Zisis Vryzas",
+     "en": "Zisis Vryzas"
+    },
+    {
+     "ar": "جيورجوس كاراغونيس",
+     "fr": "Giorgos Karagounis",
+     "en": "Giorgos Karagounis"
+    }
+   ],
+   "answer": 1,
+   "explanation": {
+    "ar": "سجّل خاريستياس برأسه الهدف الوحيد في لشبونة.",
+    "fr": "Charisteas a marqué de la tête l'unique but, à Lisbonne.",
+    "en": "Charisteas headed the only goal in Lisbon."
+   }
+  },
+  {
+   "q": {
+    "ar": "ضد أي نادٍ فاز بورتو بقيادة مورينيو بنهائي دوري أبطال أوروبا 2004؟",
+    "fr": "Contre quel club le FC Porto de Mourinho a-t-il gagné la finale de la Ligue des champions 2004 ?",
+    "en": "Against which club did Mourinho's Porto win the 2004 Champions League final?"
+   },
+   "options": [
+    {
+     "ar": "ليون",
+     "fr": "L'Olympique lyonnais",
+     "en": "Lyon"
+    },
+    {
+     "ar": "ديبورتيفو لاكورونيا",
+     "fr": "Le Deportivo La Corogne",
+     "en": "Deportivo La Coruña"
+    },
+    {
+     "ar": "موناكو",
+     "fr": "L'AS Monaco",
+     "en": "Monaco"
+    },
+    {
+     "ar": "تشيلسي",
+     "fr": "Chelsea",
+     "en": "Chelsea"
+    }
+   ],
+   "answer": 2,
+   "explanation": {
+    "ar": "فاز بورتو على موناكو 3-0 في النهائي في غيلسنكيرشن.",
+    "fr": "Porto a battu Monaco 3-0 en finale, à Gelsenkirchen.",
+    "en": "Porto beat Monaco 3-0 in the final in Gelsenkirchen."
+   }
+  },
+  {
+   "q": {
+    "ar": "ضد أي نادٍ فاز سيلتيك بكأس أوروبا سنة 1967 ليصبح أول نادٍ بريطاني يرفعها؟",
+    "fr": "Contre quel club le Celtic a-t-il gagné la Coupe d'Europe en 1967, devenant le premier club britannique à la soulever ?",
+    "en": "Against which club did Celtic win the European Cup in 1967, becoming the first British club to lift it?"
+   },
+   "options": [
+    {
+     "ar": "ريال مدريد",
+     "fr": "Le Real Madrid",
+     "en": "Real Madrid"
+    },
+    {
+     "ar": "بنفيكا",
+     "fr": "Benfica",
+     "en": "Benfica"
+    },
+    {
+     "ar": "أياكس",
+     "fr": "L'Ajax",
+     "en": "Ajax"
+    },
+    {
+     "ar": "إنتر ميلان",
+     "fr": "L'Inter Milan",
+     "en": "Inter Milan"
+    }
+   ],
+   "answer": 3,
+   "explanation": {
+    "ar": "عاد سيلتيك من تأخره وفاز على إنتر ميلان 2-1 في لشبونة.",
+    "fr": "Le Celtic, mené au score, a battu l'Inter Milan 2-1 à Lisbonne.",
+    "en": "Celtic came from behind to beat Inter Milan 2-1 in Lisbon."
+   }
+  },
+  {
+   "q": {
+    "ar": "من اللاعب الذي اشتهرت باسمه ركلة الجزاء المُسددة بخفة في وسط المرمى، بعد نهائي يورو 1976؟",
+    "fr": "Quel joueur a donné son nom au penalty tiré en douceur au centre du but, après la finale de l'Euro 1976 ?",
+    "en": "Which player gave his name to the softly chipped penalty down the middle, after the Euro 1976 final?"
+   },
+   "options": [
+    {
+     "ar": "أنتونين بانينكا",
+     "fr": "Antonín Panenka",
+     "en": "Antonín Panenka"
+    },
+    {
+     "ar": "يوهان كرويف",
+     "fr": "Johan Cruyff",
+     "en": "Johan Cruyff"
+    },
+    {
+     "ar": "فرانز بكنباور",
+     "fr": "Franz Beckenbauer",
+     "en": "Franz Beckenbauer"
+    },
+    {
+     "ar": "ميشيل بلاتيني",
+     "fr": "Michel Platini",
+     "en": "Michel Platini"
+    }
+   ],
+   "answer": 0,
+   "explanation": {
+    "ar": "سجّل التشيكوسلوفاكي بانينكا ركلة الترجيح الحاسمة ضد ألمانيا الغربية بتلك الطريقة.",
+    "fr": "Le Tchécoslovaque Panenka a marqué de cette manière le tir au but décisif contre l'Allemagne de l'Ouest.",
+    "en": "Czechoslovakia's Panenka scored the decisive shootout penalty that way against West Germany."
+   }
+  },
+  {
+   "q": {
+    "ar": "من سجّل «الهدف الذهبي» لألمانيا ضد التشيك في نهائي يورو 1996؟",
+    "fr": "Qui a marqué le « but en or » de l'Allemagne contre la Tchéquie en finale de l'Euro 1996 ?",
+    "en": "Who scored Germany's 'golden goal' against the Czech Republic in the Euro 1996 final?"
+   },
+   "options": [
+    {
+     "ar": "يورغن كلينسمان",
+     "fr": "Jürgen Klinsmann",
+     "en": "Jürgen Klinsmann"
+    },
+    {
+     "ar": "أوليفر بيرهوف",
+     "fr": "Oliver Bierhoff",
+     "en": "Oliver Bierhoff"
+    },
+    {
+     "ar": "ماتياس زامر",
+     "fr": "Matthias Sammer",
+     "en": "Matthias Sammer"
+    },
+    {
+     "ar": "أندرياس مولر",
+     "fr": "Andreas Möller",
+     "en": "Andreas Möller"
+    }
+   ],
+   "answer": 1,
+   "explanation": {
+    "ar": "سجّل بيرهوف هدف التعادل ثم الهدف الذهبي في الوقت الإضافي.",
+    "fr": "Bierhoff a marqué le but égalisateur puis le but en or en prolongation.",
+    "en": "Bierhoff scored the equaliser and then the golden goal in extra time."
+   }
+  },
+  {
+   "q": {
+    "ar": "أي منتخب فاز بيورو 2008 وكأس العالم 2010 ويورو 2012 على التوالي؟",
+    "fr": "Quelle équipe a remporté l'Euro 2008, la Coupe du monde 2010 et l'Euro 2012 consécutivement ?",
+    "en": "Which team won Euro 2008, the 2010 World Cup and Euro 2012 in succession?"
+   },
+   "options": [
+    {
+     "ar": "ألمانيا",
+     "fr": "L'Allemagne",
+     "en": "Germany"
+    },
+    {
+     "ar": "هولندا",
+     "fr": "Les Pays-Bas",
+     "en": "The Netherlands"
+    },
+    {
+     "ar": "إسبانيا",
+     "fr": "L'Espagne",
+     "en": "Spain"
+    },
+    {
+     "ar": "إيطاليا",
+     "fr": "L'Italie",
+     "en": "Italy"
+    }
+   ],
+   "answer": 2,
+   "explanation": {
+    "ar": "حققت إسبانيا ثلاثية دولية متتالية لم يسبقها إليها منتخب.",
+    "fr": "L'Espagne a réalisé un triplé international consécutif inédit.",
+    "en": "Spain achieved an unprecedented run of three straight major titles."
+   }
+  },
+  {
+   "q": {
+    "ar": "من اللاعب الذي فاز بالثلاثية مع برشلونة سنة 2009 ثم مع إنتر ميلان سنة 2010؟",
+    "fr": "Quel joueur a remporté le triplé avec le FC Barcelone en 2009, puis avec l'Inter Milan en 2010 ?",
+    "en": "Which player won the treble with Barcelona in 2009 and then with Inter Milan in 2010?"
+   },
+   "options": [
+    {
+     "ar": "زلاتان إبراهيموفيتش",
+     "fr": "Zlatan Ibrahimović",
+     "en": "Zlatan Ibrahimović"
+    },
+    {
+     "ar": "ويسلي سنايدر",
+     "fr": "Wesley Sneijder",
+     "en": "Wesley Sneijder"
+    },
+    {
+     "ar": "تييري هنري",
+     "fr": "Thierry Henry",
+     "en": "Thierry Henry"
+    },
+    {
+     "ar": "صامويل إيتو",
+     "fr": "Samuel Eto'o",
+     "en": "Samuel Eto'o"
+    }
+   ],
+   "answer": 3,
+   "explanation": {
+    "ar": "حقق الكاميروني إيتو ثلاثيتين متتاليتين مع ناديين مختلفين.",
+    "fr": "Le Camerounais Eto'o a réalisé deux triplés consécutifs avec deux clubs différents.",
+    "en": "Cameroon's Eto'o won back-to-back trebles with two different clubs."
+   }
+  },
+  {
+   "q": {
+    "ar": "من سجّل هدف تعادل تشيلسي ثم ركلة الترجيح الحاسمة في نهائي دوري الأبطال 2012 ضد بايرن؟",
+    "fr": "Qui a marqué le but égalisateur de Chelsea puis le tir au but décisif en finale de la Ligue des champions 2012 contre le Bayern ?",
+    "en": "Who scored Chelsea's equaliser and then the decisive penalty in the 2012 Champions League final against Bayern?"
+   },
+   "options": [
+    {
+     "ar": "ديدييه دروغبا",
+     "fr": "Didier Drogba",
+     "en": "Didier Drogba"
+    },
+    {
+     "ar": "فرانك لامبارد",
+     "fr": "Frank Lampard",
+     "en": "Frank Lampard"
+    },
+    {
+     "ar": "خوان ماتا",
+     "fr": "Juan Mata",
+     "en": "Juan Mata"
+    },
+    {
+     "ar": "فرناندو توريس",
+     "fr": "Fernando Torres",
+     "en": "Fernando Torres"
+    }
+   ],
+   "answer": 0,
+   "explanation": {
+    "ar": "عادل دروغبا النتيجة برأسه في الدقيقة 88 ثم حسم ركلات الترجيح.",
+    "fr": "Drogba a égalisé de la tête à la 88e minute, puis a décidé la séance de tirs au but.",
+    "en": "Drogba equalised with a header in the 88th minute, then settled the shootout."
+   }
+  },
+  {
+   "q": {
+    "ar": "من سجّل أول هدف في تاريخ كأس العالم، سنة 1930؟",
+    "fr": "Qui a marqué le premier but de l'histoire de la Coupe du monde, en 1930 ?",
+    "en": "Who scored the first goal in World Cup history, in 1930?"
+   },
+   "options": [
+    {
+     "ar": "غييرمو ستابيلي",
+     "fr": "Guillermo Stábile",
+     "en": "Guillermo Stábile"
+    },
+    {
+     "ar": "لوسيان لوران",
+     "fr": "Lucien Laurent",
+     "en": "Lucien Laurent"
+    },
+    {
+     "ar": "بيدرو سيا",
+     "fr": "Pedro Cea",
+     "en": "Pedro Cea"
+    },
+    {
+     "ar": "بيرت باتينود",
+     "fr": "Bert Patenaude",
+     "en": "Bert Patenaude"
+    }
+   ],
+   "answer": 1,
+   "explanation": {
+    "ar": "سجّل الفرنسي لوسيان لوران ضد المكسيك في أول مباراة في تاريخ البطولة.",
+    "fr": "Le Français Lucien Laurent a marqué contre le Mexique lors du tout premier match du tournoi.",
+    "en": "France's Lucien Laurent scored against Mexico in the tournament's very first match."
+   }
+  },
+  {
+   "q": {
+    "ar": "من سجّل أسرع هدف في تاريخ كأس العالم، بعد نحو 11 ثانية سنة 2002؟",
+    "fr": "Qui a marqué le but le plus rapide de l'histoire de la Coupe du monde, après environ 11 secondes en 2002 ?",
+    "en": "Who scored the fastest goal in World Cup history, after about 11 seconds in 2002?"
+   },
+   "options": [
+    {
+     "ar": "هاكان شوكور",
+     "fr": "Hakan Şükür",
+     "en": "Hakan Şükür"
+    },
+    {
+     "ar": "رونالدو نازاريو",
+     "fr": "Ronaldo Nazário",
+     "en": "Ronaldo Nazário"
+    },
+    {
+     "ar": "أوليغ سالينكو",
+     "fr": "Oleg Salenko",
+     "en": "Oleg Salenko"
+    },
+    {
+     "ar": "كلينت ديمبسي",
+     "fr": "Clint Dempsey",
+     "en": "Clint Dempsey"
+    }
+   ],
+   "answer": 0,
+   "explanation": {
+    "ar": "سجّل التركي هاكان شوكور ضد كوريا الجنوبية في مباراة المركز الثالث.",
+    "fr": "Le Turc Hakan Şükür a marqué contre la Corée du Sud lors du match pour la troisième place.",
+    "en": "Turkey's Hakan Şükür scored against South Korea in the third-place match."
+   }
+  },
+  {
+   "q": {
+    "ar": "كم كان عمر روجيه ميلا عندما سجّل في كأس العالم 1994، فأصبح أكبر هداف في تاريخ البطولة؟",
+    "fr": "Quel âge avait Roger Milla lorsqu'il a marqué lors de la Coupe du monde 1994, devenant le buteur le plus âgé de l'histoire du tournoi ?",
+    "en": "How old was Roger Milla when he scored at the 1994 World Cup, becoming the tournament's oldest scorer?"
+   },
+   "options": [
+    {
+     "ar": "38 سنة",
+     "fr": "38 ans",
+     "en": "38 years old"
+    },
+    {
+     "ar": "40 سنة",
+     "fr": "40 ans",
+     "en": "40 years old"
+    },
+    {
+     "ar": "42 سنة",
+     "fr": "42 ans",
+     "en": "42 years old"
+    },
+    {
+     "ar": "45 سنة",
+     "fr": "45 ans",
+     "en": "45 years old"
+    }
+   ],
+   "answer": 2,
+   "explanation": {
+    "ar": "سجّل ميلا ضد روسيا وعمره 42 سنة.",
+    "fr": "Milla a marqué contre la Russie à l'âge de 42 ans.",
+    "en": "Milla scored against Russia at the age of 42."
+   }
+  },
+  {
+   "q": {
+    "ar": "في أي سنة تأسس شيفيلد، أقدم نادٍ لكرة القدم في العالم؟",
+    "fr": "En quelle année le Sheffield FC, le plus ancien club de football au monde, a-t-il été fondé ?",
+    "en": "In which year was Sheffield FC, the world's oldest football club, founded?"
+   },
+   "options": [
+    {
+     "ar": "1857",
+     "fr": "1857",
+     "en": "1857"
+    },
+    {
+     "ar": "1863",
+     "fr": "1863",
+     "en": "1863"
+    },
+    {
+     "ar": "1872",
+     "fr": "1872",
+     "en": "1872"
+    },
+    {
+     "ar": "1888",
+     "fr": "1888",
+     "en": "1888"
+    }
+   ],
+   "answer": 0,
+   "explanation": {
+    "ar": "تأسس نادي شيفيلد الإنجليزي سنة 1857.",
+    "fr": "Le club anglais de Sheffield a été fondé en 1857.",
+    "en": "The English club Sheffield FC was founded in 1857."
+   }
+  },
+  {
+   "q": {
+    "ar": "بأي نتيجة انتهت أول مباراة دولية في التاريخ، بين اسكتلندا وإنجلترا سنة 1872؟",
+    "fr": "Sur quel score s'est terminé le premier match international de l'histoire, entre l'Écosse et l'Angleterre en 1872 ?",
+    "en": "What was the score of the first international match in history, between Scotland and England in 1872?"
+   },
+   "options": [
+    {
+     "ar": "1-0 لاسكتلندا",
+     "fr": "1-0 pour l'Écosse",
+     "en": "1-0 to Scotland"
+    },
+    {
+     "ar": "0-0",
+     "fr": "0-0",
+     "en": "0-0"
+    },
+    {
+     "ar": "2-2",
+     "fr": "2-2",
+     "en": "2-2"
+    },
+    {
+     "ar": "1-0 لإنجلترا",
+     "fr": "1-0 pour l'Angleterre",
+     "en": "1-0 to England"
+    }
+   ],
+   "answer": 1,
+   "explanation": {
+    "ar": "انتهت المباراة في غلاسكو بالتعادل السلبي.",
+    "fr": "Le match, disputé à Glasgow, s'est terminé sur un nul vierge.",
+    "en": "The match in Glasgow ended in a goalless draw."
+   }
+  },
+  {
+   "q": {
+    "ar": "من اللاعب الذي فاز بدوري أبطال أوروبا مع ثلاثة أندية مختلفة: أياكس وريال مدريد وميلان؟",
+    "fr": "Quel joueur a remporté la Ligue des champions avec trois clubs différents : l'Ajax, le Real Madrid et Milan ?",
+    "en": "Which player won the Champions League with three different clubs: Ajax, Real Madrid and Milan?"
+   },
+   "options": [
+    {
+     "ar": "إدغار دافيدز",
+     "fr": "Edgar Davids",
+     "en": "Edgar Davids"
+    },
+    {
+     "ar": "باتريك كلويفرت",
+     "fr": "Patrick Kluivert",
+     "en": "Patrick Kluivert"
+    },
+    {
+     "ar": "كلارنس سيدورف",
+     "fr": "Clarence Seedorf",
+     "en": "Clarence Seedorf"
+    },
+    {
+     "ar": "فيرناندو ريدوندو",
+     "fr": "Fernando Redondo",
+     "en": "Fernando Redondo"
+    }
+   ],
+   "answer": 2,
+   "explanation": {
+    "ar": "فاز الهولندي سيدورف باللقب مع أياكس 1995 وريال مدريد 1998 وميلان 2003 و2007.",
+    "fr": "Le Néerlandais Seedorf a gagné le titre avec l'Ajax en 1995, le Real Madrid en 1998 et Milan en 2003 et 2007.",
+    "en": "Dutchman Seedorf won the title with Ajax in 1995, Real Madrid in 1998 and Milan in 2003 and 2007."
+   }
+  },
+  {
+   "q": {
+    "ar": "من لاعب ريال مدريد الذي سجّل في نهائيات كأس أوروبا الخمسة المتتالية الأولى، من 1956 إلى 1960؟",
+    "fr": "Quel joueur du Real Madrid a marqué lors des cinq premières finales consécutives de la Coupe d'Europe, de 1956 à 1960 ?",
+    "en": "Which Real Madrid player scored in each of the first five consecutive European Cup finals, from 1956 to 1960?"
+   },
+   "options": [
+    {
+     "ar": "فرانسيسكو خينتو",
+     "fr": "Francisco Gento",
+     "en": "Francisco Gento"
+    },
+    {
+     "ar": "رايموند كوبا",
+     "fr": "Raymond Kopa",
+     "en": "Raymond Kopa"
+    },
+    {
+     "ar": "فيرينتس بوشكاش",
+     "fr": "Ferenc Puskás",
+     "en": "Ferenc Puskás"
+    },
+    {
+     "ar": "ألفريدو دي ستيفانو",
+     "fr": "Alfredo Di Stéfano",
+     "en": "Alfredo Di Stéfano"
+    }
+   ],
+   "answer": 3,
+   "explanation": {
+    "ar": "سجّل دي ستيفانو في النهائيات الخمسة التي فاز بها ريال مدريد على التوالي.",
+    "fr": "Di Stéfano a marqué lors des cinq finales gagnées consécutivement par le Real Madrid.",
+    "en": "Di Stéfano scored in all five finals Real Madrid won in a row."
+   }
+  },
+  {
+   "q": {
+    "ar": "من سجّل أربعة أهداف لريال مدريد في نهائي كأس أوروبا 1960 ضد آينتراخت فرانكفورت؟",
+    "fr": "Qui a marqué quatre buts pour le Real Madrid en finale de la Coupe d'Europe 1960 contre l'Eintracht Francfort ?",
+    "en": "Who scored four goals for Real Madrid in the 1960 European Cup final against Eintracht Frankfurt?"
+   },
+   "options": [
+    {
+     "ar": "فيرينتس بوشكاش",
+     "fr": "Ferenc Puskás",
+     "en": "Ferenc Puskás"
+    },
+    {
+     "ar": "ألفريدو دي ستيفانو",
+     "fr": "Alfredo Di Stéfano",
+     "en": "Alfredo Di Stéfano"
+    },
+    {
+     "ar": "فرانسيسكو خينتو",
+     "fr": "Francisco Gento",
+     "en": "Francisco Gento"
+    },
+    {
+     "ar": "هيكتور ريال",
+     "fr": "Héctor Rial",
+     "en": "Héctor Rial"
+    }
+   ],
+   "answer": 0,
+   "explanation": {
+    "ar": "فاز ريال مدريد 7-3، وسجّل بوشكاش أربعة أهداف ودي ستيفانو ثلاثة.",
+    "fr": "Le Real Madrid a gagné 7-3, avec quatre buts de Puskás et trois de Di Stéfano.",
+    "en": "Real Madrid won 7-3, with four goals from Puskás and three from Di Stéfano."
+   }
+  },
+  {
+   "q": {
+    "ar": "أي نادٍ أصبح أول نادٍ أفريقي يبلغ نهائي كأس العالم للأندية، سنة 2010؟",
+    "fr": "Quel club est devenu le premier club africain à atteindre la finale de la Coupe du monde des clubs, en 2010 ?",
+    "en": "Which club became the first African club to reach the Club World Cup final, in 2010?"
+   },
+   "options": [
+    {
+     "ar": "الأهلي المصري",
+     "fr": "Al Ahly (Égypte)",
+     "en": "Al Ahly of Egypt"
+    },
+    {
+     "ar": "تي بي مازيمبي الكونغولي",
+     "fr": "Le TP Mazembe (RD Congo)",
+     "en": "TP Mazembe of DR Congo"
+    },
+    {
+     "ar": "الرجاء المغربي",
+     "fr": "Le Raja Casablanca (Maroc)",
+     "en": "Raja Casablanca of Morocco"
+    },
+    {
+     "ar": "الترجي التونسي",
+     "fr": "L'Espérance de Tunis",
+     "en": "Espérance of Tunis"
+    }
+   ],
+   "answer": 1,
+   "explanation": {
+    "ar": "خسر مازيمبي النهائي أمام إنتر ميلان بعد إقصائه إنترناسيونال البرازيلي.",
+    "fr": "Mazembe a perdu la finale contre l'Inter Milan après avoir éliminé l'Internacional brésilien.",
+    "en": "Mazembe lost the final to Inter Milan after eliminating Brazil's Internacional."
+   }
+  },
+  {
+   "q": {
+    "ar": "ضد أي نادٍ خسر الرجاء البيضاوي نهائي كأس العالم للأندية 2013؟",
+    "fr": "Contre quel club le Raja Casablanca a-t-il perdu la finale de la Coupe du monde des clubs 2013 ?",
+    "en": "Against which club did Raja Casablanca lose the 2013 Club World Cup final?"
+   },
+   "options": [
+    {
+     "ar": "برشلونة",
+     "fr": "Le FC Barcelone",
+     "en": "FC Barcelona"
+    },
+    {
+     "ar": "ريال مدريد",
+     "fr": "Le Real Madrid",
+     "en": "Real Madrid"
+    },
+    {
+     "ar": "بايرن ميونخ",
+     "fr": "Le Bayern Munich",
+     "en": "Bayern Munich"
+    },
+    {
+     "ar": "تشيلسي",
+     "fr": "Chelsea",
+     "en": "Chelsea"
+    }
+   ],
+   "answer": 2,
+   "explanation": {
+    "ar": "خسر الرجاء 0-2 أمام بايرن ميونخ في مراكش.",
+    "fr": "Le Raja a perdu 0-2 contre le Bayern Munich à Marrakech.",
+    "en": "Raja lost 0-2 to Bayern Munich in Marrakech."
+   }
+  },
+  {
+   "q": {
+    "ar": "ضد أي منتخب فازت تونس بنهائي كأس أمم أفريقيا 2004 على أرضها؟",
+    "fr": "Contre quelle équipe la Tunisie a-t-elle gagné la finale de la Coupe d'Afrique des nations 2004, à domicile ?",
+    "en": "Against which team did Tunisia win the 2004 Africa Cup of Nations final on home soil?"
+   },
+   "options": [
+    {
+     "ar": "نيجيريا",
+     "fr": "Le Nigeria",
+     "en": "Nigeria"
+    },
+    {
+     "ar": "السنغال",
+     "fr": "Le Sénégal",
+     "en": "Senegal"
+    },
+    {
+     "ar": "الكاميرون",
+     "fr": "Le Cameroun",
+     "en": "Cameroon"
+    },
+    {
+     "ar": "المغرب",
+     "fr": "Le Maroc",
+     "en": "Morocco"
+    }
+   ],
+   "answer": 3,
+   "explanation": {
+    "ar": "فازت تونس على المغرب 2-1 في رادس بهدفي فرانسيليودو سانتوس وزياد الجزيري.",
+    "fr": "La Tunisie a battu le Maroc 2-1 à Radès grâce à Francileudo Santos et Ziad Jaziri.",
+    "en": "Tunisia beat Morocco 2-1 in Radès through Francileudo Santos and Ziad Jaziri."
+   }
+  },
+  {
+   "q": {
+    "ar": "من التونسي الذي فاز بجائزة أفضل لاعب أفريقي سنة 1977؟",
+    "fr": "Quel Tunisien a remporté le titre de meilleur joueur africain en 1977 ?",
+    "en": "Which Tunisian won the African Footballer of the Year award in 1977?"
+   },
+   "options": [
+    {
+     "ar": "طارق ذياب",
+     "fr": "Tarak Dhiab",
+     "en": "Tarak Dhiab"
+    },
+    {
+     "ar": "حمادي العقربي",
+     "fr": "Hammadi Agrebi",
+     "en": "Hammadi Agrebi"
+    },
+    {
+     "ar": "تميم الحزامي",
+     "fr": "Temime Lahzami",
+     "en": "Temime Lahzami"
+    },
+    {
+     "ar": "نبيل معلول",
+     "fr": "Nabil Maâloul",
+     "en": "Nabil Maâloul"
+    }
+   ],
+   "answer": 0,
+   "explanation": {
+    "ar": "فاز طارق ذياب، نجم الترجي، بالجائزة سنة 1977.",
+    "fr": "Tarak Dhiab, la star de l'Espérance, a remporté le prix en 1977.",
+    "en": "Tarak Dhiab, Espérance's star, won the award in 1977."
+   }
+  },
+  {
+   "q": {
+    "ar": "مع أي نادٍ لعب المدافع راضي الجعايدي في الدوري الإنجليزي الممتاز؟",
+    "fr": "Avec quel club le défenseur Radhi Jaïdi a-t-il joué en Premier League ?",
+    "en": "With which club did defender Radhi Jaïdi play in the Premier League?"
+   },
+   "options": [
+    {
+     "ar": "سندرلاند",
+     "fr": "Sunderland",
+     "en": "Sunderland"
+    },
+    {
+     "ar": "بولتون واندررز",
+     "fr": "Bolton Wanderers",
+     "en": "Bolton Wanderers"
+    },
+    {
+     "ar": "ساوثهامبتون",
+     "fr": "Southampton",
+     "en": "Southampton"
+    },
+    {
+     "ar": "ويغان أتلتيك",
+     "fr": "Wigan Athletic",
+     "en": "Wigan Athletic"
+    }
+   ],
+   "answer": 1,
+   "explanation": {
+    "ar": "انتقل الجعايدي من الترجي إلى بولتون سنة 2004، ثم لعب لاحقًا لبرمنغهام.",
+    "fr": "Jaïdi est passé de l'Espérance à Bolton en 2004, avant de jouer plus tard pour Birmingham.",
+    "en": "Jaïdi moved from Espérance to Bolton in 2004, and later played for Birmingham."
+   }
+  },
+  {
+   "q": {
+    "ar": "في أي سنة فاز الترجي التونسي بأول لقب له في كأس أفريقيا للأندية البطلة؟",
+    "fr": "En quelle année l'Espérance de Tunis a-t-elle remporté son premier titre de Coupe d'Afrique des clubs champions ?",
+    "en": "In which year did Espérance of Tunis win their first African Cup of Champions Clubs title?"
+   },
+   "options": [
+    {
+     "ar": "1991",
+     "fr": "1991",
+     "en": "1991"
+    },
+    {
+     "ar": "1988",
+     "fr": "1988",
+     "en": "1988"
+    },
+    {
+     "ar": "1994",
+     "fr": "1994",
+     "en": "1994"
+    },
+    {
+     "ar": "1999",
+     "fr": "1999",
+     "en": "1999"
+    }
+   ],
+   "answer": 2,
+   "explanation": {
+    "ar": "فاز الترجي على الزمالك المصري في نهائي 1994.",
+    "fr": "L'Espérance a battu le Zamalek égyptien en finale en 1994.",
+    "en": "Espérance beat Egypt's Zamalek in the 1994 final."
+   }
+  },
+  {
+   "q": {
+    "ar": "ضد أي نادٍ فاز النادي الإفريقي بكأس أفريقيا للأندية البطلة سنة 1991؟",
+    "fr": "Contre quel club le Club Africain a-t-il remporté la Coupe d'Afrique des clubs champions en 1991 ?",
+    "en": "Against which club did Club Africain win the African Cup of Champions Clubs in 1991?"
+   },
+   "options": [
+    {
+     "ar": "الأهلي المصري",
+     "fr": "Al Ahly (Égypte)",
+     "en": "Al Ahly of Egypt"
+    },
+    {
+     "ar": "الوداد المغربي",
+     "fr": "Le Wydad Casablanca",
+     "en": "Wydad Casablanca"
+    },
+    {
+     "ar": "أشانتي كوتوكو الغاني",
+     "fr": "L'Asante Kotoko (Ghana)",
+     "en": "Asante Kotoko of Ghana"
+    },
+    {
+     "ar": "ناكيفوبو فيلا الأوغندي",
+     "fr": "Le Nakivubo Villa (Ouganda)",
+     "en": "Nakivubo Villa of Uganda"
+    }
+   ],
+   "answer": 3,
+   "explanation": {
+    "ar": "فاز النادي الإفريقي على ناكيفوبو فيلا بمجموع 7-3 في النهائي.",
+    "fr": "Le Club Africain a battu le Nakivubo Villa 7-3 sur l'ensemble des deux matches de la finale.",
+    "en": "Club Africain beat Nakivubo Villa 7-3 on aggregate in the final."
+   }
+  },
+  {
+   "q": {
+    "ar": "ضد أي نادٍ فاز النجم الرياضي الساحلي بدوري أبطال أفريقيا سنة 2007؟",
+    "fr": "Contre quel club l'Étoile sportive du Sahel a-t-elle remporté la Ligue des champions d'Afrique en 2007 ?",
+    "en": "Against which club did Étoile Sportive du Sahel win the CAF Champions League in 2007?"
+   },
+   "options": [
+    {
+     "ar": "الأهلي المصري",
+     "fr": "Al Ahly (Égypte)",
+     "en": "Al Ahly of Egypt"
+    },
+    {
+     "ar": "الزمالك المصري",
+     "fr": "Le Zamalek (Égypte)",
+     "en": "Zamalek of Egypt"
+    },
+    {
+     "ar": "الهلال السوداني",
+     "fr": "Al-Hilal (Soudan)",
+     "en": "Al-Hilal of Sudan"
+    },
+    {
+     "ar": "أسيك ميموزا الإيفواري",
+     "fr": "L'ASEC Mimosas (Côte d'Ivoire)",
+     "en": "ASEC Mimosas of Ivory Coast"
+    }
+   ],
+   "answer": 0,
+   "explanation": {
+    "ar": "فاز النجم الساحلي على الأهلي 3-1 في مباراة الإياب بالقاهرة.",
+    "fr": "L'Étoile du Sahel a battu Al Ahly 3-1 lors du match retour au Caire.",
+    "en": "Étoile du Sahel beat Al Ahly 3-1 in the second leg in Cairo."
+   }
+  },
+  {
+   "q": {
+    "ar": "ما نصف قطر قوس الركنية حسب قوانين اللعبة؟",
+    "fr": "Quel est le rayon de l'arc de corner selon les lois du jeu ?",
+    "en": "What is the radius of the corner arc under the Laws of the Game?"
+   },
+   "options": [
+    {
+     "ar": "0.5 متر",
+     "fr": "0,5 mètre",
+     "en": "0.5 metres"
+    },
+    {
+     "ar": "متر واحد",
+     "fr": "1 mètre",
+     "en": "1 metre"
+    },
+    {
+     "ar": "1.5 متر",
+     "fr": "1,5 mètre",
+     "en": "1.5 metres"
+    },
+    {
+     "ar": "متران",
+     "fr": "2 mètres",
+     "en": "2 metres"
+    }
+   ],
+   "answer": 1,
+   "explanation": {
+    "ar": "يُرسم قوس الركنية بنصف قطر متر واحد من راية الركنية.",
+    "fr": "L'arc de corner est tracé avec un rayon d'un mètre depuis le poteau de corner.",
+    "en": "The corner arc is drawn with a radius of one metre from the corner flag."
+   }
+  },
+  {
+   "q": {
+    "ar": "كم يبعد خط منطقة الجزاء عن خط المرمى؟",
+    "fr": "À quelle distance de la ligne de but se trouve la ligne de la surface de réparation ?",
+    "en": "How far from the goal line is the penalty area line?"
+   },
+   "options": [
+    {
+     "ar": "11 مترًا",
+     "fr": "11 mètres",
+     "en": "11 metres"
+    },
+    {
+     "ar": "13.5 مترًا",
+     "fr": "13,5 mètres",
+     "en": "13.5 metres"
+    },
+    {
+     "ar": "16.5 مترًا",
+     "fr": "16,5 mètres",
+     "en": "16.5 metres"
+    },
+    {
+     "ar": "20 مترًا",
+     "fr": "20 mètres",
+     "en": "20 metres"
+    }
+   ],
+   "answer": 2,
+   "explanation": {
+    "ar": "تمتد منطقة الجزاء 16.5 مترًا من خط المرمى.",
+    "fr": "La surface de réparation s'étend sur 16,5 mètres depuis la ligne de but.",
+    "en": "The penalty area extends 16.5 metres from the goal line."
+   }
+  },
+  {
+   "q": {
+    "ar": "ما نصف قطر دائرة منتصف الملعب؟",
+    "fr": "Quel est le rayon du rond central ?",
+    "en": "What is the radius of the centre circle?"
+   },
+   "options": [
+    {
+     "ar": "7.32 أمتار",
+     "fr": "7,32 mètres",
+     "en": "7.32 metres"
+    },
+    {
+     "ar": "8.5 أمتار",
+     "fr": "8,5 mètres",
+     "en": "8.5 metres"
+    },
+    {
+     "ar": "10 أمتار",
+     "fr": "10 mètres",
+     "en": "10 metres"
+    },
+    {
+     "ar": "9.15 أمتار",
+     "fr": "9,15 mètres",
+     "en": "9.15 metres"
+    }
+   ],
+   "answer": 3,
+   "explanation": {
+    "ar": "نصف قطر دائرة المنتصف 9.15 أمتار، أي 10 ياردات.",
+    "fr": "Le rayon du rond central est de 9,15 mètres, soit 10 yards.",
+    "en": "The centre circle has a radius of 9.15 metres, or 10 yards."
+   }
+  },
+  {
+   "q": {
+    "ar": "ما أقل عدد من اللاعبين يجب أن يبقى لدى فريق حتى تستمر المباراة حسب القوانين؟",
+    "fr": "Quel est le nombre minimum de joueurs qu'une équipe doit conserver pour que le match continue selon les lois du jeu ?",
+    "en": "What is the minimum number of players a team must have for the match to continue under the Laws?"
+   },
+   "options": [
+    {
+     "ar": "سبعة لاعبين",
+     "fr": "Sept joueurs",
+     "en": "Seven players"
+    },
+    {
+     "ar": "ثمانية لاعبين",
+     "fr": "Huit joueurs",
+     "en": "Eight players"
+    },
+    {
+     "ar": "ستة لاعبين",
+     "fr": "Six joueurs",
+     "en": "Six players"
+    },
+    {
+     "ar": "تسعة لاعبين",
+     "fr": "Neuf joueurs",
+     "en": "Nine players"
+    }
+   ],
+   "answer": 0,
+   "explanation": {
+    "ar": "لا تبدأ المباراة ولا تستمر إذا قلّ عدد لاعبي أحد الفريقين عن سبعة.",
+    "fr": "Un match ne peut ni commencer ni continuer si une équipe compte moins de sept joueurs.",
+    "en": "A match may not start or continue if either team has fewer than seven players."
+   }
+  }
+ ]
+}

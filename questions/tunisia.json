@@ -1,705 +1,3505 @@
 {
-  "category": "tunisia",
-  "questions": [
+ "category": "tunisia",
+ "questions": [
+  {
+   "answer": 0,
+   "explanation": {
+    "ar": "مدينة تونس هي عاصمة البلاد وأكبر مدنها.",
+    "en": "Tunis is the country's capital and its largest city.",
+    "fr": "Tunis est la capitale du pays et sa plus grande ville."
+   },
+   "options": [
     {
-      "answer": 0,
-      "explanation": {
-        "ar": "مدينة تونس هي عاصمة البلاد وأكبر مدنها.",
-        "en": "Tunis is the country's capital and its largest city.",
-        "fr": "Tunis est la capitale du pays et sa plus grande ville."
-      },
-      "options": [
-        {
-          "ar": "تونس",
-          "en": "Tunis",
-          "fr": "Tunis"
-        },
-        {
-          "ar": "صفاقس",
-          "en": "Sfax",
-          "fr": "Sfax"
-        },
-        {
-          "ar": "سوسة",
-          "en": "Sousse",
-          "fr": "Sousse"
-        },
-        {
-          "ar": "بنزرت",
-          "en": "Bizerte",
-          "fr": "Bizerte"
-        }
-      ],
-      "q": {
-        "ar": "ما هي عاصمة تونس؟",
-        "en": "What is the capital of Tunisia?",
-        "fr": "Quelle est la capitale de la Tunisie ?"
-      }
+     "ar": "تونس",
+     "en": "Tunis",
+     "fr": "Tunis"
     },
     {
-      "answer": 1,
-      "explanation": {
-        "ar": "يطلّ ساحل تونس الشمالي والشرقي على البحر الأبيض المتوسط.",
-        "en": "Tunisia's northern and eastern coasts face the Mediterranean Sea.",
-        "fr": "Les côtes nord et est de la Tunisie donnent sur la mer Méditerranée."
-      },
-      "options": [
-        {
-          "ar": "المحيط الأطلسي",
-          "en": "The Atlantic Ocean",
-          "fr": "L'océan Atlantique"
-        },
-        {
-          "ar": "البحر الأبيض المتوسط",
-          "en": "The Mediterranean Sea",
-          "fr": "La mer Méditerranée"
-        },
-        {
-          "ar": "البحر الأحمر",
-          "en": "The Red Sea",
-          "fr": "La mer Rouge"
-        },
-        {
-          "ar": "البحر الأسود",
-          "en": "The Black Sea",
-          "fr": "La mer Noire"
-        }
-      ],
-      "q": {
-        "ar": "أي بحر يحدّ تونس من الشمال والشرق؟",
-        "en": "Which sea borders Tunisia to the north and east?",
-        "fr": "Quelle mer borde la Tunisie au nord et à l'est ?"
-      }
+     "ar": "صفاقس",
+     "en": "Sfax",
+     "fr": "Sfax"
     },
     {
-      "answer": 2,
-      "explanation": {
-        "ar": "الكسكسي يُحضَّر من حبوب السميد المطهوة على البخار ويُقدَّم مع المرق والخضار أو اللحم أو السمك.",
-        "en": "Couscous is made of steamed semolina grains served with sauce and vegetables, meat or fish.",
-        "fr": "Le couscous est fait de semoule cuite à la vapeur, servie avec une sauce et des légumes, de la viande ou du poisson."
-      },
-      "options": [
-        {
-          "ar": "البريك",
-          "en": "Brik",
-          "fr": "Le brik"
-        },
-        {
-          "ar": "اللبلابي",
-          "en": "Lablabi",
-          "fr": "Le lablabi"
-        },
-        {
-          "ar": "الكسكسي",
-          "en": "Couscous",
-          "fr": "Le couscous"
-        },
-        {
-          "ar": "العجة",
-          "en": "Ojja",
-          "fr": "L'ojja"
-        }
-      ],
-      "q": {
-        "ar": "ما هو الطبق التونسي الشهير المصنوع من حبوب السميد المطهوة على البخار؟",
-        "en": "Which famous Tunisian dish is made of steamed semolina grains?",
-        "fr": "Quel plat tunisien célèbre est fait de semoule cuite à la vapeur ?"
-      }
+     "ar": "سوسة",
+     "en": "Sousse",
+     "fr": "Sousse"
     },
     {
-      "answer": 3,
-      "explanation": {
-        "ar": "القاهرة هي عاصمة مصر وأكبر مدنها.",
-        "en": "Cairo is the capital of Egypt and its largest city.",
-        "fr": "Le Caire est la capitale de l'Égypte et sa plus grande ville."
-      },
-      "options": [
-        {
-          "ar": "الإسكندرية",
-          "en": "Alexandria",
-          "fr": "Alexandrie"
-        },
-        {
-          "ar": "الجيزة",
-          "en": "Giza",
-          "fr": "Gizeh"
-        },
-        {
-          "ar": "الأقصر",
-          "en": "Luxor",
-          "fr": "Louxor"
-        },
-        {
-          "ar": "القاهرة",
-          "en": "Cairo",
-          "fr": "Le Caire"
-        }
-      ],
-      "q": {
-        "ar": "ما هي عاصمة مصر؟",
-        "en": "What is the capital of Egypt?",
-        "fr": "Quelle est la capitale de l'Égypte ?"
-      }
-    },
-    {
-      "answer": 0,
-      "explanation": {
-        "ar": "الصحراء الكبرى هي أكبر صحراء حارة في العالم وتمتد عبر شمال أفريقيا.",
-        "en": "The Sahara is the world's largest hot desert and stretches across North Africa.",
-        "fr": "Le Sahara est le plus grand désert chaud du monde et s'étend sur l'Afrique du Nord."
-      },
-      "options": [
-        {
-          "ar": "الصحراء الكبرى",
-          "en": "The Sahara",
-          "fr": "Le Sahara"
-        },
-        {
-          "ar": "صحراء غوبي",
-          "en": "The Gobi Desert",
-          "fr": "Le désert de Gobi"
-        },
-        {
-          "ar": "صحراء كالاهاري",
-          "en": "The Kalahari Desert",
-          "fr": "Le désert du Kalahari"
-        },
-        {
-          "ar": "صحراء أتاكاما",
-          "en": "The Atacama Desert",
-          "fr": "Le désert d'Atacama"
-        }
-      ],
-      "q": {
-        "ar": "ما هي أكبر صحراء حارة في العالم، وتغطي جزءًا كبيرًا من شمال أفريقيا؟",
-        "en": "What is the largest hot desert in the world, covering much of North Africa?",
-        "fr": "Quel est le plus grand désert chaud du monde, qui couvre une grande partie de l'Afrique du Nord ?"
-      }
-    },
-    {
-      "answer": 1,
-      "explanation": {
-        "ar": "الرياض هي عاصمة المملكة العربية السعودية وأكبر مدنها.",
-        "en": "Riyadh is the capital of Saudi Arabia and its largest city.",
-        "fr": "Riyad est la capitale de l'Arabie saoudite et sa plus grande ville."
-      },
-      "options": [
-        {
-          "ar": "جدة",
-          "en": "Jeddah",
-          "fr": "Djeddah"
-        },
-        {
-          "ar": "الرياض",
-          "en": "Riyadh",
-          "fr": "Riyad"
-        },
-        {
-          "ar": "مكة المكرمة",
-          "en": "Mecca",
-          "fr": "La Mecque"
-        },
-        {
-          "ar": "المدينة المنورة",
-          "en": "Medina",
-          "fr": "Médine"
-        }
-      ],
-      "q": {
-        "ar": "ما هي عاصمة المملكة العربية السعودية؟",
-        "en": "What is the capital of Saudi Arabia?",
-        "fr": "Quelle est la capitale de l'Arabie saoudite ?"
-      }
-    },
-    {
-      "answer": 2,
-      "explanation": {
-        "ar": "يجري نهر النيل عبر السودان ومصر ويصب في البحر الأبيض المتوسط.",
-        "en": "The Nile flows through Sudan and Egypt and empties into the Mediterranean Sea.",
-        "fr": "Le Nil traverse le Soudan et l'Égypte et se jette dans la mer Méditerranée."
-      },
-      "options": [
-        {
-          "ar": "الفرات",
-          "en": "The Euphrates",
-          "fr": "L'Euphrate"
-        },
-        {
-          "ar": "الأردن",
-          "en": "The Jordan",
-          "fr": "Le Jourdain"
-        },
-        {
-          "ar": "النيل",
-          "en": "The Nile",
-          "fr": "Le Nil"
-        },
-        {
-          "ar": "دجلة",
-          "en": "The Tigris",
-          "fr": "Le Tigre"
-        }
-      ],
-      "q": {
-        "ar": "أي نهر يجري عبر السودان ومصر ويصب في البحر الأبيض المتوسط؟",
-        "en": "Which river flows through Sudan and Egypt into the Mediterranean Sea?",
-        "fr": "Quel fleuve traverse le Soudan et l'Égypte avant de se jeter dans la Méditerranée ?"
-      }
-    },
-    {
-      "answer": 1,
-      "explanation": {
-        "ar": "حصلت تونس على استقلالها في 20 مارس 1956.",
-        "en": "Tunisia gained its independence on 20 March 1956.",
-        "fr": "La Tunisie a obtenu son indépendance le 20 mars 1956."
-      },
-      "options": [
-        {
-          "ar": "1954",
-          "en": "1954",
-          "fr": "1954"
-        },
-        {
-          "ar": "1956",
-          "en": "1956",
-          "fr": "1956"
-        },
-        {
-          "ar": "1957",
-          "en": "1957",
-          "fr": "1957"
-        },
-        {
-          "ar": "1963",
-          "en": "1963",
-          "fr": "1963"
-        }
-      ],
-      "q": {
-        "ar": "في أي سنة حصلت تونس على استقلالها عن فرنسا؟",
-        "en": "In which year did Tunisia gain independence from France?",
-        "fr": "En quelle année la Tunisie a-t-elle obtenu son indépendance de la France ?"
-      }
-    },
-    {
-      "answer": 3,
-      "explanation": {
-        "ar": "جربة هي أكبر جزيرة تونسية وتقع في خليج قابس.",
-        "en": "Djerba is the largest Tunisian island and lies in the Gulf of Gabès.",
-        "fr": "Djerba est la plus grande île tunisienne et se trouve dans le golfe de Gabès."
-      },
-      "options": [
-        {
-          "ar": "جزر قرقنة",
-          "en": "The Kerkennah Islands",
-          "fr": "Les îles Kerkennah"
-        },
-        {
-          "ar": "زيمبرا",
-          "en": "Zembra",
-          "fr": "Zembra"
-        },
-        {
-          "ar": "جزر جالطة",
-          "en": "The Galite Islands",
-          "fr": "Les îles de la Galite"
-        },
-        {
-          "ar": "جربة",
-          "en": "Djerba",
-          "fr": "Djerba"
-        }
-      ],
-      "q": {
-        "ar": "ما هي أكبر جزيرة في تونس؟",
-        "en": "What is the largest island in Tunisia?",
-        "fr": "Quelle est la plus grande île de Tunisie ?"
-      }
-    },
-    {
-      "answer": 1,
-      "explanation": {
-        "ar": "الرباط هي عاصمة المغرب، أما الدار البيضاء فهي أكبر مدنه.",
-        "en": "Rabat is the capital of Morocco, while Casablanca is its largest city.",
-        "fr": "Rabat est la capitale du Maroc, tandis que Casablanca est sa plus grande ville."
-      },
-      "options": [
-        {
-          "ar": "الدار البيضاء",
-          "en": "Casablanca",
-          "fr": "Casablanca"
-        },
-        {
-          "ar": "الرباط",
-          "en": "Rabat",
-          "fr": "Rabat"
-        },
-        {
-          "ar": "مراكش",
-          "en": "Marrakech",
-          "fr": "Marrakech"
-        },
-        {
-          "ar": "طنجة",
-          "en": "Tangier",
-          "fr": "Tanger"
-        }
-      ],
-      "q": {
-        "ar": "ما هي عاصمة المغرب؟",
-        "en": "What is the capital of Morocco?",
-        "fr": "Quelle est la capitale du Maroc ?"
-      }
-    },
-    {
-      "answer": 2,
-      "explanation": {
-        "ar": "تقع البتراء في جنوب الأردن وهي مشهورة بواجهاتها المنحوتة في الصخر الوردي.",
-        "en": "Petra is in southern Jordan and is famous for its façades carved into pink rock.",
-        "fr": "Pétra se trouve dans le sud de la Jordanie et est célèbre pour ses façades taillées dans la roche rose."
-      },
-      "options": [
-        {
-          "ar": "مصر",
-          "en": "Egypt",
-          "fr": "L'Égypte"
-        },
-        {
-          "ar": "سوريا",
-          "en": "Syria",
-          "fr": "La Syrie"
-        },
-        {
-          "ar": "الأردن",
-          "en": "Jordan",
-          "fr": "La Jordanie"
-        },
-        {
-          "ar": "لبنان",
-          "en": "Lebanon",
-          "fr": "Le Liban"
-        }
-      ],
-      "q": {
-        "ar": "في أي بلد عربي تقع مدينة البتراء الأثرية المنحوتة في الصخر؟",
-        "en": "In which Arab country is the ancient rock-carved city of Petra?",
-        "fr": "Dans quel pays arabe se trouve l'ancienne cité de Pétra, taillée dans la roche ?"
-      }
-    },
-    {
-      "answer": 0,
-      "explanation": {
-        "ar": "سيدي بوسعيد قرية تطل على البحر قرب تونس العاصمة وتشتهر ببيوتها البيضاء وأبوابها الزرقاء.",
-        "en": "Sidi Bou Said is a village overlooking the sea near Tunis, famous for its white houses and blue doors.",
-        "fr": "Sidi Bou Saïd est un village surplombant la mer près de Tunis, célèbre pour ses maisons blanches et ses portes bleues."
-      },
-      "options": [
-        {
-          "ar": "سيدي بوسعيد",
-          "en": "Sidi Bou Said",
-          "fr": "Sidi Bou Saïd"
-        },
-        {
-          "ar": "الحمامات",
-          "en": "Hammamet",
-          "fr": "Hammamet"
-        },
-        {
-          "ar": "المنستير",
-          "en": "Monastir",
-          "fr": "Monastir"
-        },
-        {
-          "ar": "المهدية",
-          "en": "Mahdia",
-          "fr": "Mahdia"
-        }
-      ],
-      "q": {
-        "ar": "ما هي القرية التونسية المشهورة ببيوتها البيضاء والزرقاء قرب العاصمة؟",
-        "en": "Which Tunisian village near the capital is famous for its white and blue houses?",
-        "fr": "Quel village tunisien près de la capitale est célèbre pour ses maisons blanches et bleues ?"
-      }
-    },
-    {
-      "answer": 3,
-      "explanation": {
-        "ar": "الدينار التونسي هو العملة الرسمية لتونس وينقسم إلى ألف مليم.",
-        "en": "The Tunisian dinar is Tunisia's official currency and is divided into one thousand millimes.",
-        "fr": "Le dinar tunisien est la monnaie officielle de la Tunisie et se divise en mille millimes."
-      },
-      "options": [
-        {
-          "ar": "الدرهم",
-          "en": "The dirham",
-          "fr": "Le dirham"
-        },
-        {
-          "ar": "الريال",
-          "en": "The riyal",
-          "fr": "Le riyal"
-        },
-        {
-          "ar": "الجنيه",
-          "en": "The pound",
-          "fr": "La livre"
-        },
-        {
-          "ar": "الدينار التونسي",
-          "en": "The Tunisian dinar",
-          "fr": "Le dinar tunisien"
-        }
-      ],
-      "q": {
-        "ar": "ما هي عملة تونس؟",
-        "en": "What is the currency of Tunisia?",
-        "fr": "Quelle est la monnaie de la Tunisie ?"
-      }
-    },
-    {
-      "answer": 2,
-      "explanation": {
-        "ar": "يربط مضيق جبل طارق بين المحيط الأطلسي والبحر الأبيض المتوسط ويفصل المغرب عن إسبانيا.",
-        "en": "The Strait of Gibraltar links the Atlantic Ocean to the Mediterranean Sea and separates Morocco from Spain.",
-        "fr": "Le détroit de Gibraltar relie l'océan Atlantique à la mer Méditerranée et sépare le Maroc de l'Espagne."
-      },
-      "options": [
-        {
-          "ar": "مضيق البوسفور",
-          "en": "The Bosporus Strait",
-          "fr": "Le détroit du Bosphore"
-        },
-        {
-          "ar": "مضيق الدردنيل",
-          "en": "The Dardanelles Strait",
-          "fr": "Le détroit des Dardanelles"
-        },
-        {
-          "ar": "مضيق جبل طارق",
-          "en": "The Strait of Gibraltar",
-          "fr": "Le détroit de Gibraltar"
-        },
-        {
-          "ar": "مضيق هرمز",
-          "en": "The Strait of Hormuz",
-          "fr": "Le détroit d'Ormuz"
-        }
-      ],
-      "q": {
-        "ar": "أي مضيق يفصل بين المغرب وإسبانيا؟",
-        "en": "Which strait separates Morocco from Spain?",
-        "fr": "Quel détroit sépare le Maroc de l'Espagne ?"
-      }
-    },
-    {
-      "answer": 0,
-      "explanation": {
-        "ar": "أصبح الحبيب بورقيبة أول رئيس للجمهورية التونسية سنة 1957.",
-        "en": "Habib Bourguiba became the first president of the Republic of Tunisia in 1957.",
-        "fr": "Habib Bourguiba est devenu le premier président de la République tunisienne en 1957."
-      },
-      "options": [
-        {
-          "ar": "الحبيب بورقيبة",
-          "en": "Habib Bourguiba",
-          "fr": "Habib Bourguiba"
-        },
-        {
-          "ar": "زين العابدين بن علي",
-          "en": "Zine El Abidine Ben Ali",
-          "fr": "Zine El Abidine Ben Ali"
-        },
-        {
-          "ar": "الباجي قائد السبسي",
-          "en": "Beji Caid Essebsi",
-          "fr": "Béji Caïd Essebsi"
-        },
-        {
-          "ar": "المنصف المرزوقي",
-          "en": "Moncef Marzouki",
-          "fr": "Moncef Marzouki"
-        }
-      ],
-      "q": {
-        "ar": "من كان أول رئيس للجمهورية التونسية؟",
-        "en": "Who was the first president of the Republic of Tunisia?",
-        "fr": "Qui fut le premier président de la République tunisienne ?"
-      }
-    },
-    {
-      "answer": 3,
-      "explanation": {
-        "ar": "أسّس مستوطنون فينيقيون قادمون من مدينة صور قرطاج على ساحل تونس.",
-        "en": "Phoenician settlers from Tyre founded Carthage on the Tunisian coast.",
-        "fr": "Des colons phéniciens venus de Tyr ont fondé Carthage sur la côte tunisienne."
-      },
-      "options": [
-        {
-          "ar": "الرومان",
-          "en": "The Romans",
-          "fr": "Les Romains"
-        },
-        {
-          "ar": "الإغريق",
-          "en": "The Greeks",
-          "fr": "Les Grecs"
-        },
-        {
-          "ar": "المصريون القدماء",
-          "en": "The ancient Egyptians",
-          "fr": "Les anciens Égyptiens"
-        },
-        {
-          "ar": "الفينيقيون",
-          "en": "The Phoenicians",
-          "fr": "Les Phéniciens"
-        }
-      ],
-      "q": {
-        "ar": "من أسّس مدينة قرطاج القديمة قرب تونس الحالية؟",
-        "en": "Who founded the ancient city of Carthage, near present-day Tunis?",
-        "fr": "Qui a fondé l'ancienne cité de Carthage, près de l'actuelle Tunis ?"
-      }
-    },
-    {
-      "answer": 1,
-      "explanation": {
-        "ar": "جبل الشعانبي هو أعلى قمة في تونس بارتفاع 1544 مترًا قرب الحدود الجزائرية.",
-        "en": "Jebel ech Chambi is Tunisia's highest peak at 1,544 metres, near the Algerian border.",
-        "fr": "Le djebel Chambi est le plus haut sommet de Tunisie, avec 1 544 mètres, près de la frontière algérienne."
-      },
-      "options": [
-        {
-          "ar": "جبل زغوان",
-          "en": "Jebel Zaghouan",
-          "fr": "Le djebel Zaghouan"
-        },
-        {
-          "ar": "جبل الشعانبي",
-          "en": "Jebel ech Chambi",
-          "fr": "Le djebel Chambi"
-        },
-        {
-          "ar": "جبل بوقرنين",
-          "en": "Jebel Boukornine",
-          "fr": "Le djebel Boukornine"
-        },
-        {
-          "ar": "جبل الرصاص",
-          "en": "Jebel Ressas",
-          "fr": "Le djebel Ressas"
-        }
-      ],
-      "q": {
-        "ar": "ما هي أعلى قمة جبلية في تونس؟",
-        "en": "What is the highest mountain peak in Tunisia?",
-        "fr": "Quel est le plus haut sommet de Tunisie ?"
-      }
-    },
-    {
-      "answer": 2,
-      "explanation": {
-        "ar": "نواكشوط هي عاصمة موريتانيا وأكبر مدنها.",
-        "en": "Nouakchott is the capital of Mauritania and its largest city.",
-        "fr": "Nouakchott est la capitale de la Mauritanie et sa plus grande ville."
-      },
-      "options": [
-        {
-          "ar": "نواذيبو",
-          "en": "Nouadhibou",
-          "fr": "Nouadhibou"
-        },
-        {
-          "ar": "داكار",
-          "en": "Dakar",
-          "fr": "Dakar"
-        },
-        {
-          "ar": "نواكشوط",
-          "en": "Nouakchott",
-          "fr": "Nouakchott"
-        },
-        {
-          "ar": "باماكو",
-          "en": "Bamako",
-          "fr": "Bamako"
-        }
-      ],
-      "q": {
-        "ar": "ما هي عاصمة موريتانيا؟",
-        "en": "What is the capital of Mauritania?",
-        "fr": "Quelle est la capitale de la Mauritanie ?"
-      }
-    },
-    {
-      "answer": 0,
-      "explanation": {
-        "ar": "يكوّن التقاء دجلة والفرات في جنوب العراق شط العرب الذي يصب في الخليج.",
-        "fr": "La jonction du Tigre et de l'Euphrate dans le sud de l'Irak forme le Chatt al-Arab, qui se jette dans le Golfe.",
-        "en": "The meeting of the Tigris and Euphrates in southern Iraq forms the Shatt al-Arab, which flows into the Gulf."
-      },
-      "options": [
-        {
-          "ar": "شط العرب",
-          "en": "The Shatt al-Arab",
-          "fr": "Le Chatt al-Arab"
-        },
-        {
-          "ar": "نهر العاصي",
-          "en": "The Orontes",
-          "fr": "L'Oronte"
-        },
-        {
-          "ar": "نهر الأردن",
-          "en": "The Jordan River",
-          "fr": "Le Jourdain"
-        },
-        {
-          "ar": "نهر الليطاني",
-          "en": "The Litani River",
-          "fr": "Le Litani"
-        }
-      ],
-      "q": {
-        "ar": "يلتقي نهرا دجلة والفرات في جنوب العراق ليكوّنا أي مجرى مائي؟",
-        "en": "The Tigris and Euphrates meet in southern Iraq to form which waterway?",
-        "fr": "Le Tigre et l'Euphrate se rejoignent dans le sud de l'Irak pour former quel cours d'eau ?"
-      }
-    },
-    {
-      "answer": 3,
-      "explanation": {
-        "ar": "أسّس عقبة بن نافع مدينة القيروان حوالي سنة 670 ميلادية.",
-        "en": "Uqba ibn Nafi founded the city of Kairouan around the year 670.",
-        "fr": "Oqba ibn Nafi a fondé la ville de Kairouan vers l'an 670."
-      },
-      "options": [
-        {
-          "ar": "طارق بن زياد",
-          "en": "Tariq ibn Ziyad",
-          "fr": "Tariq ibn Ziyad"
-        },
-        {
-          "ar": "موسى بن نصير",
-          "en": "Musa ibn Nusayr",
-          "fr": "Moussa ibn Noussayr"
-        },
-        {
-          "ar": "عمرو بن العاص",
-          "en": "Amr ibn al-As",
-          "fr": "Amr ibn al-As"
-        },
-        {
-          "ar": "عقبة بن نافع",
-          "en": "Uqba ibn Nafi",
-          "fr": "Oqba ibn Nafi"
-        }
-      ],
-      "q": {
-        "ar": "من أسّس مدينة القيروان التونسية حوالي سنة 670 ميلادية؟",
-        "en": "Who founded the Tunisian city of Kairouan around the year 670?",
-        "fr": "Qui a fondé la ville tunisienne de Kairouan vers l'an 670 ?"
-      }
+     "ar": "بنزرت",
+     "en": "Bizerte",
+     "fr": "Bizerte"
     }
-  ]
+   ],
+   "q": {
+    "ar": "ما هي عاصمة تونس؟",
+    "en": "What is the capital of Tunisia?",
+    "fr": "Quelle est la capitale de la Tunisie ?"
+   }
+  },
+  {
+   "answer": 1,
+   "explanation": {
+    "ar": "يطلّ ساحل تونس الشمالي والشرقي على البحر الأبيض المتوسط.",
+    "en": "Tunisia's northern and eastern coasts face the Mediterranean Sea.",
+    "fr": "Les côtes nord et est de la Tunisie donnent sur la mer Méditerranée."
+   },
+   "options": [
+    {
+     "ar": "المحيط الأطلسي",
+     "en": "The Atlantic Ocean",
+     "fr": "L'océan Atlantique"
+    },
+    {
+     "ar": "البحر الأبيض المتوسط",
+     "en": "The Mediterranean Sea",
+     "fr": "La mer Méditerranée"
+    },
+    {
+     "ar": "البحر الأحمر",
+     "en": "The Red Sea",
+     "fr": "La mer Rouge"
+    },
+    {
+     "ar": "البحر الأسود",
+     "en": "The Black Sea",
+     "fr": "La mer Noire"
+    }
+   ],
+   "q": {
+    "ar": "أي بحر يحدّ تونس من الشمال والشرق؟",
+    "en": "Which sea borders Tunisia to the north and east?",
+    "fr": "Quelle mer borde la Tunisie au nord et à l'est ?"
+   }
+  },
+  {
+   "answer": 2,
+   "explanation": {
+    "ar": "الكسكسي يُحضَّر من حبوب السميد المطهوة على البخار ويُقدَّم مع المرق والخضار أو اللحم أو السمك.",
+    "en": "Couscous is made of steamed semolina grains served with sauce and vegetables, meat or fish.",
+    "fr": "Le couscous est fait de semoule cuite à la vapeur, servie avec une sauce et des légumes, de la viande ou du poisson."
+   },
+   "options": [
+    {
+     "ar": "البريك",
+     "en": "Brik",
+     "fr": "Le brik"
+    },
+    {
+     "ar": "اللبلابي",
+     "en": "Lablabi",
+     "fr": "Le lablabi"
+    },
+    {
+     "ar": "الكسكسي",
+     "en": "Couscous",
+     "fr": "Le couscous"
+    },
+    {
+     "ar": "العجة",
+     "en": "Ojja",
+     "fr": "L'ojja"
+    }
+   ],
+   "q": {
+    "ar": "ما هو الطبق التونسي الشهير المصنوع من حبوب السميد المطهوة على البخار؟",
+    "en": "Which famous Tunisian dish is made of steamed semolina grains?",
+    "fr": "Quel plat tunisien célèbre est fait de semoule cuite à la vapeur ?"
+   }
+  },
+  {
+   "answer": 3,
+   "explanation": {
+    "ar": "القاهرة هي عاصمة مصر وأكبر مدنها.",
+    "en": "Cairo is the capital of Egypt and its largest city.",
+    "fr": "Le Caire est la capitale de l'Égypte et sa plus grande ville."
+   },
+   "options": [
+    {
+     "ar": "الإسكندرية",
+     "en": "Alexandria",
+     "fr": "Alexandrie"
+    },
+    {
+     "ar": "الجيزة",
+     "en": "Giza",
+     "fr": "Gizeh"
+    },
+    {
+     "ar": "الأقصر",
+     "en": "Luxor",
+     "fr": "Louxor"
+    },
+    {
+     "ar": "القاهرة",
+     "en": "Cairo",
+     "fr": "Le Caire"
+    }
+   ],
+   "q": {
+    "ar": "ما هي عاصمة مصر؟",
+    "en": "What is the capital of Egypt?",
+    "fr": "Quelle est la capitale de l'Égypte ?"
+   }
+  },
+  {
+   "answer": 0,
+   "explanation": {
+    "ar": "الصحراء الكبرى هي أكبر صحراء حارة في العالم وتمتد عبر شمال أفريقيا.",
+    "en": "The Sahara is the world's largest hot desert and stretches across North Africa.",
+    "fr": "Le Sahara est le plus grand désert chaud du monde et s'étend sur l'Afrique du Nord."
+   },
+   "options": [
+    {
+     "ar": "الصحراء الكبرى",
+     "en": "The Sahara",
+     "fr": "Le Sahara"
+    },
+    {
+     "ar": "صحراء غوبي",
+     "en": "The Gobi Desert",
+     "fr": "Le désert de Gobi"
+    },
+    {
+     "ar": "صحراء كالاهاري",
+     "en": "The Kalahari Desert",
+     "fr": "Le désert du Kalahari"
+    },
+    {
+     "ar": "صحراء أتاكاما",
+     "en": "The Atacama Desert",
+     "fr": "Le désert d'Atacama"
+    }
+   ],
+   "q": {
+    "ar": "ما هي أكبر صحراء حارة في العالم، وتغطي جزءًا كبيرًا من شمال أفريقيا؟",
+    "en": "What is the largest hot desert in the world, covering much of North Africa?",
+    "fr": "Quel est le plus grand désert chaud du monde, qui couvre une grande partie de l'Afrique du Nord ?"
+   }
+  },
+  {
+   "answer": 1,
+   "explanation": {
+    "ar": "الرياض هي عاصمة المملكة العربية السعودية وأكبر مدنها.",
+    "en": "Riyadh is the capital of Saudi Arabia and its largest city.",
+    "fr": "Riyad est la capitale de l'Arabie saoudite et sa plus grande ville."
+   },
+   "options": [
+    {
+     "ar": "جدة",
+     "en": "Jeddah",
+     "fr": "Djeddah"
+    },
+    {
+     "ar": "الرياض",
+     "en": "Riyadh",
+     "fr": "Riyad"
+    },
+    {
+     "ar": "مكة المكرمة",
+     "en": "Mecca",
+     "fr": "La Mecque"
+    },
+    {
+     "ar": "المدينة المنورة",
+     "en": "Medina",
+     "fr": "Médine"
+    }
+   ],
+   "q": {
+    "ar": "ما هي عاصمة المملكة العربية السعودية؟",
+    "en": "What is the capital of Saudi Arabia?",
+    "fr": "Quelle est la capitale de l'Arabie saoudite ?"
+   }
+  },
+  {
+   "answer": 2,
+   "explanation": {
+    "ar": "يجري نهر النيل عبر السودان ومصر ويصب في البحر الأبيض المتوسط.",
+    "en": "The Nile flows through Sudan and Egypt and empties into the Mediterranean Sea.",
+    "fr": "Le Nil traverse le Soudan et l'Égypte et se jette dans la mer Méditerranée."
+   },
+   "options": [
+    {
+     "ar": "الفرات",
+     "en": "The Euphrates",
+     "fr": "L'Euphrate"
+    },
+    {
+     "ar": "الأردن",
+     "en": "The Jordan",
+     "fr": "Le Jourdain"
+    },
+    {
+     "ar": "النيل",
+     "en": "The Nile",
+     "fr": "Le Nil"
+    },
+    {
+     "ar": "دجلة",
+     "en": "The Tigris",
+     "fr": "Le Tigre"
+    }
+   ],
+   "q": {
+    "ar": "أي نهر يجري عبر السودان ومصر ويصب في البحر الأبيض المتوسط؟",
+    "en": "Which river flows through Sudan and Egypt into the Mediterranean Sea?",
+    "fr": "Quel fleuve traverse le Soudan et l'Égypte avant de se jeter dans la Méditerranée ?"
+   }
+  },
+  {
+   "answer": 1,
+   "explanation": {
+    "ar": "حصلت تونس على استقلالها في 20 مارس 1956.",
+    "en": "Tunisia gained its independence on 20 March 1956.",
+    "fr": "La Tunisie a obtenu son indépendance le 20 mars 1956."
+   },
+   "options": [
+    {
+     "ar": "1954",
+     "en": "1954",
+     "fr": "1954"
+    },
+    {
+     "ar": "1956",
+     "en": "1956",
+     "fr": "1956"
+    },
+    {
+     "ar": "1957",
+     "en": "1957",
+     "fr": "1957"
+    },
+    {
+     "ar": "1963",
+     "en": "1963",
+     "fr": "1963"
+    }
+   ],
+   "q": {
+    "ar": "في أي سنة حصلت تونس على استقلالها عن فرنسا؟",
+    "en": "In which year did Tunisia gain independence from France?",
+    "fr": "En quelle année la Tunisie a-t-elle obtenu son indépendance de la France ?"
+   }
+  },
+  {
+   "answer": 3,
+   "explanation": {
+    "ar": "جربة هي أكبر جزيرة تونسية وتقع في خليج قابس.",
+    "en": "Djerba is the largest Tunisian island and lies in the Gulf of Gabès.",
+    "fr": "Djerba est la plus grande île tunisienne et se trouve dans le golfe de Gabès."
+   },
+   "options": [
+    {
+     "ar": "جزر قرقنة",
+     "en": "The Kerkennah Islands",
+     "fr": "Les îles Kerkennah"
+    },
+    {
+     "ar": "زيمبرا",
+     "en": "Zembra",
+     "fr": "Zembra"
+    },
+    {
+     "ar": "جزر جالطة",
+     "en": "The Galite Islands",
+     "fr": "Les îles de la Galite"
+    },
+    {
+     "ar": "جربة",
+     "en": "Djerba",
+     "fr": "Djerba"
+    }
+   ],
+   "q": {
+    "ar": "ما هي أكبر جزيرة في تونس؟",
+    "en": "What is the largest island in Tunisia?",
+    "fr": "Quelle est la plus grande île de Tunisie ?"
+   }
+  },
+  {
+   "answer": 1,
+   "explanation": {
+    "ar": "الرباط هي عاصمة المغرب، أما الدار البيضاء فهي أكبر مدنه.",
+    "en": "Rabat is the capital of Morocco, while Casablanca is its largest city.",
+    "fr": "Rabat est la capitale du Maroc, tandis que Casablanca est sa plus grande ville."
+   },
+   "options": [
+    {
+     "ar": "الدار البيضاء",
+     "en": "Casablanca",
+     "fr": "Casablanca"
+    },
+    {
+     "ar": "الرباط",
+     "en": "Rabat",
+     "fr": "Rabat"
+    },
+    {
+     "ar": "مراكش",
+     "en": "Marrakech",
+     "fr": "Marrakech"
+    },
+    {
+     "ar": "طنجة",
+     "en": "Tangier",
+     "fr": "Tanger"
+    }
+   ],
+   "q": {
+    "ar": "ما هي عاصمة المغرب؟",
+    "en": "What is the capital of Morocco?",
+    "fr": "Quelle est la capitale du Maroc ?"
+   }
+  },
+  {
+   "answer": 2,
+   "explanation": {
+    "ar": "تقع البتراء في جنوب الأردن وهي مشهورة بواجهاتها المنحوتة في الصخر الوردي.",
+    "en": "Petra is in southern Jordan and is famous for its façades carved into pink rock.",
+    "fr": "Pétra se trouve dans le sud de la Jordanie et est célèbre pour ses façades taillées dans la roche rose."
+   },
+   "options": [
+    {
+     "ar": "مصر",
+     "en": "Egypt",
+     "fr": "L'Égypte"
+    },
+    {
+     "ar": "سوريا",
+     "en": "Syria",
+     "fr": "La Syrie"
+    },
+    {
+     "ar": "الأردن",
+     "en": "Jordan",
+     "fr": "La Jordanie"
+    },
+    {
+     "ar": "لبنان",
+     "en": "Lebanon",
+     "fr": "Le Liban"
+    }
+   ],
+   "q": {
+    "ar": "في أي بلد عربي تقع مدينة البتراء الأثرية المنحوتة في الصخر؟",
+    "en": "In which Arab country is the ancient rock-carved city of Petra?",
+    "fr": "Dans quel pays arabe se trouve l'ancienne cité de Pétra, taillée dans la roche ?"
+   }
+  },
+  {
+   "answer": 0,
+   "explanation": {
+    "ar": "سيدي بوسعيد قرية تطل على البحر قرب تونس العاصمة وتشتهر ببيوتها البيضاء وأبوابها الزرقاء.",
+    "en": "Sidi Bou Said is a village overlooking the sea near Tunis, famous for its white houses and blue doors.",
+    "fr": "Sidi Bou Saïd est un village surplombant la mer près de Tunis, célèbre pour ses maisons blanches et ses portes bleues."
+   },
+   "options": [
+    {
+     "ar": "سيدي بوسعيد",
+     "en": "Sidi Bou Said",
+     "fr": "Sidi Bou Saïd"
+    },
+    {
+     "ar": "الحمامات",
+     "en": "Hammamet",
+     "fr": "Hammamet"
+    },
+    {
+     "ar": "المنستير",
+     "en": "Monastir",
+     "fr": "Monastir"
+    },
+    {
+     "ar": "المهدية",
+     "en": "Mahdia",
+     "fr": "Mahdia"
+    }
+   ],
+   "q": {
+    "ar": "ما هي القرية التونسية المشهورة ببيوتها البيضاء والزرقاء قرب العاصمة؟",
+    "en": "Which Tunisian village near the capital is famous for its white and blue houses?",
+    "fr": "Quel village tunisien près de la capitale est célèbre pour ses maisons blanches et bleues ?"
+   }
+  },
+  {
+   "answer": 3,
+   "explanation": {
+    "ar": "الدينار التونسي هو العملة الرسمية لتونس وينقسم إلى ألف مليم.",
+    "en": "The Tunisian dinar is Tunisia's official currency and is divided into one thousand millimes.",
+    "fr": "Le dinar tunisien est la monnaie officielle de la Tunisie et se divise en mille millimes."
+   },
+   "options": [
+    {
+     "ar": "الدرهم",
+     "en": "The dirham",
+     "fr": "Le dirham"
+    },
+    {
+     "ar": "الريال",
+     "en": "The riyal",
+     "fr": "Le riyal"
+    },
+    {
+     "ar": "الجنيه",
+     "en": "The pound",
+     "fr": "La livre"
+    },
+    {
+     "ar": "الدينار التونسي",
+     "en": "The Tunisian dinar",
+     "fr": "Le dinar tunisien"
+    }
+   ],
+   "q": {
+    "ar": "ما هي عملة تونس؟",
+    "en": "What is the currency of Tunisia?",
+    "fr": "Quelle est la monnaie de la Tunisie ?"
+   }
+  },
+  {
+   "answer": 2,
+   "explanation": {
+    "ar": "يربط مضيق جبل طارق بين المحيط الأطلسي والبحر الأبيض المتوسط ويفصل المغرب عن إسبانيا.",
+    "en": "The Strait of Gibraltar links the Atlantic Ocean to the Mediterranean Sea and separates Morocco from Spain.",
+    "fr": "Le détroit de Gibraltar relie l'océan Atlantique à la mer Méditerranée et sépare le Maroc de l'Espagne."
+   },
+   "options": [
+    {
+     "ar": "مضيق البوسفور",
+     "en": "The Bosporus Strait",
+     "fr": "Le détroit du Bosphore"
+    },
+    {
+     "ar": "مضيق الدردنيل",
+     "en": "The Dardanelles Strait",
+     "fr": "Le détroit des Dardanelles"
+    },
+    {
+     "ar": "مضيق جبل طارق",
+     "en": "The Strait of Gibraltar",
+     "fr": "Le détroit de Gibraltar"
+    },
+    {
+     "ar": "مضيق هرمز",
+     "en": "The Strait of Hormuz",
+     "fr": "Le détroit d'Ormuz"
+    }
+   ],
+   "q": {
+    "ar": "أي مضيق يفصل بين المغرب وإسبانيا؟",
+    "en": "Which strait separates Morocco from Spain?",
+    "fr": "Quel détroit sépare le Maroc de l'Espagne ?"
+   }
+  },
+  {
+   "answer": 0,
+   "explanation": {
+    "ar": "أصبح الحبيب بورقيبة أول رئيس للجمهورية التونسية سنة 1957.",
+    "en": "Habib Bourguiba became the first president of the Republic of Tunisia in 1957.",
+    "fr": "Habib Bourguiba est devenu le premier président de la République tunisienne en 1957."
+   },
+   "options": [
+    {
+     "ar": "الحبيب بورقيبة",
+     "en": "Habib Bourguiba",
+     "fr": "Habib Bourguiba"
+    },
+    {
+     "ar": "زين العابدين بن علي",
+     "en": "Zine El Abidine Ben Ali",
+     "fr": "Zine El Abidine Ben Ali"
+    },
+    {
+     "ar": "الباجي قائد السبسي",
+     "en": "Beji Caid Essebsi",
+     "fr": "Béji Caïd Essebsi"
+    },
+    {
+     "ar": "المنصف المرزوقي",
+     "en": "Moncef Marzouki",
+     "fr": "Moncef Marzouki"
+    }
+   ],
+   "q": {
+    "ar": "من كان أول رئيس للجمهورية التونسية؟",
+    "en": "Who was the first president of the Republic of Tunisia?",
+    "fr": "Qui fut le premier président de la République tunisienne ?"
+   }
+  },
+  {
+   "answer": 3,
+   "explanation": {
+    "ar": "أسّس مستوطنون فينيقيون قادمون من مدينة صور قرطاج على ساحل تونس.",
+    "en": "Phoenician settlers from Tyre founded Carthage on the Tunisian coast.",
+    "fr": "Des colons phéniciens venus de Tyr ont fondé Carthage sur la côte tunisienne."
+   },
+   "options": [
+    {
+     "ar": "الرومان",
+     "en": "The Romans",
+     "fr": "Les Romains"
+    },
+    {
+     "ar": "الإغريق",
+     "en": "The Greeks",
+     "fr": "Les Grecs"
+    },
+    {
+     "ar": "المصريون القدماء",
+     "en": "The ancient Egyptians",
+     "fr": "Les anciens Égyptiens"
+    },
+    {
+     "ar": "الفينيقيون",
+     "en": "The Phoenicians",
+     "fr": "Les Phéniciens"
+    }
+   ],
+   "q": {
+    "ar": "من أسّس مدينة قرطاج القديمة قرب تونس الحالية؟",
+    "en": "Who founded the ancient city of Carthage, near present-day Tunis?",
+    "fr": "Qui a fondé l'ancienne cité de Carthage, près de l'actuelle Tunis ?"
+   }
+  },
+  {
+   "answer": 1,
+   "explanation": {
+    "ar": "جبل الشعانبي هو أعلى قمة في تونس بارتفاع 1544 مترًا قرب الحدود الجزائرية.",
+    "en": "Jebel ech Chambi is Tunisia's highest peak at 1,544 metres, near the Algerian border.",
+    "fr": "Le djebel Chambi est le plus haut sommet de Tunisie, avec 1 544 mètres, près de la frontière algérienne."
+   },
+   "options": [
+    {
+     "ar": "جبل زغوان",
+     "en": "Jebel Zaghouan",
+     "fr": "Le djebel Zaghouan"
+    },
+    {
+     "ar": "جبل الشعانبي",
+     "en": "Jebel ech Chambi",
+     "fr": "Le djebel Chambi"
+    },
+    {
+     "ar": "جبل بوقرنين",
+     "en": "Jebel Boukornine",
+     "fr": "Le djebel Boukornine"
+    },
+    {
+     "ar": "جبل الرصاص",
+     "en": "Jebel Ressas",
+     "fr": "Le djebel Ressas"
+    }
+   ],
+   "q": {
+    "ar": "ما هي أعلى قمة جبلية في تونس؟",
+    "en": "What is the highest mountain peak in Tunisia?",
+    "fr": "Quel est le plus haut sommet de Tunisie ?"
+   }
+  },
+  {
+   "answer": 2,
+   "explanation": {
+    "ar": "نواكشوط هي عاصمة موريتانيا وأكبر مدنها.",
+    "en": "Nouakchott is the capital of Mauritania and its largest city.",
+    "fr": "Nouakchott est la capitale de la Mauritanie et sa plus grande ville."
+   },
+   "options": [
+    {
+     "ar": "نواذيبو",
+     "en": "Nouadhibou",
+     "fr": "Nouadhibou"
+    },
+    {
+     "ar": "داكار",
+     "en": "Dakar",
+     "fr": "Dakar"
+    },
+    {
+     "ar": "نواكشوط",
+     "en": "Nouakchott",
+     "fr": "Nouakchott"
+    },
+    {
+     "ar": "باماكو",
+     "en": "Bamako",
+     "fr": "Bamako"
+    }
+   ],
+   "q": {
+    "ar": "ما هي عاصمة موريتانيا؟",
+    "en": "What is the capital of Mauritania?",
+    "fr": "Quelle est la capitale de la Mauritanie ?"
+   }
+  },
+  {
+   "answer": 0,
+   "explanation": {
+    "ar": "يكوّن التقاء دجلة والفرات في جنوب العراق شط العرب الذي يصب في الخليج.",
+    "fr": "La jonction du Tigre et de l'Euphrate dans le sud de l'Irak forme le Chatt al-Arab, qui se jette dans le Golfe.",
+    "en": "The meeting of the Tigris and Euphrates in southern Iraq forms the Shatt al-Arab, which flows into the Gulf."
+   },
+   "options": [
+    {
+     "ar": "شط العرب",
+     "en": "The Shatt al-Arab",
+     "fr": "Le Chatt al-Arab"
+    },
+    {
+     "ar": "نهر العاصي",
+     "en": "The Orontes",
+     "fr": "L'Oronte"
+    },
+    {
+     "ar": "نهر الأردن",
+     "en": "The Jordan River",
+     "fr": "Le Jourdain"
+    },
+    {
+     "ar": "نهر الليطاني",
+     "en": "The Litani River",
+     "fr": "Le Litani"
+    }
+   ],
+   "q": {
+    "ar": "يلتقي نهرا دجلة والفرات في جنوب العراق ليكوّنا أي مجرى مائي؟",
+    "en": "The Tigris and Euphrates meet in southern Iraq to form which waterway?",
+    "fr": "Le Tigre et l'Euphrate se rejoignent dans le sud de l'Irak pour former quel cours d'eau ?"
+   }
+  },
+  {
+   "answer": 3,
+   "explanation": {
+    "ar": "أسّس عقبة بن نافع مدينة القيروان حوالي سنة 670 ميلادية.",
+    "en": "Uqba ibn Nafi founded the city of Kairouan around the year 670.",
+    "fr": "Oqba ibn Nafi a fondé la ville de Kairouan vers l'an 670."
+   },
+   "options": [
+    {
+     "ar": "طارق بن زياد",
+     "en": "Tariq ibn Ziyad",
+     "fr": "Tariq ibn Ziyad"
+    },
+    {
+     "ar": "موسى بن نصير",
+     "en": "Musa ibn Nusayr",
+     "fr": "Moussa ibn Noussayr"
+    },
+    {
+     "ar": "عمرو بن العاص",
+     "en": "Amr ibn al-As",
+     "fr": "Amr ibn al-As"
+    },
+    {
+     "ar": "عقبة بن نافع",
+     "en": "Uqba ibn Nafi",
+     "fr": "Oqba ibn Nafi"
+    }
+   ],
+   "q": {
+    "ar": "من أسّس مدينة القيروان التونسية حوالي سنة 670 ميلادية؟",
+    "en": "Who founded the Tunisian city of Kairouan around the year 670?",
+    "fr": "Qui a fondé la ville tunisienne de Kairouan vers l'an 670 ?"
+   }
+  },
+  {
+   "q": {
+    "ar": "ما هي عاصمة الجزائر؟",
+    "fr": "Quelle est la capitale de l'Algérie ?",
+    "en": "What is the capital of Algeria?"
+   },
+   "options": [
+    {
+     "ar": "الجزائر العاصمة",
+     "fr": "Alger",
+     "en": "Algiers"
+    },
+    {
+     "ar": "وهران",
+     "fr": "Oran",
+     "en": "Oran"
+    },
+    {
+     "ar": "قسنطينة",
+     "fr": "Constantine",
+     "en": "Constantine"
+    },
+    {
+     "ar": "عنابة",
+     "fr": "Annaba",
+     "en": "Annaba"
+    }
+   ],
+   "answer": 0,
+   "explanation": {
+    "ar": "الجزائر العاصمة هي عاصمة البلاد وأكبر مدنها.",
+    "fr": "Alger est la capitale du pays et sa plus grande ville.",
+    "en": "Algiers is the country's capital and largest city."
+   }
+  },
+  {
+   "q": {
+    "ar": "ما هي عاصمة ليبيا؟",
+    "fr": "Quelle est la capitale de la Libye ?",
+    "en": "What is the capital of Libya?"
+   },
+   "options": [
+    {
+     "ar": "بنغازي",
+     "fr": "Benghazi",
+     "en": "Benghazi"
+    },
+    {
+     "ar": "طرابلس",
+     "fr": "Tripoli",
+     "en": "Tripoli"
+    },
+    {
+     "ar": "مصراتة",
+     "fr": "Misrata",
+     "en": "Misrata"
+    },
+    {
+     "ar": "سبها",
+     "fr": "Sebha",
+     "en": "Sabha"
+    }
+   ],
+   "answer": 1,
+   "explanation": {
+    "ar": "طرابلس هي عاصمة ليبيا وأكبر مدنها وتقع على ساحل المتوسط.",
+    "fr": "Tripoli est la capitale de la Libye, sa plus grande ville, sur la côte méditerranéenne.",
+    "en": "Tripoli is Libya's capital and largest city, on the Mediterranean coast."
+   }
+  },
+  {
+   "q": {
+    "ar": "ما المكوّن الأساسي في الهريسة التونسية؟",
+    "fr": "Quel est l'ingrédient principal de la harissa tunisienne ?",
+    "en": "What is the main ingredient of Tunisian harissa?"
+   },
+   "options": [
+    {
+     "ar": "الطماطم",
+     "fr": "La tomate",
+     "en": "Tomatoes"
+    },
+    {
+     "ar": "الثوم وحده",
+     "fr": "L'ail seul",
+     "en": "Garlic alone"
+    },
+    {
+     "ar": "الفلفل الأحمر الحار",
+     "fr": "Le piment rouge fort",
+     "en": "Hot red chili peppers"
+    },
+    {
+     "ar": "الزنجبيل",
+     "fr": "Le gingembre",
+     "en": "Ginger"
+    }
+   ],
+   "answer": 2,
+   "explanation": {
+    "ar": "تُصنع الهريسة أساسًا من الفلفل الأحمر الحار المجفف مع الثوم والتوابل وزيت الزيتون.",
+    "fr": "La harissa est faite surtout de piments rouges forts séchés, avec de l'ail, des épices et de l'huile d'olive.",
+    "en": "Harissa is made mainly from dried hot red chilies with garlic, spices and olive oil."
+   }
+  },
+  {
+   "q": {
+    "ar": "من بنى المدرّج الروماني الشهير في الجم؟",
+    "fr": "Qui a construit le célèbre amphithéâtre d'El Jem ?",
+    "en": "Who built the famous amphitheatre of El Jem?"
+   },
+   "options": [
+    {
+     "ar": "الفينيقيون",
+     "fr": "Les Phéniciens",
+     "en": "The Phoenicians"
+    },
+    {
+     "ar": "العثمانيون",
+     "fr": "Les Ottomans",
+     "en": "The Ottomans"
+    },
+    {
+     "ar": "الوندال",
+     "fr": "Les Vandales",
+     "en": "The Vandals"
+    },
+    {
+     "ar": "الرومان",
+     "fr": "Les Romains",
+     "en": "The Romans"
+    }
+   ],
+   "answer": 3,
+   "explanation": {
+    "ar": "بُني مدرّج الجم في القرن الثالث الميلادي في العهد الروماني.",
+    "fr": "L'amphithéâtre d'El Jem a été construit au IIIe siècle, à l'époque romaine.",
+    "en": "The El Jem amphitheatre was built in the 3rd century AD, in Roman times."
+   }
+  },
+  {
+   "q": {
+    "ar": "في أي مدينة يقع متحف باردو الشهير بفسيفسائه الرومانية؟",
+    "fr": "Dans quelle ville se trouve le musée du Bardo, célèbre pour ses mosaïques romaines ?",
+    "en": "In which city is the Bardo Museum, famous for its Roman mosaics?"
+   },
+   "options": [
+    {
+     "ar": "سوسة",
+     "fr": "Sousse",
+     "en": "Sousse"
+    },
+    {
+     "ar": "صفاقس",
+     "fr": "Sfax",
+     "en": "Sfax"
+    },
+    {
+     "ar": "تونس العاصمة",
+     "fr": "Tunis",
+     "en": "Tunis"
+    },
+    {
+     "ar": "القيروان",
+     "fr": "Kairouan",
+     "en": "Kairouan"
+    }
+   ],
+   "answer": 2,
+   "explanation": {
+    "ar": "يقع متحف باردو في العاصمة تونس ويضم واحدة من أكبر مجموعات الفسيفساء الرومانية في العالم.",
+    "fr": "Le musée du Bardo est à Tunis et abrite l'une des plus grandes collections de mosaïques romaines au monde.",
+    "en": "The Bardo Museum is in Tunis and holds one of the world's largest collections of Roman mosaics."
+   }
+  },
+  {
+   "q": {
+    "ar": "أي منطقة تونسية تشتهر بتمور دقلة نور؟",
+    "fr": "Quelle région tunisienne est célèbre pour les dattes Deglet Nour ?",
+    "en": "Which Tunisian region is famous for Deglet Nour dates?"
+   },
+   "options": [
+    {
+     "ar": "توزر والجريد",
+     "fr": "Tozeur et le Jérid",
+     "en": "Tozeur and the Jerid"
+    },
+    {
+     "ar": "بنزرت",
+     "fr": "Bizerte",
+     "en": "Bizerte"
+    },
+    {
+     "ar": "الكاف",
+     "fr": "Le Kef",
+     "en": "Le Kef"
+    },
+    {
+     "ar": "نابل",
+     "fr": "Nabeul",
+     "en": "Nabeul"
+    }
+   ],
+   "answer": 0,
+   "explanation": {
+    "ar": "توزر ومنطقة الجريد في الجنوب الغربي مشهورة بواحات النخيل وتمور دقلة نور.",
+    "fr": "Tozeur et le Jérid, dans le sud-ouest, sont célèbres pour leurs palmeraies et les Deglet Nour.",
+    "en": "Tozeur and the Jerid in the southwest are famous for palm groves and Deglet Nour dates."
+   }
+  },
+  {
+   "q": {
+    "ar": "في أي جهة من تونس يقع الوطن القبلي (رأس الطيب)؟",
+    "fr": "Dans quelle partie de la Tunisie se trouve le cap Bon ?",
+    "en": "In which part of Tunisia is the Cap Bon peninsula?"
+   },
+   "options": [
+    {
+     "ar": "الجنوب الغربي",
+     "fr": "Le sud-ouest",
+     "en": "The southwest"
+    },
+    {
+     "ar": "الوسط الغربي",
+     "fr": "Le centre-ouest",
+     "en": "The west-central region"
+    },
+    {
+     "ar": "الجنوب الشرقي",
+     "fr": "Le sud-est",
+     "en": "The southeast"
+    },
+    {
+     "ar": "الشمال الشرقي",
+     "fr": "Le nord-est",
+     "en": "The northeast"
+    }
+   ],
+   "answer": 3,
+   "explanation": {
+    "ar": "الوطن القبلي شبه جزيرة في الشمال الشرقي لتونس بين خليجي تونس والحمامات.",
+    "fr": "Le cap Bon est une péninsule du nord-est, entre les golfes de Tunis et d'Hammamet.",
+    "en": "Cap Bon is a peninsula in the northeast, between the gulfs of Tunis and Hammamet."
+   }
+  },
+  {
+   "q": {
+    "ar": "ما هو أطول أنهار تونس؟",
+    "fr": "Quel est le plus long fleuve de Tunisie ?",
+    "en": "What is the longest river in Tunisia?"
+   },
+   "options": [
+    {
+     "ar": "ملاق",
+     "fr": "Le Mellègue",
+     "en": "The Mellègue"
+    },
+    {
+     "ar": "مجردة",
+     "fr": "La Medjerda",
+     "en": "The Medjerda"
+    },
+    {
+     "ar": "الزرقاء",
+     "fr": "La Zarga",
+     "en": "The Zarga"
+    },
+    {
+     "ar": "الحطاب",
+     "fr": "Le Hatab",
+     "en": "The Hatab"
+    }
+   ],
+   "answer": 1,
+   "explanation": {
+    "ar": "نهر مجردة هو أطول أنهار تونس ويصب قرب قلعة الأندلس.",
+    "fr": "La Medjerda est le plus long fleuve de Tunisie et se jette près de Kalâat el-Andalous.",
+    "en": "The Medjerda is Tunisia's longest river and flows into the sea near Kalaat el-Andalous."
+   }
+  },
+  {
+   "q": {
+    "ar": "ما هي عاصمة العراق؟",
+    "fr": "Quelle est la capitale de l'Irak ?",
+    "en": "What is the capital of Iraq?"
+   },
+   "options": [
+    {
+     "ar": "بغداد",
+     "fr": "Bagdad",
+     "en": "Baghdad"
+    },
+    {
+     "ar": "البصرة",
+     "fr": "Bassorah",
+     "en": "Basra"
+    },
+    {
+     "ar": "الموصل",
+     "fr": "Mossoul",
+     "en": "Mosul"
+    },
+    {
+     "ar": "أربيل",
+     "fr": "Erbil",
+     "en": "Erbil"
+    }
+   ],
+   "answer": 0,
+   "explanation": {
+    "ar": "بغداد هي عاصمة العراق وأكبر مدنها، ويمر بها نهر دجلة.",
+    "fr": "Bagdad est la capitale de l'Irak et sa plus grande ville, traversée par le Tigre.",
+    "en": "Baghdad is Iraq's capital and largest city, crossed by the Tigris."
+   }
+  },
+  {
+   "q": {
+    "ar": "ما هي عاصمة سوريا؟",
+    "fr": "Quelle est la capitale de la Syrie ?",
+    "en": "What is the capital of Syria?"
+   },
+   "options": [
+    {
+     "ar": "حلب",
+     "fr": "Alep",
+     "en": "Aleppo"
+    },
+    {
+     "ar": "دمشق",
+     "fr": "Damas",
+     "en": "Damascus"
+    },
+    {
+     "ar": "حمص",
+     "fr": "Homs",
+     "en": "Homs"
+    },
+    {
+     "ar": "اللاذقية",
+     "fr": "Lattaquié",
+     "en": "Latakia"
+    }
+   ],
+   "answer": 1,
+   "explanation": {
+    "ar": "دمشق هي عاصمة سوريا ومن أقدم المدن المأهولة باستمرار في العالم.",
+    "fr": "Damas est la capitale de la Syrie et l'une des plus anciennes villes habitées sans interruption.",
+    "en": "Damascus is Syria's capital and one of the oldest continuously inhabited cities."
+   }
+  },
+  {
+   "q": {
+    "ar": "ما هي عاصمة دولة الإمارات العربية المتحدة؟",
+    "fr": "Quelle est la capitale des Émirats arabes unis ?",
+    "en": "What is the capital of the United Arab Emirates?"
+   },
+   "options": [
+    {
+     "ar": "دبي",
+     "fr": "Dubaï",
+     "en": "Dubai"
+    },
+    {
+     "ar": "الشارقة",
+     "fr": "Charjah",
+     "en": "Sharjah"
+    },
+    {
+     "ar": "أبو ظبي",
+     "fr": "Abou Dabi",
+     "en": "Abu Dhabi"
+    },
+    {
+     "ar": "العين",
+     "fr": "Al-Aïn",
+     "en": "Al Ain"
+    }
+   ],
+   "answer": 2,
+   "explanation": {
+    "ar": "أبو ظبي هي عاصمة الإمارات، أما دبي فهي أكبر مدنها سكانًا.",
+    "fr": "Abou Dabi est la capitale des Émirats ; Dubaï est sa ville la plus peuplée.",
+    "en": "Abu Dhabi is the UAE capital; Dubai is its most populous city."
+   }
+  },
+  {
+   "q": {
+    "ar": "ما هي عاصمة قطر؟",
+    "fr": "Quelle est la capitale du Qatar ?",
+    "en": "What is the capital of Qatar?"
+   },
+   "options": [
+    {
+     "ar": "الوكرة",
+     "fr": "Al-Wakra",
+     "en": "Al Wakrah"
+    },
+    {
+     "ar": "الريان",
+     "fr": "Al-Rayyan",
+     "en": "Al Rayyan"
+    },
+    {
+     "ar": "الخور",
+     "fr": "Al-Khor",
+     "en": "Al Khor"
+    },
+    {
+     "ar": "الدوحة",
+     "fr": "Doha",
+     "en": "Doha"
+    }
+   ],
+   "answer": 3,
+   "explanation": {
+    "ar": "الدوحة هي عاصمة قطر وأكبر مدنها وتقع على ساحل الخليج.",
+    "fr": "Doha est la capitale du Qatar et sa plus grande ville, sur le Golfe.",
+    "en": "Doha is Qatar's capital and largest city, on the Gulf coast."
+   }
+  },
+  {
+   "q": {
+    "ar": "أين وُلد المؤرخ ابن خلدون صاحب «المقدمة»؟",
+    "fr": "Où est né l'historien Ibn Khaldoun, auteur de la Muqaddima ?",
+    "en": "Where was the historian Ibn Khaldun, author of the Muqaddimah, born?"
+   },
+   "options": [
+    {
+     "ar": "فاس",
+     "fr": "Fès",
+     "en": "Fez"
+    },
+    {
+     "ar": "القاهرة",
+     "fr": "Le Caire",
+     "en": "Cairo"
+    },
+    {
+     "ar": "تونس",
+     "fr": "Tunis",
+     "en": "Tunis"
+    },
+    {
+     "ar": "غرناطة",
+     "fr": "Grenade",
+     "en": "Granada"
+    }
+   ],
+   "answer": 2,
+   "explanation": {
+    "ar": "وُلد ابن خلدون في تونس سنة 1332 لأسرة أندلسية الأصل.",
+    "fr": "Ibn Khaldoun est né à Tunis en 1332 dans une famille d'origine andalouse.",
+    "en": "Ibn Khaldun was born in Tunis in 1332 to a family of Andalusi origin."
+   }
+  },
+  {
+   "q": {
+    "ar": "من الشاعر التونسي صاحب بيت «إذا الشعب يومًا أراد الحياة»؟",
+    "fr": "Quel poète tunisien a écrit « Si le peuple veut un jour la vie » ?",
+    "en": "Which Tunisian poet wrote 'If the people one day want life'?"
+   },
+   "options": [
+    {
+     "ar": "أبو القاسم الشابي",
+     "fr": "Abou el-Kacem Chebbi",
+     "en": "Abu al-Qasim al-Shabbi"
+    },
+    {
+     "ar": "محمود المسعدي",
+     "fr": "Mahmoud Messadi",
+     "en": "Mahmoud Messadi"
+    },
+    {
+     "ar": "علي الدوعاجي",
+     "fr": "Ali Douagi",
+     "en": "Ali Douagi"
+    },
+    {
+     "ar": "الطاهر الحداد",
+     "fr": "Tahar Haddad",
+     "en": "Tahar Haddad"
+    }
+   ],
+   "answer": 0,
+   "explanation": {
+    "ar": "البيت من قصيدة «إرادة الحياة» لأبي القاسم الشابي (1909-1934).",
+    "fr": "Le vers vient du poème « La Volonté de vivre » d'Abou el-Kacem Chebbi (1909-1934).",
+    "en": "The line is from 'The Will to Live' by Abu al-Qasim al-Shabbi (1909-1934)."
+   }
+  },
+  {
+   "q": {
+    "ar": "ما هي ثاني أكبر مدينة في تونس من حيث عدد السكان؟",
+    "fr": "Quelle est la deuxième ville de Tunisie par la population ?",
+    "en": "What is Tunisia's second-largest city by population?"
+   },
+   "options": [
+    {
+     "ar": "سوسة",
+     "fr": "Sousse",
+     "en": "Sousse"
+    },
+    {
+     "ar": "أريانة",
+     "fr": "Ariana",
+     "en": "Ariana"
+    },
+    {
+     "ar": "قابس",
+     "fr": "Gabès",
+     "en": "Gabès"
+    },
+    {
+     "ar": "صفاقس",
+     "fr": "Sfax",
+     "en": "Sfax"
+    }
+   ],
+   "answer": 3,
+   "explanation": {
+    "ar": "صفاقس هي ثاني أكبر مدن تونس وهي ميناء ومركز صناعي على الساحل الشرقي.",
+    "fr": "Sfax est la deuxième ville de Tunisie, port et centre industriel de la côte est.",
+    "en": "Sfax is Tunisia's second city, a port and industrial centre on the east coast."
+   }
+  },
+  {
+   "q": {
+    "ar": "بماذا تشتهر مدينة نابل حرفيًا؟",
+    "fr": "Pour quel artisanat la ville de Nabeul est-elle célèbre ?",
+    "en": "For which craft is the town of Nabeul famous?"
+   },
+   "options": [
+    {
+     "ar": "الزجاج المنفوخ",
+     "fr": "Le verre soufflé",
+     "en": "Blown glass"
+    },
+    {
+     "ar": "الفخار والخزف",
+     "fr": "La poterie et la céramique",
+     "en": "Pottery and ceramics"
+    },
+    {
+     "ar": "النسيج الحريري",
+     "fr": "La soie tissée",
+     "en": "Woven silk"
+    },
+    {
+     "ar": "صياغة الذهب",
+     "fr": "L'orfèvrerie",
+     "en": "Goldsmithing"
+    }
+   ],
+   "answer": 1,
+   "explanation": {
+    "ar": "نابل في الوطن القبلي مشهورة منذ قرون بصناعة الفخار والخزف الملوّن.",
+    "fr": "Nabeul, au cap Bon, est célèbre depuis des siècles pour sa poterie colorée.",
+    "en": "Nabeul in Cap Bon has been famous for centuries for its coloured pottery."
+   }
+  },
+  {
+   "q": {
+    "ar": "كم عدد حروف الأبجدية العربية؟",
+    "fr": "Combien de lettres compte l'alphabet arabe ?",
+    "en": "How many letters does the Arabic alphabet have?"
+   },
+   "options": [
+    {
+     "ar": "28",
+     "fr": "28",
+     "en": "28"
+    },
+    {
+     "ar": "26",
+     "fr": "26",
+     "en": "26"
+    },
+    {
+     "ar": "32",
+     "fr": "32",
+     "en": "32"
+    },
+    {
+     "ar": "24",
+     "fr": "24",
+     "en": "24"
+    }
+   ],
+   "answer": 0,
+   "explanation": {
+    "ar": "تتكون الأبجدية العربية من 28 حرفًا.",
+    "fr": "L'alphabet arabe compte 28 lettres.",
+    "en": "The Arabic alphabet has 28 letters."
+   }
+  },
+  {
+   "q": {
+    "ar": "في أي مدينة يقع برج خليفة، أطول برج في العالم؟",
+    "fr": "Dans quelle ville se trouve Burj Khalifa, la plus haute tour du monde ?",
+    "en": "In which city is the Burj Khalifa, the world's tallest tower?"
+   },
+   "options": [
+    {
+     "ar": "أبو ظبي",
+     "fr": "Abou Dabi",
+     "en": "Abu Dhabi"
+    },
+    {
+     "ar": "دبي",
+     "fr": "Dubaï",
+     "en": "Dubai"
+    },
+    {
+     "ar": "الدوحة",
+     "fr": "Doha",
+     "en": "Doha"
+    },
+    {
+     "ar": "الرياض",
+     "fr": "Riyad",
+     "en": "Riyadh"
+    }
+   ],
+   "answer": 1,
+   "explanation": {
+    "ar": "يقع برج خليفة في دبي وافتُتح سنة 2010 بارتفاع 828 مترًا.",
+    "fr": "Burj Khalifa est à Dubaï ; inaugurée en 2010, elle mesure 828 mètres.",
+    "en": "The Burj Khalifa is in Dubai; opened in 2010, it is 828 metres tall."
+   }
+  },
+  {
+   "q": {
+    "ar": "من أي بلد عربي المطربة أم كلثوم؟",
+    "fr": "De quel pays arabe vient la chanteuse Oum Kalthoum ?",
+    "en": "Which Arab country was the singer Umm Kulthum from?"
+   },
+   "options": [
+    {
+     "ar": "لبنان",
+     "fr": "Le Liban",
+     "en": "Lebanon"
+    },
+    {
+     "ar": "سوريا",
+     "fr": "La Syrie",
+     "en": "Syria"
+    },
+    {
+     "ar": "مصر",
+     "fr": "L'Égypte",
+     "en": "Egypt"
+    },
+    {
+     "ar": "العراق",
+     "fr": "L'Irak",
+     "en": "Iraq"
+    }
+   ],
+   "answer": 2,
+   "explanation": {
+    "ar": "أم كلثوم (1898-1975) مطربة مصرية لُقّبت بكوكب الشرق.",
+    "fr": "Oum Kalthoum (1898-1975) est une chanteuse égyptienne surnommée l'Astre de l'Orient.",
+    "en": "Umm Kulthum (1898-1975) was an Egyptian singer nicknamed the Star of the East."
+   }
+  },
+  {
+   "q": {
+    "ar": "لأي فرعون بُني الهرم الأكبر بالجيزة؟",
+    "fr": "Pour quel pharaon la Grande Pyramide de Gizeh a-t-elle été construite ?",
+    "en": "For which pharaoh was the Great Pyramid of Giza built?"
+   },
+   "options": [
+    {
+     "ar": "خفرع",
+     "fr": "Khéphren",
+     "en": "Khafre"
+    },
+    {
+     "ar": "منقرع",
+     "fr": "Mykérinos",
+     "en": "Menkaure"
+    },
+    {
+     "ar": "رمسيس الثاني",
+     "fr": "Ramsès II",
+     "en": "Ramesses II"
+    },
+    {
+     "ar": "خوفو",
+     "fr": "Khéops",
+     "en": "Khufu"
+    }
+   ],
+   "answer": 3,
+   "explanation": {
+    "ar": "بُني الهرم الأكبر حوالي 2560 ق.م مقبرةً للفرعون خوفو.",
+    "fr": "La Grande Pyramide a été construite vers 2560 av. J.-C. comme tombeau de Khéops.",
+    "en": "The Great Pyramid was built around 2560 BC as Khufu's tomb."
+   }
+  },
+  {
+   "q": {
+    "ar": "أي عاصمة عربية تقع عند ملتقى النيلين الأزرق والأبيض؟",
+    "fr": "Quelle capitale arabe se trouve au confluent du Nil Bleu et du Nil Blanc ?",
+    "en": "Which Arab capital stands at the confluence of the Blue and White Nile?"
+   },
+   "options": [
+    {
+     "ar": "القاهرة",
+     "fr": "Le Caire",
+     "en": "Cairo"
+    },
+    {
+     "ar": "جوبا",
+     "fr": "Djouba",
+     "en": "Juba"
+    },
+    {
+     "ar": "الخرطوم",
+     "fr": "Khartoum",
+     "en": "Khartoum"
+    },
+    {
+     "ar": "أسوان",
+     "fr": "Assouan",
+     "en": "Aswan"
+    }
+   ],
+   "answer": 2,
+   "explanation": {
+    "ar": "الخرطوم عاصمة السودان وتقع حيث يلتقي النيل الأزرق بالنيل الأبيض.",
+    "fr": "Khartoum, capitale du Soudan, est au confluent du Nil Bleu et du Nil Blanc.",
+    "en": "Khartoum, Sudan's capital, is where the Blue and White Nile meet."
+   }
+  },
+  {
+   "q": {
+    "ar": "ما هي عاصمة اليمن؟",
+    "fr": "Quelle est la capitale du Yémen ?",
+    "en": "What is the capital of Yemen?"
+   },
+   "options": [
+    {
+     "ar": "صنعاء",
+     "fr": "Sanaa",
+     "en": "Sanaa"
+    },
+    {
+     "ar": "عدن",
+     "fr": "Aden",
+     "en": "Aden"
+    },
+    {
+     "ar": "تعز",
+     "fr": "Taez",
+     "en": "Taiz"
+    },
+    {
+     "ar": "الحديدة",
+     "fr": "Hodeïda",
+     "en": "Hudaydah"
+    }
+   ],
+   "answer": 0,
+   "explanation": {
+    "ar": "صنعاء هي عاصمة اليمن وتشتهر بمدينتها القديمة وبيوتها البرجية المزخرفة.",
+    "fr": "Sanaa est la capitale du Yémen, célèbre pour sa vieille ville aux maisons-tours décorées.",
+    "en": "Sanaa is Yemen's capital, famous for its old city of decorated tower houses."
+   }
+  },
+  {
+   "q": {
+    "ar": "ما هي عاصمة البحرين؟",
+    "fr": "Quelle est la capitale de Bahreïn ?",
+    "en": "What is the capital of Bahrain?"
+   },
+   "options": [
+    {
+     "ar": "المحرق",
+     "fr": "Mouharraq",
+     "en": "Muharraq"
+    },
+    {
+     "ar": "الرفاع",
+     "fr": "Riffa",
+     "en": "Riffa"
+    },
+    {
+     "ar": "مدينة حمد",
+     "fr": "Hamad Town",
+     "en": "Hamad Town"
+    },
+    {
+     "ar": "المنامة",
+     "fr": "Manama",
+     "en": "Manama"
+    }
+   ],
+   "answer": 3,
+   "explanation": {
+    "ar": "المنامة هي عاصمة مملكة البحرين وأكبر مدنها.",
+    "fr": "Manama est la capitale du royaume de Bahreïn et sa plus grande ville.",
+    "en": "Manama is the capital of the Kingdom of Bahrain and its largest city."
+   }
+  },
+  {
+   "q": {
+    "ar": "ما هي عاصمة سلطنة عُمان؟",
+    "fr": "Quelle est la capitale du sultanat d'Oman ?",
+    "en": "What is the capital of the Sultanate of Oman?"
+   },
+   "options": [
+    {
+     "ar": "صلالة",
+     "fr": "Salalah",
+     "en": "Salalah"
+    },
+    {
+     "ar": "مسقط",
+     "fr": "Mascate",
+     "en": "Muscat"
+    },
+    {
+     "ar": "نزوى",
+     "fr": "Nizwa",
+     "en": "Nizwa"
+    },
+    {
+     "ar": "صحار",
+     "fr": "Sohar",
+     "en": "Sohar"
+    }
+   ],
+   "answer": 1,
+   "explanation": {
+    "ar": "مسقط هي عاصمة عُمان وتقع على ساحل خليج عُمان.",
+    "fr": "Mascate est la capitale d'Oman, sur la côte du golfe d'Oman.",
+    "en": "Muscat is Oman's capital, on the coast of the Gulf of Oman."
+   }
+  },
+  {
+   "q": {
+    "ar": "أي سلسلة جبال عبرها حنبعل القرطاجي بجيشه وأفياله نحو إيطاليا؟",
+    "fr": "Quelle chaîne de montagnes Hannibal a-t-il traversée avec son armée et ses éléphants vers l'Italie ?",
+    "en": "Which mountain range did Hannibal cross with his army and elephants into Italy?"
+   },
+   "options": [
+    {
+     "ar": "الألب",
+     "fr": "Les Alpes",
+     "en": "The Alps"
+    },
+    {
+     "ar": "البرانس",
+     "fr": "Les Pyrénées",
+     "en": "The Pyrenees"
+    },
+    {
+     "ar": "الأطلس",
+     "fr": "L'Atlas",
+     "en": "The Atlas"
+    },
+    {
+     "ar": "الأبينين",
+     "fr": "Les Apennins",
+     "en": "The Apennines"
+    }
+   ],
+   "answer": 0,
+   "explanation": {
+    "ar": "عبر حنبعل جبال الألب سنة 218 ق.م في بداية الحرب البونية الثانية.",
+    "fr": "Hannibal a franchi les Alpes en 218 av. J.-C., au début de la deuxième guerre punique.",
+    "en": "Hannibal crossed the Alps in 218 BC at the start of the Second Punic War."
+   }
+  },
+  {
+   "q": {
+    "ar": "من هزم حنبعل في معركة زاما سنة 202 ق.م؟",
+    "fr": "Qui a vaincu Hannibal à la bataille de Zama en 202 av. J.-C. ?",
+    "en": "Who defeated Hannibal at the Battle of Zama in 202 BC?"
+   },
+   "options": [
+    {
+     "ar": "يوليوس قيصر",
+     "fr": "Jules César",
+     "en": "Julius Caesar"
+    },
+    {
+     "ar": "سكيبيو الأفريقي",
+     "fr": "Scipion l'Africain",
+     "en": "Scipio Africanus"
+    },
+    {
+     "ar": "بومبيوس",
+     "fr": "Pompée",
+     "en": "Pompey"
+    },
+    {
+     "ar": "ماركوس أنطونيوس",
+     "fr": "Marc Antoine",
+     "en": "Mark Antony"
+    }
+   ],
+   "answer": 1,
+   "explanation": {
+    "ar": "انتصر القائد الروماني سكيبيو الأفريقي في زاما فانتهت الحرب البونية الثانية.",
+    "fr": "Le général romain Scipion l'Africain a gagné à Zama, terminant la deuxième guerre punique.",
+    "en": "The Roman general Scipio Africanus won at Zama, ending the Second Punic War."
+   }
+  },
+  {
+   "q": {
+    "ar": "في أي سنة وُقّعت معاهدة باردو التي أقامت الحماية الفرنسية على تونس؟",
+    "fr": "En quelle année le traité du Bardo a-t-il établi le protectorat français sur la Tunisie ?",
+    "en": "In which year was the Treaty of Bardo, establishing the French protectorate over Tunisia, signed?"
+   },
+   "options": [
+    {
+     "ar": "1830",
+     "fr": "1830",
+     "en": "1830"
+    },
+    {
+     "ar": "1901",
+     "fr": "1901",
+     "en": "1901"
+    },
+    {
+     "ar": "1881",
+     "fr": "1881",
+     "en": "1881"
+    },
+    {
+     "ar": "1912",
+     "fr": "1912",
+     "en": "1912"
+    }
+   ],
+   "answer": 2,
+   "explanation": {
+    "ar": "وُقّعت معاهدة باردو في 12 ماي 1881.",
+    "fr": "Le traité du Bardo a été signé le 12 mai 1881.",
+    "en": "The Treaty of Bardo was signed on 12 May 1881."
+   }
+  },
+  {
+   "q": {
+    "ar": "من أسّس الاتحاد العام التونسي للشغل سنة 1946؟",
+    "fr": "Qui a fondé l'Union générale tunisienne du travail (UGTT) en 1946 ?",
+    "en": "Who founded the Tunisian General Labour Union (UGTT) in 1946?"
+   },
+   "options": [
+    {
+     "ar": "الحبيب عاشور",
+     "fr": "Habib Achour",
+     "en": "Habib Achour"
+    },
+    {
+     "ar": "أحمد بن صالح",
+     "fr": "Ahmed Ben Salah",
+     "en": "Ahmed Ben Salah"
+    },
+    {
+     "ar": "محمد علي الحامي",
+     "fr": "Mohamed Ali El Hammi",
+     "en": "Mohamed Ali El Hammi"
+    },
+    {
+     "ar": "فرحات حشاد",
+     "fr": "Farhat Hached",
+     "en": "Farhat Hached"
+    }
+   ],
+   "answer": 3,
+   "explanation": {
+    "ar": "أسّس فرحات حشاد الاتحاد العام التونسي للشغل سنة 1946 واغتيل سنة 1952.",
+    "fr": "Farhat Hached a fondé l'UGTT en 1946 ; il a été assassiné en 1952.",
+    "en": "Farhat Hached founded the UGTT in 1946 and was assassinated in 1952."
+   }
+  },
+  {
+   "q": {
+    "ar": "بماذا تشتهر قرية مطماطة في الجنوب التونسي؟",
+    "fr": "Pour quoi le village de Matmata, dans le sud tunisien, est-il célèbre ?",
+    "en": "What is the village of Matmata in southern Tunisia famous for?"
+   },
+   "options": [
+    {
+     "ar": "مدرّجها الروماني",
+     "fr": "Son amphithéâtre romain",
+     "en": "Its Roman amphitheatre"
+    },
+    {
+     "ar": "مينائها القديم",
+     "fr": "Son ancien port",
+     "en": "Its ancient port"
+    },
+    {
+     "ar": "بيوتها المحفورة تحت الأرض",
+     "fr": "Ses maisons creusées sous terre",
+     "en": "Its underground houses"
+    },
+    {
+     "ar": "شلالاتها",
+     "fr": "Ses cascades",
+     "en": "Its waterfalls"
+    }
+   ],
+   "answer": 2,
+   "explanation": {
+    "ar": "بيوت مطماطة التقليدية محفورة في الأرض حول فناء مركزي للاحتماء من الحر.",
+    "fr": "Les maisons traditionnelles de Matmata sont creusées dans le sol autour d'une cour, contre la chaleur.",
+    "en": "Matmata's traditional houses are dug into the ground around a courtyard, against the heat."
+   }
+  },
+  {
+   "q": {
+    "ar": "بماذا تشتهر بحيرة إشكل قرب بنزرت؟",
+    "fr": "Pour quoi le lac Ichkeul, près de Bizerte, est-il célèbre ?",
+    "en": "What is Lake Ichkeul near Bizerte famous for?"
+   },
+   "options": [
+    {
+     "ar": "الطيور المهاجرة",
+     "fr": "Les oiseaux migrateurs",
+     "en": "Migratory birds"
+    },
+    {
+     "ar": "الملح",
+     "fr": "Le sel",
+     "en": "Salt"
+    },
+    {
+     "ar": "المرجان",
+     "fr": "Le corail",
+     "en": "Coral"
+    },
+    {
+     "ar": "اللؤلؤ",
+     "fr": "Les perles",
+     "en": "Pearls"
+    }
+   ],
+   "answer": 0,
+   "explanation": {
+    "ar": "إشكل محمية وطنية وموقع تراث عالمي تستقبل أعدادًا كبيرة من الطيور المهاجرة شتاءً.",
+    "fr": "Ichkeul est un parc national et site du patrimoine mondial qui accueille de nombreux oiseaux migrateurs en hiver.",
+    "en": "Ichkeul is a national park and World Heritage site hosting many migratory birds in winter."
+   }
+  },
+  {
+   "q": {
+    "ar": "بين أي بحرين تصل قناة السويس؟",
+    "fr": "Quels deux mers le canal de Suez relie-t-il ?",
+    "en": "Which two seas does the Suez Canal connect?"
+   },
+   "options": [
+    {
+     "ar": "الأحمر والعربي",
+     "fr": "La mer Rouge et la mer d'Arabie",
+     "en": "The Red Sea and the Arabian Sea"
+    },
+    {
+     "ar": "المتوسط والأسود",
+     "fr": "La Méditerranée et la mer Noire",
+     "en": "The Mediterranean and the Black Sea"
+    },
+    {
+     "ar": "الأطلسي والمتوسط",
+     "fr": "L'Atlantique et la Méditerranée",
+     "en": "The Atlantic and the Mediterranean"
+    },
+    {
+     "ar": "المتوسط والأحمر",
+     "fr": "La Méditerranée et la mer Rouge",
+     "en": "The Mediterranean and the Red Sea"
+    }
+   ],
+   "answer": 3,
+   "explanation": {
+    "ar": "افتُتحت قناة السويس سنة 1869 وتصل البحر الأبيض المتوسط بالبحر الأحمر.",
+    "fr": "Ouvert en 1869, le canal de Suez relie la Méditerranée à la mer Rouge.",
+    "en": "Opened in 1869, the Suez Canal links the Mediterranean to the Red Sea."
+   }
+  },
+  {
+   "q": {
+    "ar": "في أي سنة نال نجيب محفوظ جائزة نوبل في الأدب؟",
+    "fr": "En quelle année Naguib Mahfouz a-t-il reçu le prix Nobel de littérature ?",
+    "en": "In which year did Naguib Mahfouz win the Nobel Prize in Literature?"
+   },
+   "options": [
+    {
+     "ar": "1978",
+     "fr": "1978",
+     "en": "1978"
+    },
+    {
+     "ar": "1988",
+     "fr": "1988",
+     "en": "1988"
+    },
+    {
+     "ar": "1998",
+     "fr": "1998",
+     "en": "1998"
+    },
+    {
+     "ar": "1968",
+     "fr": "1968",
+     "en": "1968"
+    }
+   ],
+   "answer": 1,
+   "explanation": {
+    "ar": "نال الروائي المصري نجيب محفوظ نوبل الأدب سنة 1988.",
+    "fr": "Le romancier égyptien Naguib Mahfouz a reçu le Nobel de littérature en 1988.",
+    "en": "Egyptian novelist Naguib Mahfouz won the Nobel Prize in Literature in 1988."
+   }
+  },
+  {
+   "q": {
+    "ar": "من مؤلف كتاب «النبي» الصادر سنة 1923؟",
+    "fr": "Qui est l'auteur du livre « Le Prophète », paru en 1923 ?",
+    "en": "Who wrote the book 'The Prophet', published in 1923?"
+   },
+   "options": [
+    {
+     "ar": "جبران خليل جبران",
+     "fr": "Khalil Gibran",
+     "en": "Kahlil Gibran"
+    },
+    {
+     "ar": "ميخائيل نعيمة",
+     "fr": "Mikhaïl Naïmé",
+     "en": "Mikhail Naimy"
+    },
+    {
+     "ar": "طه حسين",
+     "fr": "Taha Hussein",
+     "en": "Taha Hussein"
+    },
+    {
+     "ar": "توفيق الحكيم",
+     "fr": "Tawfiq al-Hakim",
+     "en": "Tawfiq al-Hakim"
+    }
+   ],
+   "answer": 0,
+   "explanation": {
+    "ar": "«النبي» للكاتب اللبناني جبران خليل جبران وصدر بالإنجليزية سنة 1923.",
+    "fr": "« Le Prophète » est de l'écrivain libanais Khalil Gibran, paru en anglais en 1923.",
+    "en": "'The Prophet' is by Lebanese writer Kahlil Gibran, published in English in 1923."
+   }
+  },
+  {
+   "q": {
+    "ar": "من العالم الذي يُعدّ مؤسس علم الجبر وصاحب كتاب «الجبر والمقابلة»؟",
+    "fr": "Quel savant est considéré comme le fondateur de l'algèbre, auteur du « Livre de l'algèbre » ?",
+    "en": "Which scholar is regarded as the founder of algebra and wrote 'The Compendious Book on Calculation by Completion and Balancing'?"
+   },
+   "options": [
+    {
+     "ar": "ابن الهيثم",
+     "fr": "Ibn al-Haytham",
+     "en": "Ibn al-Haytham"
+    },
+    {
+     "ar": "الخوارزمي",
+     "fr": "Al-Khwarizmi",
+     "en": "Al-Khwarizmi"
+    },
+    {
+     "ar": "الرازي",
+     "fr": "Al-Razi",
+     "en": "Al-Razi"
+    },
+    {
+     "ar": "البيروني",
+     "fr": "Al-Biruni",
+     "en": "Al-Biruni"
+    }
+   ],
+   "answer": 1,
+   "explanation": {
+    "ar": "محمد بن موسى الخوارزمي وضع أسس الجبر، ومن اسمه جاءت كلمة «خوارزمية».",
+    "fr": "Muhammad ibn Musa al-Khwarizmi a fondé l'algèbre ; « algorithme » vient de son nom.",
+    "en": "Muhammad ibn Musa al-Khwarizmi founded algebra; 'algorithm' comes from his name."
+   }
+  },
+  {
+   "q": {
+    "ar": "في أي معركة انتصر صلاح الدين الأيوبي على الصليبيين سنة 1187؟",
+    "fr": "À quelle bataille Saladin a-t-il vaincu les croisés en 1187 ?",
+    "en": "At which battle did Saladin defeat the Crusaders in 1187?"
+   },
+   "options": [
+    {
+     "ar": "عين جالوت",
+     "fr": "Aïn Djalout",
+     "en": "Ain Jalut"
+    },
+    {
+     "ar": "اليرموك",
+     "fr": "Yarmouk",
+     "en": "Yarmouk"
+    },
+    {
+     "ar": "حطين",
+     "fr": "Hattin",
+     "en": "Hattin"
+    },
+    {
+     "ar": "القادسية",
+     "fr": "Qadisiyya",
+     "en": "Qadisiyyah"
+    }
+   ],
+   "answer": 2,
+   "explanation": {
+    "ar": "انتصر صلاح الدين في حطين سنة 1187 ثم استعاد القدس في السنة نفسها.",
+    "fr": "Saladin a gagné à Hattin en 1187, puis repris Jérusalem la même année.",
+    "en": "Saladin won at Hattin in 1187 and retook Jerusalem the same year."
+   }
+  },
+  {
+   "q": {
+    "ar": "في أي مدينة أندلسية يقع قصر الحمراء؟",
+    "fr": "Dans quelle ville andalouse se trouve le palais de l'Alhambra ?",
+    "en": "In which Andalusian city is the Alhambra palace?"
+   },
+   "options": [
+    {
+     "ar": "قرطبة",
+     "fr": "Cordoue",
+     "en": "Córdoba"
+    },
+    {
+     "ar": "إشبيلية",
+     "fr": "Séville",
+     "en": "Seville"
+    },
+    {
+     "ar": "مالقة",
+     "fr": "Malaga",
+     "en": "Málaga"
+    },
+    {
+     "ar": "غرناطة",
+     "fr": "Grenade",
+     "en": "Granada"
+    }
+   ],
+   "answer": 3,
+   "explanation": {
+    "ar": "الحمراء قصر وحصن بني نصر في غرناطة، آخر عواصم المسلمين في الأندلس.",
+    "fr": "L'Alhambra est le palais-forteresse nasride de Grenade, dernière capitale musulmane d'al-Andalus.",
+    "en": "The Alhambra is the Nasrid palace-fortress in Granada, the last Muslim capital in al-Andalus."
+   }
+  },
+  {
+   "q": {
+    "ar": "من أسّست جامعة القرويين بفاس سنة 859؟",
+    "fr": "Qui a fondé l'université al-Qarawiyyin à Fès en 859 ?",
+    "en": "Who founded the University of al-Qarawiyyin in Fez in 859?"
+   },
+   "options": [
+    {
+     "ar": "زينب النفزاوية",
+     "fr": "Zaynab an-Nafzawiyya",
+     "en": "Zaynab an-Nafzawiyya"
+    },
+    {
+     "ar": "فاطمة المرنيسية",
+     "fr": "Fatima Mernissi",
+     "en": "Fatima Mernissi"
+    },
+    {
+     "ar": "فاطمة الفهرية",
+     "fr": "Fatima al-Fihriya",
+     "en": "Fatima al-Fihri"
+    },
+    {
+     "ar": "خديجة بنت خويلد",
+     "fr": "Khadija bint Khuwaylid",
+     "en": "Khadija bint Khuwaylid"
+    }
+   ],
+   "answer": 2,
+   "explanation": {
+    "ar": "أسّست فاطمة الفهرية القرويين بفاس سنة 859، وتُعدّ أقدم جامعة قائمة في العالم.",
+    "fr": "Fatima al-Fihriya a fondé al-Qarawiyyin à Fès en 859, plus ancienne université en activité.",
+    "en": "Fatima al-Fihri founded al-Qarawiyyin in Fez in 859, the oldest existing university."
+   }
+  },
+  {
+   "q": {
+    "ar": "في أي بلد يقع جبل توبقال، أعلى قمة في شمال أفريقيا؟",
+    "fr": "Dans quel pays se trouve le djebel Toubkal, plus haut sommet d'Afrique du Nord ?",
+    "en": "In which country is Mount Toubkal, North Africa's highest peak?"
+   },
+   "options": [
+    {
+     "ar": "المغرب",
+     "fr": "Le Maroc",
+     "en": "Morocco"
+    },
+    {
+     "ar": "الجزائر",
+     "fr": "L'Algérie",
+     "en": "Algeria"
+    },
+    {
+     "ar": "تونس",
+     "fr": "La Tunisie",
+     "en": "Tunisia"
+    },
+    {
+     "ar": "ليبيا",
+     "fr": "La Libye",
+     "en": "Libya"
+    }
+   ],
+   "answer": 0,
+   "explanation": {
+    "ar": "يقع توبقال (4167 مترًا) في الأطلس الكبير بالمغرب.",
+    "fr": "Le Toubkal (4 167 m) est dans le Haut Atlas marocain.",
+    "en": "Toubkal (4,167 m) is in Morocco's High Atlas."
+   }
+  },
+  {
+   "q": {
+    "ar": "جزيرة سقطرى المشهورة بأشجار دم الأخوين تابعة لأي بلد؟",
+    "fr": "L'île de Socotra, célèbre pour ses dragoniers, appartient à quel pays ?",
+    "en": "The island of Socotra, famous for its dragon blood trees, belongs to which country?"
+   },
+   "options": [
+    {
+     "ar": "عُمان",
+     "fr": "Oman",
+     "en": "Oman"
+    },
+    {
+     "ar": "الصومال",
+     "fr": "La Somalie",
+     "en": "Somalia"
+    },
+    {
+     "ar": "جيبوتي",
+     "fr": "Djibouti",
+     "en": "Djibouti"
+    },
+    {
+     "ar": "اليمن",
+     "fr": "Le Yémen",
+     "en": "Yemen"
+    }
+   ],
+   "answer": 3,
+   "explanation": {
+    "ar": "سقطرى جزيرة يمنية في المحيط الهندي تشتهر بنباتات لا توجد في مكان آخر.",
+    "fr": "Socotra est une île yéménite de l'océan Indien, riche en plantes uniques au monde.",
+    "en": "Socotra is a Yemeni island in the Indian Ocean, rich in plants found nowhere else."
+   }
+  },
+  {
+   "q": {
+    "ar": "ما اسم أكبر صحراء رملية متصلة في العالم، في جنوب شبه الجزيرة العربية؟",
+    "fr": "Comment s'appelle le plus grand désert de sable continu du monde, dans le sud de la péninsule arabique ?",
+    "en": "What is the world's largest continuous sand desert, in the southern Arabian Peninsula, called?"
+   },
+   "options": [
+    {
+     "ar": "النفود",
+     "fr": "Le Nafud",
+     "en": "The Nafud"
+    },
+    {
+     "ar": "الربع الخالي",
+     "fr": "Le Rub al-Khali",
+     "en": "The Rub' al Khali (Empty Quarter)"
+    },
+    {
+     "ar": "الدهناء",
+     "fr": "Le Dahna",
+     "en": "The Dahna"
+    },
+    {
+     "ar": "صحراء الشام",
+     "fr": "Le désert de Syrie",
+     "en": "The Syrian Desert"
+    }
+   ],
+   "answer": 1,
+   "explanation": {
+    "ar": "الربع الخالي يغطي مساحة شاسعة من السعودية وعُمان واليمن والإمارات.",
+    "fr": "Le Rub al-Khali couvre une vaste partie de l'Arabie saoudite, d'Oman, du Yémen et des Émirats.",
+    "en": "The Rub' al Khali covers a vast area of Saudi Arabia, Oman, Yemen and the UAE."
+   }
+  },
+  {
+   "q": {
+    "ar": "ما الاسم القديم لمدينة دقة الأثرية التونسية؟",
+    "fr": "Quel était le nom antique de Dougga, site archéologique tunisien ?",
+    "en": "What was the ancient name of Dougga, the Tunisian archaeological site?"
+   },
+   "options": [
+    {
+     "ar": "ثوغا",
+     "fr": "Thugga",
+     "en": "Thugga"
+    },
+    {
+     "ar": "ثيسدروس",
+     "fr": "Thysdrus",
+     "en": "Thysdrus"
+    },
+    {
+     "ar": "حضرموت",
+     "fr": "Hadrumète",
+     "en": "Hadrumetum"
+    },
+    {
+     "ar": "أوتيكا",
+     "fr": "Utique",
+     "en": "Utica"
+    }
+   ],
+   "answer": 0,
+   "explanation": {
+    "ar": "دقة هي ثوغا القديمة، مدينة نوميدية ثم رومانية مدرجة في التراث العالمي.",
+    "fr": "Dougga est l'antique Thugga, ville numide puis romaine classée au patrimoine mondial.",
+    "en": "Dougga is ancient Thugga, a Numidian then Roman town listed as World Heritage."
+   }
+  },
+  {
+   "q": {
+    "ar": "المدينة البونية كركوان تقع في أي جهة من تونس؟",
+    "fr": "La cité punique de Kerkouane se trouve dans quelle région de Tunisie ?",
+    "en": "The Punic town of Kerkouane is in which part of Tunisia?"
+   },
+   "options": [
+    {
+     "ar": "جزيرة جربة",
+     "fr": "L'île de Djerba",
+     "en": "Djerba island"
+    },
+    {
+     "ar": "الوطن القبلي",
+     "fr": "Le cap Bon",
+     "en": "Cap Bon"
+    },
+    {
+     "ar": "الجنوب الغربي",
+     "fr": "Le sud-ouest",
+     "en": "The southwest"
+    },
+    {
+     "ar": "الشمال الغربي",
+     "fr": "Le nord-ouest",
+     "en": "The northwest"
+    }
+   ],
+   "answer": 1,
+   "explanation": {
+    "ar": "كركوان مدينة بونية في الوطن القبلي لم يُعاد بناؤها في العهد الروماني.",
+    "fr": "Kerkouane est une cité punique du cap Bon, non reconstruite à l'époque romaine.",
+    "en": "Kerkouane is a Punic town in Cap Bon that was not rebuilt in Roman times."
+   }
+  },
+  {
+   "q": {
+    "ar": "بماذا تشتهر آثار بولا ريجيا قرب جندوبة؟",
+    "fr": "Pour quoi les ruines de Bulla Regia, près de Jendouba, sont-elles célèbres ?",
+    "en": "What are the ruins of Bulla Regia near Jendouba famous for?"
+   },
+   "options": [
+    {
+     "ar": "مدرّجها الضخم",
+     "fr": "Son immense amphithéâtre",
+     "en": "Its huge amphitheatre"
+    },
+    {
+     "ar": "أهراماتها",
+     "fr": "Ses pyramides",
+     "en": "Its pyramids"
+    },
+    {
+     "ar": "فيلاتها الرومانية تحت الأرض",
+     "fr": "Ses villas romaines souterraines",
+     "en": "Its underground Roman villas"
+    },
+    {
+     "ar": "مينائها البوني",
+     "fr": "Son port punique",
+     "en": "Its Punic harbour"
+    }
+   ],
+   "answer": 2,
+   "explanation": {
+    "ar": "في بولا ريجيا بُنيت طوابق سكنية تحت الأرض للاحتماء من حرارة الصيف.",
+    "fr": "À Bulla Regia, des étages d'habitation souterrains protégeaient de la chaleur estivale.",
+    "en": "At Bulla Regia, underground living quarters gave shelter from summer heat."
+   }
+  },
+  {
+   "q": {
+    "ar": "رأس بن سكّة قرب بنزرت هو أقصى نقطة في أي اتجاه من القارة الأفريقية البرية؟",
+    "fr": "Le cap Angela (Ras ben Sakka), près de Bizerte, est le point le plus extrême de l'Afrique continentale vers quelle direction ?",
+    "en": "Cape Angela (Ras ben Sakka) near Bizerte is the extreme point of mainland Africa in which direction?"
+   },
+   "options": [
+    {
+     "ar": "الجنوب",
+     "fr": "Le sud",
+     "en": "South"
+    },
+    {
+     "ar": "الشرق",
+     "fr": "L'est",
+     "en": "East"
+    },
+    {
+     "ar": "الغرب",
+     "fr": "L'ouest",
+     "en": "West"
+    },
+    {
+     "ar": "الشمال",
+     "fr": "Le nord",
+     "en": "North"
+    }
+   ],
+   "answer": 3,
+   "explanation": {
+    "ar": "رأس بن سكّة هو أقصى نقطة شمالية في أفريقيا البرية.",
+    "fr": "Ras ben Sakka est le point le plus septentrional de l'Afrique continentale.",
+    "en": "Ras ben Sakka is the northernmost point of mainland Africa."
+   }
+  },
+  {
+   "q": {
+    "ar": "كم عدد ولايات تونس؟",
+    "fr": "Combien de gouvernorats compte la Tunisie ?",
+    "en": "How many governorates does Tunisia have?"
+   },
+   "options": [
+    {
+     "ar": "23",
+     "fr": "23",
+     "en": "23"
+    },
+    {
+     "ar": "26",
+     "fr": "26",
+     "en": "26"
+    },
+    {
+     "ar": "24",
+     "fr": "24",
+     "en": "24"
+    },
+    {
+     "ar": "18",
+     "fr": "18",
+     "en": "18"
+    }
+   ],
+   "answer": 2,
+   "explanation": {
+    "ar": "تنقسم تونس إداريًا إلى 24 ولاية.",
+    "fr": "La Tunisie est divisée en 24 gouvernorats.",
+    "en": "Tunisia is divided into 24 governorates."
+   }
+  },
+  {
+   "q": {
+    "ar": "في أي سنة ألغى أحمد باي الرقّ في تونس؟",
+    "fr": "En quelle année Ahmed Bey a-t-il aboli l'esclavage en Tunisie ?",
+    "en": "In which year did Ahmed Bey abolish slavery in Tunisia?"
+   },
+   "options": [
+    {
+     "ar": "1846",
+     "fr": "1846",
+     "en": "1846"
+    },
+    {
+     "ar": "1830",
+     "fr": "1830",
+     "en": "1830"
+    },
+    {
+     "ar": "1861",
+     "fr": "1861",
+     "en": "1861"
+    },
+    {
+     "ar": "1881",
+     "fr": "1881",
+     "en": "1881"
+    }
+   ],
+   "answer": 0,
+   "explanation": {
+    "ar": "أصدر أحمد باي مرسوم إلغاء الرقّ سنة 1846، قبل دول كثيرة.",
+    "fr": "Ahmed Bey a aboli l'esclavage en 1846, avant beaucoup de pays.",
+    "en": "Ahmed Bey abolished slavery in 1846, before many countries."
+   }
+  },
+  {
+   "q": {
+    "ar": "من مؤلف كتاب «امرأتنا في الشريعة والمجتمع» الصادر سنة 1930؟",
+    "fr": "Qui est l'auteur de « Notre femme dans la charia et la société », paru en 1930 ?",
+    "en": "Who wrote 'Our Woman in the Sharia and Society', published in 1930?"
+   },
+   "options": [
+    {
+     "ar": "عبد العزيز الثعالبي",
+     "fr": "Abdelaziz Thâalbi",
+     "en": "Abdelaziz Thaalbi"
+    },
+    {
+     "ar": "خير الدين باشا",
+     "fr": "Khayr ad-Din Pacha",
+     "en": "Khayr al-Din Pasha"
+    },
+    {
+     "ar": "حسن حسني عبد الوهاب",
+     "fr": "Hassen Hosni Abdelwahab",
+     "en": "Hassen Hosni Abdelwahab"
+    },
+    {
+     "ar": "الطاهر الحداد",
+     "fr": "Tahar Haddad",
+     "en": "Tahar Haddad"
+    }
+   ],
+   "answer": 3,
+   "explanation": {
+    "ar": "دعا الطاهر الحداد في كتابه سنة 1930 إلى تحرير المرأة التونسية وتعليمها.",
+    "fr": "Tahar Haddad a plaidé en 1930 pour l'émancipation et l'instruction des Tunisiennes.",
+    "en": "Tahar Haddad argued in 1930 for Tunisian women's emancipation and education."
+   }
+  },
+  {
+   "q": {
+    "ar": "من مؤلف الرواية التونسية الشهيرة «السدّ»؟",
+    "fr": "Qui est l'auteur du célèbre roman tunisien « Le Barrage » (As-Sudd) ?",
+    "en": "Who wrote the famous Tunisian novel 'The Dam' (As-Sudd)?"
+   },
+   "options": [
+    {
+     "ar": "البشير خريّف",
+     "fr": "Béchir Khraïef",
+     "en": "Bechir Khraief"
+    },
+    {
+     "ar": "محمود المسعدي",
+     "fr": "Mahmoud Messadi",
+     "en": "Mahmoud Messadi"
+    },
+    {
+     "ar": "علي الدوعاجي",
+     "fr": "Ali Douagi",
+     "en": "Ali Douagi"
+    },
+    {
+     "ar": "مصطفى الفارسي",
+     "fr": "Mustapha Fersi",
+     "en": "Mustapha Fersi"
+    }
+   ],
+   "answer": 1,
+   "explanation": {
+    "ar": "«السدّ» لمحمود المسعدي كُتبت في نهاية الثلاثينيات وتُعدّ من كلاسيكيات الأدب التونسي.",
+    "fr": "« Le Barrage » de Mahmoud Messadi, écrit à la fin des années 1930, est un classique tunisien.",
+    "en": "'The Dam' by Mahmoud Messadi, written in the late 1930s, is a Tunisian classic."
+   }
+  },
+  {
+   "q": {
+    "ar": "في عهد أي دولة بُني رباط سوسة سنة 821؟",
+    "fr": "Sous quelle dynastie le ribat de Sousse a-t-il été construit en 821 ?",
+    "en": "Under which dynasty was the ribat of Sousse built in 821?"
+   },
+   "options": [
+    {
+     "ar": "الأغالبة",
+     "fr": "Les Aghlabides",
+     "en": "The Aghlabids"
+    },
+    {
+     "ar": "الفاطميون",
+     "fr": "Les Fatimides",
+     "en": "The Fatimids"
+    },
+    {
+     "ar": "الحفصيون",
+     "fr": "Les Hafsides",
+     "en": "The Hafsids"
+    },
+    {
+     "ar": "المرابطون",
+     "fr": "Les Almoravides",
+     "en": "The Almoravids"
+    }
+   ],
+   "answer": 0,
+   "explanation": {
+    "ar": "بنى الأغالبة رباط سوسة سنة 821 حصنًا ساحليًا ومركزًا دينيًا.",
+    "fr": "Les Aghlabides ont bâti le ribat de Sousse en 821, forteresse côtière et centre religieux.",
+    "en": "The Aghlabids built the Sousse ribat in 821 as a coastal fortress and religious centre."
+   }
+  },
+  {
+   "q": {
+    "ar": "القناة الرومانية القادمة من زغوان كانت تزوّد أي مدينة بالماء؟",
+    "fr": "L'aqueduc romain venant de Zaghouan alimentait quelle ville en eau ?",
+    "en": "The Roman aqueduct from Zaghouan supplied water to which city?"
+   },
+   "options": [
+    {
+     "ar": "حضرموت (سوسة)",
+     "fr": "Hadrumète (Sousse)",
+     "en": "Hadrumetum (Sousse)"
+    },
+    {
+     "ar": "قرطاج",
+     "fr": "Carthage",
+     "en": "Carthage"
+    },
+    {
+     "ar": "أوتيكا",
+     "fr": "Utique",
+     "en": "Utica"
+    },
+    {
+     "ar": "ثوغا (دقة)",
+     "fr": "Thugga (Dougga)",
+     "en": "Thugga (Dougga)"
+    }
+   ],
+   "answer": 1,
+   "explanation": {
+    "ar": "حملت قناة زغوان الماء إلى قرطاج منذ عهد الإمبراطور هادريان في القرن الثاني.",
+    "fr": "L'aqueduc de Zaghouan amenait l'eau à Carthage dès le règne d'Hadrien, au IIe siècle.",
+    "en": "The Zaghouan aqueduct brought water to Carthage from Hadrian's reign in the 2nd century."
+   }
+  },
+  {
+   "q": {
+    "ar": "من الخليفة العباسي الذي أسّس بغداد سنة 762؟",
+    "fr": "Quel calife abbasside a fondé Bagdad en 762 ?",
+    "en": "Which Abbasid caliph founded Baghdad in 762?"
+   },
+   "options": [
+    {
+     "ar": "هارون الرشيد",
+     "fr": "Haroun al-Rachid",
+     "en": "Harun al-Rashid"
+    },
+    {
+     "ar": "المأمون",
+     "fr": "Al-Mamoun",
+     "en": "Al-Ma'mun"
+    },
+    {
+     "ar": "أبو جعفر المنصور",
+     "fr": "Abou Jaafar al-Mansour",
+     "en": "Abu Ja'far al-Mansur"
+    },
+    {
+     "ar": "المعتصم",
+     "fr": "Al-Moutassim",
+     "en": "Al-Mu'tasim"
+    }
+   ],
+   "answer": 2,
+   "explanation": {
+    "ar": "أسّس المنصور بغداد مدينةً دائرية سنة 762 وسمّاها مدينة السلام.",
+    "fr": "Al-Mansour a fondé Bagdad en 762 comme ville ronde, la Cité de la Paix.",
+    "en": "Al-Mansur founded Baghdad in 762 as a round city, the City of Peace."
+   }
+  },
+  {
+   "q": {
+    "ar": "من القائد الذي أسّس القاهرة سنة 969 للفاطميين؟",
+    "fr": "Quel général a fondé Le Caire en 969 pour les Fatimides ?",
+    "en": "Which general founded Cairo in 969 for the Fatimids?"
+   },
+   "options": [
+    {
+     "ar": "عمرو بن العاص",
+     "fr": "Amr ibn al-As",
+     "en": "Amr ibn al-As"
+    },
+    {
+     "ar": "صلاح الدين",
+     "fr": "Saladin",
+     "en": "Saladin"
+    },
+    {
+     "ar": "قطز",
+     "fr": "Qoutouz",
+     "en": "Qutuz"
+    },
+    {
+     "ar": "جوهر الصقلي",
+     "fr": "Jawhar as-Siqilli",
+     "en": "Jawhar al-Siqilli"
+    }
+   ],
+   "answer": 3,
+   "explanation": {
+    "ar": "أسّس جوهر الصقلي القاهرة سنة 969 عاصمةً للخلافة الفاطمية.",
+    "fr": "Jawhar as-Siqilli a fondé Le Caire en 969 comme capitale du califat fatimide.",
+    "en": "Jawhar al-Siqilli founded Cairo in 969 as capital of the Fatimid caliphate."
+   }
+  },
+  {
+   "q": {
+    "ar": "أي دولة أسّست الجامع الأزهر في القاهرة في القرن العاشر؟",
+    "fr": "Quelle dynastie a fondé la mosquée al-Azhar au Caire au Xe siècle ?",
+    "en": "Which dynasty founded al-Azhar Mosque in Cairo in the 10th century?"
+   },
+   "options": [
+    {
+     "ar": "الأيوبيون",
+     "fr": "Les Ayyoubides",
+     "en": "The Ayyubids"
+    },
+    {
+     "ar": "المماليك",
+     "fr": "Les Mamelouks",
+     "en": "The Mamluks"
+    },
+    {
+     "ar": "الفاطميون",
+     "fr": "Les Fatimides",
+     "en": "The Fatimids"
+    },
+    {
+     "ar": "العثمانيون",
+     "fr": "Les Ottomans",
+     "en": "The Ottomans"
+    }
+   ],
+   "answer": 2,
+   "explanation": {
+    "ar": "أسّس الفاطميون الأزهر سنة 970-972، وصار من أعرق مؤسسات التعليم الإسلامي.",
+    "fr": "Les Fatimides ont fondé al-Azhar en 970-972, devenu un haut lieu de l'enseignement islamique.",
+    "en": "The Fatimids founded al-Azhar in 970-972; it became a leading centre of Islamic learning."
+   }
+  },
+  {
+   "q": {
+    "ar": "من فكّ رموز الهيروغليفية مستعينًا بحجر رشيد سنة 1822؟",
+    "fr": "Qui a déchiffré les hiéroglyphes à l'aide de la pierre de Rosette en 1822 ?",
+    "en": "Who deciphered hieroglyphs with the help of the Rosetta Stone in 1822?"
+   },
+   "options": [
+    {
+     "ar": "جان فرانسوا شامبليون",
+     "fr": "Jean-François Champollion",
+     "en": "Jean-François Champollion"
+    },
+    {
+     "ar": "هاوارد كارتر",
+     "fr": "Howard Carter",
+     "en": "Howard Carter"
+    },
+    {
+     "ar": "أوغست مارييت",
+     "fr": "Auguste Mariette",
+     "en": "Auguste Mariette"
+    },
+    {
+     "ar": "كارل ريتشارد ليبسيوس",
+     "fr": "Karl Richard Lepsius",
+     "en": "Karl Richard Lepsius"
+    }
+   ],
+   "answer": 0,
+   "explanation": {
+    "ar": "أعلن شامبليون فكّ رموز الهيروغليفية سنة 1822 اعتمادًا على حجر رشيد.",
+    "fr": "Champollion a annoncé le déchiffrement des hiéroglyphes en 1822 grâce à la pierre de Rosette.",
+    "en": "Champollion announced the decipherment of hieroglyphs in 1822 using the Rosetta Stone."
+   }
+  },
+  {
+   "q": {
+    "ar": "من المهندس الذي بنى الهرم المدرّج في سقارة للملك زوسر؟",
+    "fr": "Quel architecte a construit la pyramide à degrés de Saqqarah pour le roi Djéser ?",
+    "en": "Which architect built the Step Pyramid at Saqqara for King Djoser?"
+   },
+   "options": [
+    {
+     "ar": "حم إيونو",
+     "fr": "Hémiounou",
+     "en": "Hemiunu"
+    },
+    {
+     "ar": "سننموت",
+     "fr": "Senenmout",
+     "en": "Senenmut"
+    },
+    {
+     "ar": "أمنحتب بن حابو",
+     "fr": "Amenhotep fils de Hapou",
+     "en": "Amenhotep son of Hapu"
+    },
+    {
+     "ar": "إيمحوتب",
+     "fr": "Imhotep",
+     "en": "Imhotep"
+    }
+   ],
+   "answer": 3,
+   "explanation": {
+    "ar": "صمّم إيمحوتب الهرم المدرّج حوالي 2650 ق.م، من أقدم البناءات الحجرية الضخمة.",
+    "fr": "Imhotep a conçu la pyramide à degrés vers 2650 av. J.-C., parmi les plus anciens monuments en pierre.",
+    "en": "Imhotep designed the Step Pyramid around 2650 BC, among the oldest stone monuments."
+   }
+  },
+  {
+   "q": {
+    "ar": "الإمبراطور الروماني سبتيموس سيفروس وُلد في أي مدينة ليبية قديمة؟",
+    "fr": "L'empereur romain Septime Sévère est né dans quelle ancienne ville libyenne ?",
+    "en": "The Roman emperor Septimius Severus was born in which ancient Libyan city?"
+   },
+   "options": [
+    {
+     "ar": "صبراتة",
+     "fr": "Sabratha",
+     "en": "Sabratha"
+    },
+    {
+     "ar": "لبدة الكبرى",
+     "fr": "Leptis Magna",
+     "en": "Leptis Magna"
+    },
+    {
+     "ar": "قورينا (شحات)",
+     "fr": "Cyrène",
+     "en": "Cyrene"
+    },
+    {
+     "ar": "أويا (طرابلس)",
+     "fr": "Oea (Tripoli)",
+     "en": "Oea (Tripoli)"
+    }
+   ],
+   "answer": 1,
+   "explanation": {
+    "ar": "وُلد سبتيموس سيفروس في لبدة الكبرى سنة 145 وزيّنها بمعالم ضخمة.",
+    "fr": "Septime Sévère est né à Leptis Magna en 145 et l'a embellie de grands monuments.",
+    "en": "Septimius Severus was born in Leptis Magna in 145 and adorned it with great monuments."
+   }
+  },
+  {
+   "q": {
+    "ar": "الملكة زنوبيا حكمت أي مدينة سورية قديمة وتحدّت روما؟",
+    "fr": "La reine Zénobie a régné sur quelle ancienne cité syrienne en défiant Rome ?",
+    "en": "Queen Zenobia ruled which ancient Syrian city and defied Rome?"
+   },
+   "options": [
+    {
+     "ar": "تدمر",
+     "fr": "Palmyre",
+     "en": "Palmyra"
+    },
+    {
+     "ar": "أوغاريت",
+     "fr": "Ougarit",
+     "en": "Ugarit"
+    },
+    {
+     "ar": "إيبلا",
+     "fr": "Ébla",
+     "en": "Ebla"
+    },
+    {
+     "ar": "ماري",
+     "fr": "Mari",
+     "en": "Mari"
+    }
+   ],
+   "answer": 0,
+   "explanation": {
+    "ar": "حكمت زنوبيا تدمر في القرن الثالث ووسّعت مملكتها قبل هزيمتها أمام أورليان.",
+    "fr": "Zénobie a régné sur Palmyre au IIIe siècle et agrandi son royaume avant sa défaite face à Aurélien.",
+    "en": "Zenobia ruled Palmyra in the 3rd century and expanded her kingdom before defeat by Aurelian."
+   }
+  },
+  {
+   "q": {
+    "ar": "أي دولة جعلت مراكش عاصمة لها في القرن الحادي عشر؟",
+    "fr": "Quelle dynastie a fait de Marrakech sa capitale au XIe siècle ?",
+    "en": "Which dynasty made Marrakech its capital in the 11th century?"
+   },
+   "options": [
+    {
+     "ar": "الموحدون",
+     "fr": "Les Almohades",
+     "en": "The Almohads"
+    },
+    {
+     "ar": "المرابطون",
+     "fr": "Les Almoravides",
+     "en": "The Almoravids"
+    },
+    {
+     "ar": "المرينيون",
+     "fr": "Les Mérinides",
+     "en": "The Marinids"
+    },
+    {
+     "ar": "السعديون",
+     "fr": "Les Saadiens",
+     "en": "The Saadians"
+    }
+   ],
+   "answer": 1,
+   "explanation": {
+    "ar": "أسّس المرابطون مراكش حوالي 1070 وجعلوها عاصمة إمبراطوريتهم.",
+    "fr": "Les Almoravides ont fondé Marrakech vers 1070 et en ont fait leur capitale.",
+    "en": "The Almoravids founded Marrakech around 1070 and made it their capital."
+   }
+  },
+  {
+   "q": {
+    "ar": "هضبة الطاسيلي المشهورة برسومها الصخرية القديمة تقع في أي بلد؟",
+    "fr": "Le plateau du Tassili, célèbre pour son art rupestre ancien, se trouve dans quel pays ?",
+    "en": "The Tassili plateau, famous for its ancient rock art, is in which country?"
+   },
+   "options": [
+    {
+     "ar": "ليبيا",
+     "fr": "La Libye",
+     "en": "Libya"
+    },
+    {
+     "ar": "المغرب",
+     "fr": "Le Maroc",
+     "en": "Morocco"
+    },
+    {
+     "ar": "الجزائر",
+     "fr": "L'Algérie",
+     "en": "Algeria"
+    },
+    {
+     "ar": "موريتانيا",
+     "fr": "La Mauritanie",
+     "en": "Mauritania"
+    }
+   ],
+   "answer": 2,
+   "explanation": {
+    "ar": "طاسيلي ناجر في جنوب شرق الجزائر يضم آلاف الرسوم الصخرية ما قبل التاريخ.",
+    "fr": "Le Tassili n'Ajjer, dans le sud-est algérien, compte des milliers de peintures préhistoriques.",
+    "en": "Tassili n'Ajjer in southeast Algeria holds thousands of prehistoric rock paintings."
+   }
+  },
+  {
+   "q": {
+    "ar": "في أي مدينة جزائرية تعلّم فيبوناتشي الأرقام العربية الهندية في شبابه؟",
+    "fr": "Dans quelle ville algérienne Fibonacci a-t-il appris les chiffres indo-arabes dans sa jeunesse ?",
+    "en": "In which Algerian city did Fibonacci learn the Hindu-Arabic numerals in his youth?"
+   },
+   "options": [
+    {
+     "ar": "الجزائر العاصمة",
+     "fr": "Alger",
+     "en": "Algiers"
+    },
+    {
+     "ar": "تلمسان",
+     "fr": "Tlemcen",
+     "en": "Tlemcen"
+    },
+    {
+     "ar": "قسنطينة",
+     "fr": "Constantine",
+     "en": "Constantine"
+    },
+    {
+     "ar": "بجاية",
+     "fr": "Béjaïa",
+     "en": "Béjaïa"
+    }
+   ],
+   "answer": 3,
+   "explanation": {
+    "ar": "تعلّم ليوناردو فيبوناتشي الحساب في بجاية حيث كان والده يعمل، ثم نشره في أوروبا.",
+    "fr": "Leonardo Fibonacci a appris le calcul à Béjaïa, où travaillait son père, puis l'a diffusé en Europe.",
+    "en": "Leonardo Fibonacci learned calculation in Béjaïa, where his father worked, then spread it in Europe."
+   }
+  },
+  {
+   "q": {
+    "ar": "النقيشة المزدوجة على ضريح دقة الشهير مكتوبة بأي لغتين؟",
+    "fr": "L'inscription bilingue du célèbre mausolée de Dougga est écrite en quelles deux langues ?",
+    "en": "The bilingual inscription on Dougga's famous mausoleum is written in which two languages?"
+   },
+   "options": [
+    {
+     "ar": "اللاتينية واليونانية",
+     "fr": "Le latin et le grec",
+     "en": "Latin and Greek"
+    },
+    {
+     "ar": "البونية واللاتينية",
+     "fr": "Le punique et le latin",
+     "en": "Punic and Latin"
+    },
+    {
+     "ar": "الليبية والبونية",
+     "fr": "Le libyque et le punique",
+     "en": "Libyan and Punic"
+    },
+    {
+     "ar": "الأمازيغية والعربية",
+     "fr": "L'amazigh et l'arabe",
+     "en": "Amazigh and Arabic"
+    }
+   ],
+   "answer": 2,
+   "explanation": {
+    "ar": "ساعدت نقيشة دقة الليبية-البونية العلماء على فكّ رموز الكتابة الليبية القديمة.",
+    "fr": "L'inscription libyco-punique de Dougga a aidé à déchiffrer l'ancienne écriture libyque.",
+    "en": "Dougga's Libyco-Punic inscription helped scholars decipher the ancient Libyan script."
+   }
+  },
+  {
+   "q": {
+    "ar": "ما الاسم القديم لمدينة الجم الرومانية؟",
+    "fr": "Quel était le nom antique de la ville romaine d'El Jem ?",
+    "en": "What was the ancient name of the Roman town of El Jem?"
+   },
+   "options": [
+    {
+     "ar": "ثيسدروس",
+     "fr": "Thysdrus",
+     "en": "Thysdrus"
+    },
+    {
+     "ar": "ثوغا",
+     "fr": "Thugga",
+     "en": "Thugga"
+    },
+    {
+     "ar": "سفيطلة",
+     "fr": "Sufetula",
+     "en": "Sufetula"
+    },
+    {
+     "ar": "أما دارا",
+     "fr": "Ammaedara",
+     "en": "Ammaedara"
+    }
+   ],
+   "answer": 0,
+   "explanation": {
+    "ar": "الجم هي ثيسدروس القديمة، وكانت مركزًا غنيًا لزيت الزيتون في العهد الروماني.",
+    "fr": "El Jem est l'antique Thysdrus, riche centre d'huile d'olive à l'époque romaine.",
+    "en": "El Jem is ancient Thysdrus, a rich olive-oil centre in Roman times."
+   }
+  },
+  {
+   "q": {
+    "ar": "أين انتحر كاتون الأصغر سنة 46 ق.م بعد هزيمة الجمهوريين أمام قيصر؟",
+    "fr": "Où Caton le Jeune s'est-il suicidé en 46 av. J.-C. après la défaite des républicains face à César ?",
+    "en": "Where did Cato the Younger kill himself in 46 BC after the republicans' defeat by Caesar?"
+   },
+   "options": [
+    {
+     "ar": "قرطاج",
+     "fr": "Carthage",
+     "en": "Carthage"
+    },
+    {
+     "ar": "حضرموت",
+     "fr": "Hadrumète",
+     "en": "Hadrumetum"
+    },
+    {
+     "ar": "زمّة",
+     "fr": "Zama",
+     "en": "Zama"
+    },
+    {
+     "ar": "أوتيكا",
+     "fr": "Utique",
+     "en": "Utica"
+    }
+   ],
+   "answer": 3,
+   "explanation": {
+    "ar": "انتحر كاتون في أوتيكا بعد معركة تابسوس، فصار رمزًا للجمهورية الرومانية.",
+    "fr": "Caton s'est suicidé à Utique après Thapsus, devenant un symbole de la République romaine.",
+    "en": "Cato killed himself at Utica after Thapsus, becoming a symbol of the Roman Republic."
+   }
+  },
+  {
+   "q": {
+    "ar": "الحضارة القفصية في عصور ما قبل التاريخ سُمّيت نسبة إلى أي مدينة تونسية؟",
+    "fr": "La culture capsienne préhistorique tire son nom de quelle ville tunisienne ?",
+    "en": "The prehistoric Capsian culture is named after which Tunisian town?"
+   },
+   "options": [
+    {
+     "ar": "قابس",
+     "fr": "Gabès",
+     "en": "Gabès"
+    },
+    {
+     "ar": "قفصة",
+     "fr": "Gafsa",
+     "en": "Gafsa"
+    },
+    {
+     "ar": "القيروان",
+     "fr": "Kairouan",
+     "en": "Kairouan"
+    },
+    {
+     "ar": "القصرين",
+     "fr": "Kasserine",
+     "en": "Kasserine"
+    }
+   ],
+   "answer": 1,
+   "explanation": {
+    "ar": "سُمّيت القفصية نسبة إلى كبسا، الاسم القديم لقفصة، حيث وُجدت أدواتها الحجرية.",
+    "fr": "Le Capsien vient de Capsa, nom antique de Gafsa, où ses outils de pierre furent trouvés.",
+    "en": "The Capsian takes its name from Capsa, ancient Gafsa, where its stone tools were found."
+   }
+  },
+  {
+   "q": {
+    "ar": "بماذا اشتهرت شمتو (سيميتوس) في العهد الروماني؟",
+    "fr": "Pour quoi Chemtou (Simitthus) était-elle célèbre à l'époque romaine ?",
+    "en": "What was Chemtou (Simitthus) famous for in Roman times?"
+   },
+   "options": [
+    {
+     "ar": "مقالع الرخام النوميدي",
+     "fr": "Ses carrières de marbre numide",
+     "en": "Its Numidian marble quarries"
+    },
+    {
+     "ar": "مناجم الذهب",
+     "fr": "Ses mines d'or",
+     "en": "Its gold mines"
+    },
+    {
+     "ar": "صناعة الزجاج",
+     "fr": "Sa verrerie",
+     "en": "Its glassmaking"
+    },
+    {
+     "ar": "تربية الخيول",
+     "fr": "Son élevage de chevaux",
+     "en": "Its horse breeding"
+    }
+   ],
+   "answer": 0,
+   "explanation": {
+    "ar": "رخام شمتو الأصفر والوردي كان يُصدَّر إلى روما لتزيين القصور والمعابد.",
+    "fr": "Le marbre jaune et rose de Chemtou était exporté à Rome pour palais et temples.",
+    "en": "Chemtou's yellow and pink marble was exported to Rome for palaces and temples."
+   }
+  },
+  {
+   "q": {
+    "ar": "من قاد غزو الأغالبة لصقلية سنة 827؟",
+    "fr": "Qui a mené la conquête aghlabide de la Sicile en 827 ?",
+    "en": "Who led the Aghlabid conquest of Sicily in 827?"
+   },
+   "options": [
+    {
+     "ar": "زيادة الله الأول",
+     "fr": "Ziyadat Allah Ier",
+     "en": "Ziyadat Allah I"
+    },
+    {
+     "ar": "أسد بن الفرات",
+     "fr": "Asad ibn al-Furat",
+     "en": "Asad ibn al-Furat"
+    },
+    {
+     "ar": "إبراهيم الثاني",
+     "fr": "Ibrahim II",
+     "en": "Ibrahim II"
+    },
+    {
+     "ar": "عقبة بن نافع",
+     "fr": "Oqba ibn Nafi",
+     "en": "Uqba ibn Nafi"
+    }
+   ],
+   "answer": 1,
+   "explanation": {
+    "ar": "قاد القاضي أسد بن الفرات حملة الأغالبة على صقلية سنة 827.",
+    "fr": "Le cadi Asad ibn al-Furat a mené l'expédition aghlabide en Sicile en 827.",
+    "en": "The judge Asad ibn al-Furat led the Aghlabid expedition to Sicily in 827."
+   }
+  },
+  {
+   "q": {
+    "ar": "من هزم الزيريين في معركة حيدران سنة 1052؟",
+    "fr": "Qui a vaincu les Zirides à la bataille de Haydaran en 1052 ?",
+    "en": "Who defeated the Zirids at the Battle of Haydaran in 1052?"
+   },
+   "options": [
+    {
+     "ar": "الموحدون",
+     "fr": "Les Almohades",
+     "en": "The Almohads"
+    },
+    {
+     "ar": "النورمان",
+     "fr": "Les Normands",
+     "en": "The Normans"
+    },
+    {
+     "ar": "بنو هلال",
+     "fr": "Les Banou Hilal",
+     "en": "The Banu Hilal"
+    },
+    {
+     "ar": "المرابطون",
+     "fr": "Les Almoravides",
+     "en": "The Almoravids"
+    }
+   ],
+   "answer": 2,
+   "explanation": {
+    "ar": "هزم بنو هلال المعز بن باديس الزيري في حيدران، فتراجع الزيريون إلى المهدية.",
+    "fr": "Les Banou Hilal ont battu le Ziride al-Muizz à Haydaran ; les Zirides se replièrent à Mahdia.",
+    "en": "The Banu Hilal beat the Zirid al-Muizz at Haydaran; the Zirids fell back to Mahdia."
+   }
+  },
+  {
+   "q": {
+    "ar": "أي ملك نورماني من صقلية احتلّ المهدية سنة 1148؟",
+    "fr": "Quel roi normand de Sicile a pris Mahdia en 1148 ?",
+    "en": "Which Norman king of Sicily captured Mahdia in 1148?"
+   },
+   "options": [
+    {
+     "ar": "روبرت غيسكارد",
+     "fr": "Robert Guiscard",
+     "en": "Robert Guiscard"
+    },
+    {
+     "ar": "وليم الأول",
+     "fr": "Guillaume Ier",
+     "en": "William I"
+    },
+    {
+     "ar": "تانكريد",
+     "fr": "Tancrède",
+     "en": "Tancred"
+    },
+    {
+     "ar": "روجر الثاني",
+     "fr": "Roger II",
+     "en": "Roger II"
+    }
+   ],
+   "answer": 3,
+   "explanation": {
+    "ar": "احتلّ روجر الثاني المهدية سنة 1148 وبقي النورمان على الساحل التونسي حتى 1160.",
+    "fr": "Roger II a pris Mahdia en 1148 ; les Normands restèrent sur la côte tunisienne jusqu'en 1160.",
+    "en": "Roger II took Mahdia in 1148; the Normans held the Tunisian coast until 1160."
+   }
+  },
+  {
+   "q": {
+    "ar": "أبو زكرياء الأول الذي استقلّ بتونس سنة 1229 مؤسس أي دولة؟",
+    "fr": "Abou Zakariya Ier, qui a rendu la Tunisie indépendante en 1229, a fondé quelle dynastie ?",
+    "en": "Abu Zakariya I, who made Tunisia independent in 1229, founded which dynasty?"
+   },
+   "options": [
+    {
+     "ar": "الأغالبة",
+     "fr": "Les Aghlabides",
+     "en": "The Aghlabids"
+    },
+    {
+     "ar": "الزيرية",
+     "fr": "Les Zirides",
+     "en": "The Zirids"
+    },
+    {
+     "ar": "الحفصية",
+     "fr": "Les Hafsides",
+     "en": "The Hafsids"
+    },
+    {
+     "ar": "الحسينية",
+     "fr": "Les Husseinites",
+     "en": "The Husaynids"
+    }
+   ],
+   "answer": 2,
+   "explanation": {
+    "ar": "استقلّ أبو زكرياء بالحكم عن الموحدين سنة 1229 مؤسسًا الدولة الحفصية.",
+    "fr": "Abou Zakariya s'est rendu indépendant des Almohades en 1229, fondant la dynastie hafside.",
+    "en": "Abu Zakariya broke from the Almohads in 1229, founding the Hafsid dynasty."
+   }
+  },
+  {
+   "q": {
+    "ar": "في عهد أي باي صدر دستور 1861، من أوائل الدساتير في العالم العربي؟",
+    "fr": "Sous quel bey la constitution de 1861, l'une des premières du monde arabe, a-t-elle été promulguée ?",
+    "en": "Under which bey was the 1861 constitution, among the first in the Arab world, promulgated?"
+   },
+   "options": [
+    {
+     "ar": "محمد الصادق باي",
+     "fr": "Mohammed es-Sadok Bey",
+     "en": "Muhammad al-Sadok Bey"
+    },
+    {
+     "ar": "أحمد باي",
+     "fr": "Ahmed Bey",
+     "en": "Ahmed Bey"
+    },
+    {
+     "ar": "محمد باي",
+     "fr": "Mohammed Bey",
+     "en": "Muhammad Bey"
+    },
+    {
+     "ar": "علي باي الثالث",
+     "fr": "Ali Bey III",
+     "en": "Ali Bey III"
+    }
+   ],
+   "answer": 0,
+   "explanation": {
+    "ar": "صدر دستور 1861 في عهد محمد الصادق باي بمشورة خير الدين باشا.",
+    "fr": "La constitution de 1861 a été promulguée sous Mohammed es-Sadok Bey, conseillé par Khayr ad-Din.",
+    "en": "The 1861 constitution was promulgated under Muhammad al-Sadok Bey, advised by Khayr al-Din."
+   }
+  },
+  {
+   "q": {
+    "ar": "في أي مدينة تونسية انعقد مؤتمر تأسيس الحزب الحر الدستوري الجديد سنة 1934؟",
+    "fr": "Dans quelle ville tunisienne le congrès fondateur du Néo-Destour s'est-il tenu en 1934 ?",
+    "en": "In which Tunisian town was the founding congress of the Neo-Destour party held in 1934?"
+   },
+   "options": [
+    {
+     "ar": "المنستير",
+     "fr": "Monastir",
+     "en": "Monastir"
+    },
+    {
+     "ar": "سوسة",
+     "fr": "Sousse",
+     "en": "Sousse"
+    },
+    {
+     "ar": "صفاقس",
+     "fr": "Sfax",
+     "en": "Sfax"
+    },
+    {
+     "ar": "قصر هلال",
+     "fr": "Ksar Hellal",
+     "en": "Ksar Hellal"
+    }
+   ],
+   "answer": 3,
+   "explanation": {
+    "ar": "انعقد مؤتمر قصر هلال في 2 مارس 1934 وبرز فيه الحبيب بورقيبة زعيمًا للحزب الجديد.",
+    "fr": "Le congrès de Ksar Hellal, le 2 mars 1934, a porté Habib Bourguiba à la tête du nouveau parti.",
+    "en": "The Ksar Hellal congress of 2 March 1934 brought Habib Bourguiba to lead the new party."
+   }
+  },
+  {
+   "q": {
+    "ar": "عيد الشهداء في تونس يوم 9 أفريل يحيي ذكرى أحداث أي سنة؟",
+    "fr": "La fête des Martyrs en Tunisie, le 9 avril, commémore les événements de quelle année ?",
+    "en": "Tunisia's Martyrs' Day on 9 April commemorates events of which year?"
+   },
+   "options": [
+    {
+     "ar": "1934",
+     "fr": "1934",
+     "en": "1934"
+    },
+    {
+     "ar": "1938",
+     "fr": "1938",
+     "en": "1938"
+    },
+    {
+     "ar": "1952",
+     "fr": "1952",
+     "en": "1952"
+    },
+    {
+     "ar": "1956",
+     "fr": "1956",
+     "en": "1956"
+    }
+   ],
+   "answer": 1,
+   "explanation": {
+    "ar": "في 9 أفريل 1938 أطلقت قوات الحماية النار على متظاهرين في تونس العاصمة.",
+    "fr": "Le 9 avril 1938, les forces du protectorat ont tiré sur des manifestants à Tunis.",
+    "en": "On 9 April 1938, protectorate forces fired on demonstrators in Tunis."
+   }
+  },
+  {
+   "q": {
+    "ar": "في أي سنة غادرت آخر القوات الفرنسية قاعدة بنزرت؟",
+    "fr": "En quelle année les dernières troupes françaises ont-elles quitté la base de Bizerte ?",
+    "en": "In which year did the last French troops leave the Bizerte base?"
+   },
+   "options": [
+    {
+     "ar": "1963",
+     "fr": "1963",
+     "en": "1963"
+    },
+    {
+     "ar": "1956",
+     "fr": "1956",
+     "en": "1956"
+    },
+    {
+     "ar": "1961",
+     "fr": "1961",
+     "en": "1961"
+    },
+    {
+     "ar": "1970",
+     "fr": "1970",
+     "en": "1970"
+    }
+   ],
+   "answer": 0,
+   "explanation": {
+    "ar": "بعد أزمة بنزرت سنة 1961، أخلت فرنسا القاعدة نهائيًا في أكتوبر 1963.",
+    "fr": "Après la crise de Bizerte de 1961, la France a évacué la base en octobre 1963.",
+    "en": "After the 1961 Bizerte crisis, France evacuated the base in October 1963."
+   }
+  },
+  {
+   "q": {
+    "ar": "في أي سنة ترأّس الدبلوماسي التونسي المنجي سليم الجمعية العامة للأمم المتحدة؟",
+    "fr": "En quelle année le diplomate tunisien Mongi Slim a-t-il présidé l'Assemblée générale de l'ONU ?",
+    "en": "In which year did Tunisian diplomat Mongi Slim preside over the UN General Assembly?"
+   },
+   "options": [
+    {
+     "ar": "1956",
+     "fr": "1956",
+     "en": "1956"
+    },
+    {
+     "ar": "1961",
+     "fr": "1961",
+     "en": "1961"
+    },
+    {
+     "ar": "1965",
+     "fr": "1965",
+     "en": "1965"
+    },
+    {
+     "ar": "1970",
+     "fr": "1970",
+     "en": "1970"
+    }
+   ],
+   "answer": 1,
+   "explanation": {
+    "ar": "ترأّس المنجي سليم الدورة السادسة عشرة للجمعية العامة سنة 1961-1962.",
+    "fr": "Mongi Slim a présidé la 16e session de l'Assemblée générale en 1961-1962.",
+    "en": "Mongi Slim presided over the 16th General Assembly session in 1961-1962."
+   }
+  },
+  {
+   "q": {
+    "ar": "من انتصر في معركة عين جالوت سنة 1260 على المغول؟",
+    "fr": "Qui a vaincu les Mongols à Aïn Djalout en 1260 ?",
+    "en": "Who defeated the Mongols at Ain Jalut in 1260?"
+   },
+   "options": [
+    {
+     "ar": "الأيوبيون",
+     "fr": "Les Ayyoubides",
+     "en": "The Ayyubids"
+    },
+    {
+     "ar": "العباسيون",
+     "fr": "Les Abbassides",
+     "en": "The Abbasids"
+    },
+    {
+     "ar": "المماليك",
+     "fr": "Les Mamelouks",
+     "en": "The Mamluks"
+    },
+    {
+     "ar": "العثمانيون",
+     "fr": "Les Ottomans",
+     "en": "The Ottomans"
+    }
+   ],
+   "answer": 2,
+   "explanation": {
+    "ar": "انتصر المماليك بقيادة قطز والظاهر بيبرس في عين جالوت فأوقفوا تقدّم المغول.",
+    "fr": "Les Mamelouks de Qoutouz et Baybars ont gagné à Aïn Djalout, stoppant les Mongols.",
+    "en": "The Mamluks under Qutuz and Baybars won at Ain Jalut, halting the Mongols."
+   }
+  },
+  {
+   "q": {
+    "ar": "قصر عمرة الصحراوي في الأردن، المشهور برسومه الجدارية، من بناء أي دولة؟",
+    "fr": "Qasr Amra, palais du désert jordanien célèbre pour ses fresques, a été construit sous quelle dynastie ?",
+    "en": "Qasr Amra, the Jordanian desert palace famous for its frescoes, was built under which dynasty?"
+   },
+   "options": [
+    {
+     "ar": "العباسية",
+     "fr": "Les Abbassides",
+     "en": "The Abbasids"
+    },
+    {
+     "ar": "الفاطمية",
+     "fr": "Les Fatimides",
+     "en": "The Fatimids"
+    },
+    {
+     "ar": "الأيوبية",
+     "fr": "Les Ayyoubides",
+     "en": "The Ayyubids"
+    },
+    {
+     "ar": "الأموية",
+     "fr": "Les Omeyyades",
+     "en": "The Umayyads"
+    }
+   ],
+   "answer": 3,
+   "explanation": {
+    "ar": "بُني قصر عمرة في أوائل القرن الثامن في العهد الأموي، وهو موقع تراث عالمي.",
+    "fr": "Qasr Amra a été bâti au début du VIIIe siècle, sous les Omeyyades ; c'est un site du patrimoine mondial.",
+    "en": "Qasr Amra was built in the early 8th century under the Umayyads and is a World Heritage site."
+   }
+  },
+  {
+   "q": {
+    "ar": "من وضع علم العروض، أوزان الشعر العربي؟",
+    "fr": "Qui a fondé la prosodie, la science des mètres de la poésie arabe ?",
+    "en": "Who founded Arabic prosody, the science of poetic metres?"
+   },
+   "options": [
+    {
+     "ar": "سيبويه",
+     "fr": "Sibawayh",
+     "en": "Sibawayh"
+    },
+    {
+     "ar": "الجاحظ",
+     "fr": "Al-Jahiz",
+     "en": "Al-Jahiz"
+    },
+    {
+     "ar": "الخليل بن أحمد الفراهيدي",
+     "fr": "Al-Khalil ibn Ahmad al-Farahidi",
+     "en": "Al-Khalil ibn Ahmad al-Farahidi"
+    },
+    {
+     "ar": "ابن قتيبة",
+     "fr": "Ibn Qutayba",
+     "en": "Ibn Qutayba"
+    }
+   ],
+   "answer": 2,
+   "explanation": {
+    "ar": "وضع الخليل بن أحمد (القرن الثامن) علم العروض وألّف أول معجم عربي «العين».",
+    "fr": "Al-Khalil ibn Ahmad (VIIIe siècle) a fondé la prosodie et composé le premier dictionnaire arabe, al-Ayn.",
+    "en": "Al-Khalil ibn Ahmad (8th century) founded prosody and wrote the first Arabic dictionary, al-Ayn."
+   }
+  },
+  {
+   "q": {
+    "ar": "العالم ابن الهيثم اشتهر أساسًا بأبحاثه في أي مجال؟",
+    "fr": "Le savant Ibn al-Haytham est surtout célèbre pour ses recherches dans quel domaine ?",
+    "en": "The scholar Ibn al-Haytham is best known for research in which field?"
+   },
+   "options": [
+    {
+     "ar": "البصريات",
+     "fr": "L'optique",
+     "en": "Optics"
+    },
+    {
+     "ar": "الطب",
+     "fr": "La médecine",
+     "en": "Medicine"
+    },
+    {
+     "ar": "الفلك وحده",
+     "fr": "L'astronomie seule",
+     "en": "Astronomy alone"
+    },
+    {
+     "ar": "الكيمياء",
+     "fr": "La chimie",
+     "en": "Chemistry"
+    }
+   ],
+   "answer": 0,
+   "explanation": {
+    "ar": "كتاب «المناظر» لابن الهيثم أسّس علم البصريات والمنهج التجريبي في دراسة الضوء.",
+    "fr": "Le « Livre d'optique » d'Ibn al-Haytham a fondé l'optique et l'étude expérimentale de la lumière.",
+    "en": "Ibn al-Haytham's 'Book of Optics' founded optics and the experimental study of light."
+   }
+  },
+  {
+   "q": {
+    "ar": "أهرامات مروي في السودان من آثار أي مملكة قديمة؟",
+    "fr": "Les pyramides de Méroé au Soudan sont l'œuvre de quel ancien royaume ?",
+    "en": "The pyramids of Meroe in Sudan were built by which ancient kingdom?"
+   },
+   "options": [
+    {
+     "ar": "مملكة أكسوم",
+     "fr": "Le royaume d'Aksoum",
+     "en": "The Kingdom of Aksum"
+    },
+    {
+     "ar": "مملكة سبأ",
+     "fr": "Le royaume de Saba",
+     "en": "The Kingdom of Saba"
+    },
+    {
+     "ar": "الدولة الفاطمية",
+     "fr": "Le califat fatimide",
+     "en": "The Fatimid caliphate"
+    },
+    {
+     "ar": "مملكة كوش",
+     "fr": "Le royaume de Kouch",
+     "en": "The Kingdom of Kush"
+    }
+   ],
+   "answer": 3,
+   "explanation": {
+    "ar": "بناها ملوك وملكات كوش النوبيون، وعدد أهرامات السودان يفوق أهرامات مصر.",
+    "fr": "Elles furent bâties par les rois et reines nubiens de Kouch ; le Soudan compte plus de pyramides que l'Égypte.",
+    "en": "They were built by Nubian kings and queens of Kush; Sudan has more pyramids than Egypt."
+   }
+  },
+  {
+   "q": {
+    "ar": "سدّ مأرب الشهير في اليمن من منشآت أي مملكة قديمة؟",
+    "fr": "Le célèbre barrage de Marib au Yémen est l'œuvre de quel ancien royaume ?",
+    "en": "The famous Marib Dam in Yemen was built by which ancient kingdom?"
+   },
+   "options": [
+    {
+     "ar": "حمير",
+     "fr": "Himyar",
+     "en": "Himyar"
+    },
+    {
+     "ar": "سبأ",
+     "fr": "Saba",
+     "en": "Saba"
+    },
+    {
+     "ar": "معين",
+     "fr": "Maïn",
+     "en": "Ma'in"
+    },
+    {
+     "ar": "قتبان",
+     "fr": "Qataban",
+     "en": "Qataban"
+    }
+   ],
+   "answer": 1,
+   "explanation": {
+    "ar": "سقى سدّ مأرب واحات مملكة سبأ قرونًا قبل انهياره في القرن السادس.",
+    "fr": "Le barrage de Marib a irrigué les oasis du royaume de Saba pendant des siècles avant sa rupture au VIe siècle.",
+    "en": "The Marib Dam irrigated the Sabaean kingdom's oases for centuries before its collapse in the 6th century."
+   }
+  }
+ ]
 }
