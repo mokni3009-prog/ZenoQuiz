@@ -13,7 +13,11 @@ import android.content.res.Configuration
 import android.graphics.Outline
 import android.graphics.Color
 import android.graphics.Typeface
+import android.content.res.ColorStateList
+import android.graphics.drawable.Drawable
 import android.graphics.drawable.GradientDrawable
+import android.graphics.drawable.RippleDrawable
+import android.graphics.drawable.StateListDrawable
 import android.media.MediaPlayer
 import android.net.Uri
 import android.os.Build
@@ -262,14 +266,50 @@ class MainActivity : Activity() {
 
     // ---------- helpers ----------
     private fun dp(v: Int) = (v * resources.displayMetrics.density).toInt()
+    /** Rounded vertical gradient with optional stroke — base of every button/card. */
+    private fun gradientBg(colors: IntArray, radiusDp: Int,
+                           strokeColor: Int = 0, strokeDp: Int = 0): GradientDrawable =
+        GradientDrawable(GradientDrawable.Orientation.TOP_BOTTOM, colors).apply {
+            cornerRadius = dp(radiusDp).toFloat()
+            if (strokeDp > 0) setStroke(dp(strokeDp), strokeColor)
+        }
+
+    /** Professional button surface: gradient, gold/navy stroke, clear pressed
+     *  state and a soft ripple clipped to the rounded corners. */
+    private fun buttonBg(normal: IntArray, pressed: IntArray, radiusDp: Int,
+                         strokeColor: Int, rippleColor: Int): Drawable {
+        val states = StateListDrawable().apply {
+            addState(intArrayOf(android.R.attr.state_pressed),
+                gradientBg(pressed, radiusDp, strokeColor, 1))
+            addState(intArrayOf(), gradientBg(normal, radiusDp, strokeColor, 1))
+        }
+        val mask = GradientDrawable().apply {
+            setColor(WHITE); cornerRadius = dp(radiusDp).toFloat()
+        }
+        return RippleDrawable(ColorStateList.valueOf(rippleColor), states, mask)
+    }
+
+    private fun goldBg(): Drawable = buttonBg(
+        intArrayOf(0xFFFFE29A.toInt(), GOLD, 0xFFE8A93D.toInt()),
+        intArrayOf(0xFFF6C453.toInt(), 0xFFE8A93D.toInt(), 0xFFD18F1F.toInt()),
+        16, 0xFFD18F1F.toInt(), 0x55FFFFFF)
+
+    private fun ghostBg(): Drawable = if (isDark) buttonBg(
+        intArrayOf(0xFF2A4066.toInt(), SURFACE2, SURFACE),
+        intArrayOf(SURFACE2, SURFACE, NAVY),
+        16, GOLD, 0x44F6C453) else buttonBg(
+        intArrayOf(WHITE, 0xFFF7FAFF.toInt(), 0xFFEDF2FA.toInt()),
+        intArrayOf(0xFFEDF2FA.toInt(), 0xFFDFE9F6.toInt(), 0xFFD2E0F2.toInt()),
+        16, 0xFFE8A93D.toInt(), 0x33E8A93D)
+
     private fun card(): LinearLayout = LinearLayout(this).apply {
         orientation = LinearLayout.VERTICAL
-        background = GradientDrawable().apply {
-            setColor(surfaceColor); cornerRadius = dp(18).toFloat()
-            setStroke(dp(1), borderColor)
-        }
+        background = gradientBg(
+            if (isDark) intArrayOf(0xFF22355A.toInt(), SURFACE, 0xFF16263F.toInt())
+            else intArrayOf(WHITE, 0xFFF7FAFF.toInt(), 0xFFEDF2FA.toInt()),
+            20, if (isDark) 0xFF3A5484.toInt() else 0xFFD8E3F2.toInt(), 1)
         val p = dp(16); setPadding(p, p, p, p)
-        applyShadow(this, 18)
+        applyShadow(this, 20)
     }
     private fun label(text: String, size: Float, color: Int, bold: Boolean = false,
                       gravity: Int = Gravity.CENTER): TextView = TextView(this).apply {
@@ -280,19 +320,21 @@ class MainActivity : Activity() {
     private fun goldButton(text: String): Button = Button(this).apply {
         this.text = text; textSize = 17f; setTextColor(NAVY)
         setTypeface(typeface, Typeface.BOLD)
-        background = GradientDrawable().apply { setColor(GOLD); cornerRadius = dp(14).toFloat() }
-        setPadding(dp(16), dp(12), dp(16), dp(12))
+        letterSpacing = 0.01f
+        background = goldBg()
+        minHeight = dp(54)
+        setPadding(dp(18), dp(13), dp(18), dp(13))
         isAllCaps = false
-        applyShadow(this, 14)
+        applyShadow(this, 16)
     }
     private fun ghostButton(text: String): Button = Button(this).apply {
         this.text = text; textSize = 15f; setTextColor(goldText)
-        background = GradientDrawable().apply {
-            setColor(surface2Color); cornerRadius = dp(14).toFloat(); setStroke(dp(1), GOLD)
-        }
-        setPadding(dp(12), dp(10), dp(12), dp(10))
+        setTypeface(typeface, Typeface.BOLD)
+        background = ghostBg()
+        minHeight = dp(50)
+        setPadding(dp(14), dp(11), dp(14), dp(11))
         isAllCaps = false
-        applyShadow(this, 14)
+        applyShadow(this, 16)
     }
     private fun spacer(h: Int) = View(this).apply {
         layoutParams = LinearLayout.LayoutParams(-1, dp(h))
@@ -585,12 +627,12 @@ class MainActivity : Activity() {
             val b = Button(this).apply {
                 text = q.options[optIndex][lang] ?: ""
                 textSize = 17f; setTextColor(textColor); isAllCaps = false
+                setTypeface(typeface, Typeface.BOLD)
                 gravity = Gravity.CENTER
-                background = GradientDrawable().apply {
-                    setColor(surface2Color); cornerRadius = dp(14).toFloat(); setStroke(dp(1), borderColor)
-                }
-                setPadding(dp(14), dp(14), dp(14), dp(14))
-                applyShadow(this, 14)
+                background = ghostBg()
+                minHeight = dp(58)
+                setPadding(dp(16), dp(14), dp(16), dp(14))
+                applyShadow(this, 16)
                 setOnClickListener { answer(pos) }
             }
             optionButtons.add(b)
@@ -681,18 +723,17 @@ class MainActivity : Activity() {
         for (i in 0..3) {
             val b = optionButtons[i]
             b.isEnabled = false
-            val color = when {
-                i == correctPos -> GREEN
-                i == pos -> RED
-                else -> surface2Color
-            }
             if (i == correctPos || i == pos) b.setTextColor(WHITE)
-            b.background = GradientDrawable().apply {
-                setColor(color); cornerRadius = dp(14).toFloat()
-                if (i == correctPos || i == pos) setStroke(dp(2), WHITE)
-                else setStroke(dp(1), borderColor)
+            b.background = when {
+                i == correctPos -> gradientBg(
+                    intArrayOf(0xFF2FBF63.toInt(), GREEN, 0xFF147A38.toInt()), 16, WHITE, 2)
+                i == pos -> gradientBg(
+                    intArrayOf(0xFFF0564F.toInt(), RED, 0xFFB71F1F.toInt()), 16, WHITE, 2)
+                else -> gradientBg(
+                    if (isDark) intArrayOf(SURFACE2, SURFACE)
+                    else intArrayOf(WHITE, 0xFFEDF2FA.toInt()), 16, borderColor, 1)
             }
-            applyShadow(b, 14)
+            applyShadow(b, 16)
             if (i != correctPos && i != pos) b.alpha = 0.55f
         }
         val head = when {
