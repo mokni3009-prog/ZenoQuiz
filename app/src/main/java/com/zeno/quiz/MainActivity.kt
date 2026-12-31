@@ -12,6 +12,7 @@ import android.content.pm.ActivityInfo
 import android.content.res.Configuration
 import android.graphics.Outline
 import android.graphics.Canvas
+import android.graphics.Path
 import android.graphics.Color
 import android.graphics.LinearGradient
 import android.graphics.Paint
@@ -31,6 +32,7 @@ import android.os.Bundle
 import android.os.CountDownTimer
 import android.os.Handler
 import android.os.Looper
+import android.os.SystemClock
 import android.os.Environment
 import android.provider.Settings
 import android.view.Gravity
@@ -51,6 +53,9 @@ import org.json.JSONObject
 import java.net.HttpURLConnection
 import java.net.URL
 import kotlin.concurrent.thread
+import kotlin.math.cos
+import kotlin.math.sin
+import kotlin.random.Random
 
 class MainActivity : Activity() {
 
@@ -64,8 +69,11 @@ class MainActivity : Activity() {
     private var lang = "ar"
     private var soundOn = true
     private var themeMode = "system" // system | light | dark
-    private var screen = "home" // home | settings | quiz | result
+    private var screen = "home" // splash | home | settings | quiz | result
     private lateinit var rootView: LinearLayout
+    private lateinit var frameRoot: FrameLayout
+    private var splashRunnable: Runnable? = null
+    private var celebrationView: View? = null
     private val categories = mutableListOf<Category>()
 
     // ---------- ui ----------
@@ -210,6 +218,98 @@ class MainActivity : Activity() {
         rootView.background = QuizBackgroundDrawable(isDark)
     }
 
+    /**
+     * Golden stars celebration overlay (3-star result only): light drawn
+     * particles falling and fading for about 2.6 s, never blocks touches.
+     */
+    private inner class StarsCelebrationView : View(this@MainActivity) {
+        private data class Star(val x: Float, val delay: Long, val size: Float,
+                                val drift: Float, val spin: Float, val gold: Boolean)
+        private val paint = Paint(Paint.ANTI_ALIAS_FLAG).apply { style = Paint.Style.FILL }
+        private val starPath = Path()
+        private val stars = List(42) {
+            Star(Random.nextFloat(), Random.nextLong(0, 700),
+                0.5f + Random.nextFloat(), (Random.nextFloat() - 0.5f) * 0.16f,
+                (Random.nextFloat() - 0.5f) * 260f, Random.nextFloat() < 0.8f)
+        }
+        private val startAt = SystemClock.uptimeMillis()
+        private val durationMs = 2600L
+
+        init { isClickable = false; isFocusable = false }
+
+        override fun onDraw(canvas: Canvas) {
+            super.onDraw(canvas)
+            val elapsed = SystemClock.uptimeMillis() - startAt
+            if (elapsed >= durationMs) {
+                (parent as? FrameLayout)?.removeView(this)
+                if (celebrationView === this) celebrationView = null
+                return
+            }
+            val w = width.toFloat(); val h = height.toFloat()
+            for (star in stars) {
+                val t = ((elapsed - star.delay).toFloat() / (durationMs - 500)).coerceIn(0f, 1f)
+                if (t <= 0f) continue
+                val x = (star.x + star.drift * t) * w
+                val y = -0.05f * h + t * 1.1f * h
+                val r = dp(11) * star.size
+                val fade = when {
+                    t < 0.12f -> t / 0.12f
+                    t > 0.75f -> (1f - t) / 0.25f
+                    else -> 1f
+                }
+                paint.color = if (star.gold) GOLD else WHITE
+                paint.alpha = (225 * fade).toInt()
+                starPath.reset()
+                for (i in 0 until 10) {
+                    val rad = if (i % 2 == 0) r else r * 0.45f
+                    val ang = Math.toRadians(-90.0 + i * 36.0 + star.spin * t)
+                    val px = (cos(ang) * rad).toFloat()
+                    val py = (sin(ang) * rad).toFloat()
+                    if (i == 0) starPath.moveTo(px, py) else starPath.lineTo(px, py)
+                }
+                starPath.close()
+                canvas.save()
+                canvas.translate(x, y)
+                canvas.drawPath(starPath, paint)
+                canvas.restore()
+            }
+            postInvalidateOnAnimation()
+        }
+    }
+
+    private fun stopCelebration() {
+        celebrationView?.let { (it.parent as? FrameLayout)?.removeView(it) }
+        celebrationView = null
+    }
+
+    /** Short entrance: fade + gentle rise, staggered, never blocks input. */
+    private fun animateIn(view: View, delayMs: Long = 0) {
+        view.alpha = 0f
+        view.translationY = dp(22).toFloat()
+        view.animate().alpha(1f).translationY(0f)
+            .setStartDelay(delayMs).setDuration(280).start()
+    }
+
+    /** Correct answer: brief green pulse. */
+    private fun pulse(view: View) {
+        view.animate().scaleX(1.05f).scaleY(1.05f).setDuration(140)
+            .withEndAction {
+                view.animate().scaleX(1f).scaleY(1f).setDuration(160).start()
+            }.start()
+    }
+
+    /** Wrong answer: short shake. */
+    private fun shake(view: View) {
+        val d = dp(9).toFloat()
+        view.animate().translationX(-d).setDuration(55).withEndAction {
+            view.animate().translationX(d).setDuration(70).withEndAction {
+                view.animate().translationX(-d / 2).setDuration(60).withEndAction {
+                    view.animate().translationX(0f).setDuration(55).start()
+                }.start()
+            }.start()
+        }.start()
+    }
+
     /** Soft shadow: clear on white, toned down in dark mode. */
     private fun applyShadow(view: View, radiusDp: Int) {
         view.elevation = dp(if (isDark) 3 else 6).toFloat()
@@ -286,7 +386,9 @@ class MainActivity : Activity() {
             gravity = Gravity.CENTER; setPadding(dp(8), dp(8), dp(8), dp(12))
         }
         root.addView(creditView, LinearLayout.LayoutParams(-1, -2))
-        setContentView(root)
+        frameRoot = FrameLayout(this)
+        frameRoot.addView(root, FrameLayout.LayoutParams(-1, -1))
+        setContentView(frameRoot)
         root.requestApplyInsets()
 
         if (Build.VERSION.SDK_INT >= 33) {
@@ -308,10 +410,45 @@ class MainActivity : Activity() {
             extraUsed = savedInstanceState!!.getBoolean("quiz_extra", false)
             playMusic(cat.musicRes)
             showQuestion()
+            checkForUpdate(silent = true)
+        } else if (savedInstanceState == null) {
+            showSplash()
         } else {
             showHome()
+            checkForUpdate(silent = true)
         }
-        checkForUpdate(silent = true)
+    }
+
+    /** Splash with the logo for about a second; loading already happened in
+     *  onCreate, so this adds no artificial startup delay beyond the show. */
+    private fun showSplash() {
+        screen = "splash"
+        content.removeAllViews()
+        refreshChrome()
+        content.addView(spacer(90))
+        val logo = ImageView(this).apply {
+            setImageResource(R.drawable.logo)
+            layoutParams = LinearLayout.LayoutParams(dp(190), dp(190)).apply {
+                gravity = Gravity.CENTER_HORIZONTAL
+            }
+            alpha = 0f; scaleX = 0.86f; scaleY = 0.86f
+        }
+        content.addView(logo)
+        content.addView(spacer(14))
+        val title = label("Zeno Quiz", 38f, goldText, bold = true).apply { alpha = 0f }
+        content.addView(title)
+        logo.animate().alpha(1f).scaleX(1f).scaleY(1f).setDuration(420).start()
+        title.animate().alpha(1f).setStartDelay(160).setDuration(360).start()
+        playMusic(R.raw.music_general)
+        val r = Runnable {
+            splashRunnable = null
+            if (screen == "splash" && !isFinishing) {
+                showHome()
+                checkForUpdate(silent = true)
+            }
+        }
+        splashRunnable = r
+        advanceHandler.postDelayed(r, 1000)
     }
 
     override fun onConfigurationChanged(newConfig: Configuration) {
@@ -368,6 +505,9 @@ class MainActivity : Activity() {
     override fun onDestroy() {
         timer?.cancel()
         cancelAdvance()
+        splashRunnable?.let { advanceHandler.removeCallbacks(it) }
+        splashRunnable = null
+        stopCelebration()
         music?.release(); tone?.release()
         try { unregisterReceiver(downloadReceiver) } catch (_: Exception) {}
         super.onDestroy()
@@ -378,7 +518,7 @@ class MainActivity : Activity() {
         categories.clear()
         val defs = listOf(
             Triple("general", mapOf("ar" to "ثقافة عامة", "fr" to "Culture générale", "en" to "General Knowledge"), R.raw.music_general),
-            Triple("football", mapOf("ar" to "كورة", "fr" to "Football", "en" to "Football"), R.raw.music_football),
+            Triple("football", mapOf("ar" to "كرة القدم", "fr" to "Football", "en" to "Football"), R.raw.music_football),
             Triple("history", mapOf("ar" to "تاريخ وجغرافيا", "fr" to "Histoire et géographie", "en" to "History & Geography"), R.raw.music_history),
             Triple("science", mapOf("ar" to "علوم", "fr" to "Sciences", "en" to "Science"), R.raw.music_science),
             Triple("tunisia", mapOf("ar" to "تونس والعالم العربي", "fr" to "Tunisie et monde arabe", "en" to "Tunisia & Arab World"), R.raw.music_tunisia)
@@ -534,6 +674,7 @@ class MainActivity : Activity() {
     private fun showHome() {
         screen = "home"
         inQuiz = false
+        stopCelebration()
         timer?.cancel()
         cancelAdvance()
         current = null
@@ -550,7 +691,7 @@ class MainActivity : Activity() {
         content.addView(spacer(10))
         content.addView(label("Zeno Quiz", 34f, goldText, bold = true))
         content.addView(label(
-            s("500 سؤال • 5 أصناف • تحدّى روحك", "500 questions • 5 catégories • À vous de jouer",
+            s("500 سؤال • 5 أصناف • تحدَّ نفسك", "500 questions • 5 catégories • À vous de jouer",
               "500 questions • 5 categories • Challenge yourself"), 15f, mutedColor))
         content.addView(spacer(16))
 
@@ -564,12 +705,36 @@ class MainActivity : Activity() {
             val stars = prefs.getInt("stars_${cat.id}", 0)
             val progress = prefs.getInt("progress_${cat.id}", 0)
             val c = card()
-            c.addView(label(cat.names[lang] ?: cat.id, 21f, textColor, bold = true,
-                gravity = if (lang == "ar") Gravity.RIGHT else Gravity.LEFT))
+            // category icon in a round navy/gold badge beside the name
+            val headRow = LinearLayout(this).apply {
+                orientation = LinearLayout.HORIZONTAL; gravity = Gravity.CENTER_VERTICAL
+                clipChildren = false; clipToPadding = false
+            }
+            val badge = FrameLayout(this).apply {
+                background = gradientBg(
+                    if (isDark) intArrayOf(0xFF2A4066.toInt(), SURFACE2, SURFACE)
+                    else intArrayOf(WHITE, 0xFFF7FAFF.toInt(), 0xFFEDF2FA.toInt()),
+                    28, if (isDark) GOLD else 0xFFE8A93D.toInt(), 1)
+                applyShadow(this, 28)
+            }
+            val icon = ImageView(this).apply {
+                setImageDrawable(getDrawable(categoryIconRes(cat.id))?.apply { setTint(goldText) })
+                scaleType = ImageView.ScaleType.CENTER_INSIDE
+                val p = dp(11); setPadding(p, p, p, p)
+                contentDescription = cat.names[lang] ?: cat.id
+            }
+            badge.addView(icon, FrameLayout.LayoutParams(-1, -1))
+            headRow.addView(badge, LinearLayout.LayoutParams(dp(56), dp(56)))
+            headRow.addView(label(cat.names[lang] ?: cat.id, 21f, textColor, bold = true,
+                gravity = if (lang == "ar") Gravity.RIGHT else Gravity.LEFT).apply {
+                setPadding(dp(12), 0, dp(12), 0)
+            }, LinearLayout.LayoutParams(0, -2, 1f))
+            c.addView(headRow)
+            c.addView(spacer(6))
             val info = StringBuilder()
             info.append(s("100 سؤال", "100 questions", "100 questions"))
             if (best != Int.MIN_VALUE) {
-                info.append("  •  ").append(s("أحسن نتيجة: ", "Meilleur score : ", "Best score: ")).append(best)
+                info.append("  •  ").append(s("أفضل نتيجة: ", "Meilleur score : ", "Best score: ")).append(best)
                 info.append("  ").append(starsText(stars))
             }
             if (progress in 1 until cat.questions.size) {
@@ -580,13 +745,13 @@ class MainActivity : Activity() {
                 gravity = if (lang == "ar") Gravity.RIGHT else Gravity.LEFT))
             c.addView(spacer(10))
             val play = goldButton(
-                if (progress in 1 until cat.questions.size) s("▶ كمّل", "▶ Continuer", "▶ Continue")
+                if (progress in 1 until cat.questions.size) s("▶ تابع", "▶ Continuer", "▶ Continue")
                 else s("▶ العب", "▶ Jouer", "▶ Play"))
             play.setOnClickListener { startCategory(cat, resume = progress in 1 until cat.questions.size) }
             c.addView(play)
             if (progress in 1 until cat.questions.size) {
                 c.addView(spacer(8))
-                val restart = ghostButton(s("↺ ابدا من الأول", "↺ Recommencer", "↺ Start over"))
+                val restart = ghostButton(s("↺ ابدأ من جديد", "↺ Recommencer", "↺ Start over"))
                 restart.setOnClickListener { startCategory(cat, resume = false) }
                 c.addView(restart)
             }
@@ -657,8 +822,8 @@ class MainActivity : Activity() {
 
         sectionTitle(s("الصوت", "Son", "Sound"))
         val soundBtn = ghostButton(
-            if (soundOn) s("الصوت: محلول", "Son : activé", "Sound: on")
-            else s("الصوت: مسكّر", "Son : coupé", "Sound: off"))
+            if (soundOn) s("الصوت: مفعّل", "Son : activé", "Sound: on")
+            else s("الصوت: مكتوم", "Son : coupé", "Sound: off"))
         soundBtn.setCompoundDrawablesWithIntrinsicBounds(volumeIcon(), null, null, null)
         soundBtn.compoundDrawablePadding = dp(10)
         soundBtn.setOnClickListener {
@@ -670,9 +835,18 @@ class MainActivity : Activity() {
         content.addView(soundBtn)
         content.addView(spacer(22))
 
-        val back = goldButton(s("ارجع", "Retour", "Back"))
+        val back = goldButton(s("عودة", "Retour", "Back"))
         back.setOnClickListener { showHome() }
         content.addView(back)
+    }
+
+    /** Elegant line icon per category (book, ball, map, atom, crescent). */
+    private fun categoryIconRes(id: String): Int = when (id) {
+        "football" -> R.drawable.ic_cat_football
+        "history" -> R.drawable.ic_cat_history
+        "science" -> R.drawable.ic_cat_science
+        "tunisia" -> R.drawable.ic_cat_tunisia
+        else -> R.drawable.ic_cat_general
     }
 
     private fun versionName(): String = try {
@@ -776,7 +950,21 @@ class MainActivity : Activity() {
             scoreView?.typeface = headerFont
         }
         content.addView(header)
-        content.addView(spacer(6))
+        content.addView(spacer(8))
+
+        // golden progress through the 100 questions, above the timer;
+        // ProgressBar mirrors itself in RTL so direction stays correct
+        val progressBar = ProgressBar(this, null, android.R.attr.progressBarStyleHorizontal).apply {
+            max = cat.questions.size
+            progress = index + 1
+            progressDrawable?.setTint(GOLD)
+            if (Build.VERSION.SDK_INT >= 21) {
+                progressBackgroundTintList = ColorStateList.valueOf(borderColor)
+            }
+            contentDescription = s("التقدم", "Progression", "Progress")
+        }
+        content.addView(progressBar, LinearLayout.LayoutParams(-1, dp(8)))
+        content.addView(spacer(4))
 
         // timer centred, professional sound button at the end side, clear of
         // the header row and the status bar
@@ -840,10 +1028,15 @@ class MainActivity : Activity() {
         }
         content.addView(explanationView)
         content.addView(spacer(10))
-        val quit = ghostButton(s("ارجع للأصناف", "Retour aux catégories", "Back to categories"))
+        val quit = ghostButton(s("العودة إلى الأصناف", "Retour aux catégories", "Back to categories"))
         quitButton = quit
         quit.setOnClickListener { if (!answered) { saveProgress(); showHome() } }
         content.addView(quit)
+
+        // gentle entrance for the question and answers (short, staggered);
+        // the timer starts immediately and is never delayed by animation
+        animateIn(qCard, 0)
+        optionButtons.forEachIndexed { i, b -> animateIn(b, 50L + i * 45L) }
 
         startTimer(remainingMs)
     }
@@ -920,12 +1113,17 @@ class MainActivity : Activity() {
             if (i != correctPos && i != pos) b.alpha = 0.55f
         }
         val head = when {
-            pos == -1 -> s("⏰ وفى الوقت! ", "⏰ Temps écoulé ! ", "⏰ Time's up! ")
-            isCorrect -> s("✅ صحيح! ", "✅ Correct ! ", "✅ Correct! ")
-            else -> s("❌ غالط. ", "❌ Faux. ", "❌ Wrong. ")
+            pos == -1 -> s("⏰ انتهى الوقت! ", "⏰ Temps écoulé ! ", "⏰ Time's up! ")
+            isCorrect -> s("✅ إجابة صحيحة! ", "✅ Correct ! ", "✅ Correct! ")
+            else -> s("❌ إجابة خاطئة. ", "❌ Faux. ", "❌ Wrong. ")
         }
+        // correct answer pulses green; a wrong pick shakes briefly
+        pulse(optionButtons[correctPos])
+        if (!isCorrect && pos in 0..3) shake(optionButtons[pos])
         explanationView?.text = head + (q.explanation[lang] ?: "")
         explanationView?.visibility = View.VISIBLE
+        explanationView?.alpha = 0f
+        explanationView?.animate()?.alpha(1f)?.setDuration(260)?.start()
         fiftyButton?.isEnabled = false
         extraButton?.isEnabled = false
         quitButton?.isEnabled = false; quitButton?.alpha = 0.4f
@@ -978,15 +1176,15 @@ class MainActivity : Activity() {
         c.addView(label(s("النقاط: ", "Score : ", "Score: ") + score, 24f, textColor, bold = true))
         c.addView(spacer(8))
         c.addView(label(
-            s("✅ صحيح: ", "✅ Correctes : ", "✅ Correct: ") + correctCount +
-            s("    ❌ غالط: ", "    ❌ Fausses : ", "    ❌ Wrong: ") + wrongCount, 17f, mutedColor))
+            s("✅ إجابات صحيحة: ", "✅ Correctes : ", "✅ Correct: ") + correctCount +
+            s("    ❌ إجابات خاطئة: ", "    ❌ Fausses : ", "    ❌ Wrong: ") + wrongCount, 17f, mutedColor))
         content.addView(c)
         content.addView(spacer(18))
 
         val share = goldButton(s("↗ شارك النتيجة", "↗ Partager le résultat", "↗ Share result"))
         share.setOnClickListener {
             val msg = s(
-                "جبت $score نقطة في Zeno Quiz — صنف ${cat.names[lang]} (${starsText(stars)})! تنجم تتحداني؟",
+                "حصلت على $score نقطة في Zeno Quiz — فئة ${cat.names[lang]} (${starsText(stars)})! هل تستطيع تحدّيّ؟",
                 "J'ai obtenu $score points sur Zeno Quiz — ${cat.names[lang]} (${starsText(stars)}) ! Tu peux me battre ?",
                 "I scored $score points on Zeno Quiz — ${cat.names[lang]} (${starsText(stars)})! Can you beat me?")
             val intent = Intent(Intent.ACTION_SEND).apply {
@@ -998,13 +1196,21 @@ class MainActivity : Activity() {
         }
         content.addView(share)
         content.addView(spacer(10))
-        val again = ghostButton(s("↺ عاود العب", "↺ Rejouer", "↺ Play again"))
+        val again = ghostButton(s("↺ العب مجددًا", "↺ Rejouer", "↺ Play again"))
         again.setOnClickListener { startCategory(cat, resume = false) }
         content.addView(again)
         content.addView(spacer(10))
-        val home = ghostButton(s("ارجع للأصناف", "Retour aux catégories", "Back to categories"))
+        val home = ghostButton(s("العودة إلى الأصناف", "Retour aux catégories", "Back to categories"))
         home.setOnClickListener { showHome() }
         content.addView(home)
+
+        // 3 stars: golden stars rain over the result screen briefly
+        stopCelebration()
+        if (stars == 3) {
+            val celebration = StarsCelebrationView()
+            celebrationView = celebration
+            frameRoot.addView(celebration, FrameLayout.LayoutParams(-1, -1))
+        }
     }
 
     // ---------- auto update ----------
@@ -1033,14 +1239,14 @@ class MainActivity : Activity() {
                         showUpdateDialog(tag, apkUrl)
                     } else if (!silent) {
                         Toast.makeText(this,
-                            s("عندك آخر نسخة", "Vous avez la dernière version", "You have the latest version"),
+                            s("لديك أحدث نسخة", "Vous avez la dernière version", "You have the latest version"),
                             Toast.LENGTH_SHORT).show()
                     }
                 }
             } catch (_: Exception) {
                 if (!silent) runOnUiThread {
                     Toast.makeText(this,
-                        s("ما نجمناش نتحققوا من التحديث، شوف الأنترنات",
+                        s("تعذّر التحقق من التحديث، تحقق من اتصال الإنترنت",
                           "Impossible de vérifier la mise à jour, vérifiez la connexion",
                           "Could not check for updates, check your connection"),
                         Toast.LENGTH_LONG).show()
@@ -1063,11 +1269,11 @@ class MainActivity : Activity() {
         if (isFinishing) return
         AlertDialog.Builder(this)
             .setTitle(s("تحديث جديد", "Nouvelle mise à jour", "New update"))
-            .setMessage(s("النسخة $tag متوفرة. تحب تنزلها وتثبتها توة؟",
+            .setMessage(s("الإصدار $tag متوفر. هل تريد تنزيله وتثبيته الآن؟",
                 "La version $tag est disponible. La télécharger et l'installer maintenant ?",
                 "Version $tag is available. Download and install it now?"))
             .setPositiveButton(s("نزّل وثبّت", "Télécharger", "Download")) { _, _ -> downloadUpdate(apkUrl, tag) }
-            .setNegativeButton(s("بعد", "Plus tard", "Later"), null)
+            .setNegativeButton(s("لاحقًا", "Plus tard", "Later"), null)
             .show()
     }
 
@@ -1082,11 +1288,11 @@ class MainActivity : Activity() {
                 .setMimeType("application/vnd.android.package-archive")
             downloadId = dm.enqueue(req)
             Toast.makeText(this,
-                s("قاعد ينزل التحديث…", "Téléchargement de la mise à jour…", "Downloading update…"),
+                s("جارٍ تنزيل التحديث…", "Téléchargement de la mise à jour…", "Downloading update…"),
                 Toast.LENGTH_SHORT).show()
         } catch (_: Exception) {
             Toast.makeText(this,
-                s("ما نجمناش نبداو التنزيل", "Impossible de démarrer le téléchargement",
+                s("تعذّر بدء التنزيل", "Impossible de démarrer le téléchargement",
                   "Could not start the download"), Toast.LENGTH_LONG).show()
         }
     }
@@ -1096,7 +1302,7 @@ class MainActivity : Activity() {
         val uri = dm.getUriForDownloadedFile(id) ?: return
         if (Build.VERSION.SDK_INT >= 26 && !packageManager.canRequestPackageInstalls()) {
             Toast.makeText(this,
-                s("اسمح بتثبيت التطبيقات من Zeno Quiz وبعدها عاود",
+                s("اسمح بتثبيت التطبيقات من Zeno Quiz ثم حاول مجددًا",
                   "Autorisez l'installation depuis Zeno Quiz puis réessayez",
                   "Allow installing apps from Zeno Quiz, then try again"),
                 Toast.LENGTH_LONG).show()

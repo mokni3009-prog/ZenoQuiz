@@ -1,0 +1,15 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp" android:height="24dp"
+    android:viewportWidth="24" android:viewportHeight="24"
+    android:tint="#F6C453">
+    <!-- football: circle, centre pentagon and seams -->
+    <path android:fillColor="@android:color/transparent"
+        android:strokeColor="@android:color/white" android:strokeWidth="1.8"
+        android:pathData="M12,2.2a9.8,9.8 0 1,0 0.01,0Z"/>
+    <path android:fillColor="@android:color/white"
+        android:pathData="M12,8.8L15.04,11.01L13.88,14.59L10.12,14.59L8.96,11.01Z"/>
+    <path android:fillColor="@android:color/transparent"
+        android:strokeColor="@android:color/white" android:strokeWidth="1.6"
+        android:strokeLineCap="round"
+        android:pathData="M12,8.8L12,2.4M15.04,11.01L21.1,9.1M13.88,14.59L17.6,19.7M10.12,14.59L6.4,19.7M8.96,11.01L2.9,9.1"/>
+</vector>
