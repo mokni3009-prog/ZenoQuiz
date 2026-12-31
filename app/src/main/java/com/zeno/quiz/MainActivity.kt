@@ -222,14 +222,14 @@ class MainActivity : Activity() {
         }
         val savedCat = savedInstanceState?.getString("quiz_cat")
         val cat = categories.firstOrNull { it.id == savedCat }
-        if (cat != null && savedInstanceState.getString("screen") == "quiz") {
+        if (cat != null && savedInstanceState!!.getString("screen") == "quiz") {
             current = cat
-            index = savedInstanceState.getInt("quiz_index", 0)
-            score = savedInstanceState.getInt("quiz_score", 0)
-            correctCount = savedInstanceState.getInt("quiz_correct", 0)
-            wrongCount = savedInstanceState.getInt("quiz_wrong", 0)
-            fiftyUsed = savedInstanceState.getBoolean("quiz_fifty", false)
-            extraUsed = savedInstanceState.getBoolean("quiz_extra", false)
+            index = savedInstanceState!!.getInt("quiz_index", 0)
+            score = savedInstanceState!!.getInt("quiz_score", 0)
+            correctCount = savedInstanceState!!.getInt("quiz_correct", 0)
+            wrongCount = savedInstanceState!!.getInt("quiz_wrong", 0)
+            fiftyUsed = savedInstanceState!!.getBoolean("quiz_fifty", false)
+            extraUsed = savedInstanceState!!.getBoolean("quiz_extra", false)
             playMusic(cat.musicRes)
             showQuestion()
         } else {
