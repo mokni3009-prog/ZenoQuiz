@@ -15,8 +15,8 @@ android {
         applicationId = "com.zeno.quiz"
         minSdk = 23
         targetSdk = 36
-        versionCode = 6
-        versionName = "1.0.5"
+        versionCode = 7
+        versionName = "1.0.6"
     }
 
     val releaseSigning = signingConfigs.create("release")

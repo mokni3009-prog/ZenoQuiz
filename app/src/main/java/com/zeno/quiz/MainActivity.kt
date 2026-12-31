@@ -87,6 +87,7 @@ class MainActivity : Activity() {
     private val advanceHandler = Handler(Looper.getMainLooper())
     private var advanceRunnable: Runnable? = null
     private var fiftyButton: Button? = null
+    private var quitButton: Button? = null
     private var extraButton: Button? = null
     private var inQuiz = false
 
@@ -219,7 +220,21 @@ class MainActivity : Activity() {
             @Suppress("UnspecifiedRegisterReceiverFlag")
             registerReceiver(downloadReceiver, IntentFilter(DownloadManager.ACTION_DOWNLOAD_COMPLETE))
         }
-        showHome()
+        val savedCat = savedInstanceState?.getString("quiz_cat")
+        val cat = categories.firstOrNull { it.id == savedCat }
+        if (cat != null && savedInstanceState.getString("screen") == "quiz") {
+            current = cat
+            index = savedInstanceState.getInt("quiz_index", 0)
+            score = savedInstanceState.getInt("quiz_score", 0)
+            correctCount = savedInstanceState.getInt("quiz_correct", 0)
+            wrongCount = savedInstanceState.getInt("quiz_wrong", 0)
+            fiftyUsed = savedInstanceState.getBoolean("quiz_fifty", false)
+            extraUsed = savedInstanceState.getBoolean("quiz_extra", false)
+            playMusic(cat.musicRes)
+            showQuestion()
+        } else {
+            showHome()
+        }
         checkForUpdate(silent = true)
     }
 
@@ -234,6 +249,29 @@ class MainActivity : Activity() {
                 // quiz/result pick the new palette on the next screen; timer untouched
             }
         }
+    }
+
+    override fun onSaveInstanceState(outState: Bundle) {
+        super.onSaveInstanceState(outState)
+        outState.putString("screen", screen)
+        current?.let { cat ->
+            outState.putString("quiz_cat", cat.id)
+            // if already answered, progress already points at the next question
+            outState.putInt("quiz_index", if (answered) index + 1 else index)
+            outState.putInt("quiz_score", score)
+            outState.putInt("quiz_correct", correctCount)
+            outState.putInt("quiz_wrong", wrongCount)
+            outState.putBoolean("quiz_fifty", fiftyUsed)
+            outState.putBoolean("quiz_extra", extraUsed)
+        }
+    }
+
+    @Deprecated("Deprecated in Java")
+    override fun onBackPressed() {
+        // during a quiz an accidental back swipe must not throw the player
+        // out to the categories; the explicit quit button stays available
+        if (screen == "quiz") return
+        @Suppress("DEPRECATION") super.onBackPressed()
     }
 
     override fun onPause() {
@@ -721,11 +759,14 @@ class MainActivity : Activity() {
         content.addView(life)
         content.addView(spacer(14))
 
-        explanationView = label("", 15f, mutedColor).apply { visibility = View.GONE }
+        explanationView = label("", 15f, mutedColor).apply {
+            visibility = View.INVISIBLE; minHeight = dp(44)
+        }
         content.addView(explanationView)
         content.addView(spacer(10))
         val quit = ghostButton(s("ارجع للأصناف", "Retour aux catégories", "Back to categories"))
-        quit.setOnClickListener { saveProgress(); showHome() }
+        quitButton = quit
+        quit.setOnClickListener { if (!answered) { saveProgress(); showHome() } }
         content.addView(quit)
 
         startTimer(remainingMs)
@@ -811,6 +852,7 @@ class MainActivity : Activity() {
         explanationView?.visibility = View.VISIBLE
         fiftyButton?.isEnabled = false
         extraButton?.isEnabled = false
+        quitButton?.isEnabled = false; quitButton?.alpha = 0.4f
         // progress points at next question once answered
         prefs.edit().putInt("progress_${cat.id}", index + 1)
             .putInt("pscore_${cat.id}", score)
@@ -910,6 +952,7 @@ class MainActivity : Activity() {
                     }
                 }
                 runOnUiThread {
+                    if (screen != "home" && silent) return@runOnUiThread
                     if (apkUrl != null && isNewer(tag, versionName())) {
                         showUpdateDialog(tag, apkUrl)
                     } else if (!silent) {
