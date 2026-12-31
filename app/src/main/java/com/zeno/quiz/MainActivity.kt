@@ -11,7 +11,13 @@ import android.content.SharedPreferences
 import android.content.pm.ActivityInfo
 import android.content.res.Configuration
 import android.graphics.Outline
+import android.graphics.Canvas
 import android.graphics.Color
+import android.graphics.LinearGradient
+import android.graphics.Paint
+import android.graphics.PixelFormat
+import android.graphics.RadialGradient
+import android.graphics.Shader
 import android.graphics.Typeface
 import android.content.res.ColorStateList
 import android.graphics.drawable.Drawable
@@ -126,13 +132,83 @@ class MainActivity : Activity() {
         else -> (resources.configuration.uiMode and Configuration.UI_MODE_NIGHT_MASK) ==
             Configuration.UI_MODE_NIGHT_YES
     }
-    private val bgColor get() = if (isDark) NAVY else WHITE
     private val surfaceColor get() = if (isDark) SURFACE else 0xFFF4F7FC.toInt()
     private val surface2Color get() = if (isDark) SURFACE2 else WHITE
     private val textColor get() = if (isDark) WHITE else NAVY
     private val mutedColor get() = if (isDark) MUTED else 0xFF5A6B84.toInt()
     private val borderColor get() = if (isDark) 0xFF33497A.toInt() else 0xFFC9D6EA.toInt()
     private val goldText get() = if (isDark) GOLD else 0xFF9A6B00.toInt()
+
+    /**
+     * App background (all screens): soft gradient — white melting into a
+     * light navy tint in light mode, deep navy gradient in dark mode —
+     * with faint gold glows in the corners and large, very transparent
+     * question marks for the quiz identity. Drawn, not an image, so it
+     * stays light and responsive in portrait; alphas are kept tiny so
+     * questions, buttons and the gold header text stay perfectly readable.
+     */
+    private inner class QuizBackgroundDrawable(private val dark: Boolean) : Drawable() {
+        private val paint = Paint(Paint.ANTI_ALIAS_FLAG)
+        private val glyphPaint = Paint(Paint.ANTI_ALIAS_FLAG).apply {
+            typeface = Typeface.create(Typeface.DEFAULT, Typeface.BOLD)
+            textAlign = Paint.Align.CENTER
+        }
+        // x, y (fractions of size), size (fraction of width), rotation, gold?
+        private val marks = arrayOf(
+            floatArrayOf(0.88f, 0.10f, 0.62f, 14f, 0f),
+            floatArrayOf(0.08f, 0.34f, 0.42f, -12f, 1f),
+            floatArrayOf(0.92f, 0.58f, 0.48f, -8f, 1f),
+            floatArrayOf(0.14f, 0.82f, 0.58f, 10f, 0f),
+            floatArrayOf(0.70f, 0.94f, 0.36f, -16f, 0f)
+        )
+
+        override fun draw(canvas: Canvas) {
+            val b = bounds
+            val w = b.width().toFloat(); val h = b.height().toFloat()
+            if (w <= 0f || h <= 0f) return
+            // base gradient
+            paint.shader = LinearGradient(0f, 0f, 0f, h,
+                if (dark) intArrayOf(0xFF16294E.toInt(), NAVY, 0xFF081226.toInt())
+                else intArrayOf(WHITE, 0xFFEEF3FB.toInt(), 0xFFDFEAF9.toInt()),
+                floatArrayOf(0f, 0.55f, 1f), Shader.TileMode.CLAMP)
+            canvas.drawRect(b, paint)
+            // faint gold glows in opposite corners
+            val glowAlpha = if (dark) 46 else 34
+            for ((cx, cy) in arrayOf(1f to 0f, 0f to 1f)) {
+                paint.shader = RadialGradient(w * cx, h * cy, w * 0.85f,
+                    Color.argb(glowAlpha, 246, 196, 83), Color.argb(0, 246, 196, 83),
+                    Shader.TileMode.CLAMP)
+                canvas.drawRect(b, paint)
+            }
+            paint.shader = null
+            // large, very transparent question marks
+            for (m in marks) {
+                val gold = m[4] > 0.5f
+                glyphPaint.color = when {
+                    dark && gold -> Color.argb(20, 246, 196, 83)
+                    dark -> Color.argb(13, 255, 255, 255)
+                    gold -> Color.argb(26, 214, 160, 32)
+                    else -> Color.argb(15, 13, 27, 52)
+                }
+                glyphPaint.textSize = w * m[2]
+                canvas.save()
+                canvas.rotate(m[3], w * m[0], h * m[1])
+                canvas.drawText("?", w * m[0], h * m[1], glyphPaint)
+                canvas.restore()
+            }
+        }
+
+        override fun setAlpha(alpha: Int) { paint.alpha = alpha }
+        override fun setColorFilter(colorFilter: android.graphics.ColorFilter?) {
+            paint.colorFilter = colorFilter
+        }
+        @Deprecated("Deprecated in Java")
+        override fun getOpacity(): Int = PixelFormat.OPAQUE
+    }
+
+    private fun applyBackground() {
+        rootView.background = QuizBackgroundDrawable(isDark)
+    }
 
     /** Soft shadow: clear on white, toned down in dark mode. */
     private fun applyShadow(view: View, radiusDp: Int) {
@@ -172,7 +248,7 @@ class MainActivity : Activity() {
 
         val root = LinearLayout(this).apply {
             orientation = LinearLayout.VERTICAL
-            setBackgroundColor(bgColor)
+            background = QuizBackgroundDrawable(isDark)
             clipChildren = false; clipToPadding = false
             // targetSdk 36 draws edge-to-edge: keep every screen (home, quiz,
             // result, settings) below the status bar and above the navigation
@@ -241,7 +317,7 @@ class MainActivity : Activity() {
     override fun onConfigurationChanged(newConfig: Configuration) {
         super.onConfigurationChanged(newConfig)
         if (themeMode == "system") {
-            rootView.setBackgroundColor(bgColor)
+            applyBackground()
             creditView.setTextColor(mutedColor)
             when (screen) {
                 "home" -> showHome()
@@ -449,7 +525,7 @@ class MainActivity : Activity() {
 
     // ---------- home ----------
     private fun refreshChrome() {
-        rootView.setBackgroundColor(bgColor)
+        applyBackground()
         creditView.text = credit()
         creditView.setTextColor(mutedColor)
         content.layoutDirection = if (lang == "ar") View.LAYOUT_DIRECTION_RTL else View.LAYOUT_DIRECTION_LTR
