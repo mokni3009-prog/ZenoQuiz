@@ -1,0 +1,705 @@
+{
+  "category": "tunisia",
+  "questions": [
+    {
+      "answer": 0,
+      "explanation": {
+        "ar": "مدينة تونس هي عاصمة البلاد وأكبر مدنها.",
+        "en": "Tunis is the country's capital and its largest city.",
+        "fr": "Tunis est la capitale du pays et sa plus grande ville."
+      },
+      "options": [
+        {
+          "ar": "تونس",
+          "en": "Tunis",
+          "fr": "Tunis"
+        },
+        {
+          "ar": "صفاقس",
+          "en": "Sfax",
+          "fr": "Sfax"
+        },
+        {
+          "ar": "سوسة",
+          "en": "Sousse",
+          "fr": "Sousse"
+        },
+        {
+          "ar": "بنزرت",
+          "en": "Bizerte",
+          "fr": "Bizerte"
+        }
+      ],
+      "q": {
+        "ar": "ما هي عاصمة تونس؟",
+        "en": "What is the capital of Tunisia?",
+        "fr": "Quelle est la capitale de la Tunisie ?"
+      }
+    },
+    {
+      "answer": 1,
+      "explanation": {
+        "ar": "يطلّ ساحل تونس الشمالي والشرقي على البحر الأبيض المتوسط.",
+        "en": "Tunisia's northern and eastern coasts face the Mediterranean Sea.",
+        "fr": "Les côtes nord et est de la Tunisie donnent sur la mer Méditerranée."
+      },
+      "options": [
+        {
+          "ar": "المحيط الأطلسي",
+          "en": "The Atlantic Ocean",
+          "fr": "L'océan Atlantique"
+        },
+        {
+          "ar": "البحر الأبيض المتوسط",
+          "en": "The Mediterranean Sea",
+          "fr": "La mer Méditerranée"
+        },
+        {
+          "ar": "البحر الأحمر",
+          "en": "The Red Sea",
+          "fr": "La mer Rouge"
+        },
+        {
+          "ar": "البحر الأسود",
+          "en": "The Black Sea",
+          "fr": "La mer Noire"
+        }
+      ],
+      "q": {
+        "ar": "أي بحر يحدّ تونس من الشمال والشرق؟",
+        "en": "Which sea borders Tunisia to the north and east?",
+        "fr": "Quelle mer borde la Tunisie au nord et à l'est ?"
+      }
+    },
+    {
+      "answer": 2,
+      "explanation": {
+        "ar": "الكسكسي يُحضَّر من حبوب السميد المطهوة على البخار ويُقدَّم مع المرق والخضار أو اللحم أو السمك.",
+        "en": "Couscous is made of steamed semolina grains served with sauce and vegetables, meat or fish.",
+        "fr": "Le couscous est fait de semoule cuite à la vapeur, servie avec une sauce et des légumes, de la viande ou du poisson."
+      },
+      "options": [
+        {
+          "ar": "البريك",
+          "en": "Brik",
+          "fr": "Le brik"
+        },
+        {
+          "ar": "اللبلابي",
+          "en": "Lablabi",
+          "fr": "Le lablabi"
+        },
+        {
+          "ar": "الكسكسي",
+          "en": "Couscous",
+          "fr": "Le couscous"
+        },
+        {
+          "ar": "العجة",
+          "en": "Ojja",
+          "fr": "L'ojja"
+        }
+      ],
+      "q": {
+        "ar": "ما هو الطبق التونسي الشهير المصنوع من حبوب السميد المطهوة على البخار؟",
+        "en": "Which famous Tunisian dish is made of steamed semolina grains?",
+        "fr": "Quel plat tunisien célèbre est fait de semoule cuite à la vapeur ?"
+      }
+    },
+    {
+      "answer": 3,
+      "explanation": {
+        "ar": "القاهرة هي عاصمة مصر وأكبر مدنها.",
+        "en": "Cairo is the capital of Egypt and its largest city.",
+        "fr": "Le Caire est la capitale de l'Égypte et sa plus grande ville."
+      },
+      "options": [
+        {
+          "ar": "الإسكندرية",
+          "en": "Alexandria",
+          "fr": "Alexandrie"
+        },
+        {
+          "ar": "الجيزة",
+          "en": "Giza",
+          "fr": "Gizeh"
+        },
+        {
+          "ar": "الأقصر",
+          "en": "Luxor",
+          "fr": "Louxor"
+        },
+        {
+          "ar": "القاهرة",
+          "en": "Cairo",
+          "fr": "Le Caire"
+        }
+      ],
+      "q": {
+        "ar": "ما هي عاصمة مصر؟",
+        "en": "What is the capital of Egypt?",
+        "fr": "Quelle est la capitale de l'Égypte ?"
+      }
+    },
+    {
+      "answer": 0,
+      "explanation": {
+        "ar": "الصحراء الكبرى هي أكبر صحراء حارة في العالم وتمتد عبر شمال أفريقيا.",
+        "en": "The Sahara is the world's largest hot desert and stretches across North Africa.",
+        "fr": "Le Sahara est le plus grand désert chaud du monde et s'étend sur l'Afrique du Nord."
+      },
+      "options": [
+        {
+          "ar": "الصحراء الكبرى",
+          "en": "The Sahara",
+          "fr": "Le Sahara"
+        },
+        {
+          "ar": "صحراء غوبي",
+          "en": "The Gobi Desert",
+          "fr": "Le désert de Gobi"
+        },
+        {
+          "ar": "صحراء كالاهاري",
+          "en": "The Kalahari Desert",
+          "fr": "Le désert du Kalahari"
+        },
+        {
+          "ar": "صحراء أتاكاما",
+          "en": "The Atacama Desert",
+          "fr": "Le désert d'Atacama"
+        }
+      ],
+      "q": {
+        "ar": "ما هي أكبر صحراء حارة في العالم، وتغطي جزءًا كبيرًا من شمال أفريقيا؟",
+        "en": "What is the largest hot desert in the world, covering much of North Africa?",
+        "fr": "Quel est le plus grand désert chaud du monde, qui couvre une grande partie de l'Afrique du Nord ?"
+      }
+    },
+    {
+      "answer": 1,
+      "explanation": {
+        "ar": "الرياض هي عاصمة المملكة العربية السعودية وأكبر مدنها.",
+        "en": "Riyadh is the capital of Saudi Arabia and its largest city.",
+        "fr": "Riyad est la capitale de l'Arabie saoudite et sa plus grande ville."
+      },
+      "options": [
+        {
+          "ar": "جدة",
+          "en": "Jeddah",
+          "fr": "Djeddah"
+        },
+        {
+          "ar": "الرياض",
+          "en": "Riyadh",
+          "fr": "Riyad"
+        },
+        {
+          "ar": "مكة المكرمة",
+          "en": "Mecca",
+          "fr": "La Mecque"
+        },
+        {
+          "ar": "المدينة المنورة",
+          "en": "Medina",
+          "fr": "Médine"
+        }
+      ],
+      "q": {
+        "ar": "ما هي عاصمة المملكة العربية السعودية؟",
+        "en": "What is the capital of Saudi Arabia?",
+        "fr": "Quelle est la capitale de l'Arabie saoudite ?"
+      }
+    },
+    {
+      "answer": 2,
+      "explanation": {
+        "ar": "يجري نهر النيل عبر السودان ومصر ويصب في البحر الأبيض المتوسط.",
+        "en": "The Nile flows through Sudan and Egypt and empties into the Mediterranean Sea.",
+        "fr": "Le Nil traverse le Soudan et l'Égypte et se jette dans la mer Méditerranée."
+      },
+      "options": [
+        {
+          "ar": "الفرات",
+          "en": "The Euphrates",
+          "fr": "L'Euphrate"
+        },
+        {
+          "ar": "الأردن",
+          "en": "The Jordan",
+          "fr": "Le Jourdain"
+        },
+        {
+          "ar": "النيل",
+          "en": "The Nile",
+          "fr": "Le Nil"
+        },
+        {
+          "ar": "دجلة",
+          "en": "The Tigris",
+          "fr": "Le Tigre"
+        }
+      ],
+      "q": {
+        "ar": "أي نهر يجري عبر السودان ومصر ويصب في البحر الأبيض المتوسط؟",
+        "en": "Which river flows through Sudan and Egypt into the Mediterranean Sea?",
+        "fr": "Quel fleuve traverse le Soudan et l'Égypte avant de se jeter dans la Méditerranée ?"
+      }
+    },
+    {
+      "answer": 1,
+      "explanation": {
+        "ar": "حصلت تونس على استقلالها في 20 مارس 1956.",
+        "en": "Tunisia gained its independence on 20 March 1956.",
+        "fr": "La Tunisie a obtenu son indépendance le 20 mars 1956."
+      },
+      "options": [
+        {
+          "ar": "1954",
+          "en": "1954",
+          "fr": "1954"
+        },
+        {
+          "ar": "1956",
+          "en": "1956",
+          "fr": "1956"
+        },
+        {
+          "ar": "1957",
+          "en": "1957",
+          "fr": "1957"
+        },
+        {
+          "ar": "1963",
+          "en": "1963",
+          "fr": "1963"
+        }
+      ],
+      "q": {
+        "ar": "في أي سنة حصلت تونس على استقلالها عن فرنسا؟",
+        "en": "In which year did Tunisia gain independence from France?",
+        "fr": "En quelle année la Tunisie a-t-elle obtenu son indépendance de la France ?"
+      }
+    },
+    {
+      "answer": 3,
+      "explanation": {
+        "ar": "جربة هي أكبر جزيرة تونسية وتقع في خليج قابس.",
+        "en": "Djerba is the largest Tunisian island and lies in the Gulf of Gabès.",
+        "fr": "Djerba est la plus grande île tunisienne et se trouve dans le golfe de Gabès."
+      },
+      "options": [
+        {
+          "ar": "جزر قرقنة",
+          "en": "The Kerkennah Islands",
+          "fr": "Les îles Kerkennah"
+        },
+        {
+          "ar": "زيمبرا",
+          "en": "Zembra",
+          "fr": "Zembra"
+        },
+        {
+          "ar": "جزر جالطة",
+          "en": "The Galite Islands",
+          "fr": "Les îles de la Galite"
+        },
+        {
+          "ar": "جربة",
+          "en": "Djerba",
+          "fr": "Djerba"
+        }
+      ],
+      "q": {
+        "ar": "ما هي أكبر جزيرة في تونس؟",
+        "en": "What is the largest island in Tunisia?",
+        "fr": "Quelle est la plus grande île de Tunisie ?"
+      }
+    },
+    {
+      "answer": 1,
+      "explanation": {
+        "ar": "الرباط هي عاصمة المغرب، أما الدار البيضاء فهي أكبر مدنه.",
+        "en": "Rabat is the capital of Morocco, while Casablanca is its largest city.",
+        "fr": "Rabat est la capitale du Maroc, tandis que Casablanca est sa plus grande ville."
+      },
+      "options": [
+        {
+          "ar": "الدار البيضاء",
+          "en": "Casablanca",
+          "fr": "Casablanca"
+        },
+        {
+          "ar": "الرباط",
+          "en": "Rabat",
+          "fr": "Rabat"
+        },
+        {
+          "ar": "مراكش",
+          "en": "Marrakech",
+          "fr": "Marrakech"
+        },
+        {
+          "ar": "طنجة",
+          "en": "Tangier",
+          "fr": "Tanger"
+        }
+      ],
+      "q": {
+        "ar": "ما هي عاصمة المغرب؟",
+        "en": "What is the capital of Morocco?",
+        "fr": "Quelle est la capitale du Maroc ?"
+      }
+    },
+    {
+      "answer": 2,
+      "explanation": {
+        "ar": "تقع البتراء في جنوب الأردن وهي مشهورة بواجهاتها المنحوتة في الصخر الوردي.",
+        "en": "Petra is in southern Jordan and is famous for its façades carved into pink rock.",
+        "fr": "Pétra se trouve dans le sud de la Jordanie et est célèbre pour ses façades taillées dans la roche rose."
+      },
+      "options": [
+        {
+          "ar": "مصر",
+          "en": "Egypt",
+          "fr": "L'Égypte"
+        },
+        {
+          "ar": "سوريا",
+          "en": "Syria",
+          "fr": "La Syrie"
+        },
+        {
+          "ar": "الأردن",
+          "en": "Jordan",
+          "fr": "La Jordanie"
+        },
+        {
+          "ar": "لبنان",
+          "en": "Lebanon",
+          "fr": "Le Liban"
+        }
+      ],
+      "q": {
+        "ar": "في أي بلد عربي تقع مدينة البتراء الأثرية المنحوتة في الصخر؟",
+        "en": "In which Arab country is the ancient rock-carved city of Petra?",
+        "fr": "Dans quel pays arabe se trouve l'ancienne cité de Pétra, taillée dans la roche ?"
+      }
+    },
+    {
+      "answer": 0,
+      "explanation": {
+        "ar": "سيدي بوسعيد قرية تطل على البحر قرب تونس العاصمة وتشتهر ببيوتها البيضاء وأبوابها الزرقاء.",
+        "en": "Sidi Bou Said is a village overlooking the sea near Tunis, famous for its white houses and blue doors.",
+        "fr": "Sidi Bou Saïd est un village surplombant la mer près de Tunis, célèbre pour ses maisons blanches et ses portes bleues."
+      },
+      "options": [
+        {
+          "ar": "سيدي بوسعيد",
+          "en": "Sidi Bou Said",
+          "fr": "Sidi Bou Saïd"
+        },
+        {
+          "ar": "الحمامات",
+          "en": "Hammamet",
+          "fr": "Hammamet"
+        },
+        {
+          "ar": "المنستير",
+          "en": "Monastir",
+          "fr": "Monastir"
+        },
+        {
+          "ar": "المهدية",
+          "en": "Mahdia",
+          "fr": "Mahdia"
+        }
+      ],
+      "q": {
+        "ar": "ما هي القرية التونسية المشهورة ببيوتها البيضاء والزرقاء قرب العاصمة؟",
+        "en": "Which Tunisian village near the capital is famous for its white and blue houses?",
+        "fr": "Quel village tunisien près de la capitale est célèbre pour ses maisons blanches et bleues ?"
+      }
+    },
+    {
+      "answer": 3,
+      "explanation": {
+        "ar": "الدينار التونسي هو العملة الرسمية لتونس وينقسم إلى ألف مليم.",
+        "en": "The Tunisian dinar is Tunisia's official currency and is divided into one thousand millimes.",
+        "fr": "Le dinar tunisien est la monnaie officielle de la Tunisie et se divise en mille millimes."
+      },
+      "options": [
+        {
+          "ar": "الدرهم",
+          "en": "The dirham",
+          "fr": "Le dirham"
+        },
+        {
+          "ar": "الريال",
+          "en": "The riyal",
+          "fr": "Le riyal"
+        },
+        {
+          "ar": "الجنيه",
+          "en": "The pound",
+          "fr": "La livre"
+        },
+        {
+          "ar": "الدينار التونسي",
+          "en": "The Tunisian dinar",
+          "fr": "Le dinar tunisien"
+        }
+      ],
+      "q": {
+        "ar": "ما هي عملة تونس؟",
+        "en": "What is the currency of Tunisia?",
+        "fr": "Quelle est la monnaie de la Tunisie ?"
+      }
+    },
+    {
+      "answer": 2,
+      "explanation": {
+        "ar": "يربط مضيق جبل طارق بين المحيط الأطلسي والبحر الأبيض المتوسط ويفصل المغرب عن إسبانيا.",
+        "en": "The Strait of Gibraltar links the Atlantic Ocean to the Mediterranean Sea and separates Morocco from Spain.",
+        "fr": "Le détroit de Gibraltar relie l'océan Atlantique à la mer Méditerranée et sépare le Maroc de l'Espagne."
+      },
+      "options": [
+        {
+          "ar": "مضيق البوسفور",
+          "en": "The Bosporus Strait",
+          "fr": "Le détroit du Bosphore"
+        },
+        {
+          "ar": "مضيق الدردنيل",
+          "en": "The Dardanelles Strait",
+          "fr": "Le détroit des Dardanelles"
+        },
+        {
+          "ar": "مضيق جبل طارق",
+          "en": "The Strait of Gibraltar",
+          "fr": "Le détroit de Gibraltar"
+        },
+        {
+          "ar": "مضيق هرمز",
+          "en": "The Strait of Hormuz",
+          "fr": "Le détroit d'Ormuz"
+        }
+      ],
+      "q": {
+        "ar": "أي مضيق يفصل بين المغرب وإسبانيا؟",
+        "en": "Which strait separates Morocco from Spain?",
+        "fr": "Quel détroit sépare le Maroc de l'Espagne ?"
+      }
+    },
+    {
+      "answer": 0,
+      "explanation": {
+        "ar": "أصبح الحبيب بورقيبة أول رئيس للجمهورية التونسية سنة 1957.",
+        "en": "Habib Bourguiba became the first president of the Republic of Tunisia in 1957.",
+        "fr": "Habib Bourguiba est devenu le premier président de la République tunisienne en 1957."
+      },
+      "options": [
+        {
+          "ar": "الحبيب بورقيبة",
+          "en": "Habib Bourguiba",
+          "fr": "Habib Bourguiba"
+        },
+        {
+          "ar": "زين العابدين بن علي",
+          "en": "Zine El Abidine Ben Ali",
+          "fr": "Zine El Abidine Ben Ali"
+        },
+        {
+          "ar": "الباجي قائد السبسي",
+          "en": "Beji Caid Essebsi",
+          "fr": "Béji Caïd Essebsi"
+        },
+        {
+          "ar": "المنصف المرزوقي",
+          "en": "Moncef Marzouki",
+          "fr": "Moncef Marzouki"
+        }
+      ],
+      "q": {
+        "ar": "من كان أول رئيس للجمهورية التونسية؟",
+        "en": "Who was the first president of the Republic of Tunisia?",
+        "fr": "Qui fut le premier président de la République tunisienne ?"
+      }
+    },
+    {
+      "answer": 3,
+      "explanation": {
+        "ar": "أسّس مستوطنون فينيقيون قادمون من مدينة صور قرطاج على ساحل تونس.",
+        "en": "Phoenician settlers from Tyre founded Carthage on the Tunisian coast.",
+        "fr": "Des colons phéniciens venus de Tyr ont fondé Carthage sur la côte tunisienne."
+      },
+      "options": [
+        {
+          "ar": "الرومان",
+          "en": "The Romans",
+          "fr": "Les Romains"
+        },
+        {
+          "ar": "الإغريق",
+          "en": "The Greeks",
+          "fr": "Les Grecs"
+        },
+        {
+          "ar": "المصريون القدماء",
+          "en": "The ancient Egyptians",
+          "fr": "Les anciens Égyptiens"
+        },
+        {
+          "ar": "الفينيقيون",
+          "en": "The Phoenicians",
+          "fr": "Les Phéniciens"
+        }
+      ],
+      "q": {
+        "ar": "من أسّس مدينة قرطاج القديمة قرب تونس الحالية؟",
+        "en": "Who founded the ancient city of Carthage, near present-day Tunis?",
+        "fr": "Qui a fondé l'ancienne cité de Carthage, près de l'actuelle Tunis ?"
+      }
+    },
+    {
+      "answer": 1,
+      "explanation": {
+        "ar": "جبل الشعانبي هو أعلى قمة في تونس بارتفاع 1544 مترًا قرب الحدود الجزائرية.",
+        "en": "Jebel ech Chambi is Tunisia's highest peak at 1,544 metres, near the Algerian border.",
+        "fr": "Le djebel Chambi est le plus haut sommet de Tunisie, avec 1 544 mètres, près de la frontière algérienne."
+      },
+      "options": [
+        {
+          "ar": "جبل زغوان",
+          "en": "Jebel Zaghouan",
+          "fr": "Le djebel Zaghouan"
+        },
+        {
+          "ar": "جبل الشعانبي",
+          "en": "Jebel ech Chambi",
+          "fr": "Le djebel Chambi"
+        },
+        {
+          "ar": "جبل بوقرنين",
+          "en": "Jebel Boukornine",
+          "fr": "Le djebel Boukornine"
+        },
+        {
+          "ar": "جبل الرصاص",
+          "en": "Jebel Ressas",
+          "fr": "Le djebel Ressas"
+        }
+      ],
+      "q": {
+        "ar": "ما هي أعلى قمة جبلية في تونس؟",
+        "en": "What is the highest mountain peak in Tunisia?",
+        "fr": "Quel est le plus haut sommet de Tunisie ?"
+      }
+    },
+    {
+      "answer": 2,
+      "explanation": {
+        "ar": "نواكشوط هي عاصمة موريتانيا وأكبر مدنها.",
+        "en": "Nouakchott is the capital of Mauritania and its largest city.",
+        "fr": "Nouakchott est la capitale de la Mauritanie et sa plus grande ville."
+      },
+      "options": [
+        {
+          "ar": "نواذيبو",
+          "en": "Nouadhibou",
+          "fr": "Nouadhibou"
+        },
+        {
+          "ar": "داكار",
+          "en": "Dakar",
+          "fr": "Dakar"
+        },
+        {
+          "ar": "نواكشوط",
+          "en": "Nouakchott",
+          "fr": "Nouakchott"
+        },
+        {
+          "ar": "باماكو",
+          "en": "Bamako",
+          "fr": "Bamako"
+        }
+      ],
+      "q": {
+        "ar": "ما هي عاصمة موريتانيا؟",
+        "en": "What is the capital of Mauritania?",
+        "fr": "Quelle est la capitale de la Mauritanie ?"
+      }
+    },
+    {
+      "answer": 0,
+      "explanation": {
+        "ar": "يكوّن التقاء دجلة والفرات في جنوب العراق شط العرب الذي يصب في الخليج.",
+        "fr": "La jonction du Tigre et de l'Euphrate dans le sud de l'Irak forme le Chatt al-Arab, qui se jette dans le Golfe.",
+        "en": "The meeting of the Tigris and Euphrates in southern Iraq forms the Shatt al-Arab, which flows into the Gulf."
+      },
+      "options": [
+        {
+          "ar": "شط العرب",
+          "en": "The Shatt al-Arab",
+          "fr": "Le Chatt al-Arab"
+        },
+        {
+          "ar": "نهر العاصي",
+          "en": "The Orontes",
+          "fr": "L'Oronte"
+        },
+        {
+          "ar": "نهر الأردن",
+          "en": "The Jordan River",
+          "fr": "Le Jourdain"
+        },
+        {
+          "ar": "نهر الليطاني",
+          "en": "The Litani River",
+          "fr": "Le Litani"
+        }
+      ],
+      "q": {
+        "ar": "يلتقي نهرا دجلة والفرات في جنوب العراق ليكوّنا أي مجرى مائي؟",
+        "en": "The Tigris and Euphrates meet in southern Iraq to form which waterway?",
+        "fr": "Le Tigre et l'Euphrate se rejoignent dans le sud de l'Irak pour former quel cours d'eau ?"
+      }
+    },
+    {
+      "answer": 3,
+      "explanation": {
+        "ar": "أسّس عقبة بن نافع مدينة القيروان حوالي سنة 670 ميلادية.",
+        "en": "Uqba ibn Nafi founded the city of Kairouan around the year 670.",
+        "fr": "Oqba ibn Nafi a fondé la ville de Kairouan vers l'an 670."
+      },
+      "options": [
+        {
+          "ar": "طارق بن زياد",
+          "en": "Tariq ibn Ziyad",
+          "fr": "Tariq ibn Ziyad"
+        },
+        {
+          "ar": "موسى بن نصير",
+          "en": "Musa ibn Nusayr",
+          "fr": "Moussa ibn Noussayr"
+        },
+        {
+          "ar": "عمرو بن العاص",
+          "en": "Amr ibn al-As",
+          "fr": "Amr ibn al-As"
+        },
+        {
+          "ar": "عقبة بن نافع",
+          "en": "Uqba ibn Nafi",
+          "fr": "Oqba ibn Nafi"
+        }
+      ],
+      "q": {
+        "ar": "من أسّس مدينة القيروان التونسية حوالي سنة 670 ميلادية؟",
+        "en": "Who founded the Tunisian city of Kairouan around the year 670?",
+        "fr": "Qui a fondé la ville tunisienne de Kairouan vers l'an 670 ?"
+      }
+    }
+  ]
+}
