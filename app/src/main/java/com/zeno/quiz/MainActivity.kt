@@ -838,7 +838,7 @@ class MainActivity : Activity() {
             }
             val best = prefs.getInt("best_${cat.id}", Int.MIN_VALUE)
             val stars = prefs.getInt("stars_${cat.id}", 0)
-            val progress = prefs.getInt("progress_${cat.id}", 0)
+            val catProgress = prefs.getInt("progress_${cat.id}", 0)
             val tile = LinearLayout(this).apply {
                 orientation = LinearLayout.VERTICAL; gravity = Gravity.CENTER
                 background = gradientBg(
@@ -850,7 +850,7 @@ class MainActivity : Activity() {
                 isClickable = true; isFocusable = true
                 applyShadow(this, 20)
                 setOnClickListener {
-                    startCategory(cat, resume = progress in 1 until cat.questions.size)
+                    startCategory(cat, resume = catProgress in 1 until cat.questions.size)
                 }
             }
             val badge = FrameLayout(this).apply {
@@ -871,8 +871,8 @@ class MainActivity : Activity() {
             tile.addView(spacer(6))
             tile.addView(label(cat.names[lang] ?: cat.id, 16f, textColor, bold = true))
             val info = when {
-                progress in 1 until cat.questions.size ->
-                    s("تابع: ", "Continuer : ", "Continue: ") + (progress + 1) + "/100"
+                catProgress in 1 until cat.questions.size ->
+                    s("تابع: ", "Continuer : ", "Continue: ") + (catProgress + 1) + "/100"
                 best != Int.MIN_VALUE ->
                     s("الأفضل: ", "Meilleur : ", "Best: ") + best + "  " + starsText(stars)
                 else -> s("100 سؤال", "100 questions", "100 questions")
@@ -881,7 +881,7 @@ class MainActivity : Activity() {
             val bar = ProgressBar(this, null, android.R.attr.progressBarStyleHorizontal).apply {
                 max = 100
                 progress = when {
-                    progress in 1 until cat.questions.size -> progress
+                    catProgress in 1 until cat.questions.size -> catProgress
                     best != Int.MIN_VALUE -> 100
                     else -> 0
                 }
