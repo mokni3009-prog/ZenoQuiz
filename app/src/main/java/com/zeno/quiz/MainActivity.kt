@@ -522,6 +522,165 @@ class MainActivity : Activity() {
         }
     }
 
+    // ---------- questions ----------
+    private fun loadQuestions() {
+        categories.clear()
+        val defs = listOf(
+            Triple("general", mapOf("ar" to "ثقافة عامة", "fr" to "Culture générale", "en" to "General Knowledge"), R.raw.music_general),
+            Triple("football", mapOf("ar" to "كرة القدم", "fr" to "Football", "en" to "Football"), R.raw.music_football),
+            Triple("history", mapOf("ar" to "تاريخ وجغرافيا", "fr" to "Histoire et géographie", "en" to "History & Geography"), R.raw.music_history),
+            Triple("science", mapOf("ar" to "علوم", "fr" to "Sciences", "en" to "Science"), R.raw.music_science),
+            Triple("tunisia", mapOf("ar" to "تونس والعالم العربي", "fr" to "Tunisie et monde arabe", "en" to "Tunisia & Arab World"), R.raw.music_tunisia),
+            Triple("cinema", mapOf("ar" to "سينما وفن", "fr" to "Cinéma et art", "en" to "Cinema & Art"), R.raw.music_cinema),
+            Triple("technology", mapOf("ar" to "تكنولوجيا", "fr" to "Technologie", "en" to "Technology"), R.raw.music_technology),
+            Triple("logic", mapOf("ar" to "ألغاز ومنطق", "fr" to "Énigmes et logique", "en" to "Puzzles & Logic"), R.raw.music_logic)
+        )
+        val raw = assets.open("questions.json").bufferedReader().use { it.readText() }
+        val rootObj = JSONObject(raw)
+        for ((id, names, music) in defs) {
+            val arr = rootObj.getJSONArray(id)
+            val qs = mutableListOf<Q>()
+            for (i in 0 until arr.length()) {
+                val o = arr.getJSONObject(i)
+                fun loc(obj: JSONObject) = mapOf(
+                    "ar" to obj.getString("ar"), "fr" to obj.getString("fr"), "en" to obj.getString("en"))
+                val opts = o.getJSONArray("options")
+                qs.add(Q(loc(o.getJSONObject("q")),
+                    (0 until opts.length()).map { loc(opts.getJSONObject(it)) },
+                    o.getInt("answer"), loc(o.getJSONObject("explanation")), "$id:$i"))
+            }
+            categories.add(Category(id, names, music, qs))
+        }
+    }
+
+    // ---------- helpers ----------
+    private fun dp(v: Int) = (v * resources.displayMetrics.density).toInt()
+    /** Rounded vertical gradient with optional stroke — base of every button/card. */
+    private fun gradientBg(colors: IntArray, radiusDp: Int,
+                           strokeColor: Int = 0, strokeDp: Int = 0): GradientDrawable =
+        GradientDrawable(GradientDrawable.Orientation.TOP_BOTTOM, colors).apply {
+            cornerRadius = dp(radiusDp).toFloat()
+            if (strokeDp > 0) setStroke(dp(strokeDp), strokeColor)
+        }
+
+    /** Professional button surface: gradient, gold/navy stroke, clear pressed
+     *  state and a soft ripple clipped to the rounded corners. */
+    private fun buttonBg(normal: IntArray, pressed: IntArray, radiusDp: Int,
+                         strokeColor: Int, rippleColor: Int): Drawable {
+        val states = StateListDrawable().apply {
+            addState(intArrayOf(android.R.attr.state_pressed),
+                gradientBg(pressed, radiusDp, strokeColor, 1))
+            addState(intArrayOf(), gradientBg(normal, radiusDp, strokeColor, 1))
+        }
+        val mask = GradientDrawable().apply {
+            setColor(WHITE); cornerRadius = dp(radiusDp).toFloat()
+        }
+        return RippleDrawable(ColorStateList.valueOf(rippleColor), states, mask)
+    }
+
+    private fun goldBg(): Drawable = buttonBg(
+        intArrayOf(0xFFFFE29A.toInt(), GOLD, 0xFFE8A93D.toInt()),
+        intArrayOf(0xFFF6C453.toInt(), 0xFFE8A93D.toInt(), 0xFFD18F1F.toInt()),
+        18, 0xFFD18F1F.toInt(), 0x55FFFFFF)
+
+    private fun ghostBg(): Drawable = if (isDark) buttonBg(
+        intArrayOf(0xFF2A4066.toInt(), SURFACE2, SURFACE),
+        intArrayOf(SURFACE2, SURFACE, NAVY),
+        18, GOLD, 0x44F6C453) else buttonBg(
+        intArrayOf(WHITE, 0xFFF7FAFF.toInt(), 0xFFEDF2FA.toInt()),
+        intArrayOf(0xFFEDF2FA.toInt(), 0xFFDFE9F6.toInt(), 0xFFD2E0F2.toInt()),
+        18, 0xFFE8A93D.toInt(), 0x33E8A93D)
+
+    private fun card(): LinearLayout = LinearLayout(this).apply {
+        orientation = LinearLayout.VERTICAL
+        background = gradientBg(
+            if (isDark) intArrayOf(0xFF22355A.toInt(), SURFACE, 0xFF16263F.toInt())
+            else intArrayOf(WHITE, 0xFFF7FAFF.toInt(), 0xFFEDF2FA.toInt()),
+            20, if (isDark) 0xFF3A5484.toInt() else 0xFFD8E3F2.toInt(), 1)
+        val p = dp(16); setPadding(p, p, p, p)
+        applyShadow(this, 20)
+    }
+    private fun label(text: String, size: Float, color: Int, bold: Boolean = false,
+                      gravity: Int = Gravity.CENTER): TextView = TextView(this).apply {
+        this.text = text; textSize = size; setTextColor(color); this.gravity = gravity
+        if (bold) setTypeface(typeface, Typeface.BOLD)
+        layoutDirection = if (lang == "ar") View.LAYOUT_DIRECTION_RTL else View.LAYOUT_DIRECTION_LTR
+    }
+    private fun goldButton(text: String): Button = Button(this).apply {
+        this.text = text; textSize = 17f; setTextColor(NAVY)
+        setTypeface(typeface, Typeface.BOLD)
+        letterSpacing = 0.01f
+        background = goldBg()
+        minHeight = dp(54)
+        setPadding(dp(18), dp(13), dp(18), dp(13))
+        isAllCaps = false
+        applyShadow(this, 18)
+    }
+    private fun ghostButton(text: String): Button = Button(this).apply {
+        this.text = text; textSize = 15f; setTextColor(goldText)
+        setTypeface(typeface, Typeface.BOLD)
+        background = ghostBg()
+        minHeight = dp(50)
+        setPadding(dp(14), dp(11), dp(14), dp(11))
+        isAllCaps = false
+        applyShadow(this, 18)
+    }
+    /** Premium vector icon at the start of a button, tinted to the palette. */
+    private fun withIcon(button: Button, res: Int, tint: Int): Button {
+        val icon = getDrawable(res)?.mutate()?.apply { setTint(tint) }
+        button.setCompoundDrawablesRelativeWithIntrinsicBounds(icon, null, null, null)
+        button.compoundDrawablePadding = dp(9)
+        return button
+    }
+
+    /** Professional vector volume icon (on/off), tinted to the palette. */
+    private fun volumeIcon(): Drawable =
+        getDrawable(if (soundOn) R.drawable.ic_volume_on else R.drawable.ic_volume_off)!!.apply {
+            setTint(GOLD)
+        }
+
+    /** Round professional sound button with the vector volume icon. */
+    private fun soundIconButton(onToggle: () -> Unit): ImageButton = ImageButton(this).apply {
+        setImageDrawable(volumeIcon())
+        contentDescription = s("الصوت", "Son", "Sound")
+        background = buttonBg(
+            intArrayOf(0xFF2A4066.toInt(), SURFACE2, NAVY),
+            intArrayOf(SURFACE2, SURFACE, 0xFF081226.toInt()),
+            24, GOLD, 0x44F6C453)
+        scaleType = ImageView.ScaleType.CENTER_INSIDE
+        val p = dp(11); setPadding(p, p, p, p)
+        applyShadow(this, 24)
+        setOnClickListener {
+            soundOn = !soundOn
+            prefs.edit().putBoolean("sound", soundOn).apply()
+            setImageDrawable(volumeIcon())
+            onToggle()
+        }
+    }
+
+    private fun spacer(h: Int) = View(this).apply {
+        layoutParams = LinearLayout.LayoutParams(-1, dp(h))
+    }
+    private fun starsText(n: Int) = "★".repeat(n) + "☆".repeat(3 - n)
+
+    // ---------- audio ----------
+    private fun playMusic(res: Int) {
+        if (!soundOn) return
+        if (music != null && musicRes == res) { try { music?.start() } catch (_: Exception) {}; return }
+        music?.release()
+        musicRes = res
+        music = MediaPlayer.create(this, res)?.apply {
+            isLooping = true; setVolume(0.35f, 0.35f); start()
+        }
+    }
+    private fun stopMusic() { music?.pause() }
+    private fun playTone(res: Int) {
+        if (!soundOn) return
+        tone?.release()
+        tone = MediaPlayer.create(this, res)?.apply { setVolume(0.9f, 0.9f); start() }
+    }
+
+
     private fun refreshChrome() {
         applyBackground()
         creditView.text = credit()
