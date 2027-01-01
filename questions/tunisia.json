@@ -317,38 +317,38 @@
    }
   },
   {
-   "answer": 1,
-   "explanation": {
-    "ar": "الرباط هي عاصمة المغرب، أما الدار البيضاء فهي أكبر مدنه.",
-    "en": "Rabat is the capital of Morocco, while Casablanca is its largest city.",
-    "fr": "Rabat est la capitale du Maroc, tandis que Casablanca est sa plus grande ville."
+   "q": {
+    "ar": "ما هي عاصمة جزر القمر؟",
+    "fr": "Quelle est la capitale des Comores ?",
+    "en": "What is the capital of the Comoros?"
    },
    "options": [
     {
-     "ar": "الدار البيضاء",
-     "en": "Casablanca",
-     "fr": "Casablanca"
+     "ar": "موروني",
+     "fr": "Moroni",
+     "en": "Moroni"
     },
     {
-     "ar": "الرباط",
-     "en": "Rabat",
-     "fr": "Rabat"
+     "ar": "موتسامودو",
+     "fr": "Mutsamudu",
+     "en": "Mutsamudu"
     },
     {
-     "ar": "مراكش",
-     "en": "Marrakech",
-     "fr": "Marrakech"
+     "ar": "فومبوني",
+     "fr": "Fomboni",
+     "en": "Fomboni"
     },
     {
-     "ar": "طنجة",
-     "en": "Tangier",
-     "fr": "Tanger"
+     "ar": "دوموني",
+     "fr": "Domoni",
+     "en": "Domoni"
     }
    ],
-   "q": {
-    "ar": "ما هي عاصمة المغرب؟",
-    "en": "What is the capital of Morocco?",
-    "fr": "Quelle est la capitale du Maroc ?"
+   "answer": 0,
+   "explanation": {
+    "ar": "موروني هي عاصمة جزر القمر وتقع في جزيرة القمر الكبرى.",
+    "fr": "Moroni est la capitale des Comores, sur l'île de la Grande Comore.",
+    "en": "Moroni is the capital of the Comoros, on Grande Comore island."
    }
   },
   {

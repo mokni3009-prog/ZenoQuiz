@@ -1,0 +1,3505 @@
+{
+ "category": "cinema",
+ "questions": [
+  {
+   "q": {
+    "ar": "من أخرج فيلم «تيتانيك» الصادر عام 1997؟",
+    "fr": "Qui a réalisé le film « Titanic » sorti en 1997 ?",
+    "en": "Who directed the 1997 film \"Titanic\"?"
+   },
+   "options": [
+    {
+     "ar": "ستيفن سبيلبرغ",
+     "fr": "Steven Spielberg",
+     "en": "Steven Spielberg"
+    },
+    {
+     "ar": "جيمس كاميرون",
+     "fr": "James Cameron",
+     "en": "James Cameron"
+    },
+    {
+     "ar": "ريدلي سكوت",
+     "fr": "Ridley Scott",
+     "en": "Ridley Scott"
+    },
+    {
+     "ar": "بيتر جاكسون",
+     "fr": "Peter Jackson",
+     "en": "Peter Jackson"
+    }
+   ],
+   "answer": 1,
+   "explanation": {
+    "ar": "أخرج جيمس كاميرون فيلم «تيتانيك» الذي صدر عام 1997.",
+    "fr": "James Cameron a réalisé « Titanic », sorti en 1997.",
+    "en": "James Cameron directed \"Titanic\", released in 1997."
+   }
+  },
+  {
+   "q": {
+    "ar": "ما اللون الذي ينتج عن مزج الأزرق والأصفر؟",
+    "fr": "Quelle couleur obtient-on en mélangeant du bleu et du jaune ?",
+    "en": "What colour do you get by mixing blue and yellow?"
+   },
+   "options": [
+    {
+     "ar": "الأحمر",
+     "fr": "Rouge",
+     "en": "Red"
+    },
+    {
+     "ar": "البنفسجي",
+     "fr": "Violet",
+     "en": "Purple"
+    },
+    {
+     "ar": "البرتقالي",
+     "fr": "Orange",
+     "en": "Orange"
+    },
+    {
+     "ar": "الأخضر",
+     "fr": "Vert",
+     "en": "Green"
+    }
+   ],
+   "answer": 3,
+   "explanation": {
+    "ar": "مزج الأزرق والأصفر في الألوان الصبغية ينتج الأخضر.",
+    "fr": "Mélanger du bleu et du jaune en peinture donne du vert.",
+    "en": "Mixing blue and yellow paint gives green."
+   }
+  },
+  {
+   "q": {
+    "ar": "بأي اسم تُعرف جوائز الأكاديمية الأمريكية للسينما؟",
+    "fr": "Sous quel nom connaît-on les prix de l'Académie américaine du cinéma ?",
+    "en": "By what name are the American Academy film awards known?"
+   },
+   "options": [
+    {
+     "ar": "السيزار",
+     "fr": "Les César",
+     "en": "The Césars"
+    },
+    {
+     "ar": "البافتا",
+     "fr": "Les BAFTA",
+     "en": "The BAFTAs"
+    },
+    {
+     "ar": "الغولدن غلوب",
+     "fr": "Les Golden Globes",
+     "en": "The Golden Globes"
+    },
+    {
+     "ar": "الأوسكار",
+     "fr": "Les Oscars",
+     "en": "The Oscars"
+    }
+   ],
+   "answer": 3,
+   "explanation": {
+    "ar": "تُعرف جوائز الأكاديمية الأمريكية للسينما باسم جوائز الأوسكار.",
+    "fr": "Les prix de l'Académie américaine du cinéma sont connus sous le nom d'Oscars.",
+    "en": "The American Academy film awards are known as the Oscars."
+   }
+  },
+  {
+   "q": {
+    "ar": "من الممثل الكوميدي الشهير بشخصية المتشرد في السينما الصامتة؟",
+    "fr": "Quel acteur comique est célèbre pour le personnage du vagabond dans le cinéma muet ?",
+    "en": "Which comic actor is famous for the Tramp character in silent cinema?"
+   },
+   "options": [
+    {
+     "ar": "باستر كيتون",
+     "fr": "Buster Keaton",
+     "en": "Buster Keaton"
+    },
+    {
+     "ar": "هارولد لويد",
+     "fr": "Harold Lloyd",
+     "en": "Harold Lloyd"
+    },
+    {
+     "ar": "تشارلي تشابلن",
+     "fr": "Charlie Chaplin",
+     "en": "Charlie Chaplin"
+    },
+    {
+     "ar": "لوريل وهاردي",
+     "fr": "Laurel et Hardy",
+     "en": "Laurel and Hardy"
+    }
+   ],
+   "answer": 2,
+   "explanation": {
+    "ar": "اشتهر تشارلي تشابلن بشخصية المتشرد ذات القبعة والعصا.",
+    "fr": "Charlie Chaplin est célèbre pour son vagabond au chapeau melon et à la canne.",
+    "en": "Charlie Chaplin is famous for his bowler-hatted, cane-carrying Tramp."
+   }
+  },
+  {
+   "q": {
+    "ar": "ما أول فيلم رسوم متحركة طويل صُنع كاملًا بالحاسوب؟",
+    "fr": "Quel est le premier long métrage d'animation entièrement réalisé par ordinateur ?",
+    "en": "What was the first feature film animated entirely by computer?"
+   },
+   "options": [
+    {
+     "ar": "«شريك»",
+     "fr": "« Shrek »",
+     "en": "\"Shrek\""
+    },
+    {
+     "ar": "«حكاية لعبة»",
+     "fr": "« Toy Story »",
+     "en": "\"Toy Story\""
+    },
+    {
+     "ar": "«البحث عن نيمو»",
+     "fr": "« Le Monde de Nemo »",
+     "en": "\"Finding Nemo\""
+    },
+    {
+     "ar": "«الأسد الملك»",
+     "fr": "« Le Roi lion »",
+     "en": "\"The Lion King\""
+    }
+   ],
+   "answer": 1,
+   "explanation": {
+    "ar": "صدر فيلم «حكاية لعبة» من إنتاج بيكسار عام 1995.",
+    "fr": "« Toy Story », produit par Pixar, est sorti en 1995.",
+    "en": "Pixar's \"Toy Story\" was released in 1995."
+   }
+  },
+  {
+   "q": {
+    "ar": "من الممثل الذي أدى دور هاري بوتر في سلسلة الأفلام؟",
+    "fr": "Quel acteur a incarné Harry Potter dans la saga cinématographique ?",
+    "en": "Which actor played Harry Potter in the film series?"
+   },
+   "options": [
+    {
+     "ar": "روبرت باتينسون",
+     "fr": "Robert Pattinson",
+     "en": "Robert Pattinson"
+    },
+    {
+     "ar": "توم هولاند",
+     "fr": "Tom Holland",
+     "en": "Tom Holland"
+    },
+    {
+     "ar": "دانيال رادكليف",
+     "fr": "Daniel Radcliffe",
+     "en": "Daniel Radcliffe"
+    },
+    {
+     "ar": "إيليا وود",
+     "fr": "Elijah Wood",
+     "en": "Elijah Wood"
+    }
+   ],
+   "answer": 2,
+   "explanation": {
+    "ar": "أدى دانيال رادكليف دور هاري بوتر في الأفلام الثمانية.",
+    "fr": "Daniel Radcliffe a incarné Harry Potter dans les huit films.",
+    "en": "Daniel Radcliffe played Harry Potter in all eight films."
+   }
+  },
+  {
+   "q": {
+    "ar": "من مبتكر سلسلة أفلام «حرب النجوم»؟",
+    "fr": "Qui a créé la saga « Star Wars » ?",
+    "en": "Who created the \"Star Wars\" film saga?"
+   },
+   "options": [
+    {
+     "ar": "جورج لوكاس",
+     "fr": "George Lucas",
+     "en": "George Lucas"
+    },
+    {
+     "ar": "جيمس كاميرون",
+     "fr": "James Cameron",
+     "en": "James Cameron"
+    },
+    {
+     "ar": "ستانلي كوبريك",
+     "fr": "Stanley Kubrick",
+     "en": "Stanley Kubrick"
+    },
+    {
+     "ar": "كريستوفر نولان",
+     "fr": "Christopher Nolan",
+     "en": "Christopher Nolan"
+    }
+   ],
+   "answer": 0,
+   "explanation": {
+    "ar": "ابتكر جورج لوكاس سلسلة «حرب النجوم» التي بدأت عام 1977.",
+    "fr": "George Lucas a créé « Star Wars », dont le premier film date de 1977.",
+    "en": "George Lucas created \"Star Wars\", which began in 1977."
+   }
+  },
+  {
+   "q": {
+    "ar": "في أي مدينة فرنسية يقام مهرجان سينمائي شهير تُمنح فيه السعفة الذهبية؟",
+    "fr": "Dans quelle ville française se tient le festival de cinéma où l'on décerne la Palme d'or ?",
+    "en": "In which French city is the film festival held where the Palme d'Or is awarded?"
+   },
+   "options": [
+    {
+     "ar": "كان",
+     "fr": "Cannes",
+     "en": "Cannes"
+    },
+    {
+     "ar": "باريس",
+     "fr": "Paris",
+     "en": "Paris"
+    },
+    {
+     "ar": "ليون",
+     "fr": "Lyon",
+     "en": "Lyon"
+    },
+    {
+     "ar": "نيس",
+     "fr": "Nice",
+     "en": "Nice"
+    }
+   ],
+   "answer": 0,
+   "explanation": {
+    "ar": "يقام مهرجان كان السينمائي في مدينة كان على الريفييرا الفرنسية.",
+    "fr": "Le Festival de Cannes se tient à Cannes, sur la Côte d'Azur.",
+    "en": "The Cannes Film Festival is held in Cannes on the French Riviera."
+   }
+  },
+  {
+   "q": {
+    "ar": "ما الفيلم الذي يُعد أول فيلم طويل بحوار متزامن مع الصورة؟",
+    "fr": "Quel film est considéré comme le premier long métrage avec des dialogues synchronisés ?",
+    "en": "Which film is considered the first feature with synchronized dialogue?"
+   },
+   "options": [
+    {
+     "ar": "«المواطن كين»",
+     "fr": "« Citizen Kane »",
+     "en": "\"Citizen Kane\""
+    },
+    {
+     "ar": "«متروبوليس»",
+     "fr": "« Metropolis »",
+     "en": "\"Metropolis\""
+    },
+    {
+     "ar": "«مغني الجاز»",
+     "fr": "« Le Chanteur de jazz »",
+     "en": "\"The Jazz Singer\""
+    },
+    {
+     "ar": "«الأزمنة الحديثة»",
+     "fr": "« Les Temps modernes »",
+     "en": "\"Modern Times\""
+    }
+   ],
+   "answer": 2,
+   "explanation": {
+    "ar": "صدر فيلم «مغني الجاز» عام 1927 وافتتح عصر السينما الناطقة.",
+    "fr": "« Le Chanteur de jazz », sorti en 1927, a ouvert l'ère du cinéma parlant.",
+    "en": "\"The Jazz Singer\", released in 1927, opened the sound era."
+   }
+  },
+  {
+   "q": {
+    "ar": "من كاتب مسرحية «هاملت»؟",
+    "fr": "Qui a écrit la pièce « Hamlet » ?",
+    "en": "Who wrote the play \"Hamlet\"?"
+   },
+   "options": [
+    {
+     "ar": "موليير",
+     "fr": "Molière",
+     "en": "Molière"
+    },
+    {
+     "ar": "أنطون تشيخوف",
+     "fr": "Anton Tchekhov",
+     "en": "Anton Chekhov"
+    },
+    {
+     "ar": "هنريك إبسن",
+     "fr": "Henrik Ibsen",
+     "en": "Henrik Ibsen"
+    },
+    {
+     "ar": "ويليام شكسبير",
+     "fr": "William Shakespeare",
+     "en": "William Shakespeare"
+    }
+   ],
+   "answer": 3,
+   "explanation": {
+    "ar": "كتب ويليام شكسبير مسرحية «هاملت» في مطلع القرن السابع عشر.",
+    "fr": "William Shakespeare a écrit « Hamlet » au début du XVIIe siècle.",
+    "en": "William Shakespeare wrote \"Hamlet\" in the early 17th century."
+   }
+  },
+  {
+   "q": {
+    "ar": "أي مؤلف موسيقي واصل التأليف رغم فقدانه السمع؟",
+    "fr": "Quel compositeur a continué à composer malgré sa surdité ?",
+    "en": "Which composer kept composing despite losing his hearing?"
+   },
+   "options": [
+    {
+     "ar": "يوهان سيباستيان باخ",
+     "fr": "Jean-Sébastien Bach",
+     "en": "Johann Sebastian Bach"
+    },
+    {
+     "ar": "فولفغانغ أماديوس موتسارت",
+     "fr": "Wolfgang Amadeus Mozart",
+     "en": "Wolfgang Amadeus Mozart"
+    },
+    {
+     "ar": "فريديريك شوبان",
+     "fr": "Frédéric Chopin",
+     "en": "Frédéric Chopin"
+    },
+    {
+     "ar": "لودفيغ فان بيتهوفن",
+     "fr": "Ludwig van Beethoven",
+     "en": "Ludwig van Beethoven"
+    }
+   ],
+   "answer": 3,
+   "explanation": {
+    "ar": "ألف بيتهوفن أعمالًا كبرى بعد أن فقد سمعه تدريجيًا.",
+    "fr": "Beethoven a composé de grandes œuvres après avoir progressivement perdu l'ouïe.",
+    "en": "Beethoven composed major works after gradually losing his hearing."
+   }
+  },
+  {
+   "q": {
+    "ar": "من نحت تمثال «داود» الرخامي الشهير في فلورنسا؟",
+    "fr": "Qui a sculpté le célèbre « David » en marbre à Florence ?",
+    "en": "Who sculpted the famous marble \"David\" in Florence?"
+   },
+   "options": [
+    {
+     "ar": "دوناتيلو",
+     "fr": "Donatello",
+     "en": "Donatello"
+    },
+    {
+     "ar": "ميكيلانجيلو",
+     "fr": "Michel-Ange",
+     "en": "Michelangelo"
+    },
+    {
+     "ar": "برنيني",
+     "fr": "Le Bernin",
+     "en": "Bernini"
+    },
+    {
+     "ar": "أوغست رودان",
+     "fr": "Auguste Rodin",
+     "en": "Auguste Rodin"
+    }
+   ],
+   "answer": 1,
+   "explanation": {
+    "ar": "نحت ميكيلانجيلو تمثال «داود» بين عامي 1501 و1504.",
+    "fr": "Michel-Ange a sculpté le « David » entre 1501 et 1504.",
+    "en": "Michelangelo sculpted \"David\" between 1501 and 1504."
+   }
+  },
+  {
+   "q": {
+    "ar": "من مبتكر شخصية جيمس بوند في الروايات؟",
+    "fr": "Qui a créé le personnage de James Bond dans les romans ?",
+    "en": "Who created the character of James Bond in the novels?"
+   },
+   "options": [
+    {
+     "ar": "إيان فليمنغ",
+     "fr": "Ian Fleming",
+     "en": "Ian Fleming"
+    },
+    {
+     "ar": "جون لو كاريه",
+     "fr": "John le Carré",
+     "en": "John le Carré"
+    },
+    {
+     "ar": "أغاثا كريستي",
+     "fr": "Agatha Christie",
+     "en": "Agatha Christie"
+    },
+    {
+     "ar": "آرثر كونان دويل",
+     "fr": "Arthur Conan Doyle",
+     "en": "Arthur Conan Doyle"
+    }
+   ],
+   "answer": 0,
+   "explanation": {
+    "ar": "ابتكر إيان فليمنغ شخصية جيمس بوند في رواية صدرت عام 1953.",
+    "fr": "Ian Fleming a créé James Bond dans un roman paru en 1953.",
+    "en": "Ian Fleming created James Bond in a novel published in 1953."
+   }
+  },
+  {
+   "q": {
+    "ar": "من أخرج فيلم «الحديقة الجوراسية» الصادر عام 1993؟",
+    "fr": "Qui a réalisé « Jurassic Park », sorti en 1993 ?",
+    "en": "Who directed \"Jurassic Park\", released in 1993?"
+   },
+   "options": [
+    {
+     "ar": "جيمس كاميرون",
+     "fr": "James Cameron",
+     "en": "James Cameron"
+    },
+    {
+     "ar": "ستيفن سبيلبرغ",
+     "fr": "Steven Spielberg",
+     "en": "Steven Spielberg"
+    },
+    {
+     "ar": "رولاند إيميريش",
+     "fr": "Roland Emmerich",
+     "en": "Roland Emmerich"
+    },
+    {
+     "ar": "تيم بيرتون",
+     "fr": "Tim Burton",
+     "en": "Tim Burton"
+    }
+   ],
+   "answer": 1,
+   "explanation": {
+    "ar": "أخرج ستيفن سبيلبرغ فيلم «الحديقة الجوراسية» عام 1993.",
+    "fr": "Steven Spielberg a réalisé « Jurassic Park » en 1993.",
+    "en": "Steven Spielberg directed \"Jurassic Park\" in 1993."
+   }
+  },
+  {
+   "q": {
+    "ar": "ما أول فيلم رسوم متحركة طويل لشركة ديزني؟",
+    "fr": "Quel est le premier long métrage d'animation de Disney ?",
+    "en": "What was Disney's first animated feature film?"
+   },
+   "options": [
+    {
+     "ar": "«بينوكيو»",
+     "fr": "« Pinocchio »",
+     "en": "\"Pinocchio\""
+    },
+    {
+     "ar": "«بياض الثلج والأقزام السبعة»",
+     "fr": "« Blanche-Neige et les Sept Nains »",
+     "en": "\"Snow White and the Seven Dwarfs\""
+    },
+    {
+     "ar": "«بامبي»",
+     "fr": "« Bambi »",
+     "en": "\"Bambi\""
+    },
+    {
+     "ar": "«سندريلا»",
+     "fr": "« Cendrillon »",
+     "en": "\"Cinderella\""
+    }
+   ],
+   "answer": 1,
+   "explanation": {
+    "ar": "صدر فيلم «بياض الثلج والأقزام السبعة» عام 1937.",
+    "fr": "« Blanche-Neige et les Sept Nains » est sorti en 1937.",
+    "en": "\"Snow White and the Seven Dwarfs\" was released in 1937."
+   }
+  },
+  {
+   "q": {
+    "ar": "من رسم لوحة «غيرنيكا» المناهضة للحرب؟",
+    "fr": "Qui a peint « Guernica », tableau contre la guerre ?",
+    "en": "Who painted the anti-war painting \"Guernica\"?"
+   },
+   "options": [
+    {
+     "ar": "سلفادور دالي",
+     "fr": "Salvador Dalí",
+     "en": "Salvador Dalí"
+    },
+    {
+     "ar": "بابلو بيكاسو",
+     "fr": "Pablo Picasso",
+     "en": "Pablo Picasso"
+    },
+    {
+     "ar": "خوان ميرو",
+     "fr": "Joan Miró",
+     "en": "Joan Miró"
+    },
+    {
+     "ar": "فرانسيسكو غويا",
+     "fr": "Francisco de Goya",
+     "en": "Francisco Goya"
+    }
+   ],
+   "answer": 1,
+   "explanation": {
+    "ar": "رسم بابلو بيكاسو لوحة «غيرنيكا» عام 1937.",
+    "fr": "Pablo Picasso a peint « Guernica » en 1937.",
+    "en": "Pablo Picasso painted \"Guernica\" in 1937."
+   }
+  },
+  {
+   "q": {
+    "ar": "من الممثل الذي أدى دور البطولة في فيلم «فورست غامب»؟",
+    "fr": "Quel acteur tient le rôle principal dans « Forrest Gump » ?",
+    "en": "Which actor played the lead role in \"Forrest Gump\"?"
+   },
+   "options": [
+    {
+     "ar": "توم كروز",
+     "fr": "Tom Cruise",
+     "en": "Tom Cruise"
+    },
+    {
+     "ar": "براد بيت",
+     "fr": "Brad Pitt",
+     "en": "Brad Pitt"
+    },
+    {
+     "ar": "توم هانكس",
+     "fr": "Tom Hanks",
+     "en": "Tom Hanks"
+    },
+    {
+     "ar": "روبن ويليامز",
+     "fr": "Robin Williams",
+     "en": "Robin Williams"
+    }
+   ],
+   "answer": 2,
+   "explanation": {
+    "ar": "أدى توم هانكس دور فورست غامب في فيلم صدر عام 1994.",
+    "fr": "Tom Hanks incarne Forrest Gump dans le film de 1994.",
+    "en": "Tom Hanks played Forrest Gump in the 1994 film."
+   }
+  },
+  {
+   "q": {
+    "ar": "كم عدد أوتار الكمان عادة؟",
+    "fr": "Combien de cordes un violon possède-t-il habituellement ?",
+    "en": "How many strings does a violin usually have?"
+   },
+   "options": [
+    {
+     "ar": "ثلاثة أوتار",
+     "fr": "Trois cordes",
+     "en": "Three strings"
+    },
+    {
+     "ar": "خمسة أوتار",
+     "fr": "Cinq cordes",
+     "en": "Five strings"
+    },
+    {
+     "ar": "ستة أوتار",
+     "fr": "Six cordes",
+     "en": "Six strings"
+    },
+    {
+     "ar": "أربعة أوتار",
+     "fr": "Quatre cordes",
+     "en": "Four strings"
+    }
+   ],
+   "answer": 3,
+   "explanation": {
+    "ar": "للكمان أربعة أوتار تُضبط على درجات صوتية متباعدة بخامسات.",
+    "fr": "Le violon possède quatre cordes accordées en quintes.",
+    "en": "A violin has four strings tuned in fifths."
+   }
+  },
+  {
+   "q": {
+    "ar": "من أخرج فيلم «كازابلانكا» الصادر عام 1942؟",
+    "fr": "Qui a réalisé « Casablanca », sorti en 1942 ?",
+    "en": "Who directed \"Casablanca\", released in 1942?"
+   },
+   "options": [
+    {
+     "ar": "جون هيوستن",
+     "fr": "John Huston",
+     "en": "John Huston"
+    },
+    {
+     "ar": "مايكل كورتيز",
+     "fr": "Michael Curtiz",
+     "en": "Michael Curtiz"
+    },
+    {
+     "ar": "بيلي وايلدر",
+     "fr": "Billy Wilder",
+     "en": "Billy Wilder"
+    },
+    {
+     "ar": "فرانك كابرا",
+     "fr": "Frank Capra",
+     "en": "Frank Capra"
+    }
+   ],
+   "answer": 1,
+   "explanation": {
+    "ar": "أخرج مايكل كورتيز فيلم «كازابلانكا» عام 1942.",
+    "fr": "Michael Curtiz a réalisé « Casablanca » en 1942.",
+    "en": "Michael Curtiz directed \"Casablanca\" in 1942."
+   }
+  },
+  {
+   "q": {
+    "ar": "من رسم سقف كنيسة سيستين في الفاتيكان؟",
+    "fr": "Qui a peint le plafond de la chapelle Sixtine au Vatican ?",
+    "en": "Who painted the ceiling of the Sistine Chapel in the Vatican?"
+   },
+   "options": [
+    {
+     "ar": "رافائيل",
+     "fr": "Raphaël",
+     "en": "Raphael"
+    },
+    {
+     "ar": "ليوناردو دا فينشي",
+     "fr": "Léonard de Vinci",
+     "en": "Leonardo da Vinci"
+    },
+    {
+     "ar": "ميكيلانجيلو",
+     "fr": "Michel-Ange",
+     "en": "Michelangelo"
+    },
+    {
+     "ar": "بوتيتشيلي",
+     "fr": "Botticelli",
+     "en": "Botticelli"
+    }
+   ],
+   "answer": 2,
+   "explanation": {
+    "ar": "رسم ميكيلانجيلو سقف كنيسة سيستين بين عامي 1508 و1512.",
+    "fr": "Michel-Ange a peint le plafond de la chapelle Sixtine entre 1508 et 1512.",
+    "en": "Michelangelo painted the Sistine Chapel ceiling between 1508 and 1512."
+   }
+  },
+  {
+   "q": {
+    "ar": "من أخرج فيلم الرعب «سايكو» الصادر عام 1960؟",
+    "fr": "Qui a réalisé le film d'horreur « Psychose » sorti en 1960 ?",
+    "en": "Who directed the 1960 horror film \"Psycho\"?"
+   },
+   "options": [
+    {
+     "ar": "ستانلي كوبريك",
+     "fr": "Stanley Kubrick",
+     "en": "Stanley Kubrick"
+    },
+    {
+     "ar": "ألفريد هيتشكوك",
+     "fr": "Alfred Hitchcock",
+     "en": "Alfred Hitchcock"
+    },
+    {
+     "ar": "جون كاربنتر",
+     "fr": "John Carpenter",
+     "en": "John Carpenter"
+    },
+    {
+     "ar": "رومان بولانسكي",
+     "fr": "Roman Polanski",
+     "en": "Roman Polanski"
+    }
+   ],
+   "answer": 1,
+   "explanation": {
+    "ar": "أخرج ألفريد هيتشكوك فيلم «سايكو» الذي اشتهر بمشهد الحمام.",
+    "fr": "Alfred Hitchcock a réalisé « Psychose », célèbre pour sa scène de la douche.",
+    "en": "Alfred Hitchcock directed \"Psycho\", famous for its shower scene."
+   }
+  },
+  {
+   "q": {
+    "ar": "من أخرج الفيلم الياباني «الساموراي السبعة»؟",
+    "fr": "Qui a réalisé le film japonais « Les Sept Samouraïs » ?",
+    "en": "Who directed the Japanese film \"Seven Samurai\"?"
+   },
+   "options": [
+    {
+     "ar": "أكيرا كوروساوا",
+     "fr": "Akira Kurosawa",
+     "en": "Akira Kurosawa"
+    },
+    {
+     "ar": "ياسوجيرو أوزو",
+     "fr": "Yasujirō Ozu",
+     "en": "Yasujirō Ozu"
+    },
+    {
+     "ar": "كينجي ميزوغوشي",
+     "fr": "Kenji Mizoguchi",
+     "en": "Kenji Mizoguchi"
+    },
+    {
+     "ar": "هاياو ميازاكي",
+     "fr": "Hayao Miyazaki",
+     "en": "Hayao Miyazaki"
+    }
+   ],
+   "answer": 0,
+   "explanation": {
+    "ar": "أخرج أكيرا كوروساوا فيلم «الساموراي السبعة» عام 1954.",
+    "fr": "Akira Kurosawa a réalisé « Les Sept Samouraïs » en 1954.",
+    "en": "Akira Kurosawa directed \"Seven Samurai\" in 1954."
+   }
+  },
+  {
+   "q": {
+    "ar": "من أخرج فيلم «المواطن كين» وقام ببطولته؟",
+    "fr": "Qui a réalisé et interprété le rôle principal de « Citizen Kane » ?",
+    "en": "Who directed and starred in \"Citizen Kane\"?"
+   },
+   "options": [
+    {
+     "ar": "جون فورد",
+     "fr": "John Ford",
+     "en": "John Ford"
+    },
+    {
+     "ar": "هوارد هوكس",
+     "fr": "Howard Hawks",
+     "en": "Howard Hawks"
+    },
+    {
+     "ar": "أورسون ويلز",
+     "fr": "Orson Welles",
+     "en": "Orson Welles"
+    },
+    {
+     "ar": "فريتز لانغ",
+     "fr": "Fritz Lang",
+     "en": "Fritz Lang"
+    }
+   ],
+   "answer": 2,
+   "explanation": {
+    "ar": "أخرج أورسون ويلز فيلم «المواطن كين» عام 1941 وقام ببطولته.",
+    "fr": "Orson Welles a réalisé et interprété « Citizen Kane » en 1941.",
+    "en": "Orson Welles directed and starred in \"Citizen Kane\" in 1941."
+   }
+  },
+  {
+   "q": {
+    "ar": "أي رسام ارتبط اسمه بنشأة المدرسة الانطباعية ولوحة «انطباع، شروق الشمس»؟",
+    "fr": "Quel peintre est lié à la naissance de l'impressionnisme et au tableau « Impression, soleil levant » ?",
+    "en": "Which painter is linked to the birth of Impressionism and the painting \"Impression, Sunrise\"?"
+   },
+   "options": [
+    {
+     "ar": "كلود مونيه",
+     "fr": "Claude Monet",
+     "en": "Claude Monet"
+    },
+    {
+     "ar": "إدغار ديغا",
+     "fr": "Edgar Degas",
+     "en": "Edgar Degas"
+    },
+    {
+     "ar": "بيير أوغست رينوار",
+     "fr": "Pierre-Auguste Renoir",
+     "en": "Pierre-Auguste Renoir"
+    },
+    {
+     "ar": "بول سيزان",
+     "fr": "Paul Cézanne",
+     "en": "Paul Cézanne"
+    }
+   ],
+   "answer": 0,
+   "explanation": {
+    "ar": "رسم كلود مونيه لوحة «انطباع، شروق الشمس» عام 1872.",
+    "fr": "Claude Monet a peint « Impression, soleil levant » en 1872.",
+    "en": "Claude Monet painted \"Impression, Sunrise\" in 1872."
+   }
+  },
+  {
+   "q": {
+    "ar": "ماذا يعني مصطلح «المونتاج» في السينما؟",
+    "fr": "Que désigne le terme « montage » au cinéma ?",
+    "en": "What does the term \"editing\" (montage) mean in cinema?"
+   },
+   "options": [
+    {
+     "ar": "تركيب اللقطات وترتيبها لبناء الفيلم",
+     "fr": "Assembler et ordonner les plans pour construire le film",
+     "en": "Assembling and ordering shots to build the film"
+    },
+    {
+     "ar": "تصوير المشاهد في الاستوديو",
+     "fr": "Tourner les scènes en studio",
+     "en": "Shooting scenes in a studio"
+    },
+    {
+     "ar": "تسجيل الحوار بعد التصوير",
+     "fr": "Enregistrer les dialogues après le tournage",
+     "en": "Recording dialogue after shooting"
+    },
+    {
+     "ar": "اختيار أماكن التصوير",
+     "fr": "Choisir les lieux de tournage",
+     "en": "Choosing filming locations"
+    }
+   ],
+   "answer": 0,
+   "explanation": {
+    "ar": "المونتاج هو تركيب اللقطات المصورة وترتيبها في صورتها النهائية.",
+    "fr": "Le montage consiste à assembler les plans tournés dans leur ordre définitif.",
+    "en": "Editing is assembling the filmed shots into their final order."
+   }
+  },
+  {
+   "q": {
+    "ar": "من مؤلف الرواية التي بُني عليها فيلم «العراب»؟",
+    "fr": "Qui a écrit le roman dont est adapté le film « Le Parrain » ?",
+    "en": "Who wrote the novel on which the film \"The Godfather\" is based?"
+   },
+   "options": [
+    {
+     "ar": "فرانسيس فورد كوبولا",
+     "fr": "Francis Ford Coppola",
+     "en": "Francis Ford Coppola"
+    },
+    {
+     "ar": "ماريو بوزو",
+     "fr": "Mario Puzo",
+     "en": "Mario Puzo"
+    },
+    {
+     "ar": "دون ديليلو",
+     "fr": "Don DeLillo",
+     "en": "Don DeLillo"
+    },
+    {
+     "ar": "نورمان ميلر",
+     "fr": "Norman Mailer",
+     "en": "Norman Mailer"
+    }
+   ],
+   "answer": 1,
+   "explanation": {
+    "ar": "كتب ماريو بوزو رواية «العراب» الصادرة عام 1969.",
+    "fr": "Mario Puzo a écrit le roman « Le Parrain », paru en 1969.",
+    "en": "Mario Puzo wrote the novel \"The Godfather\", published in 1969."
+   }
+  },
+  {
+   "q": {
+    "ar": "ما جنسية الرسامة فريدا كاهلو؟",
+    "fr": "Quelle est la nationalité de la peintre Frida Kahlo ?",
+    "en": "What was the nationality of the painter Frida Kahlo?"
+   },
+   "options": [
+    {
+     "ar": "إسبانية",
+     "fr": "Espagnole",
+     "en": "Spanish"
+    },
+    {
+     "ar": "أرجنتينية",
+     "fr": "Argentine",
+     "en": "Argentine"
+    },
+    {
+     "ar": "تشيلية",
+     "fr": "Chilienne",
+     "en": "Chilean"
+    },
+    {
+     "ar": "مكسيكية",
+     "fr": "Mexicaine",
+     "en": "Mexican"
+    }
+   ],
+   "answer": 3,
+   "explanation": {
+    "ar": "كانت فريدا كاهلو رسامة مكسيكية اشتهرت بصورها الذاتية.",
+    "fr": "Frida Kahlo était une peintre mexicaine célèbre pour ses autoportraits.",
+    "en": "Frida Kahlo was a Mexican painter famous for her self-portraits."
+   }
+  },
+  {
+   "q": {
+    "ar": "من مؤلف أوبرا «لا ترافياتا»؟",
+    "fr": "Qui a composé l'opéra « La Traviata » ?",
+    "en": "Who composed the opera \"La Traviata\"?"
+   },
+   "options": [
+    {
+     "ar": "جوزيبي فيردي",
+     "fr": "Giuseppe Verdi",
+     "en": "Giuseppe Verdi"
+    },
+    {
+     "ar": "جياكومو بوتشيني",
+     "fr": "Giacomo Puccini",
+     "en": "Giacomo Puccini"
+    },
+    {
+     "ar": "ريتشارد فاغنر",
+     "fr": "Richard Wagner",
+     "en": "Richard Wagner"
+    },
+    {
+     "ar": "جواكينو روسيني",
+     "fr": "Gioachino Rossini",
+     "en": "Gioachino Rossini"
+    }
+   ],
+   "answer": 0,
+   "explanation": {
+    "ar": "ألف جوزيبي فيردي أوبرا «لا ترافياتا» التي عُرضت عام 1853.",
+    "fr": "Giuseppe Verdi a composé « La Traviata », créée en 1853.",
+    "en": "Giuseppe Verdi composed \"La Traviata\", premiered in 1853."
+   }
+  },
+  {
+   "q": {
+    "ar": "ماذا تُسمى اللقطة التي تُظهر وجه الشخصية عن قرب شديد؟",
+    "fr": "Comment appelle-t-on un plan qui montre le visage d'un personnage de très près ?",
+    "en": "What is a shot that shows a character's face very closely called?"
+   },
+   "options": [
+    {
+     "ar": "لقطة واسعة",
+     "fr": "Plan large",
+     "en": "Wide shot"
+    },
+    {
+     "ar": "لقطة جوية",
+     "fr": "Plan aérien",
+     "en": "Aerial shot"
+    },
+    {
+     "ar": "لقطة متوسطة",
+     "fr": "Plan moyen",
+     "en": "Medium shot"
+    },
+    {
+     "ar": "لقطة قريبة",
+     "fr": "Gros plan",
+     "en": "Close-up"
+    }
+   ],
+   "answer": 3,
+   "explanation": {
+    "ar": "تُسمى اللقطة التي تركز على الوجه عن قرب لقطة قريبة.",
+    "fr": "Un plan cadré de près sur le visage s'appelle un gros plan.",
+    "en": "A shot framed tightly on the face is called a close-up."
+   }
+  },
+  {
+   "q": {
+    "ar": "في أي عام صدر فيلم تشارلي تشابلن «الأزمنة الحديثة»؟",
+    "fr": "En quelle année est sorti « Les Temps modernes » de Charlie Chaplin ?",
+    "en": "In which year was Charlie Chaplin's \"Modern Times\" released?"
+   },
+   "options": [
+    {
+     "ar": "1925",
+     "fr": "1925",
+     "en": "1925"
+    },
+    {
+     "ar": "1940",
+     "fr": "1940",
+     "en": "1940"
+    },
+    {
+     "ar": "1952",
+     "fr": "1952",
+     "en": "1952"
+    },
+    {
+     "ar": "1936",
+     "fr": "1936",
+     "en": "1936"
+    }
+   ],
+   "answer": 3,
+   "explanation": {
+    "ar": "صدر فيلم «الأزمنة الحديثة» عام 1936.",
+    "fr": "« Les Temps modernes » est sorti en 1936.",
+    "en": "\"Modern Times\" was released in 1936."
+   }
+  },
+  {
+   "q": {
+    "ar": "من الممثلة بطلة فيلم «إفطار عند تيفاني»؟",
+    "fr": "Quelle actrice tient le rôle principal dans « Diamants sur canapé » ?",
+    "en": "Which actress played the lead in \"Breakfast at Tiffany's\"?"
+   },
+   "options": [
+    {
+     "ar": "مارلين مونرو",
+     "fr": "Marilyn Monroe",
+     "en": "Marilyn Monroe"
+    },
+    {
+     "ar": "غريس كيلي",
+     "fr": "Grace Kelly",
+     "en": "Grace Kelly"
+    },
+    {
+     "ar": "أودري هيبورن",
+     "fr": "Audrey Hepburn",
+     "en": "Audrey Hepburn"
+    },
+    {
+     "ar": "إليزابيث تايلور",
+     "fr": "Elizabeth Taylor",
+     "en": "Elizabeth Taylor"
+    }
+   ],
+   "answer": 2,
+   "explanation": {
+    "ar": "أدت أودري هيبورن دور هولي غولايتلي في الفيلم الصادر عام 1961.",
+    "fr": "Audrey Hepburn incarne Holly Golightly dans le film de 1961.",
+    "en": "Audrey Hepburn played Holly Golightly in the 1961 film."
+   }
+  },
+  {
+   "q": {
+    "ar": "من رسم لوحة الساعات الذائبة «إصرار الذاكرة»؟",
+    "fr": "Qui a peint les montres molles de « La Persistance de la mémoire » ?",
+    "en": "Who painted the melting clocks in \"The Persistence of Memory\"?"
+   },
+   "options": [
+    {
+     "ar": "سلفادور دالي",
+     "fr": "Salvador Dalí",
+     "en": "Salvador Dalí"
+    },
+    {
+     "ar": "رينيه ماغريت",
+     "fr": "René Magritte",
+     "en": "René Magritte"
+    },
+    {
+     "ar": "ماكس إرنست",
+     "fr": "Max Ernst",
+     "en": "Max Ernst"
+    },
+    {
+     "ar": "خوان ميرو",
+     "fr": "Joan Miró",
+     "en": "Joan Miró"
+    }
+   ],
+   "answer": 0,
+   "explanation": {
+    "ar": "رسم سلفادور دالي لوحة «إصرار الذاكرة» عام 1931.",
+    "fr": "Salvador Dalí a peint « La Persistance de la mémoire » en 1931.",
+    "en": "Salvador Dalí painted \"The Persistence of Memory\" in 1931."
+   }
+  },
+  {
+   "q": {
+    "ar": "ما أبرز سمات أسلوب «الفيلم الأسود» (النوار)؟",
+    "fr": "Quelle est la caractéristique principale du style « film noir » ?",
+    "en": "What is the main characteristic of the \"film noir\" style?"
+   },
+   "options": [
+    {
+     "ar": "ألوان زاهية وقصص رومانسية",
+     "fr": "Couleurs vives et histoires romantiques",
+     "en": "Bright colours and romantic stories"
+    },
+    {
+     "ar": "إضاءة متباينة وقصص جريمة قاتمة",
+     "fr": "Éclairage contrasté et récits criminels sombres",
+     "en": "High-contrast lighting and dark crime stories"
+    },
+    {
+     "ar": "مشاهد غنائية راقصة",
+     "fr": "Numéros chantés et dansés",
+     "en": "Song-and-dance numbers"
+    },
+    {
+     "ar": "تصوير في الطبيعة المفتوحة",
+     "fr": "Tournage en pleine nature",
+     "en": "Filming in open landscapes"
+    }
+   ],
+   "answer": 1,
+   "explanation": {
+    "ar": "يتميز الفيلم الأسود بإضاءة قوية التباين وأجواء جريمة قاتمة.",
+    "fr": "Le film noir se distingue par un éclairage très contrasté et une atmosphère criminelle sombre.",
+    "en": "Film noir is marked by high-contrast lighting and a dark crime atmosphere."
+   }
+  },
+  {
+   "q": {
+    "ar": "بماذا يقود قائد الأوركسترا العازفين عادة؟",
+    "fr": "Avec quoi un chef d'orchestre dirige-t-il habituellement les musiciens ?",
+    "en": "What does an orchestra conductor usually lead the musicians with?"
+   },
+   "options": [
+    {
+     "ar": "قوس كمان",
+     "fr": "Un archet de violon",
+     "en": "A violin bow"
+    },
+    {
+     "ar": "مطرقة",
+     "fr": "Un marteau",
+     "en": "A hammer"
+    },
+    {
+     "ar": "عصا قيادة صغيرة",
+     "fr": "Une baguette",
+     "en": "A baton"
+    },
+    {
+     "ar": "ريشة عزف",
+     "fr": "Un médiator",
+     "en": "A plectrum"
+    }
+   ],
+   "answer": 2,
+   "explanation": {
+    "ar": "يستعمل قائد الأوركسترا عصا صغيرة لضبط الإيقاع والإشارات.",
+    "fr": "Le chef d'orchestre utilise une baguette pour marquer le tempo et donner les départs.",
+    "en": "The conductor uses a baton to mark tempo and give cues."
+   }
+  },
+  {
+   "q": {
+    "ar": "من أخرج فيلم الخيال العلمي «متروبوليس» الصادر عام 1927؟",
+    "fr": "Qui a réalisé le film de science-fiction « Metropolis » sorti en 1927 ?",
+    "en": "Who directed the 1927 science-fiction film \"Metropolis\"?"
+   },
+   "options": [
+    {
+     "ar": "فريدريش مورناو",
+     "fr": "Friedrich Murnau",
+     "en": "Friedrich Murnau"
+    },
+    {
+     "ar": "روبرت فينه",
+     "fr": "Robert Wiene",
+     "en": "Robert Wiene"
+    },
+    {
+     "ar": "فريتز لانغ",
+     "fr": "Fritz Lang",
+     "en": "Fritz Lang"
+    },
+    {
+     "ar": "جورج ميلييس",
+     "fr": "Georges Méliès",
+     "en": "Georges Méliès"
+    }
+   ],
+   "answer": 2,
+   "explanation": {
+    "ar": "أخرج فريتز لانغ فيلم «متروبوليس» في ألمانيا عام 1927.",
+    "fr": "Fritz Lang a réalisé « Metropolis » en Allemagne en 1927.",
+    "en": "Fritz Lang directed \"Metropolis\" in Germany in 1927."
+   }
+  },
+  {
+   "q": {
+    "ar": "من أخرج فيلم الرسوم المتحركة «المخطوفة» (سبيريتد أواي)؟",
+    "fr": "Qui a réalisé le film d'animation « Le Voyage de Chihiro » ?",
+    "en": "Who directed the animated film \"Spirited Away\"?"
+   },
+   "options": [
+    {
+     "ar": "هاياو ميازاكي",
+     "fr": "Hayao Miyazaki",
+     "en": "Hayao Miyazaki"
+    },
+    {
+     "ar": "مامورو هوسودا",
+     "fr": "Mamoru Hosoda",
+     "en": "Mamoru Hosoda"
+    },
+    {
+     "ar": "ماكوتو شينكاي",
+     "fr": "Makoto Shinkai",
+     "en": "Makoto Shinkai"
+    },
+    {
+     "ar": "ساتوشي كون",
+     "fr": "Satoshi Kon",
+     "en": "Satoshi Kon"
+    }
+   ],
+   "answer": 0,
+   "explanation": {
+    "ar": "أخرج هاياو ميازاكي فيلم «المخطوفة» الصادر عام 2001.",
+    "fr": "Hayao Miyazaki a réalisé « Le Voyage de Chihiro », sorti en 2001.",
+    "en": "Hayao Miyazaki directed \"Spirited Away\", released in 2001."
+   }
+  },
+  {
+   "q": {
+    "ar": "من صاحب أقدم صورة فوتوغرافية باقية حتى اليوم؟",
+    "fr": "À qui doit-on la plus ancienne photographie conservée ?",
+    "en": "Who made the oldest surviving photograph?"
+   },
+   "options": [
+    {
+     "ar": "لويس داغير",
+     "fr": "Louis Daguerre",
+     "en": "Louis Daguerre"
+    },
+    {
+     "ar": "ويليام فوكس تالبوت",
+     "fr": "William Fox Talbot",
+     "en": "William Fox Talbot"
+    },
+    {
+     "ar": "نيسيفور نيبس",
+     "fr": "Nicéphore Niépce",
+     "en": "Nicéphore Niépce"
+    },
+    {
+     "ar": "جورج إيستمان",
+     "fr": "George Eastman",
+     "en": "George Eastman"
+    }
+   ],
+   "answer": 2,
+   "explanation": {
+    "ar": "التقط نيسيفور نيبس أقدم صورة باقية نحو عام 1826.",
+    "fr": "Nicéphore Niépce a réalisé la plus ancienne photographie conservée vers 1826.",
+    "en": "Nicéphore Niépce made the oldest surviving photograph around 1826."
+   }
+  },
+  {
+   "q": {
+    "ar": "في أي مدينة يقع حي برودواي الشهير بالمسرح؟",
+    "fr": "Dans quelle ville se trouve Broadway, célèbre pour ses théâtres ?",
+    "en": "In which city is Broadway, famous for its theatres?"
+   },
+   "options": [
+    {
+     "ar": "لوس أنجلوس",
+     "fr": "Los Angeles",
+     "en": "Los Angeles"
+    },
+    {
+     "ar": "شيكاغو",
+     "fr": "Chicago",
+     "en": "Chicago"
+    },
+    {
+     "ar": "لندن",
+     "fr": "Londres",
+     "en": "London"
+    },
+    {
+     "ar": "نيويورك",
+     "fr": "New York",
+     "en": "New York"
+    }
+   ],
+   "answer": 3,
+   "explanation": {
+    "ar": "يقع حي برودواي المسرحي في مدينة نيويورك.",
+    "fr": "Le quartier théâtral de Broadway se trouve à New York.",
+    "en": "The Broadway theatre district is in New York City."
+   }
+  },
+  {
+   "q": {
+    "ar": "من الممثل الذي أدى دور ريك بلين في فيلم «كازابلانكا»؟",
+    "fr": "Quel acteur incarne Rick Blaine dans « Casablanca » ?",
+    "en": "Which actor played Rick Blaine in \"Casablanca\"?"
+   },
+   "options": [
+    {
+     "ar": "كلارك غيبل",
+     "fr": "Clark Gable",
+     "en": "Clark Gable"
+    },
+    {
+     "ar": "جيمس ستيوارت",
+     "fr": "James Stewart",
+     "en": "James Stewart"
+    },
+    {
+     "ar": "كاري غرانت",
+     "fr": "Cary Grant",
+     "en": "Cary Grant"
+    },
+    {
+     "ar": "همفري بوغارت",
+     "fr": "Humphrey Bogart",
+     "en": "Humphrey Bogart"
+    }
+   ],
+   "answer": 3,
+   "explanation": {
+    "ar": "أدى همفري بوغارت دور ريك بلين في فيلم «كازابلانكا».",
+    "fr": "Humphrey Bogart incarne Rick Blaine dans « Casablanca ».",
+    "en": "Humphrey Bogart played Rick Blaine in \"Casablanca\"."
+   }
+  },
+  {
+   "q": {
+    "ar": "من مؤلف موسيقى باليه «بحيرة البجع»؟",
+    "fr": "Qui a composé la musique du ballet « Le Lac des cygnes » ?",
+    "en": "Who composed the music for the ballet \"Swan Lake\"?"
+   },
+   "options": [
+    {
+     "ar": "بيوتر إليتش تشايكوفسكي",
+     "fr": "Piotr Ilitch Tchaïkovski",
+     "en": "Pyotr Ilyich Tchaikovsky"
+    },
+    {
+     "ar": "إيغور سترافينسكي",
+     "fr": "Igor Stravinsky",
+     "en": "Igor Stravinsky"
+    },
+    {
+     "ar": "سيرغي بروكوفييف",
+     "fr": "Sergueï Prokofiev",
+     "en": "Sergei Prokofiev"
+    },
+    {
+     "ar": "لودفيغ مينكوس",
+     "fr": "Ludwig Minkus",
+     "en": "Ludwig Minkus"
+    }
+   ],
+   "answer": 0,
+   "explanation": {
+    "ar": "ألف تشايكوفسكي موسيقى باليه «بحيرة البجع» التي عُرضت عام 1877.",
+    "fr": "Tchaïkovski a composé la musique du « Lac des cygnes », créé en 1877.",
+    "en": "Tchaikovsky composed the music for \"Swan Lake\", premiered in 1877."
+   }
+  },
+  {
+   "q": {
+    "ar": "من أخرج فيلم «المدرعة بوتمكين» الصادر عام 1925؟",
+    "fr": "Qui a réalisé « Le Cuirassé Potemkine », sorti en 1925 ?",
+    "en": "Who directed \"Battleship Potemkin\", released in 1925?"
+   },
+   "options": [
+    {
+     "ar": "فسيفولود بودوفكين",
+     "fr": "Vsevolod Poudovkine",
+     "en": "Vsevolod Pudovkin"
+    },
+    {
+     "ar": "سيرغي آيزنشتاين",
+     "fr": "Sergueï Eisenstein",
+     "en": "Sergei Eisenstein"
+    },
+    {
+     "ar": "دزيغا فيرتوف",
+     "fr": "Dziga Vertov",
+     "en": "Dziga Vertov"
+    },
+    {
+     "ar": "ألكسندر دوفجينكو",
+     "fr": "Alexandre Dovjenko",
+     "en": "Alexander Dovzhenko"
+    }
+   ],
+   "answer": 1,
+   "explanation": {
+    "ar": "أخرج سيرغي آيزنشتاين فيلم «المدرعة بوتمكين» عام 1925.",
+    "fr": "Sergueï Eisenstein a réalisé « Le Cuirassé Potemkine » en 1925.",
+    "en": "Sergei Eisenstein directed \"Battleship Potemkin\" in 1925."
+   }
+  },
+  {
+   "q": {
+    "ar": "في أي بلد نشأت حركة الواقعية الجديدة السينمائية بعد الحرب العالمية الثانية؟",
+    "fr": "Dans quel pays est né le néoréalisme cinématographique après la Seconde Guerre mondiale ?",
+    "en": "In which country did cinematic neorealism arise after the Second World War?"
+   },
+   "options": [
+    {
+     "ar": "إيطاليا",
+     "fr": "L'Italie",
+     "en": "Italy"
+    },
+    {
+     "ar": "فرنسا",
+     "fr": "La France",
+     "en": "France"
+    },
+    {
+     "ar": "ألمانيا",
+     "fr": "L'Allemagne",
+     "en": "Germany"
+    },
+    {
+     "ar": "إسبانيا",
+     "fr": "L'Espagne",
+     "en": "Spain"
+    }
+   ],
+   "answer": 0,
+   "explanation": {
+    "ar": "نشأت الواقعية الجديدة في إيطاليا بأفلام مثل «سارق الدراجة».",
+    "fr": "Le néoréalisme est né en Italie avec des films comme « Le Voleur de bicyclette ».",
+    "en": "Neorealism arose in Italy with films such as \"Bicycle Thieves\"."
+   }
+  },
+  {
+   "q": {
+    "ar": "من أخرج فيلم «سارق الدراجة» الصادر عام 1948؟",
+    "fr": "Qui a réalisé « Le Voleur de bicyclette », sorti en 1948 ?",
+    "en": "Who directed \"Bicycle Thieves\", released in 1948?"
+   },
+   "options": [
+    {
+     "ar": "فيتوريو دي سيكا",
+     "fr": "Vittorio De Sica",
+     "en": "Vittorio De Sica"
+    },
+    {
+     "ar": "روبرتو روسيليني",
+     "fr": "Roberto Rossellini",
+     "en": "Roberto Rossellini"
+    },
+    {
+     "ar": "لوكينو فيسكونتي",
+     "fr": "Luchino Visconti",
+     "en": "Luchino Visconti"
+    },
+    {
+     "ar": "فيديريكو فيليني",
+     "fr": "Federico Fellini",
+     "en": "Federico Fellini"
+    }
+   ],
+   "answer": 0,
+   "explanation": {
+    "ar": "أخرج فيتوريو دي سيكا فيلم «سارق الدراجة» عام 1948.",
+    "fr": "Vittorio De Sica a réalisé « Le Voleur de bicyclette » en 1948.",
+    "en": "Vittorio De Sica directed \"Bicycle Thieves\" in 1948."
+   }
+  },
+  {
+   "q": {
+    "ar": "من مؤسس مدرسة الباوهاوس للتصميم والعمارة؟",
+    "fr": "Qui a fondé l'école du Bauhaus, dédiée au design et à l'architecture ?",
+    "en": "Who founded the Bauhaus school of design and architecture?"
+   },
+   "options": [
+    {
+     "ar": "لو كوربوزييه",
+     "fr": "Le Corbusier",
+     "en": "Le Corbusier"
+    },
+    {
+     "ar": "فالتر غروبيوس",
+     "fr": "Walter Gropius",
+     "en": "Walter Gropius"
+    },
+    {
+     "ar": "لودفيغ ميس فان دير روه",
+     "fr": "Ludwig Mies van der Rohe",
+     "en": "Ludwig Mies van der Rohe"
+    },
+    {
+     "ar": "فرانك لويد رايت",
+     "fr": "Frank Lloyd Wright",
+     "en": "Frank Lloyd Wright"
+    }
+   ],
+   "answer": 1,
+   "explanation": {
+    "ar": "أسس فالتر غروبيوس مدرسة الباوهاوس في ألمانيا عام 1919.",
+    "fr": "Walter Gropius a fondé le Bauhaus en Allemagne en 1919.",
+    "en": "Walter Gropius founded the Bauhaus in Germany in 1919."
+   }
+  },
+  {
+   "q": {
+    "ar": "ماذا يعني الصوت «الدييجيتي» في الفيلم؟",
+    "fr": "Que signifie un son « diégétique » dans un film ?",
+    "en": "What does \"diegetic\" sound mean in a film?"
+   },
+   "options": [
+    {
+     "ar": "موسيقى تُضاف بعد التصوير فقط",
+     "fr": "Une musique ajoutée seulement après le tournage",
+     "en": "Music added only after filming"
+    },
+    {
+     "ar": "صوت الراوي الخارجي",
+     "fr": "La voix d'un narrateur extérieur",
+     "en": "The voice of an outside narrator"
+    },
+    {
+     "ar": "صوت مصدره داخل عالم القصة وتسمعه الشخصيات",
+     "fr": "Un son qui vient de l'univers du récit et que les personnages entendent",
+     "en": "Sound coming from within the story world that the characters can hear"
+    },
+    {
+     "ar": "صوت بلا مصدر معروف",
+     "fr": "Un son sans source identifiable",
+     "en": "Sound with no identifiable source"
+    }
+   ],
+   "answer": 2,
+   "explanation": {
+    "ar": "الصوت الدييجيتي ينتمي إلى عالم القصة وتسمعه الشخصيات.",
+    "fr": "Un son diégétique appartient à l'univers du récit et les personnages l'entendent.",
+    "en": "Diegetic sound belongs to the story world and the characters hear it."
+   }
+  },
+  {
+   "q": {
+    "ar": "ما المقطوعة الموسيقية الشهيرة في افتتاح فيلم «2001: أوديسا الفضاء»؟",
+    "fr": "Quelle pièce musicale célèbre ouvre le film « 2001, l'Odyssée de l'espace » ?",
+    "en": "Which famous piece of music opens the film \"2001: A Space Odyssey\"?"
+   },
+   "options": [
+    {
+     "ar": "«الدانوب الأزرق» ليوهان شتراوس",
+     "fr": "« Le Beau Danube bleu » de Johann Strauss",
+     "en": "\"The Blue Danube\" by Johann Strauss"
+    },
+    {
+     "ar": "«هكذا تكلم زرادشت» لريتشارد شتراوس",
+     "fr": "« Ainsi parlait Zarathoustra » de Richard Strauss",
+     "en": "\"Also sprach Zarathustra\" by Richard Strauss"
+    },
+    {
+     "ar": "السيمفونية التاسعة لبيتهوفن",
+     "fr": "La Neuvième Symphonie de Beethoven",
+     "en": "Beethoven's Ninth Symphony"
+    },
+    {
+     "ar": "«بحيرة البجع» لتشايكوفسكي",
+     "fr": "« Le Lac des cygnes » de Tchaïkovski",
+     "en": "\"Swan Lake\" by Tchaikovsky"
+    }
+   ],
+   "answer": 1,
+   "explanation": {
+    "ar": "يفتتح الفيلم بمقطوعة «هكذا تكلم زرادشت» لريتشارد شتراوس.",
+    "fr": "Le film s'ouvre sur « Ainsi parlait Zarathoustra » de Richard Strauss.",
+    "en": "The film opens with Richard Strauss's \"Also sprach Zarathustra\"."
+   }
+  },
+  {
+   "q": {
+    "ar": "من الممثلة التي أدت دور إلسا في فيلم «كازابلانكا»؟",
+    "fr": "Quelle actrice incarne Ilsa dans « Casablanca » ?",
+    "en": "Which actress played Ilsa in \"Casablanca\"?"
+   },
+   "options": [
+    {
+     "ar": "بيتي ديفيس",
+     "fr": "Bette Davis",
+     "en": "Bette Davis"
+    },
+    {
+     "ar": "جوان فونتين",
+     "fr": "Joan Fontaine",
+     "en": "Joan Fontaine"
+    },
+    {
+     "ar": "إنغريد برغمان",
+     "fr": "Ingrid Bergman",
+     "en": "Ingrid Bergman"
+    },
+    {
+     "ar": "أوليفيا دي هافيلاند",
+     "fr": "Olivia de Havilland",
+     "en": "Olivia de Havilland"
+    }
+   ],
+   "answer": 2,
+   "explanation": {
+    "ar": "أدت إنغريد برغمان دور إلسا لوند في فيلم «كازابلانكا».",
+    "fr": "Ingrid Bergman incarne Ilsa Lund dans « Casablanca ».",
+    "en": "Ingrid Bergman played Ilsa Lund in \"Casablanca\"."
+   }
+  },
+  {
+   "q": {
+    "ar": "من الرسّامان اللذان طوّرا المدرسة التكعيبية معًا؟",
+    "fr": "Quels deux peintres ont développé ensemble le cubisme ?",
+    "en": "Which two painters developed Cubism together?"
+   },
+   "options": [
+    {
+     "ar": "كلود مونيه وبيير أوغست رينوار",
+     "fr": "Claude Monet et Pierre-Auguste Renoir",
+     "en": "Claude Monet and Pierre-Auguste Renoir"
+    },
+    {
+     "ar": "سلفادور دالي ورينيه ماغريت",
+     "fr": "Salvador Dalí et René Magritte",
+     "en": "Salvador Dalí and René Magritte"
+    },
+    {
+     "ar": "هنري ماتيس وأندريه ديران",
+     "fr": "Henri Matisse et André Derain",
+     "en": "Henri Matisse and André Derain"
+    },
+    {
+     "ar": "بابلو بيكاسو وجورج براك",
+     "fr": "Pablo Picasso et Georges Braque",
+     "en": "Pablo Picasso and Georges Braque"
+    }
+   ],
+   "answer": 3,
+   "explanation": {
+    "ar": "طوّر بيكاسو وبراك التكعيبية معًا ابتداءً من عام 1908 تقريبًا.",
+    "fr": "Picasso et Braque ont développé le cubisme ensemble à partir de 1908 environ.",
+    "en": "Picasso and Braque developed Cubism together from about 1908."
+   }
+  },
+  {
+   "q": {
+    "ar": "بأي مجلة فرنسية ارتبطت «نظرية المؤلف» في السينما؟",
+    "fr": "À quelle revue française la « politique des auteurs » au cinéma est-elle associée ?",
+    "en": "With which French magazine is the auteur theory in cinema associated?"
+   },
+   "options": [
+    {
+     "ar": "«دفاتر السينما»",
+     "fr": "« Cahiers du cinéma »",
+     "en": "\"Cahiers du cinéma\""
+    },
+    {
+     "ar": "«بوزيتيف»",
+     "fr": "« Positif »",
+     "en": "\"Positif\""
+    },
+    {
+     "ar": "«سايت آند ساوند»",
+     "fr": "« Sight and Sound »",
+     "en": "\"Sight and Sound\""
+    },
+    {
+     "ar": "«فيلم كومنت»",
+     "fr": "« Film Comment »",
+     "en": "\"Film Comment\""
+    }
+   ],
+   "answer": 0,
+   "explanation": {
+    "ar": "ارتبطت نظرية المؤلف بمجلة «دفاتر السينما» ونقادها في الخمسينيات.",
+    "fr": "La politique des auteurs est associée aux « Cahiers du cinéma » et à ses critiques des années 1950.",
+    "en": "The auteur theory is associated with \"Cahiers du cinéma\" and its 1950s critics."
+   }
+  },
+  {
+   "q": {
+    "ar": "ماذا تفعل العدسة الأنمورفية (المشوِّهة) عند التصوير؟",
+    "fr": "Que fait un objectif anamorphique lors du tournage ?",
+    "en": "What does an anamorphic lens do when filming?"
+   },
+   "options": [
+    {
+     "ar": "تقرّب الأجسام البعيدة فقط",
+     "fr": "Il rapproche seulement les objets lointains",
+     "en": "It only brings distant objects closer"
+    },
+    {
+     "ar": "تلغي الألوان من الصورة",
+     "fr": "Il supprime les couleurs de l'image",
+     "en": "It removes colour from the image"
+    },
+    {
+     "ar": "تضغط الصورة أفقيًا لتُمدد عند العرض",
+     "fr": "Il comprime l'image horizontalement, ensuite étirée à la projection",
+     "en": "It squeezes the image horizontally, to be stretched back when projected"
+    },
+    {
+     "ar": "تزيد سرعة حركة الكاميرا",
+     "fr": "Il accélère les mouvements de caméra",
+     "en": "It speeds up camera movement"
+    }
+   ],
+   "answer": 2,
+   "explanation": {
+    "ar": "تضغط العدسة الأنمورفية الصورة أفقيًا ثم تُستعاد أبعادها عند العرض.",
+    "fr": "L'objectif anamorphique comprime l'image horizontalement, restaurée ensuite à la projection.",
+    "en": "An anamorphic lens squeezes the image horizontally, restored on projection."
+   }
+  },
+  {
+   "q": {
+    "ar": "من مؤلف الموسيقى التصويرية لفيلم هيتشكوك «دوار» (فيرتيغو)؟",
+    "fr": "Qui a composé la musique de « Sueurs froides » (Vertigo) d'Hitchcock ?",
+    "en": "Who composed the score for Hitchcock's \"Vertigo\"?"
+   },
+   "options": [
+    {
+     "ar": "برنارد هيرمان",
+     "fr": "Bernard Herrmann",
+     "en": "Bernard Herrmann"
+    },
+    {
+     "ar": "إنيو موريكوني",
+     "fr": "Ennio Morricone",
+     "en": "Ennio Morricone"
+    },
+    {
+     "ar": "جون ويليامز",
+     "fr": "John Williams",
+     "en": "John Williams"
+    },
+    {
+     "ar": "ماكس شتاينر",
+     "fr": "Max Steiner",
+     "en": "Max Steiner"
+    }
+   ],
+   "answer": 0,
+   "explanation": {
+    "ar": "ألف برنارد هيرمان موسيقى فيلم «دوار» الصادر عام 1958.",
+    "fr": "Bernard Herrmann a composé la musique de « Sueurs froides », sorti en 1958.",
+    "en": "Bernard Herrmann composed the score for \"Vertigo\", released in 1958."
+   }
+  },
+  {
+   "q": {
+    "ar": "من أخرج الفيلم الإيطالي «الحياة الحلوة» (لا دولتشي فيتا)؟",
+    "fr": "Qui a réalisé le film italien « La Dolce Vita » ?",
+    "en": "Who directed the Italian film \"La Dolce Vita\"?"
+   },
+   "options": [
+    {
+     "ar": "فيديريكو فيليني",
+     "fr": "Federico Fellini",
+     "en": "Federico Fellini"
+    },
+    {
+     "ar": "ميكلانجيلو أنطونيوني",
+     "fr": "Michelangelo Antonioni",
+     "en": "Michelangelo Antonioni"
+    },
+    {
+     "ar": "لوكينو فيسكونتي",
+     "fr": "Luchino Visconti",
+     "en": "Luchino Visconti"
+    },
+    {
+     "ar": "بيير باولو بازوليني",
+     "fr": "Pier Paolo Pasolini",
+     "en": "Pier Paolo Pasolini"
+    }
+   ],
+   "answer": 0,
+   "explanation": {
+    "ar": "أخرج فيديريكو فيليني فيلم «الحياة الحلوة» عام 1960.",
+    "fr": "Federico Fellini a réalisé « La Dolce Vita » en 1960.",
+    "en": "Federico Fellini directed \"La Dolce Vita\" in 1960."
+   }
+  },
+  {
+   "q": {
+    "ar": "أي رسام باروكي اشتهر بالتباين الشديد بين النور والظل؟",
+    "fr": "Quel peintre baroque est célèbre pour ses forts contrastes de lumière et d'ombre ?",
+    "en": "Which Baroque painter is famous for strong contrasts of light and shadow?"
+   },
+   "options": [
+    {
+     "ar": "بيتر بول روبنز",
+     "fr": "Pierre Paul Rubens",
+     "en": "Peter Paul Rubens"
+    },
+    {
+     "ar": "نيكولا بوسان",
+     "fr": "Nicolas Poussin",
+     "en": "Nicolas Poussin"
+    },
+    {
+     "ar": "دييغو فيلاسكيز",
+     "fr": "Diego Vélasquez",
+     "en": "Diego Velázquez"
+    },
+    {
+     "ar": "كارافاجيو",
+     "fr": "Le Caravage",
+     "en": "Caravaggio"
+    }
+   ],
+   "answer": 3,
+   "explanation": {
+    "ar": "اشتهر كارافاجيو بأسلوب التباين الشديد بين النور والظل.",
+    "fr": "Le Caravage est célèbre pour son clair-obscur très contrasté.",
+    "en": "Caravaggio is famous for his strongly contrasted chiaroscuro."
+   }
+  },
+  {
+   "q": {
+    "ar": "من المسرحي الروسي صاحب منهج «التمثيل المنهجي»؟",
+    "fr": "Quel homme de théâtre russe est à l'origine de la méthode d'acteur ?",
+    "en": "Which Russian theatre practitioner originated the acting \"system\" behind method acting?"
+   },
+   "options": [
+    {
+     "ar": "قسطنطين ستانيسلافسكي",
+     "fr": "Constantin Stanislavski",
+     "en": "Konstantin Stanislavski"
+    },
+    {
+     "ar": "فسيفولود مايرهولد",
+     "fr": "Vsevolod Meyerhold",
+     "en": "Vsevolod Meyerhold"
+    },
+    {
+     "ar": "أنطون تشيخوف",
+     "fr": "Anton Tchekhov",
+     "en": "Anton Chekhov"
+    },
+    {
+     "ar": "لي ستراسبرغ",
+     "fr": "Lee Strasberg",
+     "en": "Lee Strasberg"
+    }
+   ],
+   "answer": 0,
+   "explanation": {
+    "ar": "وضع قسطنطين ستانيسلافسكي منهجًا في التمثيل أثّر في التمثيل المنهجي.",
+    "fr": "Constantin Stanislavski a élaboré un système de jeu qui a influencé la méthode.",
+    "en": "Konstantin Stanislavski developed an acting system that influenced method acting."
+   }
+  },
+  {
+   "q": {
+    "ar": "من الممثل الذي أدى دور لورنس العرب في فيلم عام 1962؟",
+    "fr": "Quel acteur incarne Lawrence d'Arabie dans le film de 1962 ?",
+    "en": "Which actor played Lawrence of Arabia in the 1962 film?"
+   },
+   "options": [
+    {
+     "ar": "بيتر أوتول",
+     "fr": "Peter O'Toole",
+     "en": "Peter O'Toole"
+    },
+    {
+     "ar": "أليك غينيس",
+     "fr": "Alec Guinness",
+     "en": "Alec Guinness"
+    },
+    {
+     "ar": "ريتشارد بيرتون",
+     "fr": "Richard Burton",
+     "en": "Richard Burton"
+    },
+    {
+     "ar": "عمر الشريف",
+     "fr": "Omar Sharif",
+     "en": "Omar Sharif"
+    }
+   ],
+   "answer": 0,
+   "explanation": {
+    "ar": "أدى بيتر أوتول دور لورنس العرب في فيلم ديفيد لين.",
+    "fr": "Peter O'Toole incarne Lawrence d'Arabie dans le film de David Lean.",
+    "en": "Peter O'Toole played Lawrence of Arabia in David Lean's film."
+   }
+  },
+  {
+   "q": {
+    "ar": "في أي مدينة نشأت حركة الدادا الفنية عام 1916؟",
+    "fr": "Dans quelle ville le mouvement dada est-il né en 1916 ?",
+    "en": "In which city did the Dada movement begin in 1916?"
+   },
+   "options": [
+    {
+     "ar": "زيورخ",
+     "fr": "Zurich",
+     "en": "Zurich"
+    },
+    {
+     "ar": "باريس",
+     "fr": "Paris",
+     "en": "Paris"
+    },
+    {
+     "ar": "برلين",
+     "fr": "Berlin",
+     "en": "Berlin"
+    },
+    {
+     "ar": "نيويورك",
+     "fr": "New York",
+     "en": "New York"
+    }
+   ],
+   "answer": 0,
+   "explanation": {
+    "ar": "نشأت حركة الدادا في مقهى فولتير بمدينة زيورخ عام 1916.",
+    "fr": "Le mouvement dada est né au Cabaret Voltaire à Zurich en 1916.",
+    "en": "Dada began at the Cabaret Voltaire in Zurich in 1916."
+   }
+  },
+  {
+   "q": {
+    "ar": "ماذا تعني «لوحة القصة» (الستوري بورد) في صناعة الفيلم؟",
+    "fr": "Que désigne le « storyboard » dans la fabrication d'un film ?",
+    "en": "What is a \"storyboard\" in filmmaking?"
+   },
+   "options": [
+    {
+     "ar": "قائمة بأسماء الممثلين",
+     "fr": "La liste des acteurs du film",
+     "en": "The list of the film's actors"
+    },
+    {
+     "ar": "ميزانية الإنتاج المفصلة",
+     "fr": "Le budget détaillé de la production",
+     "en": "The detailed production budget"
+    },
+    {
+     "ar": "رسوم متتابعة تخطط للقطات الفيلم قبل التصوير",
+     "fr": "Une suite de dessins qui planifie les plans avant le tournage",
+     "en": "A sequence of drawings planning the shots before filming"
+    },
+    {
+     "ar": "الملصق الإعلاني للفيلم",
+     "fr": "L'affiche publicitaire du film",
+     "en": "The film's advertising poster"
+    }
+   ],
+   "answer": 2,
+   "explanation": {
+    "ar": "لوحة القصة رسوم متتابعة تصور لقطات الفيلم قبل تصويرها.",
+    "fr": "Le storyboard est une suite de dessins visualisant les plans avant le tournage.",
+    "en": "A storyboard is a sequence of drawings visualising shots before filming."
+   }
+  },
+  {
+   "q": {
+    "ar": "من أخرج الفيلم الكوري «طفيلي» الصادر عام 2019؟",
+    "fr": "Qui a réalisé le film coréen « Parasite », sorti en 2019 ?",
+    "en": "Who directed the 2019 Korean film \"Parasite\"?"
+   },
+   "options": [
+    {
+     "ar": "بارك تشان ووك",
+     "fr": "Park Chan-wook",
+     "en": "Park Chan-wook"
+    },
+    {
+     "ar": "كيم كي دوك",
+     "fr": "Kim Ki-duk",
+     "en": "Kim Ki-duk"
+    },
+    {
+     "ar": "بونغ جون هو",
+     "fr": "Bong Joon-ho",
+     "en": "Bong Joon-ho"
+    },
+    {
+     "ar": "لي تشانغ دونغ",
+     "fr": "Lee Chang-dong",
+     "en": "Lee Chang-dong"
+    }
+   ],
+   "answer": 2,
+   "explanation": {
+    "ar": "أخرج بونغ جون هو فيلم «طفيلي» الذي فاز بالسعفة الذهبية والأوسكار.",
+    "fr": "Bong Joon-ho a réalisé « Parasite », lauréat de la Palme d'or et de l'Oscar du meilleur film.",
+    "en": "Bong Joon-ho directed \"Parasite\", winner of the Palme d'Or and the Best Picture Oscar."
+   }
+  },
+  {
+   "q": {
+    "ar": "من نحت تمثال «المفكر» الشهير؟",
+    "fr": "Qui a sculpté la célèbre statue du « Penseur » ?",
+    "en": "Who sculpted the famous statue \"The Thinker\"?"
+   },
+   "options": [
+    {
+     "ar": "أريستيد مايول",
+     "fr": "Aristide Maillol",
+     "en": "Aristide Maillol"
+    },
+    {
+     "ar": "أنطوان بورديل",
+     "fr": "Antoine Bourdelle",
+     "en": "Antoine Bourdelle"
+    },
+    {
+     "ar": "أوغست رودان",
+     "fr": "Auguste Rodin",
+     "en": "Auguste Rodin"
+    },
+    {
+     "ar": "كاميل كلوديل",
+     "fr": "Camille Claudel",
+     "en": "Camille Claudel"
+    }
+   ],
+   "answer": 2,
+   "explanation": {
+    "ar": "نحت أوغست رودان تمثال «المفكر» ضمن عمله «بوابة الجحيم».",
+    "fr": "Auguste Rodin a sculpté « Le Penseur » dans le cadre de « La Porte de l'Enfer ».",
+    "en": "Auguste Rodin sculpted \"The Thinker\" as part of \"The Gates of Hell\"."
+   }
+  },
+  {
+   "q": {
+    "ar": "من مؤلف أوبرا «كارمن»؟",
+    "fr": "Qui a composé l'opéra « Carmen » ?",
+    "en": "Who composed the opera \"Carmen\"?"
+   },
+   "options": [
+    {
+     "ar": "شارل غونو",
+     "fr": "Charles Gounod",
+     "en": "Charles Gounod"
+    },
+    {
+     "ar": "جول ماسينيه",
+     "fr": "Jules Massenet",
+     "en": "Jules Massenet"
+    },
+    {
+     "ar": "جورج بيزيه",
+     "fr": "Georges Bizet",
+     "en": "Georges Bizet"
+    },
+    {
+     "ar": "كاميل سان صانص",
+     "fr": "Camille Saint-Saëns",
+     "en": "Camille Saint-Saëns"
+    }
+   ],
+   "answer": 2,
+   "explanation": {
+    "ar": "ألف جورج بيزيه أوبرا «كارمن» التي عُرضت أول مرة عام 1875.",
+    "fr": "Georges Bizet a composé « Carmen », créée en 1875.",
+    "en": "Georges Bizet composed \"Carmen\", first performed in 1875."
+   }
+  },
+  {
+   "q": {
+    "ar": "من أخرج الفيلم الوثائقي التجريبي «رجل مع كاميرا سينمائية»؟",
+    "fr": "Qui a réalisé le documentaire expérimental « L'Homme à la caméra » ?",
+    "en": "Who directed the experimental documentary \"Man with a Movie Camera\"?"
+   },
+   "options": [
+    {
+     "ar": "سيرغي آيزنشتاين",
+     "fr": "Sergueï Eisenstein",
+     "en": "Sergei Eisenstein"
+    },
+    {
+     "ar": "روبرت فلاهرتي",
+     "fr": "Robert Flaherty",
+     "en": "Robert Flaherty"
+    },
+    {
+     "ar": "جون غريرسون",
+     "fr": "John Grierson",
+     "en": "John Grierson"
+    },
+    {
+     "ar": "دزيغا فيرتوف",
+     "fr": "Dziga Vertov",
+     "en": "Dziga Vertov"
+    }
+   ],
+   "answer": 3,
+   "explanation": {
+    "ar": "أخرج دزيغا فيرتوف فيلم «رجل مع كاميرا سينمائية» عام 1929.",
+    "fr": "Dziga Vertov a réalisé « L'Homme à la caméra » en 1929.",
+    "en": "Dziga Vertov directed \"Man with a Movie Camera\" in 1929."
+   }
+  },
+  {
+   "q": {
+    "ar": "من أخرج فيلم «على آخر نفس» الذي دشّن الموجة الفرنسية الجديدة؟",
+    "fr": "Qui a réalisé « À bout de souffle », film emblématique de la Nouvelle Vague ?",
+    "en": "Who directed \"Breathless\", the emblematic French New Wave film?"
+   },
+   "options": [
+    {
+     "ar": "جان لوك غودار",
+     "fr": "Jean-Luc Godard",
+     "en": "Jean-Luc Godard"
+    },
+    {
+     "ar": "فرانسوا تروفو",
+     "fr": "François Truffaut",
+     "en": "François Truffaut"
+    },
+    {
+     "ar": "كلود شابرول",
+     "fr": "Claude Chabrol",
+     "en": "Claude Chabrol"
+    },
+    {
+     "ar": "إريك رومير",
+     "fr": "Éric Rohmer",
+     "en": "Éric Rohmer"
+    }
+   ],
+   "answer": 0,
+   "explanation": {
+    "ar": "أخرج جان لوك غودار فيلم «على آخر نفس» عام 1960.",
+    "fr": "Jean-Luc Godard a réalisé « À bout de souffle » en 1960.",
+    "en": "Jean-Luc Godard directed \"Breathless\" in 1960."
+   }
+  },
+  {
+   "q": {
+    "ar": "من مدير التصوير صاحب «العمق البؤري» الشهير في فيلم «المواطن كين»؟",
+    "fr": "Quel directeur de la photographie est célèbre pour la profondeur de champ de « Citizen Kane » ?",
+    "en": "Which cinematographer is famous for the deep focus in \"Citizen Kane\"?"
+   },
+   "options": [
+    {
+     "ar": "جيمس وونغ هاو",
+     "fr": "James Wong Howe",
+     "en": "James Wong Howe"
+    },
+    {
+     "ar": "غريغ تولاند",
+     "fr": "Gregg Toland",
+     "en": "Gregg Toland"
+    },
+    {
+     "ar": "ستانلي كورتيز",
+     "fr": "Stanley Cortez",
+     "en": "Stanley Cortez"
+    },
+    {
+     "ar": "جون ألتون",
+     "fr": "John Alton",
+     "en": "John Alton"
+    }
+   ],
+   "answer": 1,
+   "explanation": {
+    "ar": "صوّر غريغ تولاند فيلم «المواطن كين» بعمق بؤري واسع.",
+    "fr": "Gregg Toland a photographié « Citizen Kane » avec une grande profondeur de champ.",
+    "en": "Gregg Toland photographed \"Citizen Kane\" with deep focus."
+   }
+  },
+  {
+   "q": {
+    "ar": "من أبرز قادة حركة «الوحشية» (الفوفيزم) في الرسم؟",
+    "fr": "Qui est le chef de file du fauvisme en peinture ?",
+    "en": "Who was the leading figure of Fauvism in painting?"
+   },
+   "options": [
+    {
+     "ar": "بابلو بيكاسو",
+     "fr": "Pablo Picasso",
+     "en": "Pablo Picasso"
+    },
+    {
+     "ar": "هنري ماتيس",
+     "fr": "Henri Matisse",
+     "en": "Henri Matisse"
+    },
+    {
+     "ar": "فاسيلي كاندينسكي",
+     "fr": "Vassily Kandinsky",
+     "en": "Wassily Kandinsky"
+    },
+    {
+     "ar": "إرنست لودفيغ كيرشنر",
+     "fr": "Ernst Ludwig Kirchner",
+     "en": "Ernst Ludwig Kirchner"
+    }
+   ],
+   "answer": 1,
+   "explanation": {
+    "ar": "كان هنري ماتيس أبرز قادة الحركة الوحشية التي ظهرت عام 1905.",
+    "fr": "Henri Matisse était le chef de file du fauvisme, apparu en 1905.",
+    "en": "Henri Matisse led Fauvism, which emerged in 1905."
+   }
+  },
+  {
+   "q": {
+    "ar": "ماذا يصف «تأثير كوليشوف» في المونتاج؟",
+    "fr": "Que décrit l'« effet Koulechov » au montage ?",
+    "en": "What does the \"Kuleshov effect\" in editing describe?"
+   },
+   "options": [
+    {
+     "ar": "تتسارع الحركة بزيادة عدد الإطارات",
+     "fr": "Le mouvement s'accélère quand on augmente le nombre d'images",
+     "en": "Movement speeds up when the frame rate increases"
+    },
+    {
+     "ar": "يبدو الصوت أعلى في القاعات الكبيرة",
+     "fr": "Le son semble plus fort dans les grandes salles",
+     "en": "Sound seems louder in large halls"
+    },
+    {
+     "ar": "تتشوه الألوان تحت الإضاءة الصفراء",
+     "fr": "Les couleurs se déforment sous une lumière jaune",
+     "en": "Colours distort under yellow light"
+    },
+    {
+     "ar": "يتغير معنى اللقطة بحسب اللقطة المجاورة لها",
+     "fr": "Le sens d'un plan change selon le plan qui le suit ou le précède",
+     "en": "The meaning of a shot changes according to the neighbouring shot"
+    }
+   ],
+   "answer": 3,
+   "explanation": {
+    "ar": "يبيّن تأثير كوليشوف أن معنى اللقطة يتحدد بسياق اللقطات المجاورة.",
+    "fr": "L'effet Koulechov montre que le sens d'un plan dépend des plans voisins.",
+    "en": "The Kuleshov effect shows a shot's meaning depends on neighbouring shots."
+   }
+  },
+  {
+   "q": {
+    "ar": "من أخرج الفيلم الياباني «قصة طوكيو» الصادر عام 1953؟",
+    "fr": "Qui a réalisé le film japonais « Voyage à Tokyo », sorti en 1953 ?",
+    "en": "Who directed the 1953 Japanese film \"Tokyo Story\"?"
+   },
+   "options": [
+    {
+     "ar": "أكيرا كوروساوا",
+     "fr": "Akira Kurosawa",
+     "en": "Akira Kurosawa"
+    },
+    {
+     "ar": "كينجي ميزوغوشي",
+     "fr": "Kenji Mizoguchi",
+     "en": "Kenji Mizoguchi"
+    },
+    {
+     "ar": "ميكيو ناروسه",
+     "fr": "Mikio Naruse",
+     "en": "Mikio Naruse"
+    },
+    {
+     "ar": "ياسوجيرو أوزو",
+     "fr": "Yasujirō Ozu",
+     "en": "Yasujirō Ozu"
+    }
+   ],
+   "answer": 3,
+   "explanation": {
+    "ar": "أخرج ياسوجيرو أوزو فيلم «قصة طوكيو» عام 1953.",
+    "fr": "Yasujirō Ozu a réalisé « Voyage à Tokyo » en 1953.",
+    "en": "Yasujirō Ozu directed \"Tokyo Story\" in 1953."
+   }
+  },
+  {
+   "q": {
+    "ar": "من أخرج فيلم «عيادة الدكتور كاليغاري» رمز التعبيرية الألمانية؟",
+    "fr": "Qui a réalisé « Le Cabinet du docteur Caligari », emblème de l'expressionnisme allemand ?",
+    "en": "Who directed \"The Cabinet of Dr. Caligari\", emblem of German Expressionism?"
+   },
+   "options": [
+    {
+     "ar": "فريتز لانغ",
+     "fr": "Fritz Lang",
+     "en": "Fritz Lang"
+    },
+    {
+     "ar": "فريدريش مورناو",
+     "fr": "Friedrich Murnau",
+     "en": "Friedrich Murnau"
+    },
+    {
+     "ar": "غيورغ فيلهلم بابست",
+     "fr": "Georg Wilhelm Pabst",
+     "en": "Georg Wilhelm Pabst"
+    },
+    {
+     "ar": "روبرت فينه",
+     "fr": "Robert Wiene",
+     "en": "Robert Wiene"
+    }
+   ],
+   "answer": 3,
+   "explanation": {
+    "ar": "أخرج روبرت فينه فيلم «عيادة الدكتور كاليغاري» عام 1920.",
+    "fr": "Robert Wiene a réalisé « Le Cabinet du docteur Caligari » en 1920.",
+    "en": "Robert Wiene directed \"The Cabinet of Dr. Caligari\" in 1920."
+   }
+  },
+  {
+   "q": {
+    "ar": "من المهندس المعماري صاحب كنيسة «ساغرادا فاميليا» في برشلونة؟",
+    "fr": "Quel architecte a conçu la Sagrada Família à Barcelone ?",
+    "en": "Which architect designed the Sagrada Família in Barcelona?"
+   },
+   "options": [
+    {
+     "ar": "سانتياغو كالاترافا",
+     "fr": "Santiago Calatrava",
+     "en": "Santiago Calatrava"
+    },
+    {
+     "ar": "لويس دومينيك إي مونتانير",
+     "fr": "Lluís Domènech i Montaner",
+     "en": "Lluís Domènech i Montaner"
+    },
+    {
+     "ar": "أنطوني غاودي",
+     "fr": "Antoni Gaudí",
+     "en": "Antoni Gaudí"
+    },
+    {
+     "ar": "جوسيب بويغ إي كادافالش",
+     "fr": "Josep Puig i Cadafalch",
+     "en": "Josep Puig i Cadafalch"
+    }
+   ],
+   "answer": 2,
+   "explanation": {
+    "ar": "صمم أنطوني غاودي كنيسة «ساغرادا فاميليا» التي بدأ بناؤها عام 1882.",
+    "fr": "Antoni Gaudí a conçu la Sagrada Família, commencée en 1882.",
+    "en": "Antoni Gaudí designed the Sagrada Família, begun in 1882."
+   }
+  },
+  {
+   "q": {
+    "ar": "أي فيلم لهيتشكوك صُوّر بلقطات طويلة ليبدو كأنه لقطة واحدة متواصلة؟",
+    "fr": "Quel film d'Hitchcock est tourné en longs plans pour sembler former un seul plan continu ?",
+    "en": "Which Hitchcock film was shot in long takes to appear as one continuous shot?"
+   },
+   "options": [
+    {
+     "ar": "«النافذة الخلفية»",
+     "fr": "« Fenêtre sur cour »",
+     "en": "\"Rear Window\""
+    },
+    {
+     "ar": "«الحبل»",
+     "fr": "« La Corde »",
+     "en": "\"Rope\""
+    },
+    {
+     "ar": "«دوار»",
+     "fr": "« Sueurs froides »",
+     "en": "\"Vertigo\""
+    },
+    {
+     "ar": "«الشمال بالشمال الغربي»",
+     "fr": "« La Mort aux trousses »",
+     "en": "\"North by Northwest\""
+    }
+   ],
+   "answer": 1,
+   "explanation": {
+    "ar": "صُوّر فيلم «الحبل» عام 1948 بلقطات طويلة متصلة ظاهريًا.",
+    "fr": "« La Corde », tourné en 1948, enchaîne de longs plans en continuité apparente.",
+    "en": "\"Rope\", shot in 1948, joins long takes in apparent continuity."
+   }
+  },
+  {
+   "q": {
+    "ar": "ماذا يفعل فنان «الفولي» في صناعة الفيلم؟",
+    "fr": "Que fait un bruiteur (« foley artist ») dans la fabrication d'un film ?",
+    "en": "What does a foley artist do in filmmaking?"
+   },
+   "options": [
+    {
+     "ar": "يرسم ملصقات الفيلم",
+     "fr": "Il dessine les affiches du film",
+     "en": "Draws the film's posters"
+    },
+    {
+     "ar": "يختار مواقع التصوير الخارجية",
+     "fr": "Il choisit les lieux de tournage extérieurs",
+     "en": "Chooses exterior filming locations"
+    },
+    {
+     "ar": "يبتكر المؤثرات الصوتية اليومية ويؤديها في الاستوديو",
+     "fr": "Il crée et exécute en studio les bruitages du quotidien",
+     "en": "Creates and performs everyday sound effects in the studio"
+    },
+    {
+     "ar": "يكتب حوارات الممثلين",
+     "fr": "Il écrit les dialogues des acteurs",
+     "en": "Writes the actors' dialogue"
+    }
+   ],
+   "answer": 2,
+   "explanation": {
+    "ar": "يؤدي فنان الفولي أصواتًا مثل الخطوات وصرير الأبواب في الاستوديو.",
+    "fr": "Le bruiteur exécute en studio des sons comme les pas ou les grincements de porte.",
+    "en": "The foley artist performs sounds like footsteps and creaking doors in the studio."
+   }
+  },
+  {
+   "q": {
+    "ar": "من أخرج الفيلم السويدي «بيرسونا» الصادر عام 1966؟",
+    "fr": "Qui a réalisé le film suédois « Persona », sorti en 1966 ?",
+    "en": "Who directed the 1966 Swedish film \"Persona\"?"
+   },
+   "options": [
+    {
+     "ar": "يان ترويل",
+     "fr": "Jan Troell",
+     "en": "Jan Troell"
+    },
+    {
+     "ar": "بو ويدربيرغ",
+     "fr": "Bo Widerberg",
+     "en": "Bo Widerberg"
+    },
+    {
+     "ar": "إنغمار برغمان",
+     "fr": "Ingmar Bergman",
+     "en": "Ingmar Bergman"
+    },
+    {
+     "ar": "فيكتور سيوستروم",
+     "fr": "Victor Sjöström",
+     "en": "Victor Sjöström"
+    }
+   ],
+   "answer": 2,
+   "explanation": {
+    "ar": "أخرج إنغمار برغمان فيلم «بيرسونا» عام 1966.",
+    "fr": "Ingmar Bergman a réalisé « Persona » en 1966.",
+    "en": "Ingmar Bergman directed \"Persona\" in 1966."
+   }
+  },
+  {
+   "q": {
+    "ar": "أي رسام أمريكي اشتهر بتقنية تنقيط الطلاء وسكبه على القماش؟",
+    "fr": "Quel peintre américain est célèbre pour sa technique du dripping ?",
+    "en": "Which American painter is famous for the drip-painting technique?"
+   },
+   "options": [
+    {
+     "ar": "جاكسون بولوك",
+     "fr": "Jackson Pollock",
+     "en": "Jackson Pollock"
+    },
+    {
+     "ar": "مارك روثكو",
+     "fr": "Mark Rothko",
+     "en": "Mark Rothko"
+    },
+    {
+     "ar": "ويليم دي كونينغ",
+     "fr": "Willem de Kooning",
+     "en": "Willem de Kooning"
+    },
+    {
+     "ar": "بارنيت نيومان",
+     "fr": "Barnett Newman",
+     "en": "Barnett Newman"
+    }
+   ],
+   "answer": 0,
+   "explanation": {
+    "ar": "اشتهر جاكسون بولوك بسكب الطلاء وتنقيطه على قماش ممدود على الأرض.",
+    "fr": "Jackson Pollock est célèbre pour ses toiles peintes par dripping au sol.",
+    "en": "Jackson Pollock is famous for drip-painting canvases laid on the floor."
+   }
+  },
+  {
+   "q": {
+    "ar": "في أي منطقة نشأت حركة «السينما الثالثة» المناهضة للاستعمار؟",
+    "fr": "Dans quelle région est né le mouvement du « troisième cinéma » anticolonial ?",
+    "en": "In which region did the anti-colonial \"Third Cinema\" movement arise?"
+   },
+   "options": [
+    {
+     "ar": "أمريكا اللاتينية",
+     "fr": "L'Amérique latine",
+     "en": "Latin America"
+    },
+    {
+     "ar": "جنوب شرق آسيا",
+     "fr": "L'Asie du Sud-Est",
+     "en": "Southeast Asia"
+    },
+    {
+     "ar": "أوروبا الشرقية",
+     "fr": "L'Europe de l'Est",
+     "en": "Eastern Europe"
+    },
+    {
+     "ar": "أمريكا الشمالية",
+     "fr": "L'Amérique du Nord",
+     "en": "North America"
+    }
+   ],
+   "answer": 0,
+   "explanation": {
+    "ar": "نشأت السينما الثالثة في أمريكا اللاتينية في أواخر الستينيات.",
+    "fr": "Le troisième cinéma est né en Amérique latine à la fin des années 1960.",
+    "en": "Third Cinema arose in Latin America in the late 1960s."
+   }
+  },
+  {
+   "q": {
+    "ar": "من أخرج ثلاثية «أبو» الهندية التي بدأت بفيلم «أغنية الطريق الصغير»؟",
+    "fr": "Qui a réalisé la trilogie indienne d'Apu, commencée par « La Complainte du sentier » ?",
+    "en": "Who directed the Indian Apu trilogy, beginning with \"Pather Panchali\"?"
+   },
+   "options": [
+    {
+     "ar": "ريتويك غاتاك",
+     "fr": "Ritwik Ghatak",
+     "en": "Ritwik Ghatak"
+    },
+    {
+     "ar": "ساتياجيت راي",
+     "fr": "Satyajit Ray",
+     "en": "Satyajit Ray"
+    },
+    {
+     "ar": "مرينال سين",
+     "fr": "Mrinal Sen",
+     "en": "Mrinal Sen"
+    },
+    {
+     "ar": "غورو دوت",
+     "fr": "Guru Dutt",
+     "en": "Guru Dutt"
+    }
+   ],
+   "answer": 1,
+   "explanation": {
+    "ar": "أخرج ساتياجيت راي ثلاثية «أبو» بين عامي 1955 و1959.",
+    "fr": "Satyajit Ray a réalisé la trilogie d'Apu entre 1955 et 1959.",
+    "en": "Satyajit Ray directed the Apu trilogy between 1955 and 1959."
+   }
+  },
+  {
+   "q": {
+    "ar": "أي مؤلف موسيقي يُعد من رواد الموسيقى التكرارية (المينيمالية)؟",
+    "fr": "Quel compositeur compte parmi les pionniers de la musique minimaliste ?",
+    "en": "Which composer is a pioneer of minimalist music?"
+   },
+   "options": [
+    {
+     "ar": "جون كيج",
+     "fr": "John Cage",
+     "en": "John Cage"
+    },
+    {
+     "ar": "فيليب غلاس",
+     "fr": "Philip Glass",
+     "en": "Philip Glass"
+    },
+    {
+     "ar": "كارلهاينز شتوكهاوزن",
+     "fr": "Karlheinz Stockhausen",
+     "en": "Karlheinz Stockhausen"
+    },
+    {
+     "ar": "بيير بوليز",
+     "fr": "Pierre Boulez",
+     "en": "Pierre Boulez"
+    }
+   ],
+   "answer": 1,
+   "explanation": {
+    "ar": "يُعد فيليب غلاس من أبرز مؤلفي الموسيقى التكرارية المينيمالية.",
+    "fr": "Philip Glass compte parmi les grands compositeurs minimalistes.",
+    "en": "Philip Glass is a leading minimalist composer."
+   }
+  },
+  {
+   "q": {
+    "ar": "ما نسبة أبعاد الشاشة المعروفة باسم «نسبة الأكاديمية»؟",
+    "fr": "Quel est le format d'image connu sous le nom de « format Academy » ?",
+    "en": "What is the screen aspect ratio known as the \"Academy ratio\"?"
+   },
+   "options": [
+    {
+     "ar": "2.39 إلى 1 تقريبًا",
+     "fr": "Environ 2,39:1",
+     "en": "About 2.39:1"
+    },
+    {
+     "ar": "16 إلى 9",
+     "fr": "16:9",
+     "en": "16:9"
+    },
+    {
+     "ar": "1.37 إلى 1 تقريبًا",
+     "fr": "Environ 1,37:1",
+     "en": "About 1.37:1"
+    },
+    {
+     "ar": "1 إلى 1",
+     "fr": "1:1",
+     "en": "1:1"
+    }
+   ],
+   "answer": 2,
+   "explanation": {
+    "ar": "نسبة الأكاديمية قريبة من 1.37 إلى 1 وكانت معيار العصر الذهبي.",
+    "fr": "Le format Academy, proche du 1,37:1, était la norme de l'âge d'or.",
+    "en": "The Academy ratio, about 1.37:1, was the golden-age standard."
+   }
+  },
+  {
+   "q": {
+    "ar": "لماذا تُعد أفلام النترات القديمة خطرة في الأرشيفات؟",
+    "fr": "Pourquoi les anciens films en nitrate sont-ils dangereux dans les archives ?",
+    "en": "Why are old nitrate films dangerous in archives?"
+   },
+   "options": [
+    {
+     "ar": "لأنها تطلق غازًا سامًا عند عرضها",
+     "fr": "Parce qu'ils dégagent un gaz toxique à la projection",
+     "en": "Because they release toxic gas when projected"
+    },
+    {
+     "ar": "لأنها تنكسر عند لمسها",
+     "fr": "Parce qu'ils se brisent au toucher",
+     "en": "Because they shatter when touched"
+    },
+    {
+     "ar": "لأنها تجذب الحشرات",
+     "fr": "Parce qu'ils attirent les insectes",
+     "en": "Because they attract insects"
+    },
+    {
+     "ar": "لأنها شديدة القابلية للاشتعال",
+     "fr": "Parce qu'ils sont hautement inflammables",
+     "en": "Because they are highly flammable"
+    }
+   ],
+   "answer": 3,
+   "explanation": {
+    "ar": "شريط النترات شديد الاشتعال وقد يشتعل ذاتيًا عند تدهوره.",
+    "fr": "Le film nitrate est très inflammable et peut s'enflammer en se dégradant.",
+    "en": "Nitrate film is highly flammable and can ignite as it decays."
+   }
+  },
+  {
+   "q": {
+    "ar": "أي مهندس من عصر النهضة يُنسب إليه تطوير المنظور الخطي؟",
+    "fr": "À quel architecte de la Renaissance attribue-t-on le développement de la perspective linéaire ?",
+    "en": "Which Renaissance architect is credited with developing linear perspective?"
+   },
+   "options": [
+    {
+     "ar": "ليون باتيستا ألبيرتي",
+     "fr": "Leon Battista Alberti",
+     "en": "Leon Battista Alberti"
+    },
+    {
+     "ar": "دوناتو برامانتي",
+     "fr": "Donato Bramante",
+     "en": "Donato Bramante"
+    },
+    {
+     "ar": "أندريا بالاديو",
+     "fr": "Andrea Palladio",
+     "en": "Andrea Palladio"
+    },
+    {
+     "ar": "فيليبو برونليسكي",
+     "fr": "Filippo Brunelleschi",
+     "en": "Filippo Brunelleschi"
+    }
+   ],
+   "answer": 3,
+   "explanation": {
+    "ar": "يُنسب إلى فيليبو برونليسكي إثبات قواعد المنظور الخطي في فلورنسا.",
+    "fr": "On attribue à Filippo Brunelleschi la démonstration de la perspective linéaire à Florence.",
+    "en": "Filippo Brunelleschi is credited with demonstrating linear perspective in Florence."
+   }
+  },
+  {
+   "q": {
+    "ar": "من أبرز مخرجي «سينما الحقيقة» الفرنسية وصاحب فيلم «وقائع صيف»؟",
+    "fr": "Qui est le principal cinéaste du « cinéma-vérité » français, auteur de « Chronique d'un été » ?",
+    "en": "Who is the leading French \"cinéma-vérité\" filmmaker, maker of \"Chronicle of a Summer\"?"
+   },
+   "options": [
+    {
+     "ar": "كريس ماركر",
+     "fr": "Chris Marker",
+     "en": "Chris Marker"
+    },
+    {
+     "ar": "ألان رينيه",
+     "fr": "Alain Resnais",
+     "en": "Alain Resnais"
+    },
+    {
+     "ar": "فريدريك وايزمان",
+     "fr": "Frederick Wiseman",
+     "en": "Frederick Wiseman"
+    },
+    {
+     "ar": "جان روش",
+     "fr": "Jean Rouch",
+     "en": "Jean Rouch"
+    }
+   ],
+   "answer": 3,
+   "explanation": {
+    "ar": "أخرج جان روش فيلم «وقائع صيف» عام 1961 مع إدغار موران.",
+    "fr": "Jean Rouch a réalisé « Chronique d'un été » en 1961 avec Edgar Morin.",
+    "en": "Jean Rouch made \"Chronicle of a Summer\" in 1961 with Edgar Morin."
+   }
+  },
+  {
+   "q": {
+    "ar": "من المخرج الإيطالي صاحب فيلم «المغامرة» الصادر عام 1960؟",
+    "fr": "Quel réalisateur italien a signé « L'Avventura », sorti en 1960 ?",
+    "en": "Which Italian director made \"L'Avventura\", released in 1960?"
+   },
+   "options": [
+    {
+     "ar": "فيديريكو فيليني",
+     "fr": "Federico Fellini",
+     "en": "Federico Fellini"
+    },
+    {
+     "ar": "لوكينو فيسكونتي",
+     "fr": "Luchino Visconti",
+     "en": "Luchino Visconti"
+    },
+    {
+     "ar": "برناردو برتولوتشي",
+     "fr": "Bernardo Bertolucci",
+     "en": "Bernardo Bertolucci"
+    },
+    {
+     "ar": "ميكلانجيلو أنطونيوني",
+     "fr": "Michelangelo Antonioni",
+     "en": "Michelangelo Antonioni"
+    }
+   ],
+   "answer": 3,
+   "explanation": {
+    "ar": "أخرج ميكلانجيلو أنطونيوني فيلم «المغامرة» عام 1960.",
+    "fr": "Michelangelo Antonioni a réalisé « L'Avventura » en 1960.",
+    "en": "Michelangelo Antonioni directed \"L'Avventura\" in 1960."
+   }
+  },
+  {
+   "q": {
+    "ar": "في أي عام أقام الأخوان لوميير أول عرض سينمائي عام بمقابل مادي في باريس؟",
+    "fr": "En quelle année les frères Lumière ont-ils organisé à Paris la première projection publique payante ?",
+    "en": "In which year did the Lumière brothers hold the first paid public film screening in Paris?"
+   },
+   "options": [
+    {
+     "ar": "1888",
+     "fr": "1888",
+     "en": "1888"
+    },
+    {
+     "ar": "1902",
+     "fr": "1902",
+     "en": "1902"
+    },
+    {
+     "ar": "1911",
+     "fr": "1911",
+     "en": "1911"
+    },
+    {
+     "ar": "1895",
+     "fr": "1895",
+     "en": "1895"
+    }
+   ],
+   "answer": 3,
+   "explanation": {
+    "ar": "أقام الأخوان لوميير أول عرض عام بمقابل في باريس في ديسمبر 1895.",
+    "fr": "Les frères Lumière ont organisé la première projection publique payante à Paris en décembre 1895.",
+    "en": "The Lumière brothers held the first paid public screening in Paris in December 1895."
+   }
+  },
+  {
+   "q": {
+    "ar": "من أخرج فيلم «رحلة إلى القمر» الصادر عام 1902؟",
+    "fr": "Qui a réalisé « Le Voyage dans la Lune », sorti en 1902 ?",
+    "en": "Who directed \"A Trip to the Moon\", released in 1902?"
+   },
+   "options": [
+    {
+     "ar": "الأخوان لوميير",
+     "fr": "Les frères Lumière",
+     "en": "The Lumière brothers"
+    },
+    {
+     "ar": "إدوين بورتر",
+     "fr": "Edwin S. Porter",
+     "en": "Edwin S. Porter"
+    },
+    {
+     "ar": "جورج ميلييس",
+     "fr": "Georges Méliès",
+     "en": "Georges Méliès"
+    },
+    {
+     "ar": "ديفيد غريفيث",
+     "fr": "D. W. Griffith",
+     "en": "D. W. Griffith"
+    }
+   ],
+   "answer": 2,
+   "explanation": {
+    "ar": "أخرج جورج ميلييس فيلم «رحلة إلى القمر» عام 1902.",
+    "fr": "Georges Méliès a réalisé « Le Voyage dans la Lune » en 1902.",
+    "en": "Georges Méliès directed \"A Trip to the Moon\" in 1902."
+   }
+  },
+  {
+   "q": {
+    "ar": "من أخرج الفيلم السوفييتي «الأم» الصادر عام 1926 عن رواية مكسيم غوركي؟",
+    "fr": "Qui a réalisé le film soviétique « La Mère » (1926), d'après Maxime Gorki ?",
+    "en": "Who directed the 1926 Soviet film \"Mother\", based on Maxim Gorky's novel?"
+   },
+   "options": [
+    {
+     "ar": "سيرغي آيزنشتاين",
+     "fr": "Sergueï Eisenstein",
+     "en": "Sergei Eisenstein"
+    },
+    {
+     "ar": "دزيغا فيرتوف",
+     "fr": "Dziga Vertov",
+     "en": "Dziga Vertov"
+    },
+    {
+     "ar": "فسيفولود بودوفكين",
+     "fr": "Vsevolod Poudovkine",
+     "en": "Vsevolod Pudovkin"
+    },
+    {
+     "ar": "ليف كوليشوف",
+     "fr": "Lev Koulechov",
+     "en": "Lev Kuleshov"
+    }
+   ],
+   "answer": 2,
+   "explanation": {
+    "ar": "أخرج فسيفولود بودوفكين فيلم «الأم» عام 1926.",
+    "fr": "Vsevolod Poudovkine a réalisé « La Mère » en 1926.",
+    "en": "Vsevolod Pudovkin directed \"Mother\" in 1926."
+   }
+  },
+  {
+   "q": {
+    "ar": "ما اللحن الذي يصفّره القاتل في فيلم فريتز لانغ «إم» الصادر عام 1931؟",
+    "fr": "Quel air le meurtrier siffle-t-il dans « M le maudit » de Fritz Lang (1931) ?",
+    "en": "Which tune does the murderer whistle in Fritz Lang's \"M\" (1931)?"
+   },
+   "options": [
+    {
+     "ar": "«لحن ضوء القمر» لبيتهوفن",
+     "fr": "La « Sonate au clair de lune » de Beethoven",
+     "en": "Beethoven's \"Moonlight Sonata\""
+    },
+    {
+     "ar": "«المسيرة التركية» لموتسارت",
+     "fr": "La « Marche turque » de Mozart",
+     "en": "Mozart's \"Turkish March\""
+    },
+    {
+     "ar": "«رقصة الموت» لسان صانص",
+     "fr": "La « Danse macabre » de Saint-Saëns",
+     "en": "Saint-Saëns' \"Danse macabre\""
+    },
+    {
+     "ar": "«في قاعة ملك الجبل» لغريغ",
+     "fr": "« Dans l'antre du roi de la montagne » de Grieg",
+     "en": "\"In the Hall of the Mountain King\" by Grieg"
+    }
+   ],
+   "answer": 3,
+   "explanation": {
+    "ar": "يصفّر القاتل لحن «في قاعة ملك الجبل» لإدفارد غريغ.",
+    "fr": "Le meurtrier siffle « Dans l'antre du roi de la montagne » d'Edvard Grieg.",
+    "en": "The murderer whistles Edvard Grieg's \"In the Hall of the Mountain King\"."
+   }
+  },
+  {
+   "q": {
+    "ar": "من مدير التصوير الذي رافق إنغمار برغمان في معظم أفلامه الناضجة؟",
+    "fr": "Quel directeur de la photographie a accompagné Ingmar Bergman dans la plupart de ses films de maturité ?",
+    "en": "Which cinematographer worked with Ingmar Bergman on most of his mature films?"
+   },
+   "options": [
+    {
+     "ar": "سفن نيكفيست",
+     "fr": "Sven Nykvist",
+     "en": "Sven Nykvist"
+    },
+    {
+     "ar": "غونار فيشر",
+     "fr": "Gunnar Fischer",
+     "en": "Gunnar Fischer"
+    },
+    {
+     "ar": "ستورارو",
+     "fr": "Vittorio Storaro",
+     "en": "Vittorio Storaro"
+    },
+    {
+     "ar": "راؤول كوتار",
+     "fr": "Raoul Coutard",
+     "en": "Raoul Coutard"
+    }
+   ],
+   "answer": 0,
+   "explanation": {
+    "ar": "صوّر سفن نيكفيست معظم أفلام برغمان منذ مطلع الستينيات.",
+    "fr": "Sven Nykvist a photographié la plupart des films de Bergman à partir du début des années 1960.",
+    "en": "Sven Nykvist photographed most of Bergman's films from the early 1960s on."
+   }
+  },
+  {
+   "q": {
+    "ar": "ماذا تعني «لقطات الوسادة» في أفلام ياسوجيرو أوزو؟",
+    "fr": "Que sont les « plans-oreillers » dans les films de Yasujirō Ozu ?",
+    "en": "What are the \"pillow shots\" in Yasujirō Ozu's films?"
+   },
+   "options": [
+    {
+     "ar": "لقطات قريبة لوجوه نائمة",
+     "fr": "Des gros plans de visages endormis",
+     "en": "Close-ups of sleeping faces"
+    },
+    {
+     "ar": "لقطات قصيرة لأماكن أو أشياء خالية تفصل بين المشاهد",
+     "fr": "De brefs plans de lieux ou d'objets vides qui séparent les scènes",
+     "en": "Brief shots of empty places or objects separating scenes"
+    },
+    {
+     "ar": "لقطات من أعلى الغرفة",
+     "fr": "Des plans pris depuis le plafond de la pièce",
+     "en": "Shots taken from the room's ceiling"
+    },
+    {
+     "ar": "مشاهد حلم بالأبيض والأسود",
+     "fr": "Des scènes de rêve en noir et blanc",
+     "en": "Black-and-white dream scenes"
+    }
+   ],
+   "answer": 1,
+   "explanation": {
+    "ar": "لقطات الوسادة عند أوزو فواصل بصرية هادئة بين المشاهد.",
+    "fr": "Les plans-oreillers d'Ozu sont des pauses visuelles calmes entre les scènes.",
+    "en": "Ozu's pillow shots are quiet visual pauses between scenes."
+   }
+  },
+  {
+   "q": {
+    "ar": "بماذا كان يسمي المخرج روبرت بريسون ممثليه غير المحترفين؟",
+    "fr": "Comment le réalisateur Robert Bresson appelait-il ses interprètes non professionnels ?",
+    "en": "What did director Robert Bresson call his non-professional performers?"
+   },
+   "options": [
+    {
+     "ar": "نجومًا",
+     "fr": "Des stars",
+     "en": "Stars"
+    },
+    {
+     "ar": "نماذج",
+     "fr": "Des modèles",
+     "en": "Models"
+    },
+    {
+     "ar": "كومبارس",
+     "fr": "Des figurants",
+     "en": "Extras"
+    },
+    {
+     "ar": "رواة",
+     "fr": "Des narrateurs",
+     "en": "Narrators"
+    }
+   ],
+   "answer": 1,
+   "explanation": {
+    "ar": "كان بريسون يسمي ممثليه «نماذج» ويطلب أداءً خاليًا من التمثيل المسرحي.",
+    "fr": "Bresson appelait ses interprètes des « modèles » et cherchait un jeu sans théâtralité.",
+    "en": "Bresson called his performers \"models\" and sought acting free of theatricality."
+   }
+  },
+  {
+   "q": {
+    "ar": "من أخرج الفيلم السوفييتي «مطارد» (ستالكر) الصادر عام 1979؟",
+    "fr": "Qui a réalisé le film soviétique « Stalker », sorti en 1979 ?",
+    "en": "Who directed the 1979 Soviet film \"Stalker\"?"
+   },
+   "options": [
+    {
+     "ar": "ألكسندر سوكوروف",
+     "fr": "Alexandre Sokourov",
+     "en": "Alexander Sokurov"
+    },
+    {
+     "ar": "أندريه تاركوفسكي",
+     "fr": "Andreï Tarkovski",
+     "en": "Andrei Tarkovsky"
+    },
+    {
+     "ar": "سيرغي باراجانوف",
+     "fr": "Sergueï Paradjanov",
+     "en": "Sergei Parajanov"
+    },
+    {
+     "ar": "إليم كليموف",
+     "fr": "Elem Klimov",
+     "en": "Elem Klimov"
+    }
+   ],
+   "answer": 1,
+   "explanation": {
+    "ar": "أخرج أندريه تاركوفسكي فيلم «مطارد» عام 1979.",
+    "fr": "Andreï Tarkovski a réalisé « Stalker » en 1979.",
+    "en": "Andrei Tarkovsky directed \"Stalker\" in 1979."
+   }
+  },
+  {
+   "q": {
+    "ar": "من المخرجان صاحبا الفيلم السريالي «كلب أندلسي» الصادر عام 1929؟",
+    "fr": "Quels deux artistes ont réalisé le film surréaliste « Un chien andalou » (1929) ?",
+    "en": "Which two artists made the 1929 surrealist film \"Un Chien Andalou\"?"
+   },
+   "options": [
+    {
+     "ar": "لويس بونويل وسلفادور دالي",
+     "fr": "Luis Buñuel et Salvador Dalí",
+     "en": "Luis Buñuel and Salvador Dalí"
+    },
+    {
+     "ar": "جان كوكتو ومان راي",
+     "fr": "Jean Cocteau et Man Ray",
+     "en": "Jean Cocteau and Man Ray"
+    },
+    {
+     "ar": "رينيه كلير وفرانسيس بيكابيا",
+     "fr": "René Clair et Francis Picabia",
+     "en": "René Clair and Francis Picabia"
+    },
+    {
+     "ar": "فيرناند ليجيه وجورج أنتيل",
+     "fr": "Fernand Léger et George Antheil",
+     "en": "Fernand Léger and George Antheil"
+    }
+   ],
+   "answer": 0,
+   "explanation": {
+    "ar": "صنع لويس بونويل وسلفادور دالي فيلم «كلب أندلسي» عام 1929.",
+    "fr": "Luis Buñuel et Salvador Dalí ont réalisé « Un chien andalou » en 1929.",
+    "en": "Luis Buñuel and Salvador Dalí made \"Un Chien Andalou\" in 1929."
+   }
+  },
+  {
+   "q": {
+    "ar": "ما أول فيلم روائي طويل صُوّر بتقنية تكنيكولور ثلاثية الشرائط؟",
+    "fr": "Quel est le premier long métrage de fiction tourné en Technicolor trichrome ?",
+    "en": "What was the first feature film shot in three-strip Technicolor?"
+   },
+   "options": [
+    {
+     "ar": "«ذهب مع الريح»",
+     "fr": "« Autant en emporte le vent »",
+     "en": "\"Gone with the Wind\""
+    },
+    {
+     "ar": "«بيكي شارب»",
+     "fr": "« Becky Sharp »",
+     "en": "\"Becky Sharp\""
+    },
+    {
+     "ar": "«ساحر أوز»",
+     "fr": "« Le Magicien d'Oz »",
+     "en": "\"The Wizard of Oz\""
+    },
+    {
+     "ar": "«بياض الثلج والأقزام السبعة»",
+     "fr": "« Blanche-Neige et les Sept Nains »",
+     "en": "\"Snow White and the Seven Dwarfs\""
+    }
+   ],
+   "answer": 1,
+   "explanation": {
+    "ar": "صدر فيلم «بيكي شارب» عام 1935 بتقنية تكنيكولور ثلاثية الشرائط.",
+    "fr": "« Becky Sharp », sorti en 1935, fut tourné en Technicolor trichrome.",
+    "en": "\"Becky Sharp\", released in 1935, was shot in three-strip Technicolor."
+   }
+  },
+  {
+   "q": {
+    "ar": "ما أول فيلم عُرض بنظام الشاشة العريضة «تود-إيه أو»؟",
+    "fr": "Quel est le premier film projeté dans le procédé grand écran Todd-AO ?",
+    "en": "What was the first film released in the Todd-AO widescreen process?"
+   },
+   "options": [
+    {
+     "ar": "«حول العالم في ثمانين يومًا»",
+     "fr": "« Le Tour du monde en quatre-vingts jours »",
+     "en": "\"Around the World in 80 Days\""
+    },
+    {
+     "ar": "«بن هور»",
+     "fr": "« Ben-Hur »",
+     "en": "\"Ben-Hur\""
+    },
+    {
+     "ar": "«أوكلاهوما!»",
+     "fr": "« Oklahoma ! »",
+     "en": "\"Oklahoma!\""
+    },
+    {
+     "ar": "«الرداء»",
+     "fr": "« La Tunique »",
+     "en": "\"The Robe\""
+    }
+   ],
+   "answer": 2,
+   "explanation": {
+    "ar": "عُرض فيلم «أوكلاهوما!» عام 1955 بنظام تود-إيه أو.",
+    "fr": "« Oklahoma ! » a été projeté en Todd-AO en 1955.",
+    "en": "\"Oklahoma!\" was released in Todd-AO in 1955."
+   }
+  },
+  {
+   "q": {
+    "ar": "في أي فيلم قصير لديزني استُعملت الكاميرا متعددة المستويات أول مرة؟",
+    "fr": "Dans quel court métrage Disney la caméra multiplane a-t-elle été utilisée pour la première fois ?",
+    "en": "In which Disney short was the multiplane camera first used?"
+   },
+   "options": [
+    {
+     "ar": "«رقصة الهياكل العظمية»",
+     "fr": "« La Danse macabre »",
+     "en": "\"The Skeleton Dance\""
+    },
+    {
+     "ar": "«البطة القبيحة»",
+     "fr": "« Le Vilain Petit Canard »",
+     "en": "\"The Ugly Duckling\""
+    },
+    {
+     "ar": "«أزهار وأشجار»",
+     "fr": "« Des fleurs et des arbres »",
+     "en": "\"Flowers and Trees\""
+    },
+    {
+     "ar": "«الطاحونة القديمة»",
+     "fr": "« Le Vieux Moulin »",
+     "en": "\"The Old Mill\""
+    }
+   ],
+   "answer": 3,
+   "explanation": {
+    "ar": "استُعملت الكاميرا متعددة المستويات أول مرة في «الطاحونة القديمة» عام 1937.",
+    "fr": "La caméra multiplane a débuté dans « Le Vieux Moulin » en 1937.",
+    "en": "The multiplane camera debuted in \"The Old Mill\" in 1937."
+   }
+  },
+  {
+   "q": {
+    "ar": "من رسم الجداريات الشهيرة في كنيسة سكروفيني بمدينة بادوفا؟",
+    "fr": "Qui a peint les célèbres fresques de la chapelle Scrovegni à Padoue ?",
+    "en": "Who painted the famous frescoes of the Scrovegni Chapel in Padua?"
+   },
+   "options": [
+    {
+     "ar": "تشيمابوي",
+     "fr": "Cimabue",
+     "en": "Cimabue"
+    },
+    {
+     "ar": "جوتو دي بوندوني",
+     "fr": "Giotto di Bondone",
+     "en": "Giotto di Bondone"
+    },
+    {
+     "ar": "مازاتشو",
+     "fr": "Masaccio",
+     "en": "Masaccio"
+    },
+    {
+     "ar": "فرا أنجيليكو",
+     "fr": "Fra Angelico",
+     "en": "Fra Angelico"
+    }
+   ],
+   "answer": 1,
+   "explanation": {
+    "ar": "رسم جوتو جداريات كنيسة سكروفيني في مطلع القرن الرابع عشر.",
+    "fr": "Giotto a peint les fresques de la chapelle Scrovegni au début du XIVe siècle.",
+    "en": "Giotto painted the Scrovegni Chapel frescoes in the early 14th century."
+   }
+  },
+  {
+   "q": {
+    "ar": "أي مخرج ياباني أخرج فيلم «الساموراي السبعة» عام 1954؟",
+    "fr": "Quel réalisateur japonais a réalisé « Les Sept Samouraïs » en 1954 ?",
+    "en": "Which Japanese director made \"Seven Samurai\" in 1954?"
+   },
+   "options": [
+    {
+     "ar": "ياسوجيرو أوزو",
+     "fr": "Yasujirō Ozu",
+     "en": "Yasujirō Ozu"
+    },
+    {
+     "ar": "أكيرا كوروساوا",
+     "fr": "Akira Kurosawa",
+     "en": "Akira Kurosawa"
+    },
+    {
+     "ar": "كينجي ميزوغوتشي",
+     "fr": "Kenji Mizoguchi",
+     "en": "Kenji Mizoguchi"
+    },
+    {
+     "ar": "ماساكي كوباياشي",
+     "fr": "Masaki Kobayashi",
+     "en": "Masaki Kobayashi"
+    }
+   ],
+   "answer": 1,
+   "explanation": {
+    "ar": "أخرج أكيرا كوروساوا فيلم «الساموراي السبعة» عام 1954.",
+    "fr": "Akira Kurosawa a réalisé « Les Sept Samouraïs » en 1954.",
+    "en": "Akira Kurosawa directed \"Seven Samurai\" in 1954."
+   }
+  },
+  {
+   "q": {
+    "ar": "ما وظيفة «القوس الطائر» (الدعامة الطائرة) في العمارة القوطية؟",
+    "fr": "Quelle est la fonction de l'arc-boutant dans l'architecture gothique ?",
+    "en": "What is the function of the flying buttress in Gothic architecture?"
+   },
+   "options": [
+    {
+     "ar": "نقل دفع القبو إلى دعامات خارجية",
+     "fr": "Transmettre la poussée de la voûte vers des contreforts extérieurs",
+     "en": "To transfer the vault's thrust to external supports"
+    },
+    {
+     "ar": "تزيين واجهة الكنيسة فقط",
+     "fr": "Décorer uniquement la façade de l'église",
+     "en": "Merely to decorate the church façade"
+    },
+    {
+     "ar": "حمل أجراس البرج",
+     "fr": "Porter les cloches du clocher",
+     "en": "To carry the tower bells"
+    },
+    {
+     "ar": "تصريف مياه الأمطار عن السطح",
+     "fr": "Évacuer l'eau de pluie du toit",
+     "en": "To drain rainwater from the roof"
+    }
+   ],
+   "answer": 0,
+   "explanation": {
+    "ar": "ينقل القوس الطائر دفع القبو إلى دعامات خارجية فيسمح بجدران أخف ونوافذ أكبر.",
+    "fr": "L'arc-boutant transmet la poussée de la voûte vers l'extérieur, permettant des murs plus légers et de grandes fenêtres.",
+    "en": "The flying buttress transfers vault thrust outward, allowing lighter walls and larger windows."
+   }
+  },
+  {
+   "q": {
+    "ar": "من مؤلف الموسيقى التصويرية لفيلم «كينغ كونغ» الصادر عام 1933؟",
+    "fr": "Qui a composé la musique de « King Kong », sorti en 1933 ?",
+    "en": "Who composed the score for \"King Kong\", released in 1933?"
+   },
+   "options": [
+    {
+     "ar": "إريش وولفغانغ كورنغولد",
+     "fr": "Erich Wolfgang Korngold",
+     "en": "Erich Wolfgang Korngold"
+    },
+    {
+     "ar": "ماكس شتاينر",
+     "fr": "Max Steiner",
+     "en": "Max Steiner"
+    },
+    {
+     "ar": "برنارد هيرمان",
+     "fr": "Bernard Herrmann",
+     "en": "Bernard Herrmann"
+    },
+    {
+     "ar": "ألفريد نيومان",
+     "fr": "Alfred Newman",
+     "en": "Alfred Newman"
+    }
+   ],
+   "answer": 1,
+   "explanation": {
+    "ar": "ألف ماكس شتاينر موسيقى فيلم «كينغ كونغ» عام 1933.",
+    "fr": "Max Steiner a composé la musique de « King Kong » en 1933.",
+    "en": "Max Steiner composed the score for \"King Kong\" in 1933."
+   }
+  },
+  {
+   "q": {
+    "ar": "من المخرج الإيراني صاحب فيلم «لقطة قريبة» (كلوز أب)؟",
+    "fr": "Quel réalisateur iranien a signé le film « Close-Up » ?",
+    "en": "Which Iranian director made the film \"Close-Up\"?"
+   },
+   "options": [
+    {
+     "ar": "أصغر فرهادي",
+     "fr": "Asghar Farhadi",
+     "en": "Asghar Farhadi"
+    },
+    {
+     "ar": "محسن مخملباف",
+     "fr": "Mohsen Makhmalbaf",
+     "en": "Mohsen Makhmalbaf"
+    },
+    {
+     "ar": "عباس كيارستمي",
+     "fr": "Abbas Kiarostami",
+     "en": "Abbas Kiarostami"
+    },
+    {
+     "ar": "جعفر بناهي",
+     "fr": "Jafar Panahi",
+     "en": "Jafar Panahi"
+    }
+   ],
+   "answer": 2,
+   "explanation": {
+    "ar": "أخرج عباس كيارستمي فيلم «لقطة قريبة» عام 1990.",
+    "fr": "Abbas Kiarostami a réalisé « Close-Up » en 1990.",
+    "en": "Abbas Kiarostami directed \"Close-Up\" in 1990."
+   }
+  },
+  {
+   "q": {
+    "ar": "من المخرج السنغالي الملقب بأب السينما الإفريقية؟",
+    "fr": "Quel réalisateur sénégalais est surnommé le père du cinéma africain ?",
+    "en": "Which Senegalese director is called the father of African cinema?"
+   },
+   "options": [
+    {
+     "ar": "جبريل ديوب مامبيتي",
+     "fr": "Djibril Diop Mambéty",
+     "en": "Djibril Diop Mambéty"
+    },
+    {
+     "ar": "سليمان سيسيه",
+     "fr": "Souleymane Cissé",
+     "en": "Souleymane Cissé"
+    },
+    {
+     "ar": "إدريسا ويدراوغو",
+     "fr": "Idrissa Ouédraogo",
+     "en": "Idrissa Ouédraogo"
+    },
+    {
+     "ar": "عثمان سمبين",
+     "fr": "Ousmane Sembène",
+     "en": "Ousmane Sembène"
+    }
+   ],
+   "answer": 3,
+   "explanation": {
+    "ar": "يُلقب عثمان سمبين بأب السينما الإفريقية وصاحب فيلم «بوروم ساريت».",
+    "fr": "Ousmane Sembène, auteur de « Borom Sarret », est surnommé le père du cinéma africain.",
+    "en": "Ousmane Sembène, maker of \"Borom Sarret\", is called the father of African cinema."
+   }
+  },
+  {
+   "q": {
+    "ar": "من المخرج الهندي صاحب فيلم «النجم المغطى بالغيوم»؟",
+    "fr": "Quel réalisateur indien a signé « L'Étoile cachée » (Meghe Dhaka Tara) ?",
+    "en": "Which Indian director made \"The Cloud-Capped Star\" (Meghe Dhaka Tara)?"
+   },
+   "options": [
+    {
+     "ar": "ساتياجيت راي",
+     "fr": "Satyajit Ray",
+     "en": "Satyajit Ray"
+    },
+    {
+     "ar": "مرينال سين",
+     "fr": "Mrinal Sen",
+     "en": "Mrinal Sen"
+    },
+    {
+     "ar": "شيام بينيغال",
+     "fr": "Shyam Benegal",
+     "en": "Shyam Benegal"
+    },
+    {
+     "ar": "ريتويك غاتاك",
+     "fr": "Ritwik Ghatak",
+     "en": "Ritwik Ghatak"
+    }
+   ],
+   "answer": 3,
+   "explanation": {
+    "ar": "أخرج ريتويك غاتاك فيلم «النجم المغطى بالغيوم» عام 1960.",
+    "fr": "Ritwik Ghatak a réalisé « L'Étoile cachée » en 1960.",
+    "en": "Ritwik Ghatak directed \"The Cloud-Capped Star\" in 1960."
+   }
+  },
+  {
+   "q": {
+    "ar": "من الناقد الفرنسي مؤلف كتاب «ما السينما؟» ومنظّر الواقعية السينمائية؟",
+    "fr": "Quel critique français, théoricien du réalisme au cinéma, a écrit « Qu'est-ce que le cinéma ? » ?",
+    "en": "Which French critic, theorist of cinematic realism, wrote \"What Is Cinema?\"?"
+   },
+   "options": [
+    {
+     "ar": "أندريه بازان",
+     "fr": "André Bazin",
+     "en": "André Bazin"
+    },
+    {
+     "ar": "جان ميتري",
+     "fr": "Jean Mitry",
+     "en": "Jean Mitry"
+    },
+    {
+     "ar": "سيرج داني",
+     "fr": "Serge Daney",
+     "en": "Serge Daney"
+    },
+    {
+     "ar": "ألكسندر أستروك",
+     "fr": "Alexandre Astruc",
+     "en": "Alexandre Astruc"
+    }
+   ],
+   "answer": 0,
+   "explanation": {
+    "ar": "كتب أندريه بازان مقالات جُمعت في كتاب «ما السينما؟».",
+    "fr": "Les textes d'André Bazin ont été réunis dans « Qu'est-ce que le cinéma ? ».",
+    "en": "André Bazin's essays were collected in \"What Is Cinema?\"."
+   }
+  }
+ ]
+}

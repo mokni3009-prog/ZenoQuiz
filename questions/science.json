@@ -142,38 +142,38 @@
    }
   },
   {
-   "answer": 1,
-   "explanation": {
-    "ar": "للعنكبوت ثماني أرجل، وهو ما يميّزه عن الحشرات ذات الأرجل الست.",
-    "en": "A spider has eight legs, which distinguishes it from insects, which have six.",
-    "fr": "L'araignée possède huit pattes, ce qui la distingue des insectes qui en ont six."
+   "q": {
+    "ar": "ما الغاز الذي يتنفسه الإنسان للبقاء حيًا؟",
+    "fr": "Quel gaz l'être humain respire-t-il pour vivre ?",
+    "en": "Which gas do humans breathe to stay alive?"
    },
    "options": [
     {
-     "ar": "6 أرجل",
-     "en": "6 legs",
-     "fr": "6 pattes"
+     "ar": "الأكسجين",
+     "fr": "L'oxygène",
+     "en": "Oxygen"
     },
     {
-     "ar": "8 أرجل",
-     "en": "8 legs",
-     "fr": "8 pattes"
+     "ar": "الهيدروجين",
+     "fr": "L'hydrogène",
+     "en": "Hydrogen"
     },
     {
-     "ar": "10 أرجل",
-     "en": "10 legs",
-     "fr": "10 pattes"
+     "ar": "الهيليوم",
+     "fr": "L'hélium",
+     "en": "Helium"
     },
     {
-     "ar": "4 أرجل",
-     "en": "4 legs",
-     "fr": "4 pattes"
+     "ar": "النيون",
+     "fr": "Le néon",
+     "en": "Neon"
     }
    ],
-   "q": {
-    "ar": "كم عدد أرجل العنكبوت؟",
-    "en": "How many legs does a spider have?",
-    "fr": "Combien de pattes possède une araignée ?"
+   "answer": 0,
+   "explanation": {
+    "ar": "يحتاج الجسم إلى الأكسجين لإنتاج الطاقة.",
+    "fr": "Le corps a besoin d'oxygène pour produire de l'énergie.",
+    "en": "The body needs oxygen to produce energy."
    }
   },
   {

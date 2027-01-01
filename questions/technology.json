@@ -1,0 +1,3505 @@
+{
+  "category": "technology",
+  "questions": [
+    {
+      "q": {
+        "ar": "ما المكوّن الذي ينفّذ تعليمات البرامج ويعالج البيانات في الحاسوب؟",
+        "fr": "Quel composant exécute les instructions des programmes et traite les données dans un ordinateur ?",
+        "en": "Which component executes program instructions and processes data in a computer?"
+      },
+      "options": [
+        {
+          "ar": "الشاشة",
+          "fr": "L'écran",
+          "en": "The screen"
+        },
+        {
+          "ar": "الطابعة",
+          "fr": "L'imprimante",
+          "en": "The printer"
+        },
+        {
+          "ar": "المعالج المركزي",
+          "fr": "Le processeur central",
+          "en": "The central processor"
+        },
+        {
+          "ar": "لوحة المفاتيح",
+          "fr": "Le clavier",
+          "en": "The keyboard"
+        }
+      ],
+      "answer": 2,
+      "explanation": {
+        "ar": "المعالج المركزي ينفّذ التعليمات ويجري العمليات الأساسية في الحاسوب.",
+        "fr": "Le processeur central exécute les instructions et effectue les opérations de base de l'ordinateur.",
+        "en": "The central processor executes instructions and performs the computer's basic operations."
+      }
+    },
+    {
+      "q": {
+        "ar": "ما الأداة التي تُستخدم لتحريك المؤشر والنقر على الشاشة؟",
+        "fr": "Quel outil sert à déplacer le pointeur et à cliquer à l'écran ?",
+        "en": "Which tool is used to move the pointer and click on the screen?"
+      },
+      "options": [
+        {
+          "ar": "المكبر الصوتي",
+          "fr": "Le haut-parleur",
+          "en": "The speaker"
+        },
+        {
+          "ar": "الفأرة",
+          "fr": "La souris",
+          "en": "The mouse"
+        },
+        {
+          "ar": "الكاميرا",
+          "fr": "La caméra",
+          "en": "The camera"
+        },
+        {
+          "ar": "الشاحن",
+          "fr": "Le chargeur",
+          "en": "The charger"
+        }
+      ],
+      "answer": 1,
+      "explanation": {
+        "ar": "تتيح الفأرة تحريك المؤشر واختيار العناصر بالنقر.",
+        "fr": "La souris permet de déplacer le pointeur et de sélectionner des éléments en cliquant.",
+        "en": "The mouse lets you move the pointer and select items by clicking."
+      }
+    },
+    {
+      "q": {
+        "ar": "ما الأداة الأساسية لكتابة النصوص في الحاسوب؟",
+        "fr": "Quel est l'outil principal pour saisir du texte sur un ordinateur ?",
+        "en": "What is the main tool for typing text on a computer?"
+      },
+      "options": [
+        {
+          "ar": "الشاشة",
+          "fr": "L'écran",
+          "en": "The screen"
+        },
+        {
+          "ar": "الطابعة",
+          "fr": "L'imprimante",
+          "en": "The printer"
+        },
+        {
+          "ar": "البطارية",
+          "fr": "La batterie",
+          "en": "The battery"
+        },
+        {
+          "ar": "لوحة المفاتيح",
+          "fr": "Le clavier",
+          "en": "The keyboard"
+        }
+      ],
+      "answer": 3,
+      "explanation": {
+        "ar": "تُدخل لوحة المفاتيح الحروف والأرقام والرموز إلى الحاسوب.",
+        "fr": "Le clavier permet de saisir des lettres, des chiffres et des symboles dans l'ordinateur.",
+        "en": "The keyboard enters letters, numbers and symbols into the computer."
+      }
+    },
+    {
+      "q": {
+        "ar": "ما الجزء الذي يعرض الصور والنصوص للمستخدم؟",
+        "fr": "Quelle partie affiche les images et les textes pour l'utilisateur ?",
+        "en": "Which part displays images and text to the user?"
+      },
+      "options": [
+        {
+          "ar": "المعالج",
+          "fr": "Le processeur",
+          "en": "The processor"
+        },
+        {
+          "ar": "الشاشة",
+          "fr": "L'écran",
+          "en": "The screen"
+        },
+        {
+          "ar": "الذاكرة",
+          "fr": "La mémoire",
+          "en": "The memory"
+        },
+        {
+          "ar": "القرص الصلب",
+          "fr": "Le disque dur",
+          "en": "The hard drive"
+        }
+      ],
+      "answer": 1,
+      "explanation": {
+        "ar": "تعرض الشاشة المعلومات المرئية التي يراها المستخدم.",
+        "fr": "L'écran affiche les informations visuelles vues par l'utilisateur.",
+        "en": "The screen displays the visual information seen by the user."
+      }
+    },
+    {
+      "q": {
+        "ar": "ما الشبكة العالمية التي تربط ملايين الحواسيب حول العالم؟",
+        "fr": "Quel réseau mondial relie des millions d'ordinateurs dans le monde ?",
+        "en": "Which global network connects millions of computers around the world?"
+      },
+      "options": [
+        {
+          "ar": "البلوتوث",
+          "fr": "Le Bluetooth",
+          "en": "Bluetooth"
+        },
+        {
+          "ar": "الإنترنت",
+          "fr": "Internet",
+          "en": "The Internet"
+        },
+        {
+          "ar": "شبكة محلية واحدة",
+          "fr": "Un seul réseau local",
+          "en": "A single local network"
+        },
+        {
+          "ar": "الأقمار الصناعية وحدها",
+          "fr": "Les satellites seuls",
+          "en": "Satellites alone"
+        }
+      ],
+      "answer": 1,
+      "explanation": {
+        "ar": "الإنترنت شبكة عالمية تربط شبكات وحواسيب في مختلف البلدان.",
+        "fr": "Internet est un réseau mondial qui relie des réseaux et des ordinateurs dans différents pays.",
+        "en": "The Internet is a global network connecting networks and computers in different countries."
+      }
+    },
+    {
+      "q": {
+        "ar": "ما الرمز الذي يفصل اسم المستخدم عن اسم النطاق في عنوان البريد الإلكتروني؟",
+        "fr": "Quel symbole sépare le nom d'utilisateur du nom de domaine dans une adresse e-mail ?",
+        "en": "Which symbol separates the username from the domain name in an email address?"
+      },
+      "options": [
+        {
+          "ar": "#",
+          "fr": "#",
+          "en": "#"
+        },
+        {
+          "ar": "%",
+          "fr": "%",
+          "en": "%"
+        },
+        {
+          "ar": "@",
+          "fr": "@",
+          "en": "@"
+        },
+        {
+          "ar": "&",
+          "fr": "&",
+          "en": "&"
+        }
+      ],
+      "answer": 2,
+      "explanation": {
+        "ar": "يُستخدم الرمز @ في عناوين البريد الإلكتروني بين الاسم والنطاق.",
+        "fr": "Le symbole @ est utilisé dans les adresses e-mail entre le nom et le domaine.",
+        "en": "The @ symbol is used in email addresses between the name and the domain."
+      }
+    },
+    {
+      "q": {
+        "ar": "ما التقنية التي تتيح الاتصال بالإنترنت لاسلكيًا في المنزل؟",
+        "fr": "Quelle technologie permet de se connecter à Internet sans fil à la maison ?",
+        "en": "Which technology allows a wireless Internet connection at home?"
+      },
+      "options": [
+        {
+          "ar": "USB",
+          "fr": "USB",
+          "en": "USB"
+        },
+        {
+          "ar": "Wi-Fi",
+          "fr": "Wi-Fi",
+          "en": "Wi-Fi"
+        },
+        {
+          "ar": "HDMI",
+          "fr": "HDMI",
+          "en": "HDMI"
+        },
+        {
+          "ar": "GPS",
+          "fr": "GPS",
+          "en": "GPS"
+        }
+      ],
+      "answer": 1,
+      "explanation": {
+        "ar": "تنقل تقنية Wi-Fi البيانات عبر موجات راديوية دون كابلات.",
+        "fr": "La technologie Wi-Fi transmet les données par ondes radio sans câbles.",
+        "en": "Wi-Fi technology transmits data by radio waves without cables."
+      }
+    },
+    {
+      "q": {
+        "ar": "ما المكوّن الذي يخزّن الطاقة لتشغيل الهاتف دون توصيله بالكهرباء؟",
+        "fr": "Quel composant stocke l'énergie pour faire fonctionner un téléphone sans le brancher ?",
+        "en": "Which component stores energy to run a phone without plugging it in?"
+      },
+      "options": [
+        {
+          "ar": "الشاشة",
+          "fr": "L'écran",
+          "en": "The screen"
+        },
+        {
+          "ar": "الكاميرا",
+          "fr": "La caméra",
+          "en": "The camera"
+        },
+        {
+          "ar": "البطارية",
+          "fr": "La batterie",
+          "en": "The battery"
+        },
+        {
+          "ar": "الميكروفون",
+          "fr": "Le microphone",
+          "en": "The microphone"
+        }
+      ],
+      "answer": 2,
+      "explanation": {
+        "ar": "تخزّن البطارية الطاقة الكهربائية وتزوّد الهاتف بها عند الحاجة.",
+        "fr": "La batterie stocke l'énergie électrique et alimente le téléphone quand c'est nécessaire.",
+        "en": "The battery stores electrical energy and supplies it to the phone when needed."
+      }
+    },
+    {
+      "q": {
+        "ar": "ما السرّ الذي يُستخدم لحماية حساب أو جهاز من الدخول غير المصرّح به؟",
+        "fr": "Quel secret sert à protéger un compte ou un appareil contre les accès non autorisés ?",
+        "en": "What secret is used to protect an account or device from unauthorized access?"
+      },
+      "options": [
+        {
+          "ar": "اسم المستخدم",
+          "fr": "Le nom d'utilisateur",
+          "en": "The username"
+        },
+        {
+          "ar": "عنوان البريد",
+          "fr": "L'adresse e-mail",
+          "en": "The email address"
+        },
+        {
+          "ar": "رقم الهاتف",
+          "fr": "Le numéro de téléphone",
+          "en": "The phone number"
+        },
+        {
+          "ar": "كلمة المرور",
+          "fr": "Le mot de passe",
+          "en": "The password"
+        }
+      ],
+      "answer": 3,
+      "explanation": {
+        "ar": "تتحقق كلمة المرور من هوية المستخدم قبل السماح له بالدخول.",
+        "fr": "Le mot de passe vérifie l'identité de l'utilisateur avant de l'autoriser à entrer.",
+        "en": "The password verifies the user's identity before allowing access."
+      }
+    },
+    {
+      "q": {
+        "ar": "ما البرنامج الذي يُستخدم لفتح مواقع الويب وتصفحها؟",
+        "fr": "Quel programme sert à ouvrir et à parcourir des sites web ?",
+        "en": "Which program is used to open and browse websites?"
+      },
+      "options": [
+        {
+          "ar": "محرر الصور",
+          "fr": "L'éditeur d'images",
+          "en": "The image editor"
+        },
+        {
+          "ar": "مشغّل الموسيقى",
+          "fr": "Le lecteur de musique",
+          "en": "The music player"
+        },
+        {
+          "ar": "متصفح الويب",
+          "fr": "Le navigateur web",
+          "en": "The web browser"
+        },
+        {
+          "ar": "برنامج المحاسبة",
+          "fr": "Le logiciel de comptabilité",
+          "en": "The accounting software"
+        }
+      ],
+      "answer": 2,
+      "explanation": {
+        "ar": "يعرض متصفح الويب صفحات المواقع ويتيح التنقل بينها.",
+        "fr": "Le navigateur web affiche les pages des sites et permet de naviguer entre elles.",
+        "en": "The web browser displays website pages and lets you navigate between them."
+      }
+    },
+    {
+      "q": {
+        "ar": "ما المنفذ الشائع لتوصيل أجهزة مثل ذاكرة التخزين المحمولة بالحاسوب؟",
+        "fr": "Quel port courant sert à brancher des appareils comme une clé de stockage à un ordinateur ?",
+        "en": "Which common port connects devices such as a portable storage drive to a computer?"
+      },
+      "options": [
+        {
+          "ar": "HDMI",
+          "fr": "HDMI",
+          "en": "HDMI"
+        },
+        {
+          "ar": "USB",
+          "fr": "USB",
+          "en": "USB"
+        },
+        {
+          "ar": "VGA",
+          "fr": "VGA",
+          "en": "VGA"
+        },
+        {
+          "ar": "Ethernet",
+          "fr": "Ethernet",
+          "en": "Ethernet"
+        }
+      ],
+      "answer": 1,
+      "explanation": {
+        "ar": "يُستخدم منفذ USB لتوصيل أجهزة كثيرة ونقل البيانات والطاقة.",
+        "fr": "Le port USB sert à brancher de nombreux appareils et à transférer données et énergie.",
+        "en": "The USB port connects many devices and transfers data and power."
+      }
+    },
+    {
+      "q": {
+        "ar": "ما الجهاز الذي يطبع النصوص والصور على الورق؟",
+        "fr": "Quel appareil imprime des textes et des images sur papier ?",
+        "en": "Which device prints text and images on paper?"
+      },
+      "options": [
+        {
+          "ar": "الماسح الضوئي",
+          "fr": "Le scanner",
+          "en": "The scanner"
+        },
+        {
+          "ar": "الشاشة",
+          "fr": "L'écran",
+          "en": "The screen"
+        },
+        {
+          "ar": "الطابعة",
+          "fr": "L'imprimante",
+          "en": "The printer"
+        },
+        {
+          "ar": "المكبر الصوتي",
+          "fr": "Le haut-parleur",
+          "en": "The speaker"
+        }
+      ],
+      "answer": 2,
+      "explanation": {
+        "ar": "تحوّل الطابعة المستندات الرقمية إلى نسخ ورقية.",
+        "fr": "L'imprimante transforme les documents numériques en copies papier.",
+        "en": "The printer turns digital documents into paper copies."
+      }
+    },
+    {
+      "q": {
+        "ar": "ما الجزء في الهاتف الذي يلتقط الصور ومقاطع الفيديو؟",
+        "fr": "Quelle partie du téléphone capture des photos et des vidéos ?",
+        "en": "Which part of a phone captures photos and videos?"
+      },
+      "options": [
+        {
+          "ar": "البطارية",
+          "fr": "La batterie",
+          "en": "The battery"
+        },
+        {
+          "ar": "المكبر الصوتي",
+          "fr": "Le haut-parleur",
+          "en": "The speaker"
+        },
+        {
+          "ar": "الشاحن",
+          "fr": "Le chargeur",
+          "en": "The charger"
+        },
+        {
+          "ar": "الكاميرا",
+          "fr": "La caméra",
+          "en": "The camera"
+        }
+      ],
+      "answer": 3,
+      "explanation": {
+        "ar": "تلتقط الكاميرا الضوء وتحوّله إلى صور رقمية.",
+        "fr": "La caméra capte la lumière et la transforme en images numériques.",
+        "en": "The camera captures light and turns it into digital images."
+      }
+    },
+    {
+      "q": {
+        "ar": "ما الجزء الذي يخرج الصوت من الهاتف أو الحاسوب؟",
+        "fr": "Quelle partie produit le son d'un téléphone ou d'un ordinateur ?",
+        "en": "Which part produces sound from a phone or computer?"
+      },
+      "options": [
+        {
+          "ar": "المكبر الصوتي",
+          "fr": "Le haut-parleur",
+          "en": "The speaker"
+        },
+        {
+          "ar": "الميكروفون",
+          "fr": "Le microphone",
+          "en": "The microphone"
+        },
+        {
+          "ar": "الشاشة",
+          "fr": "L'écran",
+          "en": "The screen"
+        },
+        {
+          "ar": "لوحة المفاتيح",
+          "fr": "Le clavier",
+          "en": "The keyboard"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "ar": "يحوّل المكبر الصوتي الإشارات الكهربائية إلى صوت مسموع.",
+        "fr": "Le haut-parleur transforme les signaux électriques en son audible.",
+        "en": "The speaker turns electrical signals into audible sound."
+      }
+    },
+    {
+      "q": {
+        "ar": "ماذا يعني تنزيل ملف من الإنترنت؟",
+        "fr": "Que signifie télécharger un fichier depuis Internet ?",
+        "en": "What does downloading a file from the Internet mean?"
+      },
+      "options": [
+        {
+          "ar": "نقله من الإنترنت إلى الجهاز",
+          "fr": "Le transférer d'Internet vers l'appareil",
+          "en": "Transferring it from the Internet to the device"
+        },
+        {
+          "ar": "حذفه نهائيًا",
+          "fr": "Le supprimer définitivement",
+          "en": "Deleting it permanently"
+        },
+        {
+          "ar": "طباعته على الورق",
+          "fr": "L'imprimer sur papier",
+          "en": "Printing it on paper"
+        },
+        {
+          "ar": "إرساله إلى طابعة",
+          "fr": "L'envoyer à une imprimante",
+          "en": "Sending it to a printer"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "ar": "التنزيل هو نسخ البيانات من مصدر على الإنترنت إلى جهاز المستخدم.",
+        "fr": "Le téléchargement consiste à copier des données d'une source Internet vers l'appareil de l'utilisateur.",
+        "en": "Downloading copies data from an Internet source to the user's device."
+      }
+    },
+    {
+      "q": {
+        "ar": "ما وحدة تخزين البيانات التي قد تكون مستندًا أو صورة أو أغنية؟",
+        "fr": "Quelle unité de stockage de données peut être un document, une image ou une chanson ?",
+        "en": "Which data storage unit can be a document, an image or a song?"
+      },
+      "options": [
+        {
+          "ar": "المجلد",
+          "fr": "Le dossier",
+          "en": "The folder"
+        },
+        {
+          "ar": "الملف",
+          "fr": "Le fichier",
+          "en": "The file"
+        },
+        {
+          "ar": "الشاشة",
+          "fr": "L'écran",
+          "en": "The screen"
+        },
+        {
+          "ar": "المؤشر",
+          "fr": "Le pointeur",
+          "en": "The pointer"
+        }
+      ],
+      "answer": 1,
+      "explanation": {
+        "ar": "الملف مجموعة بيانات محفوظة باسم محدد على الجهاز.",
+        "fr": "Un fichier est un ensemble de données enregistré sous un nom précis sur l'appareil.",
+        "en": "A file is a set of data saved under a specific name on the device."
+      }
+    },
+    {
+      "q": {
+        "ar": "ما العنصر الذي يُستخدم لتنظيم الملفات وتجميعها؟",
+        "fr": "Quel élément sert à organiser et regrouper des fichiers ?",
+        "en": "Which item is used to organize and group files?"
+      },
+      "options": [
+        {
+          "ar": "المجلد",
+          "fr": "Le dossier",
+          "en": "The folder"
+        },
+        {
+          "ar": "الملف الصوتي",
+          "fr": "Le fichier audio",
+          "en": "The audio file"
+        },
+        {
+          "ar": "المتصفح",
+          "fr": "Le navigateur",
+          "en": "The browser"
+        },
+        {
+          "ar": "الشاحن",
+          "fr": "Le chargeur",
+          "en": "The charger"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "ar": "يجمع المجلد ملفات ذات صلة لتسهيل العثور عليها.",
+        "fr": "Un dossier regroupe des fichiers liés pour les retrouver plus facilement.",
+        "en": "A folder groups related files so they are easier to find."
+      }
+    },
+    {
+      "q": {
+        "ar": "ما الأداة التي تعيد شحن بطارية الهاتف؟",
+        "fr": "Quel accessoire recharge la batterie d'un téléphone ?",
+        "en": "Which accessory recharges a phone battery?"
+      },
+      "options": [
+        {
+          "ar": "الشاحن",
+          "fr": "Le chargeur",
+          "en": "The charger"
+        },
+        {
+          "ar": "سماعات الأذن",
+          "fr": "Les écouteurs",
+          "en": "The earphones"
+        },
+        {
+          "ar": "الكاميرا",
+          "fr": "La caméra",
+          "en": "The camera"
+        },
+        {
+          "ar": "غطاء الهاتف",
+          "fr": "La coque du téléphone",
+          "en": "The phone case"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "ar": "يحوّل الشاحن الكهرباء إلى صورة مناسبة لشحن البطارية.",
+        "fr": "Le chargeur convertit l'électricité sous une forme adaptée pour charger la batterie.",
+        "en": "The charger converts electricity into a suitable form for charging the battery."
+      }
+    },
+    {
+      "q": {
+        "ar": "ما نوع الشاشة التي تستجيب للمس الأصابع مباشرة؟",
+        "fr": "Quel type d'écran réagit directement au toucher des doigts ?",
+        "en": "Which type of screen responds directly to finger touches?"
+      },
+      "options": [
+        {
+          "ar": "شاشة اللمس",
+          "fr": "L'écran tactile",
+          "en": "The touchscreen"
+        },
+        {
+          "ar": "شاشة العرض الورقية",
+          "fr": "L'écran en papier",
+          "en": "The paper display"
+        },
+        {
+          "ar": "الشاشة الصوتية",
+          "fr": "L'écran sonore",
+          "en": "The sound screen"
+        },
+        {
+          "ar": "شاشة الطباعة",
+          "fr": "L'écran d'impression",
+          "en": "The printing screen"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "ar": "تكتشف شاشة اللمس موضع الإصبع لتحويله إلى أوامر.",
+        "fr": "L'écran tactile détecte la position du doigt pour la transformer en commandes.",
+        "en": "The touchscreen detects finger position and turns it into commands."
+      }
+    },
+    {
+      "q": {
+        "ar": "ما الخدمة التي تساعد على العثور على صفحات ومعلومات على الويب؟",
+        "fr": "Quel service aide à trouver des pages et des informations sur le web ?",
+        "en": "Which service helps find pages and information on the web?"
+      },
+      "options": [
+        {
+          "ar": "برنامج الرسم",
+          "fr": "Le logiciel de dessin",
+          "en": "The drawing software"
+        },
+        {
+          "ar": "محرك البحث",
+          "fr": "Le moteur de recherche",
+          "en": "The search engine"
+        },
+        {
+          "ar": "مشغّل الفيديو",
+          "fr": "Le lecteur vidéo",
+          "en": "The video player"
+        },
+        {
+          "ar": "محرر النصوص",
+          "fr": "L'éditeur de texte",
+          "en": "The text editor"
+        }
+      ],
+      "answer": 1,
+      "explanation": {
+        "ar": "يفهرس محرك البحث صفحات الويب ويعرض النتائج المناسبة للاستعلام.",
+        "fr": "Un moteur de recherche indexe les pages web et affiche les résultats adaptés à la requête.",
+        "en": "A search engine indexes web pages and shows results matching the query."
+      }
+    },
+    {
+      "q": {
+        "ar": "ما الذاكرة المؤقتة السريعة التي يستخدمها الحاسوب أثناء تشغيل البرامج؟",
+        "fr": "Quelle mémoire temporaire rapide l'ordinateur utilise-t-il pendant l'exécution des programmes ?",
+        "en": "Which fast temporary memory does a computer use while programs are running?"
+      },
+      "options": [
+        {
+          "ar": "القرص الصلب",
+          "fr": "Le disque dur",
+          "en": "The hard drive"
+        },
+        {
+          "ar": "ذاكرة التخزين المحمولة",
+          "fr": "La clé de stockage",
+          "en": "The portable storage drive"
+        },
+        {
+          "ar": "ذاكرة الوصول العشوائي RAM",
+          "fr": "La mémoire vive RAM",
+          "en": "Random-access memory (RAM)"
+        },
+        {
+          "ar": "بطاقة الذاكرة",
+          "fr": "La carte mémoire",
+          "en": "The memory card"
+        }
+      ],
+      "answer": 2,
+      "explanation": {
+        "ar": "تحتفظ ذاكرة RAM بالبيانات قيد الاستخدام وتفقد محتواها عند إيقاف التشغيل عادة.",
+        "fr": "La RAM conserve les données en cours d'utilisation et perd généralement son contenu à l'arrêt.",
+        "en": "RAM holds data in use and usually loses its contents when power is turned off."
+      }
+    },
+    {
+      "q": {
+        "ar": "ما وحدة قياس سعة التخزين التي تساوي تقريبًا مليار بايت؟",
+        "fr": "Quelle unité de capacité de stockage vaut environ un milliard d'octets ?",
+        "en": "Which storage capacity unit is roughly one billion bytes?"
+      },
+      "options": [
+        {
+          "ar": "الكيلوبايت",
+          "fr": "Le kilooctet",
+          "en": "The kilobyte"
+        },
+        {
+          "ar": "الغيغابايت",
+          "fr": "Le gigaoctet",
+          "en": "The gigabyte"
+        },
+        {
+          "ar": "البايت الواحد",
+          "fr": "L'octet unique",
+          "en": "The single byte"
+        },
+        {
+          "ar": "الميغابايت",
+          "fr": "Le mégaoctet",
+          "en": "The megabyte"
+        }
+      ],
+      "answer": 1,
+      "explanation": {
+        "ar": "الغيغابايت وحدة شائعة لقياس سعة الهواتف والأقراص.",
+        "fr": "Le gigaoctet est une unité courante pour mesurer la capacité des téléphones et des disques.",
+        "en": "The gigabyte is a common unit for measuring phone and disk capacity."
+      }
+    },
+    {
+      "q": {
+        "ar": "ما البرنامج الأساسي الذي يدير عتاد الجهاز ويشغّل التطبيقات؟",
+        "fr": "Quel logiciel de base gère le matériel de l'appareil et lance les applications ?",
+        "en": "Which core software manages device hardware and runs applications?"
+      },
+      "options": [
+        {
+          "ar": "نظام التشغيل",
+          "fr": "Le système d'exploitation",
+          "en": "The operating system"
+        },
+        {
+          "ar": "متصفح الويب",
+          "fr": "Le navigateur web",
+          "en": "The web browser"
+        },
+        {
+          "ar": "لعبة إلكترونية",
+          "fr": "Un jeu vidéo",
+          "en": "A video game"
+        },
+        {
+          "ar": "محرر الصور",
+          "fr": "L'éditeur d'images",
+          "en": "The image editor"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "ar": "ينسّق نظام التشغيل بين العتاد والتطبيقات والمستخدم.",
+        "fr": "Le système d'exploitation coordonne le matériel, les applications et l'utilisateur.",
+        "en": "The operating system coordinates hardware, applications and the user."
+      }
+    },
+    {
+      "q": {
+        "ar": "ما صيغة المستندات التي تحافظ على مظهر الصفحة عند فتحها على أجهزة مختلفة؟",
+        "fr": "Quel format de document conserve l'apparence de la page sur différents appareils ?",
+        "en": "Which document format preserves page appearance on different devices?"
+      },
+      "options": [
+        {
+          "ar": "PDF",
+          "fr": "PDF",
+          "en": "PDF"
+        },
+        {
+          "ar": "MP3",
+          "fr": "MP3",
+          "en": "MP3"
+        },
+        {
+          "ar": "JPG",
+          "fr": "JPG",
+          "en": "JPG"
+        },
+        {
+          "ar": "ZIP",
+          "fr": "ZIP",
+          "en": "ZIP"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "ar": "صُممت صيغة PDF لعرض المستند بمظهر ثابت تقريبًا على مختلف الأجهزة.",
+        "fr": "Le format PDF est conçu pour afficher un document avec une apparence presque identique sur différents appareils.",
+        "en": "The PDF format is designed to show a document with a nearly identical appearance on different devices."
+      }
+    },
+    {
+      "q": {
+        "ar": "ما التقنية اللاسلكية قصيرة المدى التي تصل سماعات الأذن بالهاتف؟",
+        "fr": "Quelle technologie sans fil à courte portée relie des écouteurs à un téléphone ?",
+        "en": "Which short-range wireless technology connects earphones to a phone?"
+      },
+      "options": [
+        {
+          "ar": "Bluetooth",
+          "fr": "Bluetooth",
+          "en": "Bluetooth"
+        },
+        {
+          "ar": "Wi-Fi",
+          "fr": "Wi-Fi",
+          "en": "Wi-Fi"
+        },
+        {
+          "ar": "GPS",
+          "fr": "GPS",
+          "en": "GPS"
+        },
+        {
+          "ar": "NFC",
+          "fr": "NFC",
+          "en": "NFC"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "ar": "يصل البلوتوث الأجهزة القريبة بعضها ببعض دون كابلات.",
+        "fr": "Le Bluetooth relie des appareils proches sans câbles.",
+        "en": "Bluetooth connects nearby devices without cables."
+      }
+    },
+    {
+      "q": {
+        "ar": "ما النظام الذي يستخدم الأقمار الصناعية لتحديد موقع الجهاز على الأرض؟",
+        "fr": "Quel système utilise des satellites pour déterminer la position d'un appareil sur Terre ?",
+        "en": "Which system uses satellites to determine a device's position on Earth?"
+      },
+      "options": [
+        {
+          "ar": "USB",
+          "fr": "USB",
+          "en": "USB"
+        },
+        {
+          "ar": "GPS",
+          "fr": "GPS",
+          "en": "GPS"
+        },
+        {
+          "ar": "HDMI",
+          "fr": "HDMI",
+          "en": "HDMI"
+        },
+        {
+          "ar": "Wi-Fi",
+          "fr": "Wi-Fi",
+          "en": "Wi-Fi"
+        }
+      ],
+      "answer": 1,
+      "explanation": {
+        "ar": "يستقبل نظام GPS إشارات الأقمار الصناعية لحساب الموقع الجغرافي.",
+        "fr": "Le GPS reçoit les signaux des satellites pour calculer la position géographique.",
+        "en": "GPS receives satellite signals to calculate geographic position."
+      }
+    },
+    {
+      "q": {
+        "ar": "ماذا يعني تخزين الملفات في السحابة؟",
+        "fr": "Que signifie stocker des fichiers dans le cloud ?",
+        "en": "What does storing files in the cloud mean?"
+      },
+      "options": [
+        {
+          "ar": "حفظها داخل الشاشة",
+          "fr": "Les conserver dans l'écran",
+          "en": "Keeping them inside the screen"
+        },
+        {
+          "ar": "طباعتها تلقائيًا",
+          "fr": "Les imprimer automatiquement",
+          "en": "Printing them automatically"
+        },
+        {
+          "ar": "حذفها بعد يوم واحد",
+          "fr": "Les supprimer après un jour",
+          "en": "Deleting them after one day"
+        },
+        {
+          "ar": "حفظها على خوادم بعيدة عبر الإنترنت",
+          "fr": "Les conserver sur des serveurs distants via Internet",
+          "en": "Keeping them on remote servers via the Internet"
+        }
+      ],
+      "answer": 3,
+      "explanation": {
+        "ar": "يتيح التخزين السحابي الوصول إلى الملفات من أجهزة مختلفة عبر الإنترنت.",
+        "fr": "Le stockage cloud permet d'accéder aux fichiers depuis différents appareils via Internet.",
+        "en": "Cloud storage lets you access files from different devices via the Internet."
+      }
+    },
+    {
+      "q": {
+        "ar": "ما البرنامج المصمم لأداء مهمة محددة على الهاتف أو الحاسوب؟",
+        "fr": "Quel programme est conçu pour accomplir une tâche précise sur un téléphone ou un ordinateur ?",
+        "en": "Which program is designed to perform a specific task on a phone or computer?"
+      },
+      "options": [
+        {
+          "ar": "الكيبل",
+          "fr": "Le câble",
+          "en": "The cable"
+        },
+        {
+          "ar": "البطارية",
+          "fr": "La batterie",
+          "en": "The battery"
+        },
+        {
+          "ar": "التطبيق",
+          "fr": "L'application",
+          "en": "The application"
+        },
+        {
+          "ar": "المكبر الصوتي",
+          "fr": "Le haut-parleur",
+          "en": "The speaker"
+        }
+      ],
+      "answer": 2,
+      "explanation": {
+        "ar": "يقدّم التطبيق وظيفة محددة مثل المراسلة أو تحرير الصور.",
+        "fr": "Une application fournit une fonction précise, comme la messagerie ou l'édition de photos.",
+        "en": "An application provides a specific function, such as messaging or photo editing."
+      }
+    },
+    {
+      "q": {
+        "ar": "ما الرمز المربّع الذي تقرؤه كاميرا الهاتف لفتح رابط أو معلومة؟",
+        "fr": "Quel code carré l'appareil photo du téléphone lit-il pour ouvrir un lien ou une information ?",
+        "en": "Which square code does a phone camera read to open a link or information?"
+      },
+      "options": [
+        {
+          "ar": "الرمز البريدي",
+          "fr": "Le code postal",
+          "en": "The postal code"
+        },
+        {
+          "ar": "رمز الدولة",
+          "fr": "L'indicatif du pays",
+          "en": "The country code"
+        },
+        {
+          "ar": "الرمز السري",
+          "fr": "Le code secret",
+          "en": "The secret code"
+        },
+        {
+          "ar": "رمز QR",
+          "fr": "Le code QR",
+          "en": "The QR code"
+        }
+      ],
+      "answer": 3,
+      "explanation": {
+        "ar": "يخزّن رمز QR بيانات مثل الروابط في نمط من المربعات.",
+        "fr": "Un code QR stocke des données comme des liens dans un motif de carrés.",
+        "en": "A QR code stores data such as links in a pattern of squares."
+      }
+    },
+    {
+      "q": {
+        "ar": "ما وحدة التخزين التي لا تحتوي على أجزاء متحركة وتكون عادة أسرع من القرص الصلب التقليدي؟",
+        "fr": "Quelle unité de stockage sans pièces mobiles est généralement plus rapide qu'un disque dur classique ?",
+        "en": "Which storage unit has no moving parts and is usually faster than a traditional hard drive?"
+      },
+      "options": [
+        {
+          "ar": "HDD",
+          "fr": "HDD",
+          "en": "HDD"
+        },
+        {
+          "ar": "SSD",
+          "fr": "SSD",
+          "en": "SSD"
+        },
+        {
+          "ar": "DVD",
+          "fr": "DVD",
+          "en": "DVD"
+        },
+        {
+          "ar": "CD",
+          "fr": "CD",
+          "en": "CD"
+        }
+      ],
+      "answer": 1,
+      "explanation": {
+        "ar": "يخزّن قرص SSD البيانات في ذاكرة إلكترونية دون أقراص دوّارة.",
+        "fr": "Un SSD stocke les données dans une mémoire électronique sans disques rotatifs.",
+        "en": "An SSD stores data in electronic memory without spinning disks."
+      }
+    },
+    {
+      "q": {
+        "ar": "ما الجهاز الذي يوجّه حركة البيانات بين شبكة المنزل والإنترنت؟",
+        "fr": "Quel appareil dirige le trafic de données entre le réseau domestique et Internet ?",
+        "en": "Which device directs data traffic between a home network and the Internet?"
+      },
+      "options": [
+        {
+          "ar": "الموجّه",
+          "fr": "Le routeur",
+          "en": "The router"
+        },
+        {
+          "ar": "الطابعة",
+          "fr": "L'imprimante",
+          "en": "The printer"
+        },
+        {
+          "ar": "الماسح الضوئي",
+          "fr": "Le scanner",
+          "en": "The scanner"
+        },
+        {
+          "ar": "الشاشة",
+          "fr": "L'écran",
+          "en": "The screen"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "ar": "يمرّر الموجّه البيانات بين الأجهزة المحلية والشبكات الخارجية.",
+        "fr": "Le routeur transmet les données entre les appareils locaux et les réseaux extérieurs.",
+        "en": "The router passes data between local devices and outside networks."
+      }
+    },
+    {
+      "q": {
+        "ar": "ما البرنامج الذي يكتشف البرمجيات الخبيثة ويحاول إزالتها؟",
+        "fr": "Quel programme détecte les logiciels malveillants et tente de les supprimer ?",
+        "en": "Which program detects malicious software and tries to remove it?"
+      },
+      "options": [
+        {
+          "ar": "محرر الفيديو",
+          "fr": "L'éditeur vidéo",
+          "en": "The video editor"
+        },
+        {
+          "ar": "متصفح الويب",
+          "fr": "Le navigateur web",
+          "en": "The web browser"
+        },
+        {
+          "ar": "مشغّل الصوت",
+          "fr": "Le lecteur audio",
+          "en": "The audio player"
+        },
+        {
+          "ar": "مضاد الفيروسات",
+          "fr": "L'antivirus",
+          "en": "The antivirus"
+        }
+      ],
+      "answer": 3,
+      "explanation": {
+        "ar": "يفحص مضاد الفيروسات الملفات والبرامج بحثًا عن تهديدات معروفة أو مشبوهة.",
+        "fr": "L'antivirus examine les fichiers et programmes à la recherche de menaces connues ou suspectes.",
+        "en": "Antivirus software scans files and programs for known or suspicious threats."
+      }
+    },
+    {
+      "q": {
+        "ar": "ما النسخة الإضافية من البيانات التي تُحفظ لاستعادتها عند فقدان الأصل؟",
+        "fr": "Quelle copie supplémentaire des données est conservée pour les restaurer en cas de perte ?",
+        "en": "What extra copy of data is kept to restore it if the original is lost?"
+      },
+      "options": [
+        {
+          "ar": "النسخة المطبوعة فقط",
+          "fr": "La copie imprimée uniquement",
+          "en": "The printed copy only"
+        },
+        {
+          "ar": "الملف المؤقت",
+          "fr": "Le fichier temporaire",
+          "en": "The temporary file"
+        },
+        {
+          "ar": "الاختصار",
+          "fr": "Le raccourci",
+          "en": "The shortcut"
+        },
+        {
+          "ar": "النسخة الاحتياطية",
+          "fr": "La sauvegarde",
+          "en": "The backup"
+        }
+      ],
+      "answer": 3,
+      "explanation": {
+        "ar": "تحمي النسخة الاحتياطية البيانات من الحذف أو تعطل الجهاز.",
+        "fr": "Une sauvegarde protège les données contre la suppression ou une panne de l'appareil.",
+        "en": "A backup protects data against deletion or device failure."
+      }
+    },
+    {
+      "q": {
+        "ar": "ما الصورة التي تلتقط ما يظهر على شاشة الجهاز في لحظة معينة؟",
+        "fr": "Quelle image capture ce qui apparaît à l'écran de l'appareil à un moment donné ?",
+        "en": "Which image captures what is shown on a device screen at a given moment?"
+      },
+      "options": [
+        {
+          "ar": "الصورة الشخصية",
+          "fr": "La photo de profil",
+          "en": "The profile picture"
+        },
+        {
+          "ar": "الخلفية",
+          "fr": "Le fond d'écran",
+          "en": "The wallpaper"
+        },
+        {
+          "ar": "الأيقونة",
+          "fr": "L'icône",
+          "en": "The icon"
+        },
+        {
+          "ar": "لقطة الشاشة",
+          "fr": "La capture d'écran",
+          "en": "The screenshot"
+        }
+      ],
+      "answer": 3,
+      "explanation": {
+        "ar": "تحفظ لقطة الشاشة محتوى الشاشة الظاهر في صورة واحدة.",
+        "fr": "Une capture d'écran enregistre le contenu visible de l'écran dans une seule image.",
+        "en": "A screenshot saves the visible screen content in a single image."
+      }
+    },
+    {
+      "q": {
+        "ar": "ما الوضع الذي يعطّل الاتصالات اللاسلكية في الهاتف؟",
+        "fr": "Quel mode désactive les communications sans fil du téléphone ?",
+        "en": "Which mode disables a phone's wireless communications?"
+      },
+      "options": [
+        {
+          "ar": "الوضع الليلي",
+          "fr": "Le mode nuit",
+          "en": "Night mode"
+        },
+        {
+          "ar": "وضع توفير الطاقة",
+          "fr": "Le mode économie d'énergie",
+          "en": "Power saving mode"
+        },
+        {
+          "ar": "وضع الطيران",
+          "fr": "Le mode avion",
+          "en": "Airplane mode"
+        },
+        {
+          "ar": "الوضع الصامت",
+          "fr": "Le mode silencieux",
+          "en": "Silent mode"
+        }
+      ],
+      "answer": 2,
+      "explanation": {
+        "ar": "يوقف وضع الطيران إرسال الإشارات اللاسلكية مثل الشبكة الخلوية.",
+        "fr": "Le mode avion arrête l'émission de signaux sans fil comme le réseau mobile.",
+        "en": "Airplane mode stops wireless transmissions such as the mobile network."
+      }
+    },
+    {
+      "q": {
+        "ar": "ماذا يفعل تحديث البرنامج عادة؟",
+        "fr": "Que fait généralement une mise à jour de logiciel ?",
+        "en": "What does a software update usually do?"
+      },
+      "options": [
+        {
+          "ar": "يصلح أخطاء أو يضيف تحسينات",
+          "fr": "Elle corrige des erreurs ou ajoute des améliorations",
+          "en": "It fixes errors or adds improvements"
+        },
+        {
+          "ar": "يحذف الجهاز",
+          "fr": "Elle supprime l'appareil",
+          "en": "It deletes the device"
+        },
+        {
+          "ar": "يغيّر لون الشاشة دائمًا",
+          "fr": "Elle change toujours la couleur de l'écran",
+          "en": "It always changes the screen color"
+        },
+        {
+          "ar": "يلغي كلمة المرور",
+          "fr": "Elle annule le mot de passe",
+          "en": "It cancels the password"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "ar": "قد يعالج التحديث ثغرات أمنية ويحسّن الأداء أو المزايا.",
+        "fr": "Une mise à jour peut corriger des failles de sécurité et améliorer les performances ou les fonctions.",
+        "en": "An update can fix security flaws and improve performance or features."
+      }
+    },
+    {
+      "q": {
+        "ar": "ما العنصر القابل للنقر الذي ينقل المستخدم إلى صفحة أو موضع آخر؟",
+        "fr": "Quel élément cliquable emmène l'utilisateur vers une autre page ou un autre emplacement ?",
+        "en": "Which clickable element takes the user to another page or location?"
+      },
+      "options": [
+        {
+          "ar": "شريط التمرير",
+          "fr": "La barre de défilement",
+          "en": "The scrollbar"
+        },
+        {
+          "ar": "الأيقونة الثابتة",
+          "fr": "L'icône fixe",
+          "en": "The fixed icon"
+        },
+        {
+          "ar": "الرابط التشعبي",
+          "fr": "Le lien hypertexte",
+          "en": "The hyperlink"
+        },
+        {
+          "ar": "خلفية الصفحة",
+          "fr": "Le fond de la page",
+          "en": "The page background"
+        }
+      ],
+      "answer": 2,
+      "explanation": {
+        "ar": "يربط الرابط التشعبي صفحة أو موضعًا بمورد آخر.",
+        "fr": "Un lien hypertexte relie une page ou un emplacement à une autre ressource.",
+        "en": "A hyperlink connects a page or location to another resource."
+      }
+    },
+    {
+      "q": {
+        "ar": "ما الاسم الذي يعرّف حساب المستخدم عند تسجيل الدخول؟",
+        "fr": "Quel nom identifie le compte de l'utilisateur lors de la connexion ?",
+        "en": "Which name identifies a user's account at sign-in?"
+      },
+      "options": [
+        {
+          "ar": "اسم المستخدم",
+          "fr": "Le nom d'utilisateur",
+          "en": "The username"
+        },
+        {
+          "ar": "كلمة المرور",
+          "fr": "Le mot de passe",
+          "en": "The password"
+        },
+        {
+          "ar": "اسم الجهاز",
+          "fr": "Le nom de l'appareil",
+          "en": "The device name"
+        },
+        {
+          "ar": "عنوان الصفحة",
+          "fr": "Le titre de la page",
+          "en": "The page title"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "ar": "يميّز اسم المستخدم حسابًا عن بقية الحسابات على الخدمة.",
+        "fr": "Le nom d'utilisateur distingue un compte des autres comptes du service.",
+        "en": "The username distinguishes one account from other accounts on a service."
+      }
+    },
+    {
+      "q": {
+        "ar": "ماذا يعني تسجيل الخروج من حساب؟",
+        "fr": "Que signifie se déconnecter d'un compte ?",
+        "en": "What does signing out of an account mean?"
+      },
+      "options": [
+        {
+          "ar": "حذف الحساب نهائيًا",
+          "fr": "Supprimer définitivement le compte",
+          "en": "Deleting the account permanently"
+        },
+        {
+          "ar": "إنهاء جلسة الدخول الحالية",
+          "fr": "Terminer la session de connexion en cours",
+          "en": "Ending the current sign-in session"
+        },
+        {
+          "ar": "تغيير كلمة المرور",
+          "fr": "Changer le mot de passe",
+          "en": "Changing the password"
+        },
+        {
+          "ar": "إغلاق الشاشة فقط",
+          "fr": "Éteindre seulement l'écran",
+          "en": "Only turning off the screen"
+        }
+      ],
+      "answer": 1,
+      "explanation": {
+        "ar": "ينهي تسجيل الخروج الجلسة حتى لا يبقى الحساب مفتوحًا على الجهاز.",
+        "fr": "La déconnexion termine la session afin que le compte ne reste pas ouvert sur l'appareil.",
+        "en": "Signing out ends the session so the account does not stay open on the device."
+      }
+    },
+    {
+      "q": {
+        "ar": "ما الأداة التي تتيح الاستماع إلى الصوت بصورة خاصة دون إزعاج الآخرين؟",
+        "fr": "Quel accessoire permet d'écouter du son en privé sans déranger les autres ?",
+        "en": "Which accessory lets you listen to audio privately without disturbing others?"
+      },
+      "options": [
+        {
+          "ar": "سماعات الأذن",
+          "fr": "Les écouteurs",
+          "en": "The earphones"
+        },
+        {
+          "ar": "المكبر الصوتي",
+          "fr": "Le haut-parleur",
+          "en": "The speaker"
+        },
+        {
+          "ar": "الميكروفون",
+          "fr": "Le microphone",
+          "en": "The microphone"
+        },
+        {
+          "ar": "الكاميرا",
+          "fr": "La caméra",
+          "en": "The camera"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "ar": "توجّه سماعات الأذن الصوت مباشرة إلى أذني المستخدم.",
+        "fr": "Les écouteurs dirigent le son directement vers les oreilles de l'utilisateur.",
+        "en": "Earphones direct sound straight to the user's ears."
+      }
+    },
+    {
+      "q": {
+        "ar": "ما النظام العددي الذي يستخدم الرقمين 0 و1 فقط في الحواسيب؟",
+        "fr": "Quel système de numération utilise seulement les chiffres 0 et 1 dans les ordinateurs ?",
+        "en": "Which number system uses only the digits 0 and 1 in computers?"
+      },
+      "options": [
+        {
+          "ar": "النظام الثنائي",
+          "fr": "Le système binaire",
+          "en": "The binary system"
+        },
+        {
+          "ar": "النظام العشري",
+          "fr": "Le système décimal",
+          "en": "The decimal system"
+        },
+        {
+          "ar": "النظام الست عشري",
+          "fr": "Le système hexadécimal",
+          "en": "The hexadecimal system"
+        },
+        {
+          "ar": "النظام الثماني",
+          "fr": "Le système octal",
+          "en": "The octal system"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "ar": "يمثّل النظام الثنائي البيانات بحالتين يرمز إليهما بـ0 و1.",
+        "fr": "Le système binaire représente les données avec deux états symbolisés par 0 et 1.",
+        "en": "The binary system represents data with two states symbolized by 0 and 1."
+      }
+    },
+    {
+      "q": {
+        "ar": "كم بتًا يوجد في البايت الواحد؟",
+        "fr": "Combien de bits y a-t-il dans un octet ?",
+        "en": "How many bits are there in one byte?"
+      },
+      "options": [
+        {
+          "ar": "4",
+          "fr": "4",
+          "en": "4"
+        },
+        {
+          "ar": "16",
+          "fr": "16",
+          "en": "16"
+        },
+        {
+          "ar": "32",
+          "fr": "32",
+          "en": "32"
+        },
+        {
+          "ar": "8",
+          "fr": "8",
+          "en": "8"
+        }
+      ],
+      "answer": 3,
+      "explanation": {
+        "ar": "يتكوّن البايت الواحد من ثمانية بتات.",
+        "fr": "Un octet se compose de huit bits.",
+        "en": "One byte consists of eight bits."
+      }
+    },
+    {
+      "q": {
+        "ar": "ما الشبكة التي تربط أجهزة في منطقة محدودة مثل منزل أو مكتب؟",
+        "fr": "Quel réseau relie des appareils dans une zone limitée comme une maison ou un bureau ?",
+        "en": "Which network connects devices in a limited area such as a home or office?"
+      },
+      "options": [
+        {
+          "ar": "الشبكة العالمية WAN",
+          "fr": "Le réseau étendu WAN",
+          "en": "The wide area network (WAN)"
+        },
+        {
+          "ar": "شبكة الأقمار الصناعية",
+          "fr": "Le réseau satellite",
+          "en": "The satellite network"
+        },
+        {
+          "ar": "الشبكة الهاتفية",
+          "fr": "Le réseau téléphonique",
+          "en": "The telephone network"
+        },
+        {
+          "ar": "الشبكة المحلية LAN",
+          "fr": "Le réseau local LAN",
+          "en": "The local area network (LAN)"
+        }
+      ],
+      "answer": 3,
+      "explanation": {
+        "ar": "تغطي الشبكة المحلية نطاقًا جغرافيًا صغيرًا نسبيًا.",
+        "fr": "Un réseau local couvre une zone géographique relativement petite.",
+        "en": "A local area network covers a relatively small geographic area."
+      }
+    },
+    {
+      "q": {
+        "ar": "ماذا يمثّل اختصار URL؟",
+        "fr": "Que représente l'abréviation URL ?",
+        "en": "What does the abbreviation URL represent?"
+      },
+      "options": [
+        {
+          "ar": "عنوان مورد على الويب",
+          "fr": "L'adresse d'une ressource sur le web",
+          "en": "The address of a resource on the web"
+        },
+        {
+          "ar": "اسم مستخدم",
+          "fr": "Un nom d'utilisateur",
+          "en": "A username"
+        },
+        {
+          "ar": "نوع من الطابعات",
+          "fr": "Un type d'imprimante",
+          "en": "A type of printer"
+        },
+        {
+          "ar": "وحدة تخزين",
+          "fr": "Une unité de stockage",
+          "en": "A storage unit"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "ar": "يحدّد عنوان URL موضع صفحة أو ملف على الويب.",
+        "fr": "Une URL indique l'emplacement d'une page ou d'un fichier sur le web.",
+        "en": "A URL specifies the location of a page or file on the web."
+      }
+    },
+    {
+      "q": {
+        "ar": "ما البروتوكول الأساسي لنقل صفحات الويب بين الخادم والمتصفح؟",
+        "fr": "Quel protocole de base transfère les pages web entre le serveur et le navigateur ?",
+        "en": "Which basic protocol transfers web pages between server and browser?"
+      },
+      "options": [
+        {
+          "ar": "SMTP",
+          "fr": "SMTP",
+          "en": "SMTP"
+        },
+        {
+          "ar": "FTP",
+          "fr": "FTP",
+          "en": "FTP"
+        },
+        {
+          "ar": "HTTP",
+          "fr": "HTTP",
+          "en": "HTTP"
+        },
+        {
+          "ar": "POP3",
+          "fr": "POP3",
+          "en": "POP3"
+        }
+      ],
+      "answer": 2,
+      "explanation": {
+        "ar": "يستخدم المتصفح بروتوكول HTTP لطلب موارد الويب وتلقيها.",
+        "fr": "Le navigateur utilise le protocole HTTP pour demander et recevoir des ressources web.",
+        "en": "The browser uses HTTP to request and receive web resources."
+      }
+    },
+    {
+      "q": {
+        "ar": "ما اسم النطاق في عنوان موقع مثل example.com؟",
+        "fr": "Quel est le nom de domaine dans l'adresse d'un site comme example.com ?",
+        "en": "What is the domain name in a site address such as example.com?"
+      },
+      "options": [
+        {
+          "ar": "www",
+          "fr": "www",
+          "en": "www"
+        },
+        {
+          "ar": "https",
+          "fr": "https",
+          "en": "https"
+        },
+        {
+          "ar": "example.com",
+          "fr": "example.com",
+          "en": "example.com"
+        },
+        {
+          "ar": "/index",
+          "fr": "/index",
+          "en": "/index"
+        }
+      ],
+      "answer": 2,
+      "explanation": {
+        "ar": "اسم النطاق هو الاسم المقروء الذي يعرّف الموقع على الإنترنت.",
+        "fr": "Le nom de domaine est le nom lisible qui identifie le site sur Internet.",
+        "en": "The domain name is the readable name identifying a site on the Internet."
+      }
+    },
+    {
+      "q": {
+        "ar": "ما الحاسوب أو البرنامج الذي يقدّم خدمات أو موارد لأجهزة أخرى تسمى العملاء؟",
+        "fr": "Quel ordinateur ou programme fournit des services ou des ressources à d'autres appareils appelés clients ?",
+        "en": "Which computer or program provides services or resources to other devices called clients?"
+      },
+      "options": [
+        {
+          "ar": "العميل",
+          "fr": "Le client",
+          "en": "The client"
+        },
+        {
+          "ar": "الخادم",
+          "fr": "Le serveur",
+          "en": "The server"
+        },
+        {
+          "ar": "الموجّه المنزلي فقط",
+          "fr": "Le routeur domestique uniquement",
+          "en": "The home router only"
+        },
+        {
+          "ar": "الشاشة",
+          "fr": "L'écran",
+          "en": "The screen"
+        }
+      ],
+      "answer": 1,
+      "explanation": {
+        "ar": "يستجيب الخادم لطلبات العملاء ويزوّدهم بالبيانات أو الخدمات.",
+        "fr": "Un serveur répond aux demandes des clients et leur fournit des données ou des services.",
+        "en": "A server responds to client requests and provides them with data or services."
+      }
+    },
+    {
+      "q": {
+        "ar": "ما المجموعة المنظمة من البيانات التي يمكن البحث فيها وتحديثها؟",
+        "fr": "Quel ensemble organisé de données peut être consulté et mis à jour ?",
+        "en": "Which organized collection of data can be searched and updated?"
+      },
+      "options": [
+        {
+          "ar": "قاعدة البيانات",
+          "fr": "La base de données",
+          "en": "The database"
+        },
+        {
+          "ar": "ملف صورة",
+          "fr": "Un fichier image",
+          "en": "An image file"
+        },
+        {
+          "ar": "شريط الأدوات",
+          "fr": "La barre d'outils",
+          "en": "The toolbar"
+        },
+        {
+          "ar": "خلفية الشاشة",
+          "fr": "Le fond d'écran",
+          "en": "The wallpaper"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "ar": "تخزّن قاعدة البيانات المعلومات في بنية تسهّل إدارتها واسترجاعها.",
+        "fr": "Une base de données stocke les informations dans une structure qui facilite leur gestion et leur recherche.",
+        "en": "A database stores information in a structure that makes it easier to manage and retrieve."
+      }
+    },
+    {
+      "q": {
+        "ar": "ما سلسلة الخطوات المحددة لحل مشكلة أو إنجاز مهمة؟",
+        "fr": "Quelle suite d'étapes précises permet de résoudre un problème ou d'accomplir une tâche ?",
+        "en": "Which sequence of defined steps solves a problem or completes a task?"
+      },
+      "options": [
+        {
+          "ar": "الواجهة",
+          "fr": "L'interface",
+          "en": "The interface"
+        },
+        {
+          "ar": "الأيقونة",
+          "fr": "L'icône",
+          "en": "The icon"
+        },
+        {
+          "ar": "البطارية",
+          "fr": "La batterie",
+          "en": "The battery"
+        },
+        {
+          "ar": "الخوارزمية",
+          "fr": "L'algorithme",
+          "en": "The algorithm"
+        }
+      ],
+      "answer": 3,
+      "explanation": {
+        "ar": "تصف الخوارزمية خطوات مرتبة تؤدي إلى نتيجة مطلوبة.",
+        "fr": "Un algorithme décrit des étapes ordonnées menant au résultat souhaité.",
+        "en": "An algorithm describes ordered steps leading to a desired result."
+      }
+    },
+    {
+      "q": {
+        "ar": "أي مما يلي لغة برمجة؟",
+        "fr": "Lequel des éléments suivants est un langage de programmation ?",
+        "en": "Which of the following is a programming language?"
+      },
+      "options": [
+        {
+          "ar": "Photoshop",
+          "fr": "Photoshop",
+          "en": "Photoshop"
+        },
+        {
+          "ar": "Chrome",
+          "fr": "Chrome",
+          "en": "Chrome"
+        },
+        {
+          "ar": "Python",
+          "fr": "Python",
+          "en": "Python"
+        },
+        {
+          "ar": "Excel",
+          "fr": "Excel",
+          "en": "Excel"
+        }
+      ],
+      "answer": 2,
+      "explanation": {
+        "ar": "بايثون لغة برمجة تُستخدم لبناء تطبيقات وأتمتة مهام كثيرة.",
+        "fr": "Python est un langage de programmation utilisé pour créer des applications et automatiser de nombreuses tâches.",
+        "en": "Python is a programming language used to build applications and automate many tasks."
+      }
+    },
+    {
+      "q": {
+        "ar": "ما الخطأ في برنامج يسبب سلوكًا غير متوقع؟",
+        "fr": "Quelle erreur dans un programme provoque un comportement inattendu ?",
+        "en": "What error in a program causes unexpected behavior?"
+      },
+      "options": [
+        {
+          "ar": "التحديث",
+          "fr": "La mise à jour",
+          "en": "The update"
+        },
+        {
+          "ar": "النسخة الاحتياطية",
+          "fr": "La sauvegarde",
+          "en": "The backup"
+        },
+        {
+          "ar": "الرابط",
+          "fr": "Le lien",
+          "en": "The link"
+        },
+        {
+          "ar": "الخلل البرمجي",
+          "fr": "Le bogue",
+          "en": "The bug"
+        }
+      ],
+      "answer": 3,
+      "explanation": {
+        "ar": "قد يمنع الخلل البرمجي البرنامج من العمل كما صُمم.",
+        "fr": "Un bogue peut empêcher un programme de fonctionner comme prévu.",
+        "en": "A bug can prevent a program from working as designed."
+      }
+    },
+    {
+      "q": {
+        "ar": "ماذا تعني البرمجيات مفتوحة المصدر؟",
+        "fr": "Que signifie un logiciel open source ?",
+        "en": "What does open-source software mean?"
+      },
+      "options": [
+        {
+          "ar": "لا يحتاج إلى حاسوب",
+          "fr": "Il n'a pas besoin d'ordinateur",
+          "en": "It needs no computer"
+        },
+        {
+          "ar": "يعمل دون كهرباء",
+          "fr": "Il fonctionne sans électricité",
+          "en": "It works without electricity"
+        },
+        {
+          "ar": "شيفرته المصدرية متاحة للفحص والتعديل وفق رخصته",
+          "fr": "Son code source est disponible pour examen et modification selon sa licence",
+          "en": "Its source code is available to inspect and modify under its licence"
+        },
+        {
+          "ar": "لا يمكن تحديثه أبدًا",
+          "fr": "Il ne peut jamais être mis à jour",
+          "en": "It can never be updated"
+        }
+      ],
+      "answer": 2,
+      "explanation": {
+        "ar": "تتيح الرخص مفتوحة المصدر الاطلاع على الشيفرة واستخدامها بشروط محددة.",
+        "fr": "Les licences open source permettent d'accéder au code et de l'utiliser sous certaines conditions.",
+        "en": "Open-source licences allow access to the code and its use under specified conditions."
+      }
+    },
+    {
+      "q": {
+        "ar": "ما عملية تحويل البيانات إلى صورة غير مقروءة دون مفتاح؟",
+        "fr": "Quel processus transforme les données en une forme illisible sans clé ?",
+        "en": "Which process turns data into an unreadable form without a key?"
+      },
+      "options": [
+        {
+          "ar": "الضغط",
+          "fr": "La compression",
+          "en": "Compression"
+        },
+        {
+          "ar": "الطباعة",
+          "fr": "L'impression",
+          "en": "Printing"
+        },
+        {
+          "ar": "التشفير",
+          "fr": "Le chiffrement",
+          "en": "Encryption"
+        },
+        {
+          "ar": "الفهرسة",
+          "fr": "L'indexation",
+          "en": "Indexing"
+        }
+      ],
+      "answer": 2,
+      "explanation": {
+        "ar": "يحمي التشفير سرية البيانات بجعلها غير مفهومة لغير المصرّح لهم.",
+        "fr": "Le chiffrement protège la confidentialité des données en les rendant incompréhensibles aux personnes non autorisées.",
+        "en": "Encryption protects data confidentiality by making it unintelligible to unauthorized people."
+      }
+    },
+    {
+      "q": {
+        "ar": "ما النظام الذي يراقب حركة الشبكة ويتحكم فيها وفق قواعد أمنية؟",
+        "fr": "Quel système surveille et contrôle le trafic réseau selon des règles de sécurité ?",
+        "en": "Which system monitors and controls network traffic according to security rules?"
+      },
+      "options": [
+        {
+          "ar": "المتصفح",
+          "fr": "Le navigateur",
+          "en": "The browser"
+        },
+        {
+          "ar": "محرر النصوص",
+          "fr": "L'éditeur de texte",
+          "en": "The text editor"
+        },
+        {
+          "ar": "مشغّل الوسائط",
+          "fr": "Le lecteur multimédia",
+          "en": "The media player"
+        },
+        {
+          "ar": "جدار الحماية",
+          "fr": "Le pare-feu",
+          "en": "The firewall"
+        }
+      ],
+      "answer": 3,
+      "explanation": {
+        "ar": "يسمح جدار الحماية بحركة معينة ويحظر أخرى وفق القواعد المضبوطة.",
+        "fr": "Un pare-feu autorise certains trafics et en bloque d'autres selon les règles définies.",
+        "en": "A firewall allows some traffic and blocks other traffic according to set rules."
+      }
+    },
+    {
+      "q": {
+        "ar": "ما الاحتيال الذي يستخدم رسائل مزيفة لسرقة كلمات المرور أو البيانات؟",
+        "fr": "Quelle fraude utilise de faux messages pour voler des mots de passe ou des données ?",
+        "en": "Which fraud uses fake messages to steal passwords or data?"
+      },
+      "options": [
+        {
+          "ar": "التصيد الاحتيالي",
+          "fr": "L'hameçonnage",
+          "en": "Phishing"
+        },
+        {
+          "ar": "النسخ الاحتياطي",
+          "fr": "La sauvegarde",
+          "en": "Backup"
+        },
+        {
+          "ar": "التشفير",
+          "fr": "Le chiffrement",
+          "en": "Encryption"
+        },
+        {
+          "ar": "التحديث التلقائي",
+          "fr": "La mise à jour automatique",
+          "en": "Automatic updating"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "ar": "ينتحل التصيد الاحتيالي جهات موثوقة لخداع المستخدم وإفشاء بياناته.",
+        "fr": "L'hameçonnage imite des organismes de confiance pour tromper l'utilisateur et lui faire révéler ses données.",
+        "en": "Phishing impersonates trusted organizations to trick users into revealing their data."
+      }
+    },
+    {
+      "q": {
+        "ar": "ما المصادقة الثنائية؟",
+        "fr": "Qu'est-ce que l'authentification à deux facteurs ?",
+        "en": "What is two-factor authentication?"
+      },
+      "options": [
+        {
+          "ar": "استخدام كلمتي مرور متطابقتين",
+          "fr": "Utiliser deux mots de passe identiques",
+          "en": "Using two identical passwords"
+        },
+        {
+          "ar": "فتح حسابين في وقت واحد",
+          "fr": "Ouvrir deux comptes en même temps",
+          "en": "Opening two accounts at the same time"
+        },
+        {
+          "ar": "طلب دليل ثانٍ على الهوية إضافة إلى كلمة المرور",
+          "fr": "Demander une deuxième preuve d'identité en plus du mot de passe",
+          "en": "Requiring a second proof of identity in addition to a password"
+        },
+        {
+          "ar": "تسجيل الدخول مرتين دون تحقق",
+          "fr": "Se connecter deux fois sans vérification",
+          "en": "Signing in twice without verification"
+        }
+      ],
+      "answer": 2,
+      "explanation": {
+        "ar": "تضيف المصادقة الثنائية طبقة حماية ثانية مثل رمز أو تطبيق تأكيد.",
+        "fr": "L'authentification à deux facteurs ajoute une deuxième protection, comme un code ou une application de confirmation.",
+        "en": "Two-factor authentication adds a second layer of protection, such as a code or confirmation app."
+      }
+    },
+    {
+      "q": {
+        "ar": "ما البيانات الصغيرة التي يحفظها موقع ويب في متصفح المستخدم؟",
+        "fr": "Quelles petites données un site web enregistre-t-il dans le navigateur de l'utilisateur ?",
+        "en": "What small data does a website store in the user's browser?"
+      },
+      "options": [
+        {
+          "ar": "الفيروسات دائمًا",
+          "fr": "Toujours des virus",
+          "en": "Always viruses"
+        },
+        {
+          "ar": "صور الشاشة",
+          "fr": "Des captures d'écran",
+          "en": "Screenshots"
+        },
+        {
+          "ar": "ملفات تعريف الارتباط",
+          "fr": "Les cookies",
+          "en": "Cookies"
+        },
+        {
+          "ar": "كلمات المرور المكشوفة دائمًا",
+          "fr": "Toujours des mots de passe en clair",
+          "en": "Always plain-text passwords"
+        }
+      ],
+      "answer": 2,
+      "explanation": {
+        "ar": "قد تحفظ ملفات تعريف الارتباط تفضيلات أو حالة تسجيل الدخول.",
+        "fr": "Les cookies peuvent conserver des préférences ou l'état de connexion.",
+        "en": "Cookies can store preferences or sign-in state."
+      }
+    },
+    {
+      "q": {
+        "ar": "ما التخزين المؤقت الذي يحتفظ ببيانات كثيرة الاستخدام لتسريع الوصول إليها؟",
+        "fr": "Quel stockage temporaire conserve des données fréquemment utilisées pour y accéder plus vite ?",
+        "en": "Which temporary storage keeps frequently used data for faster access?"
+      },
+      "options": [
+        {
+          "ar": "ذاكرة التخزين المؤقت",
+          "fr": "Le cache",
+          "en": "The cache"
+        },
+        {
+          "ar": "القرص الخارجي",
+          "fr": "Le disque externe",
+          "en": "The external drive"
+        },
+        {
+          "ar": "سلة المحذوفات",
+          "fr": "La corbeille",
+          "en": "The recycle bin"
+        },
+        {
+          "ar": "ملف التثبيت",
+          "fr": "Le fichier d'installation",
+          "en": "The installation file"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "ar": "يقلل التخزين المؤقت الحاجة إلى جلب البيانات نفسها مرارًا من مصدر أبطأ.",
+        "fr": "Le cache réduit le besoin de récupérer sans cesse les mêmes données depuis une source plus lente.",
+        "en": "A cache reduces the need to fetch the same data repeatedly from a slower source."
+      }
+    },
+    {
+      "q": {
+        "ar": "ما أصغر وحدة في صورة رقمية؟",
+        "fr": "Quelle est la plus petite unité d'une image numérique ?",
+        "en": "What is the smallest unit of a digital image?"
+      },
+      "options": [
+        {
+          "ar": "البايت",
+          "fr": "L'octet",
+          "en": "The byte"
+        },
+        {
+          "ar": "الإطار",
+          "fr": "L'image vidéo",
+          "en": "The frame"
+        },
+        {
+          "ar": "البكسل",
+          "fr": "Le pixel",
+          "en": "The pixel"
+        },
+        {
+          "ar": "الطبقة",
+          "fr": "Le calque",
+          "en": "The layer"
+        }
+      ],
+      "answer": 2,
+      "explanation": {
+        "ar": "تتكوّن الصورة الرقمية من بكسلات كثيرة لكل منها لون محدد.",
+        "fr": "Une image numérique se compose de nombreux pixels ayant chacun une couleur précise.",
+        "en": "A digital image consists of many pixels, each with a specific color."
+      }
+    },
+    {
+      "q": {
+        "ar": "ما مجال بناء أنظمة تؤدي مهام تتطلب عادة ذكاءً بشريًا؟",
+        "fr": "Quel domaine crée des systèmes accomplissant des tâches qui exigent habituellement une intelligence humaine ?",
+        "en": "Which field builds systems that perform tasks usually requiring human intelligence?"
+      },
+      "options": [
+        {
+          "ar": "الهندسة المدنية",
+          "fr": "Le génie civil",
+          "en": "Civil engineering"
+        },
+        {
+          "ar": "الطباعة ثلاثية الأبعاد فقط",
+          "fr": "L'impression 3D uniquement",
+          "en": "3D printing only"
+        },
+        {
+          "ar": "الذكاء الاصطناعي",
+          "fr": "L'intelligence artificielle",
+          "en": "Artificial intelligence"
+        },
+        {
+          "ar": "إدارة الشبكات فقط",
+          "fr": "L'administration réseau uniquement",
+          "en": "Network administration only"
+        }
+      ],
+      "answer": 2,
+      "explanation": {
+        "ar": "يشمل الذكاء الاصطناعي التعلم والاستدلال وفهم اللغة والصور.",
+        "fr": "L'intelligence artificielle comprend l'apprentissage, le raisonnement et la compréhension du langage et des images.",
+        "en": "Artificial intelligence includes learning, reasoning and understanding language and images."
+      }
+    },
+    {
+      "q": {
+        "ar": "ما فرع الذكاء الاصطناعي الذي يجعل الأنظمة تتعلم الأنماط من البيانات؟",
+        "fr": "Quelle branche de l'intelligence artificielle permet aux systèmes d'apprendre des motifs à partir des données ?",
+        "en": "Which branch of artificial intelligence lets systems learn patterns from data?"
+      },
+      "options": [
+        {
+          "ar": "تعلم الآلة",
+          "fr": "L'apprentissage automatique",
+          "en": "Machine learning"
+        },
+        {
+          "ar": "الطباعة الرقمية",
+          "fr": "L'impression numérique",
+          "en": "Digital printing"
+        },
+        {
+          "ar": "توجيه الشبكات",
+          "fr": "Le routage réseau",
+          "en": "Network routing"
+        },
+        {
+          "ar": "تشفير الأقراص",
+          "fr": "Le chiffrement de disque",
+          "en": "Disk encryption"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "ar": "يستخرج تعلم الآلة قواعد أو نماذج من أمثلة بدل برمجة كل قاعدة يدويًا.",
+        "fr": "L'apprentissage automatique extrait des règles ou des modèles d'exemples au lieu de programmer chaque règle à la main.",
+        "en": "Machine learning extracts rules or models from examples instead of programming every rule by hand."
+      }
+    },
+    {
+      "q": {
+        "ar": "ما التقنية التي تغمر المستخدم في بيئة رقمية محاكاة عبر خوذة غالبًا؟",
+        "fr": "Quelle technologie plonge l'utilisateur dans un environnement numérique simulé, souvent avec un casque ?",
+        "en": "Which technology immerses the user in a simulated digital environment, often with a headset?"
+      },
+      "options": [
+        {
+          "ar": "الواقع المعزز",
+          "fr": "La réalité augmentée",
+          "en": "Augmented reality"
+        },
+        {
+          "ar": "الواقع الافتراضي",
+          "fr": "La réalité virtuelle",
+          "en": "Virtual reality"
+        },
+        {
+          "ar": "البث المباشر",
+          "fr": "La diffusion en direct",
+          "en": "Live streaming"
+        },
+        {
+          "ar": "الحوسبة السحابية",
+          "fr": "Le cloud computing",
+          "en": "Cloud computing"
+        }
+      ],
+      "answer": 1,
+      "explanation": {
+        "ar": "يستبدل الواقع الافتراضي رؤية العالم الحقيقي ببيئة رقمية تفاعلية.",
+        "fr": "La réalité virtuelle remplace la vision du monde réel par un environnement numérique interactif.",
+        "en": "Virtual reality replaces the view of the real world with an interactive digital environment."
+      }
+    },
+    {
+      "q": {
+        "ar": "ما التقنية التي تضيف عناصر رقمية فوق مشهد العالم الحقيقي؟",
+        "fr": "Quelle technologie ajoute des éléments numériques par-dessus une scène du monde réel ?",
+        "en": "Which technology adds digital elements over a real-world scene?"
+      },
+      "options": [
+        {
+          "ar": "الواقع الافتراضي",
+          "fr": "La réalité virtuelle",
+          "en": "Virtual reality"
+        },
+        {
+          "ar": "ضغط الملفات",
+          "fr": "La compression de fichiers",
+          "en": "File compression"
+        },
+        {
+          "ar": "الواقع المعزز",
+          "fr": "La réalité augmentée",
+          "en": "Augmented reality"
+        },
+        {
+          "ar": "النسخ الاحتياطي",
+          "fr": "La sauvegarde",
+          "en": "Backup"
+        }
+      ],
+      "answer": 2,
+      "explanation": {
+        "ar": "يمزج الواقع المعزز المعلومات الرقمية مع ما تراه الكاميرا أو العين.",
+        "fr": "La réalité augmentée mélange des informations numériques avec ce que voit la caméra ou l'œil.",
+        "en": "Augmented reality blends digital information with what the camera or eye sees."
+      }
+    },
+    {
+      "q": {
+        "ar": "ماذا يعني إنترنت الأشياء؟",
+        "fr": "Que signifie l'Internet des objets ?",
+        "en": "What does the Internet of Things mean?"
+      },
+      "options": [
+        {
+          "ar": "بيع الأشياء عبر موقع فقط",
+          "fr": "Vendre des objets uniquement via un site",
+          "en": "Selling objects only through a website"
+        },
+        {
+          "ar": "شبكة للهواتف فقط",
+          "fr": "Un réseau réservé aux téléphones",
+          "en": "A network for phones only"
+        },
+        {
+          "ar": "تخزين الصور في السحابة",
+          "fr": "Stocker des photos dans le cloud",
+          "en": "Storing photos in the cloud"
+        },
+        {
+          "ar": "ربط أجهزة وأدوات مزودة بحساسات بالإنترنت",
+          "fr": "Connecter à Internet des appareils et objets équipés de capteurs",
+          "en": "Connecting sensor-equipped devices and objects to the Internet"
+        }
+      ],
+      "answer": 3,
+      "explanation": {
+        "ar": "يتيح إنترنت الأشياء للأجهزة جمع البيانات وتبادلها والعمل عن بعد.",
+        "fr": "L'Internet des objets permet aux appareils de collecter et d'échanger des données et de fonctionner à distance.",
+        "en": "The Internet of Things lets devices collect and exchange data and operate remotely."
+      }
+    },
+    {
+      "q": {
+        "ar": "كيف تنقل الألياف البصرية البيانات؟",
+        "fr": "Comment la fibre optique transmet-elle les données ?",
+        "en": "How does optical fiber transmit data?"
+      },
+      "options": [
+        {
+          "ar": "بموجات صوتية في الهواء",
+          "fr": "Par des ondes sonores dans l'air",
+          "en": "By sound waves in the air"
+        },
+        {
+          "ar": "بأسلاك نحاسية فقط",
+          "fr": "Par des fils de cuivre uniquement",
+          "en": "By copper wires only"
+        },
+        {
+          "ar": "بنبضات ضوئية داخل خيوط رقيقة",
+          "fr": "Par des impulsions lumineuses dans de fins filaments",
+          "en": "By light pulses inside thin strands"
+        },
+        {
+          "ar": "بالمغناطيس الدائم",
+          "fr": "Par des aimants permanents",
+          "en": "By permanent magnets"
+        }
+      ],
+      "answer": 2,
+      "explanation": {
+        "ar": "تحمل الألياف البصرية إشارات ضوئية بسرعة عالية وعلى مسافات طويلة.",
+        "fr": "La fibre optique transporte des signaux lumineux à grande vitesse sur de longues distances.",
+        "en": "Optical fiber carries light signals at high speed over long distances."
+      }
+    },
+    {
+      "q": {
+        "ar": "ماذا يقيس زمن الاستجابة في الشبكة؟",
+        "fr": "Que mesure la latence dans un réseau ?",
+        "en": "What does network latency measure?"
+      },
+      "options": [
+        {
+          "ar": "سعة القرص",
+          "fr": "La capacité du disque",
+          "en": "Disk capacity"
+        },
+        {
+          "ar": "حجم الشاشة",
+          "fr": "La taille de l'écran",
+          "en": "Screen size"
+        },
+        {
+          "ar": "عدد المستخدمين فقط",
+          "fr": "Le nombre d'utilisateurs uniquement",
+          "en": "The number of users only"
+        },
+        {
+          "ar": "التأخير قبل انتقال البيانات أو وصول الرد",
+          "fr": "Le délai avant le transfert des données ou l'arrivée de la réponse",
+          "en": "The delay before data travels or a response arrives"
+        }
+      ],
+      "answer": 3,
+      "explanation": {
+        "ar": "كلما انخفض زمن الاستجابة بدا التفاعل عبر الشبكة أسرع.",
+        "fr": "Plus la latence est faible, plus l'interaction via le réseau paraît rapide.",
+        "en": "The lower the latency, the faster network interaction feels."
+      }
+    },
+    {
+      "q": {
+        "ar": "ماذا يعني عرض النطاق الترددي في اتصال الشبكة؟",
+        "fr": "Que signifie la bande passante dans une connexion réseau ?",
+        "en": "What does bandwidth mean in a network connection?"
+      },
+      "options": [
+        {
+          "ar": "طول الكابل",
+          "fr": "La longueur du câble",
+          "en": "The cable length"
+        },
+        {
+          "ar": "قوة البطارية",
+          "fr": "La puissance de la batterie",
+          "en": "Battery power"
+        },
+        {
+          "ar": "دقة الشاشة",
+          "fr": "La résolution de l'écran",
+          "en": "Screen resolution"
+        },
+        {
+          "ar": "أقصى معدل لنقل البيانات",
+          "fr": "Le débit maximal de transfert de données",
+          "en": "The maximum data transfer rate"
+        }
+      ],
+      "answer": 3,
+      "explanation": {
+        "ar": "يحدّد عرض النطاق كمية البيانات التي يمكن نقلها في زمن معين.",
+        "fr": "La bande passante détermine la quantité de données pouvant être transférée en un temps donné.",
+        "en": "Bandwidth determines how much data can be transferred in a given time."
+      }
+    },
+    {
+      "q": {
+        "ar": "ما وظيفة نظام أسماء النطاقات DNS؟",
+        "fr": "Quelle est la fonction du système de noms de domaine DNS ?",
+        "en": "What is the function of the Domain Name System (DNS)?"
+      },
+      "options": [
+        {
+          "ar": "تشفير كلمات المرور",
+          "fr": "Chiffrer les mots de passe",
+          "en": "Encrypting passwords"
+        },
+        {
+          "ar": "ضغط الصور",
+          "fr": "Compresser les images",
+          "en": "Compressing images"
+        },
+        {
+          "ar": "إدارة البطارية",
+          "fr": "Gérer la batterie",
+          "en": "Managing the battery"
+        },
+        {
+          "ar": "ترجمة أسماء النطاقات إلى عناوين IP",
+          "fr": "Traduire les noms de domaine en adresses IP",
+          "en": "Translating domain names into IP addresses"
+        }
+      ],
+      "answer": 3,
+      "explanation": {
+        "ar": "يعمل DNS كدليل يربط الاسم المقروء بعنوان الشبكة الرقمي.",
+        "fr": "Le DNS agit comme un annuaire reliant le nom lisible à l'adresse réseau numérique.",
+        "en": "DNS acts like a directory linking a readable name to a numeric network address."
+      }
+    },
+    {
+      "q": {
+        "ar": "ماذا يضيف حرف S في HTTPS مقارنة بـHTTP؟",
+        "fr": "Qu'ajoute la lettre S dans HTTPS par rapport à HTTP ?",
+        "en": "What does the S in HTTPS add compared with HTTP?"
+      },
+      "options": [
+        {
+          "ar": "سرعة مضمونة دائمًا",
+          "fr": "Une vitesse toujours garantie",
+          "en": "Always guaranteed speed"
+        },
+        {
+          "ar": "صفحة أكبر حجمًا",
+          "fr": "Une page plus grande",
+          "en": "A larger page"
+        },
+        {
+          "ar": "اتصالًا مشفرًا عبر TLS",
+          "fr": "Une connexion chiffrée via TLS",
+          "en": "An encrypted connection via TLS"
+        },
+        {
+          "ar": "إلغاء الحاجة إلى خادم",
+          "fr": "La suppression du besoin de serveur",
+          "en": "Removing the need for a server"
+        }
+      ],
+      "answer": 2,
+      "explanation": {
+        "ar": "يحمي HTTPS البيانات المتبادلة بين المتصفح والموقع بالتشفير.",
+        "fr": "HTTPS protège par chiffrement les données échangées entre le navigateur et le site.",
+        "en": "HTTPS protects data exchanged between browser and site with encryption."
+      }
+    },
+    {
+      "q": {
+        "ar": "كم بتًا يبلغ طول عنوان IPv4؟",
+        "fr": "Combien de bits mesure une adresse IPv4 ?",
+        "en": "How many bits long is an IPv4 address?"
+      },
+      "options": [
+        {
+          "ar": "32",
+          "fr": "32",
+          "en": "32"
+        },
+        {
+          "ar": "64",
+          "fr": "64",
+          "en": "64"
+        },
+        {
+          "ar": "128",
+          "fr": "128",
+          "en": "128"
+        },
+        {
+          "ar": "256",
+          "fr": "256",
+          "en": "256"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "ar": "يتكوّن عنوان IPv4 من أربعة أجزاء طول كل منها ثمانية بتات.",
+        "fr": "Une adresse IPv4 se compose de quatre parties de huit bits chacune.",
+        "en": "An IPv4 address consists of four parts of eight bits each."
+      }
+    },
+    {
+      "q": {
+        "ar": "كم بتًا يبلغ طول عنوان IPv6؟",
+        "fr": "Combien de bits mesure une adresse IPv6 ?",
+        "en": "How many bits long is an IPv6 address?"
+      },
+      "options": [
+        {
+          "ar": "128",
+          "fr": "128",
+          "en": "128"
+        },
+        {
+          "ar": "32",
+          "fr": "32",
+          "en": "32"
+        },
+        {
+          "ar": "64",
+          "fr": "64",
+          "en": "64"
+        },
+        {
+          "ar": "96",
+          "fr": "96",
+          "en": "96"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "ar": "يوفر IPv6 فضاء عناوين أوسع بكثير من IPv4.",
+        "fr": "IPv6 fournit un espace d'adressage beaucoup plus vaste qu'IPv4.",
+        "en": "IPv6 provides a much larger address space than IPv4."
+      }
+    },
+    {
+      "q": {
+        "ar": "ما عنوان MAC؟",
+        "fr": "Qu'est-ce qu'une adresse MAC ?",
+        "en": "What is a MAC address?"
+      },
+      "options": [
+        {
+          "ar": "عنوان منزل المستخدم",
+          "fr": "L'adresse du domicile de l'utilisateur",
+          "en": "The user's home address"
+        },
+        {
+          "ar": "كلمة مرور الشبكة",
+          "fr": "Le mot de passe du réseau",
+          "en": "The network password"
+        },
+        {
+          "ar": "اسم موقع الويب",
+          "fr": "Le nom d'un site web",
+          "en": "A website name"
+        },
+        {
+          "ar": "معرّف لواجهة الشبكة في الجهاز",
+          "fr": "Un identifiant de l'interface réseau de l'appareil",
+          "en": "An identifier for a device's network interface"
+        }
+      ],
+      "answer": 3,
+      "explanation": {
+        "ar": "يُستخدم عنوان MAC لتعريف واجهة الشبكة على الشبكة المحلية.",
+        "fr": "L'adresse MAC sert à identifier l'interface réseau sur le réseau local.",
+        "en": "A MAC address identifies a network interface on the local network."
+      }
+    },
+    {
+      "q": {
+        "ar": "ماذا يفعل المترجم البرمجي Compiler عادة؟",
+        "fr": "Que fait généralement un compilateur ?",
+        "en": "What does a compiler usually do?"
+      },
+      "options": [
+        {
+          "ar": "يرسم واجهة المستخدم فقط",
+          "fr": "Il dessine seulement l'interface utilisateur",
+          "en": "It only draws the user interface"
+        },
+        {
+          "ar": "يترجم الشيفرة المصدرية إلى شيفرة قابلة للتنفيذ قبل التشغيل",
+          "fr": "Il traduit le code source en code exécutable avant l'exécution",
+          "en": "It translates source code into executable code before running"
+        },
+        {
+          "ar": "يخزّن الصور في السحابة",
+          "fr": "Il stocke les images dans le cloud",
+          "en": "It stores images in the cloud"
+        },
+        {
+          "ar": "يدير حركة الشبكة",
+          "fr": "Il gère le trafic réseau",
+          "en": "It manages network traffic"
+        }
+      ],
+      "answer": 1,
+      "explanation": {
+        "ar": "يحوّل المترجم البرمجي البرنامج إلى صورة يفهمها المعالج أو بيئة التنفيذ.",
+        "fr": "Un compilateur transforme le programme en une forme comprise par le processeur ou l'environnement d'exécution.",
+        "en": "A compiler transforms a program into a form understood by the processor or runtime."
+      }
+    },
+    {
+      "q": {
+        "ar": "ما واجهة برمجة التطبيقات API؟",
+        "fr": "Qu'est-ce qu'une interface de programmation d'applications API ?",
+        "en": "What is an application programming interface (API)?"
+      },
+      "options": [
+        {
+          "ar": "نوع من الشاشات",
+          "fr": "Un type d'écran",
+          "en": "A type of screen"
+        },
+        {
+          "ar": "وسيلة محددة لتواصل البرامج وتبادل الخدمات",
+          "fr": "Un moyen défini pour que les programmes communiquent et échangent des services",
+          "en": "A defined way for programs to communicate and exchange services"
+        },
+        {
+          "ar": "كابل شبكة",
+          "fr": "Un câble réseau",
+          "en": "A network cable"
+        },
+        {
+          "ar": "برنامج مضاد للفيروسات فقط",
+          "fr": "Un antivirus uniquement",
+          "en": "Antivirus software only"
+        }
+      ],
+      "answer": 1,
+      "explanation": {
+        "ar": "تحدّد API الطلبات والردود التي تتبادلها الأنظمة البرمجية.",
+        "fr": "Une API définit les demandes et réponses échangées entre systèmes logiciels.",
+        "en": "An API defines the requests and responses exchanged between software systems."
+      }
+    },
+    {
+      "q": {
+        "ar": "ما لغة الاستعلام الشائعة لإدارة قواعد البيانات العلائقية؟",
+        "fr": "Quel langage de requête courant sert à gérer les bases de données relationnelles ?",
+        "en": "Which common query language manages relational databases?"
+      },
+      "options": [
+        {
+          "ar": "HTML",
+          "fr": "HTML",
+          "en": "HTML"
+        },
+        {
+          "ar": "SQL",
+          "fr": "SQL",
+          "en": "SQL"
+        },
+        {
+          "ar": "CSS",
+          "fr": "CSS",
+          "en": "CSS"
+        },
+        {
+          "ar": "XML",
+          "fr": "XML",
+          "en": "XML"
+        }
+      ],
+      "answer": 1,
+      "explanation": {
+        "ar": "تُستخدم SQL لاسترجاع البيانات وإدخالها وتحديثها في قواعد علائقية.",
+        "fr": "SQL sert à récupérer, insérer et mettre à jour des données dans des bases relationnelles.",
+        "en": "SQL is used to retrieve, insert and update data in relational databases."
+      }
+    },
+    {
+      "q": {
+        "ar": "ما نظام التحكم في الإصدارات الذي يتتبع تغييرات الشيفرة؟",
+        "fr": "Quel système de contrôle de versions suit les modifications du code ?",
+        "en": "Which version control system tracks code changes?"
+      },
+      "options": [
+        {
+          "ar": "DNS",
+          "fr": "DNS",
+          "en": "DNS"
+        },
+        {
+          "ar": "Git",
+          "fr": "Git",
+          "en": "Git"
+        },
+        {
+          "ar": "HTTP",
+          "fr": "HTTP",
+          "en": "HTTP"
+        },
+        {
+          "ar": "USB",
+          "fr": "USB",
+          "en": "USB"
+        }
+      ],
+      "answer": 1,
+      "explanation": {
+        "ar": "يحفظ Git تاريخ التعديلات ويتيح التعاون والرجوع إلى نسخ سابقة.",
+        "fr": "Git conserve l'historique des modifications et permet la collaboration et le retour à des versions antérieures.",
+        "en": "Git keeps a history of changes and enables collaboration and returning to earlier versions."
+      }
+    },
+    {
+      "q": {
+        "ar": "ما لينكس من الناحية التقنية في الأصل؟",
+        "fr": "Qu'est-ce que Linux techniquement à l'origine ?",
+        "en": "What is Linux technically in origin?"
+      },
+      "options": [
+        {
+          "ar": "متصفح ويب",
+          "fr": "Un navigateur web",
+          "en": "A web browser"
+        },
+        {
+          "ar": "نواة نظام تشغيل",
+          "fr": "Un noyau de système d'exploitation",
+          "en": "An operating system kernel"
+        },
+        {
+          "ar": "لغة برمجة",
+          "fr": "Un langage de programmation",
+          "en": "A programming language"
+        },
+        {
+          "ar": "قاعدة بيانات",
+          "fr": "Une base de données",
+          "en": "A database"
+        }
+      ],
+      "answer": 1,
+      "explanation": {
+        "ar": "تُبنى توزيعات لينكس حول نواة لينكس مع أدوات وبرامج إضافية.",
+        "fr": "Les distributions Linux sont construites autour du noyau Linux avec des outils et programmes supplémentaires.",
+        "en": "Linux distributions are built around the Linux kernel with additional tools and programs."
+      }
+    },
+    {
+      "q": {
+        "ar": "ما المكوّن الإلكتروني الذي يعمل كمفتاح أو مضخّم للإشارات ويشكّل أساس الرقائق؟",
+        "fr": "Quel composant électronique agit comme interrupteur ou amplificateur de signaux et forme la base des puces ?",
+        "en": "Which electronic component acts as a switch or signal amplifier and forms the basis of chips?"
+      },
+      "options": [
+        {
+          "ar": "المقاومة الضوئية فقط",
+          "fr": "La photorésistance uniquement",
+          "en": "The photoresistor only"
+        },
+        {
+          "ar": "السماعة",
+          "fr": "Le haut-parleur",
+          "en": "The speaker"
+        },
+        {
+          "ar": "البطارية",
+          "fr": "La batterie",
+          "en": "The battery"
+        },
+        {
+          "ar": "الترانزستور",
+          "fr": "Le transistor",
+          "en": "The transistor"
+        }
+      ],
+      "answer": 3,
+      "explanation": {
+        "ar": "تضم الرقائق الحديثة مليارات الترانزستورات للمعالجة والذاكرة.",
+        "fr": "Les puces modernes contiennent des milliards de transistors pour le traitement et la mémoire.",
+        "en": "Modern chips contain billions of transistors for processing and memory."
+      }
+    },
+    {
+      "q": {
+        "ar": "ما المادة شبه الموصلة الأكثر شيوعًا في صناعة رقائق الحاسوب؟",
+        "fr": "Quel matériau semi-conducteur est le plus courant dans la fabrication des puces informatiques ?",
+        "en": "Which semiconductor material is most common in making computer chips?"
+      },
+      "options": [
+        {
+          "ar": "السيليكون",
+          "fr": "Le silicium",
+          "en": "Silicon"
+        },
+        {
+          "ar": "النحاس",
+          "fr": "Le cuivre",
+          "en": "Copper"
+        },
+        {
+          "ar": "الألمنيوم",
+          "fr": "L'aluminium",
+          "en": "Aluminium"
+        },
+        {
+          "ar": "الزجاج",
+          "fr": "Le verre",
+          "en": "Glass"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "ar": "يُستخدم السيليكون لصنع الترانزستورات والدوائر المتكاملة.",
+        "fr": "Le silicium est utilisé pour fabriquer des transistors et des circuits intégrés.",
+        "en": "Silicon is used to make transistors and integrated circuits."
+      }
+    },
+    {
+      "q": {
+        "ar": "ما المعالج المتخصص في العمليات المتوازية والرسوميات؟",
+        "fr": "Quel processeur est spécialisé dans les opérations parallèles et les graphismes ?",
+        "en": "Which processor specializes in parallel operations and graphics?"
+      },
+      "options": [
+        {
+          "ar": "وحدة التخزين SSD",
+          "fr": "L'unité de stockage SSD",
+          "en": "The SSD storage unit"
+        },
+        {
+          "ar": "وحدة معالجة الرسوميات GPU",
+          "fr": "Le processeur graphique GPU",
+          "en": "The graphics processing unit (GPU)"
+        },
+        {
+          "ar": "بطاقة الشبكة",
+          "fr": "La carte réseau",
+          "en": "The network card"
+        },
+        {
+          "ar": "مزود الطاقة",
+          "fr": "Le bloc d'alimentation",
+          "en": "The power supply"
+        }
+      ],
+      "answer": 1,
+      "explanation": {
+        "ar": "تتفوق GPU في تنفيذ عمليات متشابهة كثيرة في الوقت نفسه.",
+        "fr": "Un GPU excelle dans l'exécution simultanée de nombreuses opérations semblables.",
+        "en": "A GPU excels at performing many similar operations at the same time."
+      }
+    },
+    {
+      "q": {
+        "ar": "كم طبقة في نموذج OSI للشبكات؟",
+        "fr": "Combien de couches compte le modèle OSI des réseaux ?",
+        "en": "How many layers does the OSI network model have?"
+      },
+      "options": [
+        {
+          "ar": "7",
+          "fr": "7",
+          "en": "7"
+        },
+        {
+          "ar": "4",
+          "fr": "4",
+          "en": "4"
+        },
+        {
+          "ar": "5",
+          "fr": "5",
+          "en": "5"
+        },
+        {
+          "ar": "9",
+          "fr": "9",
+          "en": "9"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "ar": "يقسم نموذج OSI وظائف الشبكة إلى سبع طبقات من الفيزيائية إلى التطبيق.",
+        "fr": "Le modèle OSI divise les fonctions réseau en sept couches, de la couche physique à l'application.",
+        "en": "The OSI model divides network functions into seven layers, from physical to application."
+      }
+    },
+    {
+      "q": {
+        "ar": "كم خطوة في المصافحة الثلاثية لبروتوكول TCP لبدء الاتصال؟",
+        "fr": "Combien d'étapes compte la poignée de main en trois temps de TCP pour établir une connexion ?",
+        "en": "How many steps are in TCP's three-way handshake to establish a connection?"
+      },
+      "options": [
+        {
+          "ar": "2",
+          "fr": "2",
+          "en": "2"
+        },
+        {
+          "ar": "3",
+          "fr": "3",
+          "en": "3"
+        },
+        {
+          "ar": "4",
+          "fr": "4",
+          "en": "4"
+        },
+        {
+          "ar": "7",
+          "fr": "7",
+          "en": "7"
+        }
+      ],
+      "answer": 1,
+      "explanation": {
+        "ar": "تتبادل المصافحة رسائل SYN ثم SYN-ACK ثم ACK.",
+        "fr": "La poignée de main échange les messages SYN, puis SYN-ACK, puis ACK.",
+        "en": "The handshake exchanges SYN, then SYN-ACK, then ACK messages."
+      }
+    },
+    {
+      "q": {
+        "ar": "ما صفة بروتوكول UDP الأساسية مقارنة بـTCP؟",
+        "fr": "Quelle est la caractéristique principale du protocole UDP par rapport à TCP ?",
+        "en": "What is UDP's main characteristic compared with TCP?"
+      },
+      "options": [
+        {
+          "ar": "يضمن ترتيب كل الحزم دائمًا",
+          "fr": "Il garantit toujours l'ordre de tous les paquets",
+          "en": "It always guarantees the order of all packets"
+        },
+        {
+          "ar": "يُستخدم للبريد الإلكتروني فقط",
+          "fr": "Il sert uniquement au courrier électronique",
+          "en": "It is used only for email"
+        },
+        {
+          "ar": "يشفّر البيانات تلقائيًا",
+          "fr": "Il chiffre automatiquement les données",
+          "en": "It automatically encrypts data"
+        },
+        {
+          "ar": "غير موجّه للاتصال ولا يضمن التسليم",
+          "fr": "Sans connexion et sans garantie de livraison",
+          "en": "Connectionless with no delivery guarantee"
+        }
+      ],
+      "answer": 3,
+      "explanation": {
+        "ar": "يفضّل UDP السرعة وانخفاض التأخير على ضمان وصول كل حزمة.",
+        "fr": "UDP privilégie la vitesse et la faible latence plutôt que la garantie d'arrivée de chaque paquet.",
+        "en": "UDP favors speed and low latency over guaranteeing every packet's arrival."
+      }
+    },
+    {
+      "q": {
+        "ar": "كم عنوان مضيف قابلًا للاستخدام تقليديًا في شبكة IPv4 بصيغة ‎/24؟",
+        "fr": "Combien d'adresses d'hôte utilisables compte traditionnellement un réseau IPv4 en /24 ?",
+        "en": "How many usable host addresses does a traditional IPv4 /24 network have?"
+      },
+      "options": [
+        {
+          "ar": "254",
+          "fr": "254",
+          "en": "254"
+        },
+        {
+          "ar": "256",
+          "fr": "256",
+          "en": "256"
+        },
+        {
+          "ar": "128",
+          "fr": "128",
+          "en": "128"
+        },
+        {
+          "ar": "512",
+          "fr": "512",
+          "en": "512"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "ar": "يُستبعد عنوان الشبكة وعنوان البث من 256 عنوانًا في ‎/24.",
+        "fr": "L'adresse du réseau et celle de diffusion sont exclues des 256 adresses d'un /24.",
+        "en": "The network and broadcast addresses are excluded from the 256 addresses in a /24."
+      }
+    },
+    {
+      "q": {
+        "ar": "ما القيمة العشرية للعدد الثنائي 1010؟",
+        "fr": "Quelle est la valeur décimale du nombre binaire 1010 ?",
+        "en": "What is the decimal value of the binary number 1010?"
+      },
+      "options": [
+        {
+          "ar": "8",
+          "fr": "8",
+          "en": "8"
+        },
+        {
+          "ar": "10",
+          "fr": "10",
+          "en": "10"
+        },
+        {
+          "ar": "12",
+          "fr": "12",
+          "en": "12"
+        },
+        {
+          "ar": "20",
+          "fr": "20",
+          "en": "20"
+        }
+      ],
+      "answer": 1,
+      "explanation": {
+        "ar": "يساوي 1010 ثنائيًا مجموع 8 و2 أي 10 عشريًا.",
+        "fr": "1010 en binaire vaut 8 plus 2, soit 10 en décimal.",
+        "en": "Binary 1010 equals 8 plus 2, which is 10 in decimal."
+      }
+    },
+    {
+      "q": {
+        "ar": "ما القيمة العشرية للعدد الست عشري FF؟",
+        "fr": "Quelle est la valeur décimale du nombre hexadécimal FF ?",
+        "en": "What is the decimal value of the hexadecimal number FF?"
+      },
+      "options": [
+        {
+          "ar": "255",
+          "fr": "255",
+          "en": "255"
+        },
+        {
+          "ar": "128",
+          "fr": "128",
+          "en": "128"
+        },
+        {
+          "ar": "256",
+          "fr": "256",
+          "en": "256"
+        },
+        {
+          "ar": "15",
+          "fr": "15",
+          "en": "15"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "ar": "يساوي FF ست عشريًا 15×16+15 أي 255.",
+        "fr": "FF en hexadécimal vaut 15×16+15, soit 255.",
+        "en": "Hexadecimal FF equals 15×16+15, which is 255."
+      }
+    },
+    {
+      "q": {
+        "ar": "ما التعقيد الزمني للبحث الثنائي في قائمة مرتبة؟",
+        "fr": "Quelle est la complexité temporelle de la recherche binaire dans une liste triée ?",
+        "en": "What is the time complexity of binary search in a sorted list?"
+      },
+      "options": [
+        {
+          "ar": "O(n)",
+          "fr": "O(n)",
+          "en": "O(n)"
+        },
+        {
+          "ar": "O(n²)",
+          "fr": "O(n²)",
+          "en": "O(n²)"
+        },
+        {
+          "ar": "O(log n)",
+          "fr": "O(log n)",
+          "en": "O(log n)"
+        },
+        {
+          "ar": "O(1)",
+          "fr": "O(1)",
+          "en": "O(1)"
+        }
+      ],
+      "answer": 2,
+      "explanation": {
+        "ar": "يقلّص البحث الثنائي مجال البحث إلى النصف في كل خطوة.",
+        "fr": "La recherche binaire réduit l'espace de recherche de moitié à chaque étape.",
+        "en": "Binary search halves the search space at each step."
+      }
+    },
+    {
+      "q": {
+        "ar": "ما متوسط التعقيد الزمني لخوارزمية الفرز السريع QuickSort؟",
+        "fr": "Quelle est la complexité temporelle moyenne de l'algorithme de tri rapide QuickSort ?",
+        "en": "What is the average time complexity of the QuickSort algorithm?"
+      },
+      "options": [
+        {
+          "ar": "O(n)",
+          "fr": "O(n)",
+          "en": "O(n)"
+        },
+        {
+          "ar": "O(log n)",
+          "fr": "O(log n)",
+          "en": "O(log n)"
+        },
+        {
+          "ar": "O(n³)",
+          "fr": "O(n³)",
+          "en": "O(n³)"
+        },
+        {
+          "ar": "O(n log n)",
+          "fr": "O(n log n)",
+          "en": "O(n log n)"
+        }
+      ],
+      "answer": 3,
+      "explanation": {
+        "ar": "يحقق الفرز السريع في المتوسط تعقيدًا قدره O(n log n).",
+        "fr": "Le tri rapide atteint en moyenne une complexité de O(n log n).",
+        "en": "QuickSort achieves an average complexity of O(n log n)."
+      }
+    },
+    {
+      "q": {
+        "ar": "ما العنصر الضروري لإيقاف الاستدعاء الذاتي Recursion؟",
+        "fr": "Quel élément est indispensable pour arrêter une récursion ?",
+        "en": "What element is essential to stop recursion?"
+      },
+      "options": [
+        {
+          "ar": "حلقة لا نهائية",
+          "fr": "Une boucle infinie",
+          "en": "An infinite loop"
+        },
+        {
+          "ar": "متغير عالمي فقط",
+          "fr": "Une variable globale uniquement",
+          "en": "A global variable only"
+        },
+        {
+          "ar": "تعليق في الشيفرة",
+          "fr": "Un commentaire dans le code",
+          "en": "A comment in the code"
+        },
+        {
+          "ar": "حالة الأساس",
+          "fr": "Le cas de base",
+          "en": "The base case"
+        }
+      ],
+      "answer": 3,
+      "explanation": {
+        "ar": "تنهي حالة الأساس الاستدعاءات المتكررة عند بلوغ شرط محدد.",
+        "fr": "Le cas de base met fin aux appels répétés lorsqu'une condition précise est atteinte.",
+        "en": "The base case ends repeated calls when a specified condition is reached."
+      }
+    },
+    {
+      "q": {
+        "ar": "ما الجمود Deadlock في أنظمة التشغيل؟",
+        "fr": "Qu'est-ce qu'un interblocage (deadlock) dans les systèmes d'exploitation ?",
+        "en": "What is a deadlock in operating systems?"
+      },
+      "options": [
+        {
+          "ar": "توقف الشاشة عن العرض",
+          "fr": "L'arrêt de l'affichage de l'écran",
+          "en": "The screen stopping displaying"
+        },
+        {
+          "ar": "انتظار عمليات بعضها بعضًا لتحرير موارد إلى أجل غير محدد",
+          "fr": "Des processus qui s'attendent mutuellement pour libérer des ressources indéfiniment",
+          "en": "Processes waiting indefinitely for each other to release resources"
+        },
+        {
+          "ar": "امتلاء القرص بالكامل",
+          "fr": "Le remplissage complet du disque",
+          "en": "The disk becoming completely full"
+        },
+        {
+          "ar": "انقطاع الإنترنت",
+          "fr": "La coupure d'Internet",
+          "en": "The Internet disconnecting"
+        }
+      ],
+      "answer": 1,
+      "explanation": {
+        "ar": "يحدث الجمود عندما تحتفظ كل عملية بمورد وتنتظر موردًا تحتفظ به أخرى.",
+        "fr": "Un interblocage survient quand chaque processus détient une ressource et attend celle d'un autre.",
+        "en": "A deadlock occurs when each process holds a resource and waits for one held by another."
+      }
+    },
+    {
+      "q": {
+        "ar": "ماذا تعني الذرّية Atomicity في خصائص ACID لقواعد البيانات؟",
+        "fr": "Que signifie l'atomicité dans les propriétés ACID des bases de données ?",
+        "en": "What does atomicity mean in the ACID properties of databases?"
+      },
+      "options": [
+        {
+          "ar": "حذف البيانات القديمة تلقائيًا",
+          "fr": "Supprimer automatiquement les anciennes données",
+          "en": "Automatically deleting old data"
+        },
+        {
+          "ar": "تشفير كل جدول",
+          "fr": "Chiffrer chaque table",
+          "en": "Encrypting every table"
+        },
+        {
+          "ar": "تنفيذ المعاملة كلها أو لا شيء منها",
+          "fr": "Exécuter toute la transaction ou rien du tout",
+          "en": "Executing the whole transaction or none of it"
+        },
+        {
+          "ar": "تسريع الاستعلامات دائمًا",
+          "fr": "Accélérer toujours les requêtes",
+          "en": "Always speeding up queries"
+        }
+      ],
+      "answer": 2,
+      "explanation": {
+        "ar": "تضمن الذرّية عدم بقاء معاملة منفذة جزئيًا عند حدوث خطأ.",
+        "fr": "L'atomicité garantit qu'aucune transaction ne reste partiellement exécutée en cas d'erreur.",
+        "en": "Atomicity ensures no transaction remains partially executed if an error occurs."
+      }
+    },
+    {
+      "q": {
+        "ar": "ماذا تنص نظرية CAP في الأنظمة الموزعة؟",
+        "fr": "Qu'énonce le théorème CAP dans les systèmes distribués ?",
+        "en": "What does the CAP theorem state in distributed systems?"
+      },
+      "options": [
+        {
+          "ar": "كل نظام موزع أسرع دائمًا من نظام واحد",
+          "fr": "Tout système distribué est toujours plus rapide qu'un système unique",
+          "en": "Every distributed system is always faster than a single system"
+        },
+        {
+          "ar": "لا يمكن ضمان الاتساق والتوافر وتحمل التقسيم معًا أثناء انقسام الشبكة",
+          "fr": "On ne peut garantir ensemble cohérence, disponibilité et tolérance au partitionnement pendant une partition réseau",
+          "en": "Consistency, availability and partition tolerance cannot all be guaranteed during a network partition"
+        },
+        {
+          "ar": "قواعد البيانات لا تحتاج إلى نسخ احتياطي",
+          "fr": "Les bases de données n'ont pas besoin de sauvegarde",
+          "en": "Databases need no backup"
+        },
+        {
+          "ar": "التشفير يلغي الحاجة إلى الشبكة",
+          "fr": "Le chiffrement supprime le besoin de réseau",
+          "en": "Encryption removes the need for a network"
+        }
+      ],
+      "answer": 1,
+      "explanation": {
+        "ar": "تفرض نظرية CAP اختيارًا بين الاتساق والتوافر عند حدوث تقسيم في الشبكة.",
+        "fr": "Le théorème CAP impose un choix entre cohérence et disponibilité lors d'une partition réseau.",
+        "en": "The CAP theorem forces a choice between consistency and availability during a network partition."
+      }
+    },
+    {
+      "q": {
+        "ar": "ما آلة تورينغ؟",
+        "fr": "Qu'est-ce qu'une machine de Turing ?",
+        "en": "What is a Turing machine?"
+      },
+      "options": [
+        {
+          "ar": "أول هاتف ذكي",
+          "fr": "Le premier smartphone",
+          "en": "The first smartphone"
+        },
+        {
+          "ar": "نموذج نظري للحساب والخوارزميات",
+          "fr": "Un modèle théorique du calcul et des algorithmes",
+          "en": "A theoretical model of computation and algorithms"
+        },
+        {
+          "ar": "نوع من الطابعات",
+          "fr": "Un type d'imprimante",
+          "en": "A type of printer"
+        },
+        {
+          "ar": "بروتوكول شبكة",
+          "fr": "Un protocole réseau",
+          "en": "A network protocol"
+        }
+      ],
+      "answer": 1,
+      "explanation": {
+        "ar": "تعرّف آلة تورينغ حدود ما يمكن حسابه بخوارزمية.",
+        "fr": "La machine de Turing définit les limites de ce qui peut être calculé par un algorithme.",
+        "en": "The Turing machine defines the limits of what can be computed by an algorithm."
+      }
+    },
+    {
+      "q": {
+        "ar": "لأي مهمة تُستخدم خوارزمية ديكسترا؟",
+        "fr": "Pour quelle tâche utilise-t-on l'algorithme de Dijkstra ?",
+        "en": "For which task is Dijkstra's algorithm used?"
+      },
+      "options": [
+        {
+          "ar": "إيجاد أقصر المسارات في رسم بياني بأوزان غير سالبة",
+          "fr": "Trouver les plus courts chemins dans un graphe à poids non négatifs",
+          "en": "Finding shortest paths in a graph with non-negative weights"
+        },
+        {
+          "ar": "فرز النصوص أبجديًا فقط",
+          "fr": "Trier les textes par ordre alphabétique uniquement",
+          "en": "Sorting texts alphabetically only"
+        },
+        {
+          "ar": "تشفير الرسائل",
+          "fr": "Chiffrer les messages",
+          "en": "Encrypting messages"
+        },
+        {
+          "ar": "ضغط الصور",
+          "fr": "Compresser les images",
+          "en": "Compressing images"
+        }
+      ],
+      "answer": 0,
+      "explanation": {
+        "ar": "تحسب خوارزمية ديكسترا أقصر مسافة من عقدة بداية إلى بقية العقد.",
+        "fr": "L'algorithme de Dijkstra calcule la plus courte distance d'un nœud de départ aux autres nœuds.",
+        "en": "Dijkstra's algorithm computes the shortest distance from a start node to the other nodes."
+      }
+    },
+    {
+      "q": {
+        "ar": "على أي صعوبة رياضية تعتمد سلامة نظام RSA أساسًا؟",
+        "fr": "Sur quelle difficulté mathématique repose principalement la sécurité de RSA ?",
+        "en": "On which mathematical difficulty does RSA security mainly rely?"
+      },
+      "options": [
+        {
+          "ar": "جمع الأعداد الكبيرة",
+          "fr": "L'addition de grands nombres",
+          "en": "Adding large numbers"
+        },
+        {
+          "ar": "حساب الجذر التربيعي",
+          "fr": "Le calcul de la racine carrée",
+          "en": "Calculating square roots"
+        },
+        {
+          "ar": "فرز الأعداد الأولية",
+          "fr": "Le tri des nombres premiers",
+          "en": "Sorting prime numbers"
+        },
+        {
+          "ar": "تحليل أعداد صحيحة كبيرة إلى عواملها الأولية",
+          "fr": "La factorisation de grands nombres entiers en facteurs premiers",
+          "en": "Factoring large integers into prime factors"
+        }
+      ],
+      "answer": 3,
+      "explanation": {
+        "ar": "يُبنى RSA على صعوبة تحليل حاصل ضرب عددين أوليين كبيرين.",
+        "fr": "RSA repose sur la difficulté de factoriser le produit de deux grands nombres premiers.",
+        "en": "RSA relies on the difficulty of factoring the product of two large prime numbers."
+      }
+    },
+    {
+      "q": {
+        "ar": "ما نوع التشفير الذي يستخدمه AES؟",
+        "fr": "Quel type de chiffrement utilise AES ?",
+        "en": "Which type of encryption does AES use?"
+      },
+      "options": [
+        {
+          "ar": "تشفير بمفتاح عام فقط",
+          "fr": "Un chiffrement à clé publique uniquement",
+          "en": "Public-key encryption only"
+        },
+        {
+          "ar": "تجزئة بلا مفتاح",
+          "fr": "Un hachage sans clé",
+          "en": "Keyless hashing"
+        },
+        {
+          "ar": "ضغط بلا فقدان",
+          "fr": "Une compression sans perte",
+          "en": "Lossless compression"
+        },
+        {
+          "ar": "تشفير متماثل بالمفتاح نفسه للتشفير وفك التشفير",
+          "fr": "Un chiffrement symétrique avec la même clé pour chiffrer et déchiffrer",
+          "en": "Symmetric encryption with the same key to encrypt and decrypt"
+        }
+      ],
+      "answer": 3,
+      "explanation": {
+        "ar": "يستخدم AES مفتاحًا سريًا واحدًا مشتركًا بين الطرفين.",
+        "fr": "AES utilise une seule clé secrète partagée entre les deux parties.",
+        "en": "AES uses a single secret key shared between the two parties."
+      }
+    },
+    {
+      "q": {
+        "ar": "كم بتًا يبلغ طول بصمة دالة التجزئة SHA-256؟",
+        "fr": "Combien de bits mesure l'empreinte de la fonction de hachage SHA-256 ?",
+        "en": "How many bits long is the SHA-256 hash digest?"
+      },
+      "options": [
+        {
+          "ar": "128",
+          "fr": "128",
+          "en": "128"
+        },
+        {
+          "ar": "512",
+          "fr": "512",
+          "en": "512"
+        },
+        {
+          "ar": "256",
+          "fr": "256",
+          "en": "256"
+        },
+        {
+          "ar": "64",
+          "fr": "64",
+          "en": "64"
+        }
+      ],
+      "answer": 2,
+      "explanation": {
+        "ar": "تنتج SHA-256 بصمة ثابتة الطول قدرها 256 بتًا.",
+        "fr": "SHA-256 produit une empreinte de longueur fixe de 256 bits.",
+        "en": "SHA-256 produces a fixed-length digest of 256 bits."
+      }
+    },
+    {
+      "q": {
+        "ar": "ما خاصية الكيوبت Qubit في الحوسبة الكمومية؟",
+        "fr": "Quelle est la propriété du qubit en informatique quantique ?",
+        "en": "What is the property of a qubit in quantum computing?"
+      },
+      "options": [
+        {
+          "ar": "يحمل قيمة عشرية واحدة دائمًا",
+          "fr": "Il porte toujours une seule valeur décimale",
+          "en": "It always carries a single decimal value"
+        },
+        {
+          "ar": "يعمل دون أي طاقة",
+          "fr": "Il fonctionne sans aucune énergie",
+          "en": "It works without any energy"
+        },
+        {
+          "ar": "يخزّن الصور فقط",
+          "fr": "Il stocke uniquement des images",
+          "en": "It stores only images"
+        },
+        {
+          "ar": "يمكن أن يكون في تراكب من الحالتين 0 و1",
+          "fr": "Il peut être dans une superposition des états 0 et 1",
+          "en": "It can be in a superposition of the states 0 and 1"
+        }
+      ],
+      "answer": 3,
+      "explanation": {
+        "ar": "يتيح التراكب الكمومي تمثيل احتمالات متعددة قبل القياس.",
+        "fr": "La superposition quantique permet de représenter plusieurs probabilités avant la mesure.",
+        "en": "Quantum superposition allows representing multiple probabilities before measurement."
+      }
+    },
+    {
+      "q": {
+        "ar": "ما فرط التخصيص Overfitting في تعلم الآلة؟",
+        "fr": "Qu'est-ce que le surapprentissage (overfitting) en apprentissage automatique ?",
+        "en": "What is overfitting in machine learning?"
+      },
+      "options": [
+        {
+          "ar": "تدريب النموذج بسرعة زائدة",
+          "fr": "Entraîner le modèle trop vite",
+          "en": "Training the model too fast"
+        },
+        {
+          "ar": "استخدام بيانات كثيرة جدًا دائمًا",
+          "fr": "Toujours utiliser trop de données",
+          "en": "Always using too much data"
+        },
+        {
+          "ar": "حفظ النموذج لبيانات التدريب وضعف تعميمه على بيانات جديدة",
+          "fr": "Le modèle mémorise les données d'entraînement et généralise mal à de nouvelles données",
+          "en": "The model memorizes training data and generalizes poorly to new data"
+        },
+        {
+          "ar": "حذف النموذج بعد التدريب",
+          "fr": "Supprimer le modèle après l'entraînement",
+          "en": "Deleting the model after training"
+        }
+      ],
+      "answer": 2,
+      "explanation": {
+        "ar": "يلتقط النموذج المفرط التخصيص ضجيج التدريب بدل الأنماط العامة.",
+        "fr": "Un modèle en surapprentissage capte le bruit de l'entraînement au lieu des motifs généraux.",
+        "en": "An overfitted model captures training noise instead of general patterns."
+      }
+    },
+    {
+      "q": {
+        "ar": "ما الآلية الأساسية في بنية المحوّل Transformer؟",
+        "fr": "Quel est le mécanisme central de l'architecture Transformer ?",
+        "en": "What is the core mechanism of the Transformer architecture?"
+      },
+      "options": [
+        {
+          "ar": "الفرز الفقاعي للكلمات",
+          "fr": "Le tri à bulles des mots",
+          "en": "Bubble-sorting the words"
+        },
+        {
+          "ar": "الانتباه الذاتي لوزن صلة كل عنصر بغيره",
+          "fr": "L'auto-attention pour pondérer la pertinence de chaque élément par rapport aux autres",
+          "en": "Self-attention to weight each element's relevance to the others"
+        },
+        {
+          "ar": "التخزين على قرص صلب فقط",
+          "fr": "Le stockage sur disque dur uniquement",
+          "en": "Storage on a hard drive only"
+        },
+        {
+          "ar": "المصافحة الثلاثية",
+          "fr": "La poignée de main en trois temps",
+          "en": "The three-way handshake"
+        }
+      ],
+      "answer": 1,
+      "explanation": {
+        "ar": "يتيح الانتباه الذاتي للنموذج ربط كل رمز بالرموز الأخرى ذات الصلة في السياق.",
+        "fr": "L'auto-attention permet au modèle de relier chaque jeton aux autres jetons pertinents du contexte.",
+        "en": "Self-attention lets the model relate each token to other relevant tokens in the context."
+      }
+    }
+  ]
+}

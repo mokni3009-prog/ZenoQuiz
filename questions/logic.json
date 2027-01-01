@@ -1,0 +1,3505 @@
+{
+ "category": "logic",
+ "questions": [
+  {
+   "answer": 1,
+   "explanation": {
+    "ar": "نضيف 2 في كل مرة، فيأتي بعد 8 العدد 10.",
+    "en": "We add 2 each time, so after 8 comes 10.",
+    "fr": "On ajoute 2 à chaque fois, donc après 8 vient 10."
+   },
+   "options": [
+    {
+     "ar": "9",
+     "en": "9",
+     "fr": "9"
+    },
+    {
+     "ar": "10",
+     "en": "10",
+     "fr": "10"
+    },
+    {
+     "ar": "12",
+     "en": "12",
+     "fr": "12"
+    },
+    {
+     "ar": "14",
+     "en": "14",
+     "fr": "14"
+    }
+   ],
+   "q": {
+    "ar": "ما العدد التالي في المتتالية: 2، 4، 6، 8، ؟",
+    "en": "What is the next number in the sequence: 2, 4, 6, 8, ?",
+    "fr": "Quel est le nombre suivant dans la suite : 2, 4, 6, 8, ?"
+   }
+  },
+  {
+   "answer": 3,
+   "explanation": {
+    "ar": "نضيف 5 في كل مرة، فيأتي بعد 20 العدد 25.",
+    "en": "We add 5 each time, so after 20 comes 25.",
+    "fr": "On ajoute 5 à chaque fois, donc après 20 vient 25."
+   },
+   "options": [
+    {
+     "ar": "22",
+     "en": "22",
+     "fr": "22"
+    },
+    {
+     "ar": "30",
+     "en": "30",
+     "fr": "30"
+    },
+    {
+     "ar": "40",
+     "en": "40",
+     "fr": "40"
+    },
+    {
+     "ar": "25",
+     "en": "25",
+     "fr": "25"
+    }
+   ],
+   "q": {
+    "ar": "ما العدد التالي في المتتالية: 5، 10، 15، 20، ؟",
+    "en": "What is the next number in the sequence: 5, 10, 15, 20, ?",
+    "fr": "Quel est le nombre suivant dans la suite : 5, 10, 15, 20, ?"
+   }
+  },
+  {
+   "answer": 3,
+   "explanation": {
+    "ar": "العدد 10 يقبل القسمة على 2 دون باقٍ، أما البقية فهي أعداد فردية.",
+    "en": "10 is divisible by 2 with no remainder; the others are odd.",
+    "fr": "10 est divisible par 2 sans reste, les autres sont impairs."
+   },
+   "options": [
+    {
+     "ar": "3",
+     "en": "3",
+     "fr": "3"
+    },
+    {
+     "ar": "7",
+     "en": "7",
+     "fr": "7"
+    },
+    {
+     "ar": "15",
+     "en": "15",
+     "fr": "15"
+    },
+    {
+     "ar": "10",
+     "en": "10",
+     "fr": "10"
+    }
+   ],
+   "q": {
+    "ar": "أيّ الأعداد التالية عدد زوجي؟",
+    "en": "Which of the following numbers is even?",
+    "fr": "Lequel de ces nombres est pair ?"
+   }
+  },
+  {
+   "answer": 2,
+   "explanation": {
+    "ar": "10 − 3 = 7، ثم 7 + 2 = 9.",
+    "en": "10 − 3 = 7, then 7 + 2 = 9.",
+    "fr": "10 − 3 = 7, puis 7 + 2 = 9."
+   },
+   "options": [
+    {
+     "ar": "5",
+     "en": "5",
+     "fr": "5"
+    },
+    {
+     "ar": "11",
+     "en": "11",
+     "fr": "11"
+    },
+    {
+     "ar": "9",
+     "en": "9",
+     "fr": "9"
+    },
+    {
+     "ar": "15",
+     "en": "15",
+     "fr": "15"
+    }
+   ],
+   "q": {
+    "ar": "ما ناتج: 10 − 3 + 2؟",
+    "en": "What is 10 − 3 + 2?",
+    "fr": "Combien font 10 − 3 + 2 ?"
+   }
+  },
+  {
+   "answer": 1,
+   "explanation": {
+    "ar": "24 ÷ 2 = 12.",
+    "en": "24 ÷ 2 = 12.",
+    "fr": "24 ÷ 2 = 12."
+   },
+   "options": [
+    {
+     "ar": "6",
+     "en": "6",
+     "fr": "6"
+    },
+    {
+     "ar": "12",
+     "en": "12",
+     "fr": "12"
+    },
+    {
+     "ar": "14",
+     "en": "14",
+     "fr": "14"
+    },
+    {
+     "ar": "48",
+     "en": "48",
+     "fr": "48"
+    }
+   ],
+   "q": {
+    "ar": "ما نصف العدد 24؟",
+    "en": "What is half of 24?",
+    "fr": "Quelle est la moitié de 24 ?"
+   }
+  },
+  {
+   "answer": 2,
+   "explanation": {
+    "ar": "للكلب الواحد 4 أرجل، إذن لكلبين 4 × 2 = 8 أرجل.",
+    "en": "One dog has 4 legs, so two dogs have 4 × 2 = 8.",
+    "fr": "Un chien a 4 pattes, donc deux chiens en ont 4 × 2 = 8."
+   },
+   "options": [
+    {
+     "ar": "4",
+     "en": "4",
+     "fr": "4"
+    },
+    {
+     "ar": "6",
+     "en": "6",
+     "fr": "6"
+    },
+    {
+     "ar": "8",
+     "en": "8",
+     "fr": "8"
+    },
+    {
+     "ar": "12",
+     "en": "12",
+     "fr": "12"
+    }
+   ],
+   "q": {
+    "ar": "كم عدد أرجل كلبين معًا؟",
+    "en": "How many legs do two dogs have in total?",
+    "fr": "Combien de pattes ont deux chiens au total ?"
+   }
+  },
+  {
+   "answer": 0,
+   "explanation": {
+    "ar": "كل الشهور الاثني عشر فيها 28 يومًا على الأقل، وبعضها فيه أكثر.",
+    "en": "All twelve months have at least 28 days; some have more.",
+    "fr": "Les douze mois comptent tous au moins 28 jours, certains en ont plus."
+   },
+   "options": [
+    {
+     "ar": "12",
+     "en": "12",
+     "fr": "12"
+    },
+    {
+     "ar": "1",
+     "en": "1",
+     "fr": "1"
+    },
+    {
+     "ar": "2",
+     "en": "2",
+     "fr": "2"
+    },
+    {
+     "ar": "6",
+     "en": "6",
+     "fr": "6"
+    }
+   ],
+   "q": {
+    "ar": "كم شهرًا في السنة فيه 28 يومًا على الأقل؟",
+    "en": "How many months of the year have at least 28 days?",
+    "fr": "Combien de mois de l'année comptent au moins 28 jours ?"
+   }
+  },
+  {
+   "answer": 0,
+   "explanation": {
+    "ar": "المنشفة تمتص الماء أثناء التجفيف فتزداد بللًا.",
+    "en": "A towel absorbs water while drying, so it gets wetter.",
+    "fr": "La serviette absorbe l'eau en séchant, elle devient donc plus mouillée."
+   },
+   "options": [
+    {
+     "ar": "المنشفة",
+     "en": "A towel",
+     "fr": "La serviette"
+    },
+    {
+     "ar": "الصابون",
+     "en": "Soap",
+     "fr": "Le savon"
+    },
+    {
+     "ar": "المرآة",
+     "en": "A mirror",
+     "fr": "Le miroir"
+    },
+    {
+     "ar": "الحجر",
+     "en": "A stone",
+     "fr": "La pierre"
+    }
+   ],
+   "q": {
+    "ar": "ما الشيء الذي يزداد بللًا كلما جفّف أكثر؟",
+    "en": "What gets wetter the more it dries?",
+    "fr": "Qu'est-ce qui devient plus mouillé à mesure qu'il sèche ?"
+   }
+  },
+  {
+   "answer": 2,
+   "explanation": {
+    "ar": "مفاتيح البيانو تُعزف بها الموسيقى ولا تفتح الأبواب.",
+    "en": "A piano's keys are for playing music, not opening doors.",
+    "fr": "Les touches du piano servent à jouer de la musique, pas à ouvrir des portes."
+   },
+   "options": [
+    {
+     "ar": "الغيتار",
+     "en": "A guitar",
+     "fr": "La guitare"
+    },
+    {
+     "ar": "الطبل",
+     "en": "A drum",
+     "fr": "Le tambour"
+    },
+    {
+     "ar": "البيانو",
+     "en": "A piano",
+     "fr": "Le piano"
+    },
+    {
+     "ar": "الناي",
+     "en": "A flute",
+     "fr": "La flûte"
+    }
+   ],
+   "q": {
+    "ar": "ما الشيء الذي له مفاتيح كثيرة لكنه لا يفتح أيّ باب؟",
+    "en": "What has many keys but cannot open any door?",
+    "fr": "Qu'est-ce qui a beaucoup de touches mais n'ouvre aucune porte ?"
+   }
+  },
+  {
+   "answer": 3,
+   "explanation": {
+    "ar": "كل عدد هو مجموع العددين قبله: 3 + 5 = 8.",
+    "en": "Each number is the sum of the two before it: 3 + 5 = 8.",
+    "fr": "Chaque nombre est la somme des deux précédents : 3 + 5 = 8."
+   },
+   "options": [
+    {
+     "ar": "6",
+     "en": "6",
+     "fr": "6"
+    },
+    {
+     "ar": "7",
+     "en": "7",
+     "fr": "7"
+    },
+    {
+     "ar": "10",
+     "en": "10",
+     "fr": "10"
+    },
+    {
+     "ar": "8",
+     "en": "8",
+     "fr": "8"
+    }
+   ],
+   "q": {
+    "ar": "ما العدد التالي في المتتالية: 1، 1، 2، 3، 5، ؟",
+    "en": "What is the next number in the sequence: 1, 1, 2, 3, 5, ?",
+    "fr": "Quel est le nombre suivant dans la suite : 1, 1, 2, 3, 5, ?"
+   }
+  },
+  {
+   "answer": 3,
+   "explanation": {
+    "ar": "نطرح 2 في كل مرة، فيأتي بعد 14 العدد 12.",
+    "en": "We subtract 2 each time, so after 14 comes 12.",
+    "fr": "On retire 2 à chaque fois, donc après 14 vient 12."
+   },
+   "options": [
+    {
+     "ar": "10",
+     "en": "10",
+     "fr": "10"
+    },
+    {
+     "ar": "11",
+     "en": "11",
+     "fr": "11"
+    },
+    {
+     "ar": "13",
+     "en": "13",
+     "fr": "13"
+    },
+    {
+     "ar": "12",
+     "en": "12",
+     "fr": "12"
+    }
+   ],
+   "q": {
+    "ar": "ما العدد التالي في المتتالية: 20، 18، 16، 14، ؟",
+    "en": "What is the next number in the sequence: 20, 18, 16, 14, ?",
+    "fr": "Quel est le nombre suivant dans la suite : 20, 18, 16, 14, ?"
+   }
+  },
+  {
+   "answer": 1,
+   "explanation": {
+    "ar": "المثلث له ثلاثة أضلاع، والمربع والمستطيل لهما أربعة، والدائرة لا أضلاع لها.",
+    "en": "A triangle has three sides, a square and a rectangle have four, and a circle has none.",
+    "fr": "Le triangle a trois côtés, le carré et le rectangle en ont quatre, le cercle n'en a aucun."
+   },
+   "options": [
+    {
+     "ar": "المربع",
+     "en": "A square",
+     "fr": "Le carré"
+    },
+    {
+     "ar": "المثلث",
+     "en": "A triangle",
+     "fr": "Le triangle"
+    },
+    {
+     "ar": "الدائرة",
+     "en": "A circle",
+     "fr": "Le cercle"
+    },
+    {
+     "ar": "المستطيل",
+     "en": "A rectangle",
+     "fr": "Le rectangle"
+    }
+   ],
+   "q": {
+    "ar": "أيّ شكل له ثلاثة أضلاع فقط؟",
+    "en": "Which shape has only three sides?",
+    "fr": "Quelle forme n'a que trois côtés ?"
+   }
+  },
+  {
+   "answer": 0,
+   "explanation": {
+    "ar": "الترتيب من الأطول إلى الأقصر: عليّ، ثم عمر، ثم سامي.",
+    "en": "From tallest to shortest: Ali, then Omar, then Sami.",
+    "fr": "De la plus grande à la plus petite taille : Ali, puis Omar, puis Sami."
+   },
+   "options": [
+    {
+     "ar": "سامي",
+     "en": "Sami",
+     "fr": "Sami"
+    },
+    {
+     "ar": "عليّ",
+     "en": "Ali",
+     "fr": "Ali"
+    },
+    {
+     "ar": "عمر",
+     "en": "Omar",
+     "fr": "Omar"
+    },
+    {
+     "ar": "لا يمكن المعرفة",
+     "en": "It cannot be known",
+     "fr": "Impossible à savoir"
+    }
+   ],
+   "q": {
+    "ar": "عليّ أطول من عمر، وعمر أطول من سامي. من الأقصر بين الثلاثة؟",
+    "en": "Ali is taller than Omar, and Omar is taller than Sami. Who is the shortest of the three?",
+    "fr": "Ali est plus grand qu'Omar, et Omar est plus grand que Sami. Qui est le plus petit des trois ?"
+   }
+  },
+  {
+   "answer": 1,
+   "explanation": {
+    "ar": "5 × 4 = 20 كرة.",
+    "en": "5 × 4 = 20 balls.",
+    "fr": "5 × 4 = 20 balles."
+   },
+   "options": [
+    {
+     "ar": "9",
+     "en": "9",
+     "fr": "9"
+    },
+    {
+     "ar": "20",
+     "en": "20",
+     "fr": "20"
+    },
+    {
+     "ar": "15",
+     "en": "15",
+     "fr": "15"
+    },
+    {
+     "ar": "25",
+     "en": "25",
+     "fr": "25"
+    }
+   ],
+   "q": {
+    "ar": "في كل صندوق 5 كرات، وهناك 4 صناديق. كم كرة في المجموع؟",
+    "en": "Each box holds 5 balls and there are 4 boxes. How many balls in total?",
+    "fr": "Chaque boîte contient 5 balles et il y a 4 boîtes. Combien de balles au total ?"
+   }
+  },
+  {
+   "answer": 1,
+   "explanation": {
+    "ar": "نطرح 10 في كل مرة، فيأتي بعد 80 العدد 70.",
+    "en": "We subtract 10 each time, so after 80 comes 70.",
+    "fr": "On retire 10 à chaque fois, donc après 80 vient 70."
+   },
+   "options": [
+    {
+     "ar": "60",
+     "en": "60",
+     "fr": "60"
+    },
+    {
+     "ar": "70",
+     "en": "70",
+     "fr": "70"
+    },
+    {
+     "ar": "75",
+     "en": "75",
+     "fr": "75"
+    },
+    {
+     "ar": "85",
+     "en": "85",
+     "fr": "85"
+    }
+   ],
+   "q": {
+    "ar": "ما العدد التالي في المتتالية: 100، 90، 80، ؟",
+    "en": "What is the next number in the sequence: 100, 90, 80, ?",
+    "fr": "Quel est le nombre suivant dans la suite : 100, 90, 80, ?"
+   }
+  },
+  {
+   "answer": 1,
+   "explanation": {
+    "ar": "للقارورة عنق ضيّق في أعلاها، وليس لها رأس.",
+    "en": "A bottle has a narrow neck at the top, but no head.",
+    "fr": "Une bouteille a un col étroit en haut, mais pas de tête."
+   },
+   "options": [
+    {
+     "ar": "الصندوق",
+     "en": "A box",
+     "fr": "La boîte"
+    },
+    {
+     "ar": "القارورة",
+     "en": "A bottle",
+     "fr": "La bouteille"
+    },
+    {
+     "ar": "المصباح",
+     "en": "A lamp",
+     "fr": "La lampe"
+    },
+    {
+     "ar": "الكتاب",
+     "en": "A book",
+     "fr": "Le livre"
+    }
+   ],
+   "q": {
+    "ar": "ما الشيء الذي له عنق وليس له رأس؟",
+    "en": "What has a neck but no head?",
+    "fr": "Qu'est-ce qui a un col mais pas de tête ?"
+   }
+  },
+  {
+   "answer": 2,
+   "explanation": {
+    "ar": "بعد الأربعاء يأتي الخميس مباشرة.",
+    "en": "Thursday comes immediately after Wednesday.",
+    "fr": "Après mercredi vient directement jeudi."
+   },
+   "options": [
+    {
+     "ar": "الثلاثاء",
+     "en": "Tuesday",
+     "fr": "Mardi"
+    },
+    {
+     "ar": "الجمعة",
+     "en": "Friday",
+     "fr": "Vendredi"
+    },
+    {
+     "ar": "الخميس",
+     "en": "Thursday",
+     "fr": "Jeudi"
+    },
+    {
+     "ar": "السبت",
+     "en": "Saturday",
+     "fr": "Samedi"
+    }
+   ],
+   "q": {
+    "ar": "إذا كان اليوم هو الأربعاء، فما اليوم الذي يأتي غدًا؟",
+    "en": "If today is Wednesday, what day is tomorrow?",
+    "fr": "Si aujourd'hui c'est mercredi, quel jour sera demain ?"
+   }
+  },
+  {
+   "answer": 3,
+   "explanation": {
+    "ar": "للمربع 4 أضلاع وللمثلث 3 أضلاع، والمجموع 7.",
+    "en": "A square has 4 sides and a triangle 3, making 7 in total.",
+    "fr": "Le carré a 4 côtés et le triangle 3, soit 7 au total."
+   },
+   "options": [
+    {
+     "ar": "5",
+     "en": "5",
+     "fr": "5"
+    },
+    {
+     "ar": "6",
+     "en": "6",
+     "fr": "6"
+    },
+    {
+     "ar": "8",
+     "en": "8",
+     "fr": "8"
+    },
+    {
+     "ar": "7",
+     "en": "7",
+     "fr": "7"
+    }
+   ],
+   "q": {
+    "ar": "كم عدد أضلاع المربع والمثلث معًا؟",
+    "en": "How many sides do a square and a triangle have together?",
+    "fr": "Combien de côtés ont un carré et un triangle ensemble ?"
+   }
+  },
+  {
+   "answer": 1,
+   "explanation": {
+    "ar": "الجزر خضار، أما البقية فهي فواكه.",
+    "en": "A carrot is a vegetable; the others are fruits.",
+    "fr": "La carotte est un légume, les autres sont des fruits."
+   },
+   "options": [
+    {
+     "ar": "التفاح",
+     "en": "The apple",
+     "fr": "La pomme"
+    },
+    {
+     "ar": "الجزر",
+     "en": "The carrot",
+     "fr": "La carotte"
+    },
+    {
+     "ar": "الموز",
+     "en": "The banana",
+     "fr": "La banane"
+    },
+    {
+     "ar": "البرتقال",
+     "en": "The orange",
+     "fr": "L'orange"
+    }
+   ],
+   "q": {
+    "ar": "أيّ عنصر لا ينتمي إلى المجموعة: تفاح، موز، جزر، برتقال؟",
+    "en": "Which item does not belong in the group: apple, banana, carrot, orange?",
+    "fr": "Quel élément n'appartient pas au groupe : pomme, banane, carotte, orange ?"
+   }
+  },
+  {
+   "answer": 2,
+   "explanation": {
+    "ar": "3 + 2 = 5، فتكون الساعة الخامسة.",
+    "en": "3 + 2 = 5, so it will be five o'clock.",
+    "fr": "3 + 2 = 5, il sera donc cinq heures."
+   },
+   "options": [
+    {
+     "ar": "الرابعة",
+     "en": "Four o'clock",
+     "fr": "Quatre heures"
+    },
+    {
+     "ar": "السادسة",
+     "en": "Six o'clock",
+     "fr": "Six heures"
+    },
+    {
+     "ar": "الخامسة",
+     "en": "Five o'clock",
+     "fr": "Cinq heures"
+    },
+    {
+     "ar": "الواحدة",
+     "en": "One o'clock",
+     "fr": "Une heure"
+    }
+   ],
+   "q": {
+    "ar": "إذا كانت الساعة الثالثة الآن، فكم ستكون الساعة بعد ساعتين؟",
+    "en": "If it is three o'clock now, what time will it be in two hours?",
+    "fr": "S'il est trois heures maintenant, quelle heure sera-t-il dans deux heures ?"
+   }
+  },
+  {
+   "answer": 1,
+   "explanation": {
+    "ar": "كل عدد هو ضعف الذي قبله: 24 × 2 = 48.",
+    "en": "Each number is double the one before: 24 × 2 = 48.",
+    "fr": "Chaque nombre est le double du précédent : 24 × 2 = 48."
+   },
+   "options": [
+    {
+     "ar": "30",
+     "en": "30",
+     "fr": "30"
+    },
+    {
+     "ar": "48",
+     "en": "48",
+     "fr": "48"
+    },
+    {
+     "ar": "36",
+     "en": "36",
+     "fr": "36"
+    },
+    {
+     "ar": "72",
+     "en": "72",
+     "fr": "72"
+    }
+   ],
+   "q": {
+    "ar": "ما العدد التالي في المتتالية: 3، 6، 12، 24، ؟",
+    "en": "What is the next number in the sequence: 3, 6, 12, 24, ?",
+    "fr": "Quel est le nombre suivant dans la suite : 3, 6, 12, 24, ?"
+   }
+  },
+  {
+   "answer": 0,
+   "explanation": {
+    "ar": "هذه مربعات الأعداد: 1²، 2²، 3²، 4²، والتالي 5² = 25.",
+    "en": "These are squares: 1², 2², 3², 4², so next is 5² = 25.",
+    "fr": "Ce sont les carrés : 1², 2², 3², 4², le suivant est 5² = 25."
+   },
+   "options": [
+    {
+     "ar": "25",
+     "en": "25",
+     "fr": "25"
+    },
+    {
+     "ar": "20",
+     "en": "20",
+     "fr": "20"
+    },
+    {
+     "ar": "24",
+     "en": "24",
+     "fr": "24"
+    },
+    {
+     "ar": "36",
+     "en": "36",
+     "fr": "36"
+    }
+   ],
+   "q": {
+    "ar": "ما العدد التالي في المتتالية: 1، 4، 9، 16، ؟",
+    "en": "What is the next number in the sequence: 1, 4, 9, 16, ?",
+    "fr": "Quel est le nombre suivant dans la suite : 1, 4, 9, 16, ?"
+   }
+  },
+  {
+   "answer": 2,
+   "explanation": {
+    "ar": "عمر الأخ الآن 20 سنة، والفرق بينهما 10 سنوات ثابت، فعندما تبلغ سارة 15 يبلغ هو 25.",
+    "en": "Her brother is 20 now and the 10-year gap stays constant, so when Sara is 15 he will be 25.",
+    "fr": "Le frère a 20 ans maintenant et l'écart de 10 ans reste constant : quand Sara aura 15 ans, il en aura 25."
+   },
+   "options": [
+    {
+     "ar": "20 سنة",
+     "en": "20 years old",
+     "fr": "20 ans"
+    },
+    {
+     "ar": "30 سنة",
+     "en": "30 years old",
+     "fr": "30 ans"
+    },
+    {
+     "ar": "25 سنة",
+     "en": "25 years old",
+     "fr": "25 ans"
+    },
+    {
+     "ar": "35 سنة",
+     "en": "35 years old",
+     "fr": "35 ans"
+    }
+   ],
+   "q": {
+    "ar": "عمر سارة 10 سنوات، وعمر أخيها ضعف عمرها الآن. كم سيكون عمر أخيها عندما يصبح عمر سارة 15 سنة؟",
+    "en": "Sara is 10 years old and her brother is twice her age now. How old will her brother be when Sara is 15?",
+    "fr": "Sara a 10 ans et son frère a le double de son âge. Quel âge aura son frère quand Sara aura 15 ans ?"
+   }
+  },
+  {
+   "answer": 0,
+   "explanation": {
+    "ar": "كل آلة تصنع لعبة واحدة في 5 دقائق، فتصنع 100 آلة 100 لعبة في المدة نفسها.",
+    "en": "Each machine makes one toy in 5 minutes, so 100 machines make 100 toys in the same time.",
+    "fr": "Chaque machine fabrique un jouet en 5 minutes, donc 100 machines fabriquent 100 jouets dans le même temps."
+   },
+   "options": [
+    {
+     "ar": "5 دقائق",
+     "en": "5 minutes",
+     "fr": "5 minutes"
+    },
+    {
+     "ar": "100 دقيقة",
+     "en": "100 minutes",
+     "fr": "100 minutes"
+    },
+    {
+     "ar": "20 دقيقة",
+     "en": "20 minutes",
+     "fr": "20 minutes"
+    },
+    {
+     "ar": "50 دقيقة",
+     "en": "50 minutes",
+     "fr": "50 minutes"
+    }
+   ],
+   "q": {
+    "ar": "إذا صنعت 5 آلات 5 ألعاب في 5 دقائق، فكم دقيقة تحتاج 100 آلة لصنع 100 لعبة؟",
+    "en": "If 5 machines make 5 toys in 5 minutes, how many minutes do 100 machines need to make 100 toys?",
+    "fr": "Si 5 machines fabriquent 5 jouets en 5 minutes, combien de minutes faut-il à 100 machines pour fabriquer 100 jouets ?"
+   }
+  },
+  {
+   "answer": 0,
+   "explanation": {
+    "ar": "في اليوم السابق لاكتمال التغطية تكون المساحة نصفها، لأنها تتضاعف في اليوم الأخير.",
+    "en": "The day before full coverage the area is half, because it doubles on the last day.",
+    "fr": "La veille de la couverture complète, la surface est la moitié, car elle double le dernier jour."
+   },
+   "options": [
+    {
+     "ar": "اليوم 47",
+     "en": "Day 47",
+     "fr": "Le 47e jour"
+    },
+    {
+     "ar": "اليوم 24",
+     "en": "Day 24",
+     "fr": "Le 24e jour"
+    },
+    {
+     "ar": "اليوم 46",
+     "en": "Day 46",
+     "fr": "Le 46e jour"
+    },
+    {
+     "ar": "اليوم 48",
+     "en": "Day 48",
+     "fr": "Le 48e jour"
+    }
+   ],
+   "q": {
+    "ar": "تتضاعف مساحة نبتة على سطح بحيرة كل يوم، وتغطي البحيرة كاملة في 48 يومًا. في أيّ يوم تغطي نصف البحيرة؟",
+    "en": "A plant doubles in area every day on a lake and covers it fully in 48 days. On which day does it cover half the lake?",
+    "fr": "Une plante double de surface chaque jour sur un lac et le couvre entièrement en 48 jours. Quel jour couvre-t-elle la moitié du lac ?"
+   }
+  },
+  {
+   "answer": 1,
+   "explanation": {
+    "ar": "العدد 9 = 3 × 3، أما 2 و3 و5 فهي أعداد أولية.",
+    "en": "9 = 3 × 3, while 2, 3 and 5 are prime.",
+    "fr": "9 = 3 × 3, tandis que 2, 3 et 5 sont premiers."
+   },
+   "options": [
+    {
+     "ar": "2",
+     "en": "2",
+     "fr": "2"
+    },
+    {
+     "ar": "9",
+     "en": "9",
+     "fr": "9"
+    },
+    {
+     "ar": "3",
+     "en": "3",
+     "fr": "3"
+    },
+    {
+     "ar": "5",
+     "en": "5",
+     "fr": "5"
+    }
+   ],
+   "q": {
+    "ar": "أيّ الأعداد التالية ليس عددًا أوليًا؟",
+    "en": "Which of the following numbers is not a prime number?",
+    "fr": "Lequel de ces nombres n'est pas un nombre premier ?"
+   }
+  },
+  {
+   "answer": 3,
+   "explanation": {
+    "ar": "القسمة أولًا: 7 ÷ 7 = 1، ثم 7 + 1 + 7 = 15.",
+    "en": "Division first: 7 ÷ 7 = 1, then 7 + 1 + 7 = 15.",
+    "fr": "La division d'abord : 7 ÷ 7 = 1, puis 7 + 1 + 7 = 15."
+   },
+   "options": [
+    {
+     "ar": "8",
+     "en": "8",
+     "fr": "8"
+    },
+    {
+     "ar": "14",
+     "en": "14",
+     "fr": "14"
+    },
+    {
+     "ar": "16",
+     "en": "16",
+     "fr": "16"
+    },
+    {
+     "ar": "15",
+     "en": "15",
+     "fr": "15"
+    }
+   ],
+   "q": {
+    "ar": "ما ناتج: 7 + 7 ÷ 7 + 7؟",
+    "en": "What is 7 + 7 ÷ 7 + 7?",
+    "fr": "Combien font 7 + 7 ÷ 7 + 7 ?"
+   }
+  },
+  {
+   "answer": 0,
+   "explanation": {
+    "ar": "60 × 2.5 = 150 كيلومترًا.",
+    "en": "60 × 2.5 = 150 kilometres.",
+    "fr": "60 × 2,5 = 150 kilomètres."
+   },
+   "options": [
+    {
+     "ar": "150 كيلومترًا",
+     "en": "150 kilometres",
+     "fr": "150 kilomètres"
+    },
+    {
+     "ar": "120 كيلومترًا",
+     "en": "120 kilometres",
+     "fr": "120 kilomètres"
+    },
+    {
+     "ar": "180 كيلومترًا",
+     "en": "180 kilometres",
+     "fr": "180 kilomètres"
+    },
+    {
+     "ar": "90 كيلومترًا",
+     "en": "90 kilometres",
+     "fr": "90 kilomètres"
+    }
+   ],
+   "q": {
+    "ar": "تسير سيارة بسرعة 60 كيلومترًا في الساعة. كم كيلومترًا تقطع في ساعتين ونصف؟",
+    "en": "A car travels at 60 kilometres per hour. How far does it go in two and a half hours?",
+    "fr": "Une voiture roule à 60 kilomètres par heure. Quelle distance parcourt-elle en deux heures et demie ?"
+   }
+  },
+  {
+   "answer": 3,
+   "explanation": {
+    "ar": "للساعة عقربان يتحركان لبيان الوقت، لكنها لا تستطيع التصفيق.",
+    "en": "A clock has hands, but it cannot clap.",
+    "fr": "Une horloge a deux aiguilles qui indiquent l'heure, mais elle ne peut pas applaudir."
+   },
+   "options": [
+    {
+     "ar": "الكرسي",
+     "en": "A chair",
+     "fr": "La chaise"
+    },
+    {
+     "ar": "الباب",
+     "en": "A door",
+     "fr": "La porte"
+    },
+    {
+     "ar": "المفتاح",
+     "en": "A key",
+     "fr": "La clé"
+    },
+    {
+     "ar": "الساعة",
+     "en": "A clock",
+     "fr": "L'horloge"
+    }
+   ],
+   "q": {
+    "ar": "ما الشيء الذي له عقربان يتحركان طوال اليوم ولا يستطيع التصفيق؟",
+    "en": "What has hands but cannot clap?",
+    "fr": "Qu'est-ce qui a deux aiguilles mais ne peut pas applaudir ?"
+   }
+  },
+  {
+   "answer": 3,
+   "explanation": {
+    "ar": "لإبرة الخياطة ثقب يسمى العين يمرّ منه الخيط، لكنها لا ترى.",
+    "en": "A sewing needle has an eye that thread passes through, but it cannot see.",
+    "fr": "Une aiguille à coudre a un chas par lequel passe le fil, mais elle ne voit pas."
+   },
+   "options": [
+    {
+     "ar": "الملعقة",
+     "en": "A spoon",
+     "fr": "La cuillère"
+    },
+    {
+     "ar": "القلم",
+     "en": "A pen",
+     "fr": "Le stylo"
+    },
+    {
+     "ar": "المقص",
+     "en": "Scissors",
+     "fr": "Les ciseaux"
+    },
+    {
+     "ar": "الإبرة",
+     "en": "A needle",
+     "fr": "L'aiguille"
+    }
+   ],
+   "q": {
+    "ar": "ما الشيء الذي له عين واحدة ولا يستطيع الرؤية؟",
+    "en": "What has an eye but cannot see?",
+    "fr": "Qu'est-ce qui a un chas mais ne peut pas voir ?"
+   }
+  },
+  {
+   "answer": 2,
+   "explanation": {
+    "ar": "نقسم على 3 في كل مرة: 3 ÷ 3 = 1.",
+    "en": "We divide by 3 each time: 3 ÷ 3 = 1.",
+    "fr": "On divise par 3 à chaque fois : 3 ÷ 3 = 1."
+   },
+   "options": [
+    {
+     "ar": "0",
+     "en": "0",
+     "fr": "0"
+    },
+    {
+     "ar": "2",
+     "en": "2",
+     "fr": "2"
+    },
+    {
+     "ar": "1",
+     "en": "1",
+     "fr": "1"
+    },
+    {
+     "ar": "6",
+     "en": "6",
+     "fr": "6"
+    }
+   ],
+   "q": {
+    "ar": "ما العدد التالي في المتتالية: 81، 27، 9، 3، ؟",
+    "en": "What is the next number in the sequence: 81, 27, 9, 3, ?",
+    "fr": "Quel est le nombre suivant dans la suite : 81, 27, 9, 3, ?"
+   }
+  },
+  {
+   "answer": 0,
+   "explanation": {
+    "ar": "كل قطة تصطاد فأرًا واحدًا في 5 دقائق، فالمدة نفسها لقطة واحدة.",
+    "en": "Each cat catches one mouse in 5 minutes, so one cat also takes 5 minutes.",
+    "fr": "Chaque chat attrape une souris en 5 minutes, donc un seul chat met aussi 5 minutes."
+   },
+   "options": [
+    {
+     "ar": "5 دقائق",
+     "en": "5 minutes",
+     "fr": "5 minutes"
+    },
+    {
+     "ar": "دقيقة واحدة",
+     "en": "1 minute",
+     "fr": "1 minute"
+    },
+    {
+     "ar": "25 دقيقة",
+     "en": "25 minutes",
+     "fr": "25 minutes"
+    },
+    {
+     "ar": "10 دقائق",
+     "en": "10 minutes",
+     "fr": "10 minutes"
+    }
+   ],
+   "q": {
+    "ar": "إذا اصطادت 5 قطط 5 فئران في 5 دقائق، فكم دقيقة تحتاج قطة واحدة لاصطياد فأر واحد؟",
+    "en": "If 5 cats catch 5 mice in 5 minutes, how many minutes does one cat need to catch one mouse?",
+    "fr": "Si 5 chats attrapent 5 souris en 5 minutes, combien de minutes faut-il à un chat pour attraper une souris ?"
+   }
+  },
+  {
+   "answer": 1,
+   "explanation": {
+    "ar": "نجمع الأزواج: (1+10)+(2+9)+(3+8)+(4+7)+(5+6) = 5 × 11 = 55.",
+    "en": "In pairs: (1+10)+(2+9)+(3+8)+(4+7)+(5+6) = 5 × 11 = 55.",
+    "fr": "Par paires : (1+10)+(2+9)+(3+8)+(4+7)+(5+6) = 5 × 11 = 55."
+   },
+   "options": [
+    {
+     "ar": "45",
+     "en": "45",
+     "fr": "45"
+    },
+    {
+     "ar": "55",
+     "en": "55",
+     "fr": "55"
+    },
+    {
+     "ar": "50",
+     "en": "50",
+     "fr": "50"
+    },
+    {
+     "ar": "100",
+     "en": "100",
+     "fr": "100"
+    }
+   ],
+   "q": {
+    "ar": "ما مجموع الأعداد من 1 إلى 10؟",
+    "en": "What is the sum of the numbers from 1 to 10?",
+    "fr": "Quelle est la somme des nombres de 1 à 10 ?"
+   }
+  },
+  {
+   "answer": 2,
+   "explanation": {
+    "ar": "كلاهما كيلوغرام واحد، فالوزن متساوٍ وإن اختلف الحجم.",
+    "en": "Both weigh one kilogram; the weight is equal, only the volume differs.",
+    "fr": "Les deux pèsent un kilogramme : le poids est égal, seul le volume diffère."
+   },
+   "options": [
+    {
+     "ar": "الحديد",
+     "en": "The iron",
+     "fr": "Le fer"
+    },
+    {
+     "ar": "الريش",
+     "en": "The feathers",
+     "fr": "Les plumes"
+    },
+    {
+     "ar": "لهما الوزن نفسه",
+     "en": "They weigh the same",
+     "fr": "Ils ont le même poids"
+    },
+    {
+     "ar": "لا يمكن المقارنة",
+     "en": "They cannot be compared",
+     "fr": "Impossible à comparer"
+    }
+   ],
+   "q": {
+    "ar": "أيهما أثقل: كيلوغرام من الحديد أم كيلوغرام من الريش؟",
+    "en": "Which is heavier: a kilogram of iron or a kilogram of feathers?",
+    "fr": "Lequel est le plus lourd : un kilogramme de fer ou un kilogramme de plumes ?"
+   }
+  },
+  {
+   "answer": 2,
+   "explanation": {
+    "ar": "بما أنه لا إخوة له، فابن والده هو المتحدث نفسه، فيكون الرجل ابنه.",
+    "en": "Since he has no siblings, his father's son is himself, so the man is his son.",
+    "fr": "N'ayant ni frère ni sœur, le fils de son père est lui-même : cet homme est donc son fils."
+   },
+   "options": [
+    {
+     "ar": "والده",
+     "en": "His father",
+     "fr": "Son père"
+    },
+    {
+     "ar": "عمه",
+     "en": "His uncle",
+     "fr": "Son oncle"
+    },
+    {
+     "ar": "ابنه",
+     "en": "His son",
+     "fr": "Son fils"
+    },
+    {
+     "ar": "ابن عمه",
+     "en": "His cousin",
+     "fr": "Son cousin"
+    }
+   ],
+   "q": {
+    "ar": "يقول رجل: «ليس لديّ إخوة ولا أخوات، لكنّ والد ذلك الرجل هو ابن والدي». من ذلك الرجل بالنسبة إلى المتحدث؟",
+    "en": "A man says: \"I have no brothers or sisters, but that man's father is my father's son.\" Who is that man to the speaker?",
+    "fr": "Un homme dit : « Je n'ai ni frère ni sœur, mais le père de cet homme est le fils de mon père. » Qui est cet homme pour lui ?"
+   }
+  },
+  {
+   "answer": 0,
+   "explanation": {
+    "ar": "نصف 40 هو 20، ونصف 20 هو 10.",
+    "en": "Half of 40 is 20, and half of 20 is 10.",
+    "fr": "La moitié de 40 est 20, et la moitié de 20 est 10."
+   },
+   "options": [
+    {
+     "ar": "10",
+     "en": "10",
+     "fr": "10"
+    },
+    {
+     "ar": "5",
+     "en": "5",
+     "fr": "5"
+    },
+    {
+     "ar": "20",
+     "en": "20",
+     "fr": "20"
+    },
+    {
+     "ar": "80",
+     "en": "80",
+     "fr": "80"
+    }
+   ],
+   "q": {
+    "ar": "ما نصف نصف العدد 40؟",
+    "en": "What is half of half of 40?",
+    "fr": "Quelle est la moitié de la moitié de 40 ?"
+   }
+  },
+  {
+   "answer": 2,
+   "explanation": {
+    "ar": "كل عدد هو مجموع العددين قبله: 8 + 13 = 21.",
+    "en": "Each number is the sum of the two before it: 8 + 13 = 21.",
+    "fr": "Chaque nombre est la somme des deux précédents : 8 + 13 = 21."
+   },
+   "options": [
+    {
+     "ar": "18",
+     "en": "18",
+     "fr": "18"
+    },
+    {
+     "ar": "20",
+     "en": "20",
+     "fr": "20"
+    },
+    {
+     "ar": "21",
+     "en": "21",
+     "fr": "21"
+    },
+    {
+     "ar": "26",
+     "en": "26",
+     "fr": "26"
+    }
+   ],
+   "q": {
+    "ar": "ما العدد التالي في المتتالية: 2، 3، 5، 8، 13، ؟",
+    "en": "What is the next number in the sequence: 2, 3, 5, 8, 13, ?",
+    "fr": "Quel est le nombre suivant dans la suite : 2, 3, 5, 8, 13, ?"
+   }
+  },
+  {
+   "answer": 3,
+   "explanation": {
+    "ar": "القسمة على نصف تعني الضرب في 2: 30 × 2 = 60، ثم 60 + 10 = 70.",
+    "en": "Dividing by one half means multiplying by 2: 30 × 2 = 60, then 60 + 10 = 70.",
+    "fr": "Diviser par un demi revient à multiplier par 2 : 30 × 2 = 60, puis 60 + 10 = 70."
+   },
+   "options": [
+    {
+     "ar": "25",
+     "en": "25",
+     "fr": "25"
+    },
+    {
+     "ar": "40",
+     "en": "40",
+     "fr": "40"
+    },
+    {
+     "ar": "55",
+     "en": "55",
+     "fr": "55"
+    },
+    {
+     "ar": "70",
+     "en": "70",
+     "fr": "70"
+    }
+   ],
+   "q": {
+    "ar": "إذا قسمت 30 على نصف ثم أضفت 10، فما الناتج؟",
+    "en": "If you divide 30 by one half and then add 10, what is the result?",
+    "fr": "Si l'on divise 30 par un demi puis qu'on ajoute 10, quel est le résultat ?"
+   }
+  },
+  {
+   "answer": 3,
+   "explanation": {
+    "ar": "التفاحتان اللتان أخذتهما هما ما معك، فالعدد 2.",
+    "en": "The two apples you took are the ones you have, so the answer is 2.",
+    "fr": "Les deux pommes que tu as prises sont celles que tu as : il y en a 2."
+   },
+   "options": [
+    {
+     "ar": "1",
+     "en": "1",
+     "fr": "1"
+    },
+    {
+     "ar": "3",
+     "en": "3",
+     "fr": "3"
+    },
+    {
+     "ar": "5",
+     "en": "5",
+     "fr": "5"
+    },
+    {
+     "ar": "2",
+     "en": "2",
+     "fr": "2"
+    }
+   ],
+   "q": {
+    "ar": "أمامك 3 تفاحات وأخذت منها تفاحتين. كم تفاحة أصبحت معك؟",
+    "en": "There are 3 apples in front of you and you take 2 of them. How many apples do you have?",
+    "fr": "Il y a 3 pommes devant toi et tu en prends 2. Combien de pommes as-tu ?"
+   }
+  },
+  {
+   "answer": 0,
+   "explanation": {
+    "ar": "4 مربعات صغيرة زائد المربع الكبير الذي يضمها كلها يساوي 5.",
+    "en": "The 4 small squares plus the big square containing them all make 5.",
+    "fr": "Les 4 petits carrés plus le grand carré qui les contient font 5."
+   },
+   "options": [
+    {
+     "ar": "5",
+     "en": "5",
+     "fr": "5"
+    },
+    {
+     "ar": "4",
+     "en": "4",
+     "fr": "4"
+    },
+    {
+     "ar": "6",
+     "en": "6",
+     "fr": "6"
+    },
+    {
+     "ar": "8",
+     "en": "8",
+     "fr": "8"
+    }
+   ],
+   "q": {
+    "ar": "شبكة مربعة مقسمة إلى 4 مربعات صغيرة متساوية (2 × 2). كم مربعًا فيها في المجموع؟",
+    "en": "A square grid is divided into 4 equal small squares (2 × 2). How many squares are there in total?",
+    "fr": "Un quadrillage carré est divisé en 4 petits carrés égaux (2 × 2). Combien de carrés contient-il au total ?"
+   }
+  },
+  {
+   "answer": 1,
+   "explanation": {
+    "ar": "الفروق تزيد بواحد كل مرة: +2، +3، +4، +5، ثم +6، فيكون التالي 21.",
+    "en": "The gaps grow by 1: +2, +3, +4, +5, then +6, so the next number is 21.",
+    "fr": "Les écarts augmentent de 1 : +2, +3, +4, +5, puis +6, donc le suivant est 21."
+   },
+   "options": [
+    {
+     "ar": "18",
+     "en": "18",
+     "fr": "18"
+    },
+    {
+     "ar": "21",
+     "en": "21",
+     "fr": "21"
+    },
+    {
+     "ar": "20",
+     "en": "20",
+     "fr": "20"
+    },
+    {
+     "ar": "25",
+     "en": "25",
+     "fr": "25"
+    }
+   ],
+   "q": {
+    "ar": "ما العدد التالي في المتتالية: 1، 3، 6، 10، 15، ؟",
+    "en": "What is the next number in the sequence: 1, 3, 6, 10, 15, ?",
+    "fr": "Quel est le nombre suivant dans la suite : 1, 3, 6, 10, 15, ?"
+   }
+  },
+  {
+   "answer": 0,
+   "explanation": {
+    "ar": "الفروق: 4، 6، 8، 10، والتالي 12، فيكون العدد 30 + 12 = 42.",
+    "en": "The gaps are 4, 6, 8, 10, the next is 12, so 30 + 12 = 42.",
+    "fr": "Les écarts sont 4, 6, 8, 10, le suivant est 12, donc 30 + 12 = 42."
+   },
+   "options": [
+    {
+     "ar": "42",
+     "en": "42",
+     "fr": "42"
+    },
+    {
+     "ar": "36",
+     "en": "36",
+     "fr": "36"
+    },
+    {
+     "ar": "40",
+     "en": "40",
+     "fr": "40"
+    },
+    {
+     "ar": "44",
+     "en": "44",
+     "fr": "44"
+    }
+   ],
+   "q": {
+    "ar": "ما العدد التالي في المتتالية: 2، 6، 12، 20، 30، ؟",
+    "en": "What is the next number in the sequence: 2, 6, 12, 20, 30, ?",
+    "fr": "Quel est le nombre suivant dans la suite : 2, 6, 12, 20, 30, ?"
+   }
+  },
+  {
+   "answer": 0,
+   "explanation": {
+    "ar": "العدد 30 ليس أوليًا، و31 لا يقبل القسمة إلا على 1 وعلى نفسه.",
+    "en": "30 is not prime, and 31 is divisible only by 1 and itself.",
+    "fr": "30 n'est pas premier, et 31 n'est divisible que par 1 et par lui-même."
+   },
+   "options": [
+    {
+     "ar": "31",
+     "en": "31",
+     "fr": "31"
+    },
+    {
+     "ar": "30",
+     "en": "30",
+     "fr": "30"
+    },
+    {
+     "ar": "33",
+     "en": "33",
+     "fr": "33"
+    },
+    {
+     "ar": "37",
+     "en": "37",
+     "fr": "37"
+    }
+   ],
+   "q": {
+    "ar": "ما العدد الأولي الذي يأتي مباشرة بعد 29؟",
+    "en": "What is the prime number immediately after 29?",
+    "fr": "Quel est le nombre premier qui vient juste après 29 ?"
+   }
+  },
+  {
+   "answer": 1,
+   "explanation": {
+    "ar": "10% من 200 تساوي 20، و5% تساوي 10، والمجموع 30.",
+    "en": "10% of 200 is 20 and 5% is 10, making 30 in total.",
+    "fr": "10 % de 200 font 20 et 5 % font 10, soit 30 au total."
+   },
+   "options": [
+    {
+     "ar": "15",
+     "en": "15",
+     "fr": "15"
+    },
+    {
+     "ar": "30",
+     "en": "30",
+     "fr": "30"
+    },
+    {
+     "ar": "25",
+     "en": "25",
+     "fr": "25"
+    },
+    {
+     "ar": "45",
+     "en": "45",
+     "fr": "45"
+    }
+   ],
+   "q": {
+    "ar": "ما 15% من العدد 200؟",
+    "en": "What is 15% of 200?",
+    "fr": "Combien font 15 % de 200 ?"
+   }
+  },
+  {
+   "answer": 2,
+   "explanation": {
+    "ar": "بعد 24 سنة يصبح عمر الأب 60 وعمر الابن 30، وهو الضعف تمامًا.",
+    "en": "In 24 years the father will be 60 and the son 30, exactly double.",
+    "fr": "Dans 24 ans, le père aura 60 ans et le fils 30, exactement le double."
+   },
+   "options": [
+    {
+     "ar": "12 سنة",
+     "en": "12 years",
+     "fr": "12 ans"
+    },
+    {
+     "ar": "18 سنة",
+     "en": "18 years",
+     "fr": "18 ans"
+    },
+    {
+     "ar": "24 سنة",
+     "en": "24 years",
+     "fr": "24 ans"
+    },
+    {
+     "ar": "30 سنة",
+     "en": "30 years",
+     "fr": "30 ans"
+    }
+   ],
+   "q": {
+    "ar": "عمر الأب 36 سنة وعمر ابنه 6 سنوات. بعد كم سنة يصبح عمر الأب ضعف عمر ابنه؟",
+    "en": "A father is 36 and his son is 6. In how many years will the father be twice as old as his son?",
+    "fr": "Un père a 36 ans et son fils 6 ans. Dans combien d'années le père aura-t-il le double de l'âge de son fils ?"
+   }
+  },
+  {
+   "answer": 1,
+   "explanation": {
+    "ar": "العددان هما 12 و8: مجموعهما 20 والفرق بينهما 4.",
+    "en": "The numbers are 12 and 8: they add to 20 and differ by 4.",
+    "fr": "Les deux nombres sont 12 et 8 : leur somme est 20 et leur différence 4."
+   },
+   "options": [
+    {
+     "ar": "8",
+     "en": "8",
+     "fr": "8"
+    },
+    {
+     "ar": "12",
+     "en": "12",
+     "fr": "12"
+    },
+    {
+     "ar": "10",
+     "en": "10",
+     "fr": "10"
+    },
+    {
+     "ar": "16",
+     "en": "16",
+     "fr": "16"
+    }
+   ],
+   "q": {
+    "ar": "عددان مجموعهما 20 والفرق بينهما 4. ما العدد الأكبر؟",
+    "en": "Two numbers add up to 20 and differ by 4. What is the larger number?",
+    "fr": "Deux nombres ont pour somme 20 et pour différence 4. Quel est le plus grand ?"
+   }
+  },
+  {
+   "answer": 2,
+   "explanation": {
+    "ar": "عقرب الدقائق على 12 وعقرب الساعات على 3، وبينهما ربع دائرة أي 90 درجة.",
+    "en": "The minute hand is on 12 and the hour hand on 3: a quarter of a circle, 90 degrees.",
+    "fr": "La grande aiguille est sur 12 et la petite sur 3 : un quart de cercle, soit 90 degrés."
+   },
+   "options": [
+    {
+     "ar": "45 درجة",
+     "en": "45 degrees",
+     "fr": "45 degrés"
+    },
+    {
+     "ar": "60 درجة",
+     "en": "60 degrees",
+     "fr": "60 degrés"
+    },
+    {
+     "ar": "90 درجة",
+     "en": "90 degrees",
+     "fr": "90 degrés"
+    },
+    {
+     "ar": "180 درجة",
+     "en": "180 degrees",
+     "fr": "180 degrés"
+    }
+   ],
+   "q": {
+    "ar": "ما قياس الزاوية بين عقربي الساعة عندما تشير إلى الثالثة تمامًا؟",
+    "en": "What is the angle between the hands of a clock at exactly three o'clock?",
+    "fr": "Quel est l'angle entre les aiguilles d'une horloge à trois heures précises ?"
+   }
+  },
+  {
+   "answer": 3,
+   "explanation": {
+    "ar": "كل شخص يصافح 5، فيكون المجموع 6 × 5 ÷ 2 = 15 لأن كل مصافحة حُسبت مرتين.",
+    "en": "Each person shakes 5 hands: 6 × 5 ÷ 2 = 15, since each handshake is counted twice.",
+    "fr": "Chacun serre 5 mains : 6 × 5 ÷ 2 = 15, car chaque poignée est comptée deux fois."
+   },
+   "options": [
+    {
+     "ar": "12",
+     "en": "12",
+     "fr": "12"
+    },
+    {
+     "ar": "18",
+     "en": "18",
+     "fr": "18"
+    },
+    {
+     "ar": "30",
+     "en": "30",
+     "fr": "30"
+    },
+    {
+     "ar": "15",
+     "en": "15",
+     "fr": "15"
+    }
+   ],
+   "q": {
+    "ar": "إذا صافح كل شخص من 6 أشخاص كلَّ واحد من الباقين مرة واحدة، فكم مصافحة تحدث؟",
+    "en": "If each of 6 people shakes hands with every other person exactly once, how many handshakes are there?",
+    "fr": "Si chacune de 6 personnes serre la main de toutes les autres une seule fois, combien de poignées de main y a-t-il ?"
+   }
+  },
+  {
+   "answer": 0,
+   "explanation": {
+    "ar": "هناك نتيجتان متساويتان في الاحتمال، والوجه واحدة منهما، فالاحتمال 1/2.",
+    "en": "There are two equally likely outcomes and heads is one of them, so the probability is 1/2.",
+    "fr": "Il y a deux résultats équiprobables et face en est un : la probabilité est 1/2."
+   },
+   "options": [
+    {
+     "ar": "1/2",
+     "en": "1/2",
+     "fr": "1/2"
+    },
+    {
+     "ar": "1/3",
+     "en": "1/3",
+     "fr": "1/3"
+    },
+    {
+     "ar": "1/4",
+     "en": "1/4",
+     "fr": "1/4"
+    },
+    {
+     "ar": "2/3",
+     "en": "2/3",
+     "fr": "2/3"
+    }
+   ],
+   "q": {
+    "ar": "عند رمي قطعة نقدية عادلة مرة واحدة، ما احتمال ظهور الوجه؟",
+    "en": "When a fair coin is tossed once, what is the probability of getting heads?",
+    "fr": "Quand on lance une pièce équilibrée une fois, quelle est la probabilité d'obtenir face ?"
+   }
+  },
+  {
+   "answer": 2,
+   "explanation": {
+    "ar": "الأعداد الأكبر من 4 هي 5 و6، أي نتيجتان من 6، فالاحتمال 2/6 = 1/3.",
+    "en": "The numbers greater than 4 are 5 and 6, two outcomes out of six: 2/6 = 1/3.",
+    "fr": "Les nombres supérieurs à 4 sont 5 et 6, soit 2 résultats sur 6 : 2/6 = 1/3."
+   },
+   "options": [
+    {
+     "ar": "1/6",
+     "en": "1/6",
+     "fr": "1/6"
+    },
+    {
+     "ar": "1/2",
+     "en": "1/2",
+     "fr": "1/2"
+    },
+    {
+     "ar": "1/3",
+     "en": "1/3",
+     "fr": "1/3"
+    },
+    {
+     "ar": "2/3",
+     "en": "2/3",
+     "fr": "2/3"
+    }
+   ],
+   "q": {
+    "ar": "عند رمي حجر نرد عادل، ما احتمال الحصول على عدد أكبر من 4؟",
+    "en": "When a fair die is rolled, what is the probability of getting a number greater than 4?",
+    "fr": "Quand on lance un dé équilibré, quelle est la probabilité d'obtenir un nombre supérieur à 4 ?"
+   }
+  },
+  {
+   "answer": 0,
+   "explanation": {
+    "ar": "كل عدد يساوي ضعف الذي قبله زائد 1: 47 × 2 + 1 = 95.",
+    "en": "Each number is double the previous one plus 1: 47 × 2 + 1 = 95.",
+    "fr": "Chaque nombre vaut le double du précédent plus 1 : 47 × 2 + 1 = 95."
+   },
+   "options": [
+    {
+     "ar": "95",
+     "en": "95",
+     "fr": "95"
+    },
+    {
+     "ar": "71",
+     "en": "71",
+     "fr": "71"
+    },
+    {
+     "ar": "94",
+     "en": "94",
+     "fr": "94"
+    },
+    {
+     "ar": "96",
+     "en": "96",
+     "fr": "96"
+    }
+   ],
+   "q": {
+    "ar": "ما العدد التالي في المتتالية: 5، 11، 23، 47، ؟",
+    "en": "What is the next number in the sequence: 5, 11, 23, 47, ?",
+    "fr": "Quel est le nombre suivant dans la suite : 5, 11, 23, 47, ?"
+   }
+  },
+  {
+   "answer": 0,
+   "explanation": {
+    "ar": "نطرح 1 ثم 2 ثم 3 ثم 4، وبعدها نطرح 5: 90 − 5 = 85.",
+    "en": "We subtract 1, then 2, 3, 4, and next 5: 90 − 5 = 85.",
+    "fr": "On retire 1, puis 2, 3, 4, et ensuite 5 : 90 − 5 = 85."
+   },
+   "options": [
+    {
+     "ar": "85",
+     "en": "85",
+     "fr": "85"
+    },
+    {
+     "ar": "84",
+     "en": "84",
+     "fr": "84"
+    },
+    {
+     "ar": "86",
+     "en": "86",
+     "fr": "86"
+    },
+    {
+     "ar": "88",
+     "en": "88",
+     "fr": "88"
+    }
+   ],
+   "q": {
+    "ar": "ما العدد التالي في المتتالية: 100، 99، 97، 94، 90، ؟",
+    "en": "What is the next number in the sequence: 100, 99, 97, 94, 90, ?",
+    "fr": "Quel est le nombre suivant dans la suite : 100, 99, 97, 94, 90, ?"
+   }
+  },
+  {
+   "answer": 3,
+   "explanation": {
+    "ar": "الأزهار التي تذبل بسرعة قد تكون من غير الورود، فلا نتيجة مؤكدة عن الورود.",
+    "en": "The quickly fading flowers might not be roses, so nothing certain follows about roses.",
+    "fr": "Les fleurs qui fanent vite pourraient ne pas être des roses : rien n'est certain au sujet des roses."
+   },
+   "options": [
+    {
+     "ar": "بعض الورود تذبل بسرعة حتمًا",
+     "en": "Some roses certainly fade quickly",
+     "fr": "Certaines roses fanent vite, c'est certain"
+    },
+    {
+     "ar": "كل الورود تذبل بسرعة",
+     "en": "All roses fade quickly",
+     "fr": "Toutes les roses fanent vite"
+    },
+    {
+     "ar": "لا تذبل أي وردة بسرعة",
+     "en": "No rose fades quickly",
+     "fr": "Aucune rose ne fane vite"
+    },
+    {
+     "ar": "لا يمكن الجزم بأن بعض الورود تذبل بسرعة",
+     "en": "We cannot conclude that some roses fade quickly",
+     "fr": "On ne peut pas conclure que certaines roses fanent vite"
+    }
+   ],
+   "q": {
+    "ar": "كل الورود أزهار، وبعض الأزهار تذبل بسرعة. ما النتيجة المؤكدة؟",
+    "en": "All roses are flowers, and some flowers fade quickly. Which conclusion is certain?",
+    "fr": "Toutes les roses sont des fleurs, et certaines fleurs fanent vite. Quelle conclusion est certaine ?"
+   }
+  },
+  {
+   "answer": 0,
+   "explanation": {
+    "ar": "في الأسرة 4 فتيات و3 فتيان: للفتاة 3 إخوة و3 أخوات، وللفتى 4 أخوات وأخوان.",
+    "en": "The family has 4 girls and 3 boys: a girl has 3 brothers and 3 sisters, a boy has 4 sisters and 2 brothers.",
+    "fr": "La famille compte 4 filles et 3 garçons : une fille a 3 frères et 3 sœurs, un garçon a 4 sœurs et 2 frères."
+   },
+   "options": [
+    {
+     "ar": "4",
+     "en": "4",
+     "fr": "4"
+    },
+    {
+     "ar": "3",
+     "en": "3",
+     "fr": "3"
+    },
+    {
+     "ar": "5",
+     "en": "5",
+     "fr": "5"
+    },
+    {
+     "ar": "6",
+     "en": "6",
+     "fr": "6"
+    }
+   ],
+   "q": {
+    "ar": "فتاة لها من الإخوة بقدر ما لها من الأخوات، وأخوها له من الأخوات ضعف ما له من الإخوة. كم عدد الفتيات في الأسرة؟",
+    "en": "A girl has as many brothers as sisters, and her brother has twice as many sisters as brothers. How many girls are in the family?",
+    "fr": "Une fille a autant de frères que de sœurs, et son frère a deux fois plus de sœurs que de frères. Combien y a-t-il de filles dans la famille ?"
+   }
+  },
+  {
+   "answer": 0,
+   "explanation": {
+    "ar": "بعد 7 ليالٍ يكون عند 7 أمتار، وفي اليوم الثامن يصعد 3 أمتار فيصل إلى القمة قبل الانزلاق.",
+    "en": "After 7 nights it is at 7 metres, and on day 8 it climbs 3 metres to reach the top before slipping.",
+    "fr": "Après 7 nuits il est à 7 mètres, et le 8e jour il monte de 3 mètres et atteint le sommet avant de glisser."
+   },
+   "options": [
+    {
+     "ar": "اليوم الثامن",
+     "en": "Day 8",
+     "fr": "Le 8e jour"
+    },
+    {
+     "ar": "اليوم السابع",
+     "en": "Day 7",
+     "fr": "Le 7e jour"
+    },
+    {
+     "ar": "اليوم التاسع",
+     "en": "Day 9",
+     "fr": "Le 9e jour"
+    },
+    {
+     "ar": "اليوم العاشر",
+     "en": "Day 10",
+     "fr": "Le 10e jour"
+    }
+   ],
+   "q": {
+    "ar": "يصعد حلزون جدارًا ارتفاعه 10 أمتار: يصعد 3 أمتار نهارًا وينزلق مترين ليلًا. في أيّ يوم يصل إلى القمة؟",
+    "en": "A snail climbs a 10-metre wall: it climbs 3 metres by day and slips 2 metres at night. On which day does it reach the top?",
+    "fr": "Un escargot grimpe un mur de 10 mètres : il monte de 3 mètres le jour et glisse de 2 mètres la nuit. Quel jour atteint-il le sommet ?"
+   }
+  },
+  {
+   "answer": 0,
+   "explanation": {
+    "ar": "نقسمها 3 و3 و2: الوزنة الأولى تحدد المجموعة، والثانية تحدد الكرة داخلها.",
+    "en": "Split them 3, 3 and 2: the first weighing finds the group, the second finds the ball.",
+    "fr": "On les partage en 3, 3 et 2 : la première pesée désigne le groupe, la deuxième la boule."
+   },
+   "options": [
+    {
+     "ar": "2",
+     "en": "2",
+     "fr": "2"
+    },
+    {
+     "ar": "1",
+     "en": "1",
+     "fr": "1"
+    },
+    {
+     "ar": "3",
+     "en": "3",
+     "fr": "3"
+    },
+    {
+     "ar": "4",
+     "en": "4",
+     "fr": "4"
+    }
+   ],
+   "q": {
+    "ar": "ثماني كرات متماثلة الشكل، واحدة منها أثقل من الباقي. ما أقل عدد من الوزنات بميزان ذي كفتين يضمن إيجاد الكرة الثقيلة؟",
+    "en": "Eight identical-looking balls, one heavier than the rest. What is the minimum number of weighings with a balance scale that guarantees finding the heavy ball?",
+    "fr": "Huit boules identiques, dont une est plus lourde que les autres. Quel est le nombre minimal de pesées avec une balance à deux plateaux pour garantir de la trouver ?"
+   }
+  },
+  {
+   "answer": 2,
+   "explanation": {
+    "ar": "بين التاريخين 28 يومًا، أي 4 أسابيع كاملة، فيكون اليوم نفسه: الاثنين.",
+    "en": "There are 28 days between the dates, exactly 4 weeks, so it is also a Monday.",
+    "fr": "Il y a 28 jours entre les deux dates, soit 4 semaines entières : c'est donc aussi un lundi."
+   },
+   "options": [
+    {
+     "ar": "الأحد",
+     "en": "Sunday",
+     "fr": "Dimanche"
+    },
+    {
+     "ar": "الثلاثاء",
+     "en": "Tuesday",
+     "fr": "Mardi"
+    },
+    {
+     "ar": "الاثنين",
+     "en": "Monday",
+     "fr": "Lundi"
+    },
+    {
+     "ar": "الأربعاء",
+     "en": "Wednesday",
+     "fr": "Mercredi"
+    }
+   ],
+   "q": {
+    "ar": "إذا كان أول يناير يوم الاثنين، فما يوم 29 يناير من السنة نفسها؟",
+    "en": "If 1 January is a Monday, what day of the week is 29 January of the same year?",
+    "fr": "Si le 1er janvier est un lundi, quel jour de la semaine est le 29 janvier de la même année ?"
+   }
+  },
+  {
+   "answer": 2,
+   "explanation": {
+    "ar": "في الساعة ينجزان 1/6 + 1/3 = 1/2 من العمل، فيكملانه في ساعتين.",
+    "en": "In one hour they do 1/6 + 1/3 = 1/2 of the job, so they finish in 2 hours.",
+    "fr": "En une heure, ils font 1/6 + 1/3 = 1/2 du travail, donc ils le terminent en 2 heures."
+   },
+   "options": [
+    {
+     "ar": "3 ساعات",
+     "en": "3 hours",
+     "fr": "3 heures"
+    },
+    {
+     "ar": "4 ساعات ونصف",
+     "en": "4 and a half hours",
+     "fr": "4 heures et demie"
+    },
+    {
+     "ar": "ساعتان",
+     "en": "2 hours",
+     "fr": "2 heures"
+    },
+    {
+     "ar": "9 ساعات",
+     "en": "9 hours",
+     "fr": "9 heures"
+    }
+   ],
+   "q": {
+    "ar": "ينجز عامل عملًا في 6 ساعات، وينجزه عامل آخر في 3 ساعات. كم ساعة يحتاجان إذا عملا معًا؟",
+    "en": "One worker does a job in 6 hours and another in 3 hours. How many hours do they need working together?",
+    "fr": "Un ouvrier fait un travail en 6 heures, un autre en 3 heures. Combien d'heures leur faut-il en travaillant ensemble ?"
+   }
+  },
+  {
+   "answer": 2,
+   "explanation": {
+    "ar": "سرعة اقترابهما 60 + 40 = 100 كيلومتر في الساعة، و300 ÷ 100 = 3 ساعات.",
+    "en": "Their closing speed is 60 + 40 = 100 km/h, and 300 ÷ 100 = 3 hours.",
+    "fr": "Leur vitesse de rapprochement est 60 + 40 = 100 km/h, et 300 ÷ 100 = 3 heures."
+   },
+   "options": [
+    {
+     "ar": "ساعتان",
+     "en": "2 hours",
+     "fr": "2 heures"
+    },
+    {
+     "ar": "5 ساعات",
+     "en": "5 hours",
+     "fr": "5 heures"
+    },
+    {
+     "ar": "3 ساعات",
+     "en": "3 hours",
+     "fr": "3 heures"
+    },
+    {
+     "ar": "7 ساعات ونصف",
+     "en": "7 and a half hours",
+     "fr": "7 heures et demie"
+    }
+   ],
+   "q": {
+    "ar": "قطاران بينهما 300 كيلومتر ويتجهان نحو بعضهما: سرعة الأول 60 كيلومترًا في الساعة والثاني 40. بعد كم ساعة يلتقيان؟",
+    "en": "Two trains are 300 kilometres apart and travel towards each other: one at 60 km/h, the other at 40 km/h. In how many hours do they meet?",
+    "fr": "Deux trains sont à 300 kilomètres l'un de l'autre et roulent l'un vers l'autre : le premier à 60 km/h, le second à 40 km/h. Dans combien d'heures se croisent-ils ?"
+   }
+  },
+  {
+   "answer": 2,
+   "explanation": {
+    "ar": "الصدى يردد الصوت دون فم أو أذنين أو جسد.",
+    "en": "An echo repeats sound with no mouth, ears or body.",
+    "fr": "L'écho renvoie le son sans bouche, sans oreilles et sans corps."
+   },
+   "options": [
+    {
+     "ar": "الظل",
+     "en": "A shadow",
+     "fr": "L'ombre"
+    },
+    {
+     "ar": "المرآة",
+     "en": "A mirror",
+     "fr": "Le miroir"
+    },
+    {
+     "ar": "الصدى",
+     "en": "An echo",
+     "fr": "L'écho"
+    },
+    {
+     "ar": "الدخان",
+     "en": "Smoke",
+     "fr": "La fumée"
+    }
+   ],
+   "q": {
+    "ar": "أتكلم بلا فم وأسمع بلا أذنين، وليس لي جسد، لكنني أحيا بالريح. فمن أنا؟",
+    "en": "I speak without a mouth and hear without ears, I have no body, but I come alive with wind. What am I?",
+    "fr": "Je parle sans bouche et j'entends sans oreilles, je n'ai pas de corps, mais je vis grâce au vent. Qui suis-je ?"
+   }
+  },
+  {
+   "answer": 3,
+   "explanation": {
+    "ar": "الفروق: 1، 2، 3، 4، 5، والتالي 6، فيكون العدد 16 + 6 = 22.",
+    "en": "The gaps are 1, 2, 3, 4, 5, the next is 6, so 16 + 6 = 22.",
+    "fr": "Les écarts sont 1, 2, 3, 4, 5, le suivant est 6, donc 16 + 6 = 22."
+   },
+   "options": [
+    {
+     "ar": "20",
+     "en": "20",
+     "fr": "20"
+    },
+    {
+     "ar": "21",
+     "en": "21",
+     "fr": "21"
+    },
+    {
+     "ar": "24",
+     "en": "24",
+     "fr": "24"
+    },
+    {
+     "ar": "22",
+     "en": "22",
+     "fr": "22"
+    }
+   ],
+   "q": {
+    "ar": "ما العدد التالي في المتتالية: 1، 2، 4، 7، 11، 16، ؟",
+    "en": "What is the next number in the sequence: 1, 2, 4, 7, 11, 16, ?",
+    "fr": "Quel est le nombre suivant dans la suite : 1, 2, 4, 7, 11, 16, ?"
+   }
+  },
+  {
+   "answer": 0,
+   "explanation": {
+    "ar": "القاعدة: الضرب في 2 ثم إضافة 1، 2، 3، 4 على التوالي، فيكون التالي 74 × 2 + 5 = 153.",
+    "en": "The rule is multiply by 2 then add 1, 2, 3, 4 in turn, so next is 74 × 2 + 5 = 153.",
+    "fr": "La règle : multiplier par 2 puis ajouter 1, 2, 3, 4 successivement, donc 74 × 2 + 5 = 153."
+   },
+   "options": [
+    {
+     "ar": "153",
+     "en": "153",
+     "fr": "153"
+    },
+    {
+     "ar": "148",
+     "en": "148",
+     "fr": "148"
+    },
+    {
+     "ar": "150",
+     "en": "150",
+     "fr": "150"
+    },
+    {
+     "ar": "155",
+     "en": "155",
+     "fr": "155"
+    }
+   ],
+   "q": {
+    "ar": "ما العدد التالي في المتتالية: 3، 7، 16، 35، 74، ؟",
+    "en": "What is the next number in the sequence: 3, 7, 16, 35, 74, ?",
+    "fr": "Quel est le nombre suivant dans la suite : 3, 7, 16, 35, 74, ?"
+   }
+  },
+  {
+   "answer": 1,
+   "explanation": {
+    "ar": "50 زوجًا كل منها يساوي 101: ‏50 × 101 = 5050.",
+    "en": "There are 50 pairs each totalling 101: 50 × 101 = 5050.",
+    "fr": "50 paires valant chacune 101 : 50 × 101 = 5050."
+   },
+   "options": [
+    {
+     "ar": "5000",
+     "en": "5000",
+     "fr": "5000"
+    },
+    {
+     "ar": "5050",
+     "en": "5050",
+     "fr": "5050"
+    },
+    {
+     "ar": "5055",
+     "en": "5055",
+     "fr": "5055"
+    },
+    {
+     "ar": "10000",
+     "en": "10000",
+     "fr": "10000"
+    }
+   ],
+   "q": {
+    "ar": "ما مجموع الأعداد من 1 إلى 100؟",
+    "en": "What is the sum of the numbers from 1 to 100?",
+    "fr": "Quelle est la somme des nombres de 1 à 100 ?"
+   }
+  },
+  {
+   "answer": 1,
+   "explanation": {
+    "ar": "مضاعفة 2 عشر مرات تعطي 1024.",
+    "en": "Doubling 2 ten times gives 1024.",
+    "fr": "Doubler 2 dix fois donne 1024."
+   },
+   "options": [
+    {
+     "ar": "512",
+     "en": "512",
+     "fr": "512"
+    },
+    {
+     "ar": "1024",
+     "en": "1024",
+     "fr": "1024"
+    },
+    {
+     "ar": "1000",
+     "en": "1000",
+     "fr": "1000"
+    },
+    {
+     "ar": "2048",
+     "en": "2048",
+     "fr": "2048"
+    }
+   ],
+   "q": {
+    "ar": "ما قيمة 2 أس 10؟",
+    "en": "What is 2 to the power of 10?",
+    "fr": "Combien vaut 2 puissance 10 ?"
+   }
+  },
+  {
+   "answer": 3,
+   "explanation": {
+    "ar": "هناك 4 نتائج متساوية الاحتمال، وواحدة منها فقط وجهان، فالاحتمال 1/4.",
+    "en": "There are 4 equally likely outcomes and only one is two heads, so the probability is 1/4.",
+    "fr": "Il y a 4 résultats équiprobables et un seul donne deux fois face : la probabilité est 1/4."
+   },
+   "options": [
+    {
+     "ar": "1/2",
+     "en": "1/2",
+     "fr": "1/2"
+    },
+    {
+     "ar": "1/3",
+     "en": "1/3",
+     "fr": "1/3"
+    },
+    {
+     "ar": "3/4",
+     "en": "3/4",
+     "fr": "3/4"
+    },
+    {
+     "ar": "1/4",
+     "en": "1/4",
+     "fr": "1/4"
+    }
+   ],
+   "q": {
+    "ar": "عند رمي قطعتين نقديتين عادلتين، ما احتمال ظهور الوجه على القطعتين معًا؟",
+    "en": "When two fair coins are tossed, what is the probability that both show heads?",
+    "fr": "Quand on lance deux pièces équilibrées, quelle est la probabilité d'obtenir face sur les deux ?"
+   }
+  },
+  {
+   "answer": 3,
+   "explanation": {
+    "ar": "أزواج المجموع 7 ستة من أصل 36 نتيجة، فالاحتمال 6/36 = 1/6.",
+    "en": "Six pairs out of 36 sum to 7, so the probability is 6/36 = 1/6.",
+    "fr": "Six paires sur 36 donnent une somme de 7 : la probabilité est 6/36 = 1/6."
+   },
+   "options": [
+    {
+     "ar": "1/36",
+     "en": "1/36",
+     "fr": "1/36"
+    },
+    {
+     "ar": "7/36",
+     "en": "7/36",
+     "fr": "7/36"
+    },
+    {
+     "ar": "1/4",
+     "en": "1/4",
+     "fr": "1/4"
+    },
+    {
+     "ar": "1/6",
+     "en": "1/6",
+     "fr": "1/6"
+    }
+   ],
+   "q": {
+    "ar": "عند رمي حجري نرد عادلين، ما احتمال أن يكون مجموع العددين 7؟",
+    "en": "When two fair dice are rolled, what is the probability that the sum is 7?",
+    "fr": "Quand on lance deux dés équilibrés, quelle est la probabilité que la somme soit 7 ?"
+   }
+  },
+  {
+   "answer": 3,
+   "explanation": {
+    "ar": "عمر الابنة 12 سنة والأم ثلاثة أمثاله: 36 سنة، والمجموع 48.",
+    "en": "The daughter is 12 and the mother three times that, 36, totalling 48.",
+    "fr": "La fille a 12 ans et la mère trois fois plus : 36 ans, pour un total de 48."
+   },
+   "options": [
+    {
+     "ar": "24 سنة",
+     "en": "24 years old",
+     "fr": "24 ans"
+    },
+    {
+     "ar": "32 سنة",
+     "en": "32 years old",
+     "fr": "32 ans"
+    },
+    {
+     "ar": "40 سنة",
+     "en": "40 years old",
+     "fr": "40 ans"
+    },
+    {
+     "ar": "36 سنة",
+     "en": "36 years old",
+     "fr": "36 ans"
+    }
+   ],
+   "q": {
+    "ar": "عمر أمّ يساوي ثلاثة أمثال عمر ابنتها، ومجموع عمريهما 48 سنة. كم عمر الأم؟",
+    "en": "A mother's age is three times her daughter's age, and their ages add up to 48. How old is the mother?",
+    "fr": "L'âge d'une mère vaut trois fois celui de sa fille, et la somme de leurs âges est 48 ans. Quel est l'âge de la mère ?"
+   }
+  },
+  {
+   "answer": 2,
+   "explanation": {
+    "ar": "المضاعف المشترك الأصغر لهذه الأعداد هو 60.",
+    "en": "The least common multiple of these numbers is 60.",
+    "fr": "Le plus petit commun multiple de ces nombres est 60."
+   },
+   "options": [
+    {
+     "ar": "30",
+     "en": "30",
+     "fr": "30"
+    },
+    {
+     "ar": "90",
+     "en": "90",
+     "fr": "90"
+    },
+    {
+     "ar": "60",
+     "en": "60",
+     "fr": "60"
+    },
+    {
+     "ar": "120",
+     "en": "120",
+     "fr": "120"
+    }
+   ],
+   "q": {
+    "ar": "ما أصغر عدد موجب يقبل القسمة على 2 و3 و4 و5 و6 جميعًا؟",
+    "en": "What is the smallest positive number divisible by 2, 3, 4, 5 and 6 all at once?",
+    "fr": "Quel est le plus petit nombre positif divisible par 2, 3, 4, 5 et 6 à la fois ?"
+   }
+  },
+  {
+   "answer": 1,
+   "explanation": {
+    "ar": "عقرب الدقائق عند 180 درجة، وعقرب الساعات في منتصف الطريق بين 4 و5 عند 135 درجة، والفرق 45 درجة.",
+    "en": "The minute hand is at 180 degrees and the hour hand halfway between 4 and 5 at 135 degrees, a difference of 45 degrees.",
+    "fr": "La grande aiguille est à 180 degrés, la petite à mi-chemin entre 4 et 5, soit 135 degrés : l'écart est 45 degrés."
+   },
+   "options": [
+    {
+     "ar": "30 درجة",
+     "en": "30 degrees",
+     "fr": "30 degrés"
+    },
+    {
+     "ar": "45 درجة",
+     "en": "45 degrees",
+     "fr": "45 degrés"
+    },
+    {
+     "ar": "60 درجة",
+     "en": "60 degrees",
+     "fr": "60 degrés"
+    },
+    {
+     "ar": "90 درجة",
+     "en": "90 degrees",
+     "fr": "90 degrés"
+    }
+   ],
+   "q": {
+    "ar": "ما قياس الزاوية الصغرى بين عقربي الساعة عند الرابعة والنصف تمامًا؟",
+    "en": "What is the smaller angle between the hands of a clock at exactly half past four?",
+    "fr": "Quel est le plus petit angle entre les aiguilles d'une horloge à quatre heures et demie précises ?"
+   }
+  },
+  {
+   "answer": 2,
+   "explanation": {
+    "ar": "10 × 9 ÷ 2 = 45، لأن كل مصافحة حُسبت مرتين.",
+    "en": "10 × 9 ÷ 2 = 45, since each handshake is counted twice.",
+    "fr": "10 × 9 ÷ 2 = 45, car chaque poignée de main est comptée deux fois."
+   },
+   "options": [
+    {
+     "ar": "40",
+     "en": "40",
+     "fr": "40"
+    },
+    {
+     "ar": "50",
+     "en": "50",
+     "fr": "50"
+    },
+    {
+     "ar": "45",
+     "en": "45",
+     "fr": "45"
+    },
+    {
+     "ar": "90",
+     "en": "90",
+     "fr": "90"
+    }
+   ],
+   "q": {
+    "ar": "إذا صافح كل شخص من 10 أشخاص كلَّ واحد من الباقين مرة واحدة، فكم مصافحة تحدث؟",
+    "en": "If each of 10 people shakes hands with every other person exactly once, how many handshakes are there?",
+    "fr": "Si chacune de 10 personnes serre la main de toutes les autres une seule fois, combien de poignées de main y a-t-il ?"
+   }
+  },
+  {
+   "answer": 2,
+   "explanation": {
+    "ar": "9 مربعات صغيرة + 4 مربعات 2×2 + المربع الكبير = 14.",
+    "en": "9 small squares + 4 squares of size 2×2 + the big square = 14.",
+    "fr": "9 petits carrés + 4 carrés de 2×2 + le grand carré = 14."
+   },
+   "options": [
+    {
+     "ar": "9",
+     "en": "9",
+     "fr": "9"
+    },
+    {
+     "ar": "10",
+     "en": "10",
+     "fr": "10"
+    },
+    {
+     "ar": "14",
+     "en": "14",
+     "fr": "14"
+    },
+    {
+     "ar": "13",
+     "en": "13",
+     "fr": "13"
+    }
+   ],
+   "q": {
+    "ar": "شبكة مربعة مقسمة إلى 9 مربعات صغيرة متساوية (3 × 3). كم مربعًا فيها في المجموع؟",
+    "en": "A square grid is divided into 9 equal small squares (3 × 3). How many squares are there in total?",
+    "fr": "Un quadrillage carré est divisé en 9 petits carrés égaux (3 × 3). Combien de carrés contient-il au total ?"
+   }
+  },
+  {
+   "answer": 0,
+   "explanation": {
+    "ar": "اختيار خطين أفقيين من 3 يعطي 3 طرق، وخطين عموديين من 4 يعطي 6 طرق: 3 × 6 = 18.",
+    "en": "Choosing 2 horizontal lines from 3 gives 3 ways, and 2 vertical lines from 4 gives 6 ways: 3 × 6 = 18.",
+    "fr": "Choisir 2 lignes horizontales parmi 3 donne 3 façons, et 2 verticales parmi 4 en donne 6 : 3 × 6 = 18."
+   },
+   "options": [
+    {
+     "ar": "18",
+     "en": "18",
+     "fr": "18"
+    },
+    {
+     "ar": "6",
+     "en": "6",
+     "fr": "6"
+    },
+    {
+     "ar": "12",
+     "en": "12",
+     "fr": "12"
+    },
+    {
+     "ar": "24",
+     "en": "24",
+     "fr": "24"
+    }
+   ],
+   "q": {
+    "ar": "شبكة مستطيلة فيها صفّان و3 أعمدة من المربعات الصغيرة. كم مستطيلًا فيها في المجموع؟",
+    "en": "A rectangular grid has 2 rows and 3 columns of small squares. How many rectangles are there in total?",
+    "fr": "Un quadrillage rectangulaire compte 2 rangées et 3 colonnes de petits carrés. Combien de rectangles contient-il au total ?"
+   }
+  },
+  {
+   "answer": 0,
+   "explanation": {
+    "ar": "لو كان A كاذبًا لكان B صادقًا، لكن قول B إنهما من النوع نفسه سيكون كاذبًا حينئذ؛ إذن A صادق وB كاذب.",
+    "en": "If A were lying, B would be truthful, yet B's claim that they are the same type would be false; so A tells the truth and B lies.",
+    "fr": "Si A mentait, B dirait la vérité, mais son affirmation d'être du même type serait fausse ; donc A dit la vérité et B ment."
+   },
+   "options": [
+    {
+     "ar": "A صادق وB كاذب",
+     "en": "A tells the truth and B lies",
+     "fr": "A dit la vérité et B ment"
+    },
+    {
+     "ar": "A كاذب وB صادق",
+     "en": "A lies and B tells the truth",
+     "fr": "A ment et B dit la vérité"
+    },
+    {
+     "ar": "كلاهما صادق",
+     "en": "Both tell the truth",
+     "fr": "Tous les deux disent la vérité"
+    },
+    {
+     "ar": "كلاهما كاذب",
+     "en": "Both lie",
+     "fr": "Tous les deux mentent"
+    }
+   ],
+   "q": {
+    "ar": "يقول A: «B كاذب»، ويقول B: «أنا وA من النوع نفسه». كلٌّ منهما إما صادق دائمًا أو كاذب دائمًا. ما الحقيقة؟",
+    "en": "A says: \"B is lying\", and B says: \"A and I are of the same type\". Each of them either always tells the truth or always lies. What is the truth?",
+    "fr": "A dit : « B ment », et B dit : « A et moi sommes du même type ». Chacun dit toujours la vérité ou ment toujours. Quelle est la vérité ?"
+   }
+  },
+  {
+   "answer": 1,
+   "explanation": {
+    "ar": "هذه الأعداد الأولية بالترتيب، والأولي بعد 13 هو 17.",
+    "en": "These are the prime numbers in order, and the prime after 13 is 17.",
+    "fr": "Ce sont les nombres premiers dans l'ordre, et le premier après 13 est 17."
+   },
+   "options": [
+    {
+     "ar": "15",
+     "en": "15",
+     "fr": "15"
+    },
+    {
+     "ar": "17",
+     "en": "17",
+     "fr": "17"
+    },
+    {
+     "ar": "16",
+     "en": "16",
+     "fr": "16"
+    },
+    {
+     "ar": "19",
+     "en": "19",
+     "fr": "19"
+    }
+   ],
+   "q": {
+    "ar": "ما العدد التالي في المتتالية: 2، 3، 5، 7، 11، 13، ؟",
+    "en": "What is the next number in the sequence: 2, 3, 5, 7, 11, 13, ?",
+    "fr": "Quel est le nombre suivant dans la suite : 2, 3, 5, 7, 11, 13, ?"
+   }
+  },
+  {
+   "answer": 1,
+   "explanation": {
+    "ar": "64 = 8² وهي أيضًا 4³، ولا عدد أصغر منها أكبر من 1 يحقق الشرطين.",
+    "en": "64 = 8² and also 4³, and no smaller number greater than 1 meets both conditions.",
+    "fr": "64 = 8² et aussi 4³, et aucun nombre plus petit supérieur à 1 ne remplit les deux conditions."
+   },
+   "options": [
+    {
+     "ar": "36",
+     "en": "36",
+     "fr": "36"
+    },
+    {
+     "ar": "64",
+     "en": "64",
+     "fr": "64"
+    },
+    {
+     "ar": "81",
+     "en": "81",
+     "fr": "81"
+    },
+    {
+     "ar": "125",
+     "en": "125",
+     "fr": "125"
+    }
+   ],
+   "q": {
+    "ar": "ما أصغر عدد أكبر من 1 هو مربع كامل ومكعب كامل في الوقت نفسه؟",
+    "en": "What is the smallest number greater than 1 that is both a perfect square and a perfect cube?",
+    "fr": "Quel est le plus petit nombre supérieur à 1 qui soit à la fois un carré parfait et un cube parfait ?"
+   }
+  },
+  {
+   "answer": 2,
+   "explanation": {
+    "ar": "مجموع الأعداد الأربعة 4 × 20 = 80، فيكون الرابع 80 − 50 = 30.",
+    "en": "The four numbers total 4 × 20 = 80, so the fourth is 80 − 50 = 30.",
+    "fr": "La somme des quatre nombres est 4 × 20 = 80, donc le quatrième vaut 80 − 50 = 30."
+   },
+   "options": [
+    {
+     "ar": "20",
+     "en": "20",
+     "fr": "20"
+    },
+    {
+     "ar": "25",
+     "en": "25",
+     "fr": "25"
+    },
+    {
+     "ar": "30",
+     "en": "30",
+     "fr": "30"
+    },
+    {
+     "ar": "40",
+     "en": "40",
+     "fr": "40"
+    }
+   ],
+   "q": {
+    "ar": "متوسط 4 أعداد يساوي 20، ومجموع ثلاثة منها يساوي 50. ما العدد الرابع؟",
+    "en": "The average of 4 numbers is 20, and three of them add up to 50. What is the fourth number?",
+    "fr": "La moyenne de 4 nombres est 20, et la somme de trois d'entre eux est 50. Quel est le quatrième nombre ?"
+   }
+  },
+  {
+   "answer": 3,
+   "explanation": {
+    "ar": "المتوسط ليس 50 لأن زمن الذهاب أطول: لمسافة 120 كيلومترًا في كل اتجاه يكون الزمن 3 + 2 = 5 ساعات لقطع 240 كيلومترًا، أي 48 في الساعة.",
+    "en": "The average is not 50 because the outward leg takes longer: for 120 km each way the time is 3 + 2 = 5 hours for 240 km, i.e. 48 km/h.",
+    "fr": "La moyenne n'est pas 50 car l'aller dure plus longtemps : pour 120 km dans chaque sens, le temps est 3 + 2 = 5 heures pour 240 km, soit 48 km/h."
+   },
+   "options": [
+    {
+     "ar": "45 كيلومترًا في الساعة",
+     "en": "45 km/h",
+     "fr": "45 km/h"
+    },
+    {
+     "ar": "50 كيلومترًا في الساعة",
+     "en": "50 km/h",
+     "fr": "50 km/h"
+    },
+    {
+     "ar": "55 كيلومترًا في الساعة",
+     "en": "55 km/h",
+     "fr": "55 km/h"
+    },
+    {
+     "ar": "48 كيلومترًا في الساعة",
+     "en": "48 km/h",
+     "fr": "48 km/h"
+    }
+   ],
+   "q": {
+    "ar": "تسير سيارة إلى مدينة بسرعة 40 كيلومترًا في الساعة وتعود بالطريق نفسه بسرعة 60. ما متوسط سرعتها في الرحلة كاملة؟",
+    "en": "A car drives to a town at 40 km/h and returns by the same road at 60 km/h. What is its average speed for the whole trip?",
+    "fr": "Une voiture va dans une ville à 40 km/h et revient par la même route à 60 km/h. Quelle est sa vitesse moyenne sur tout le trajet ?"
+   }
+  },
+  {
+   "answer": 3,
+   "explanation": {
+    "ar": "الزيادة 20، و20 ÷ 80 = 0.25 أي 25%.",
+    "en": "The increase is 20, and 20 ÷ 80 = 0.25, i.e. 25%.",
+    "fr": "L'augmentation est 20, et 20 ÷ 80 = 0,25, soit 25 %."
+   },
+   "options": [
+    {
+     "ar": "20%",
+     "en": "20%",
+     "fr": "20%"
+    },
+    {
+     "ar": "10%",
+     "en": "10%",
+     "fr": "10%"
+    },
+    {
+     "ar": "80%",
+     "en": "80%",
+     "fr": "80%"
+    },
+    {
+     "ar": "25%",
+     "en": "25%",
+     "fr": "25%"
+    }
+   ],
+   "q": {
+    "ar": "ارتفع سعر سلعة من 80 إلى 100. ما نسبة الزيادة؟",
+    "en": "The price of an item rises from 80 to 100. What is the percentage increase?",
+    "fr": "Le prix d'un article passe de 80 à 100. Quel est le pourcentage d'augmentation ?"
+   }
+  },
+  {
+   "answer": 3,
+   "explanation": {
+    "ar": "بعد التخفيض يصبح 80، ورفع 80 بنسبة 20% يضيف 16 فيصبح 96.",
+    "en": "After the reduction it is 80, and raising 80 by 20% adds 16, giving 96.",
+    "fr": "Après la baisse il vaut 80, et augmenter 80 de 20 % ajoute 16, soit 96."
+   },
+   "options": [
+    {
+     "ar": "100",
+     "en": "100",
+     "fr": "100"
+    },
+    {
+     "ar": "104",
+     "en": "104",
+     "fr": "104"
+    },
+    {
+     "ar": "80",
+     "en": "80",
+     "fr": "80"
+    },
+    {
+     "ar": "96",
+     "en": "96",
+     "fr": "96"
+    }
+   ],
+   "q": {
+    "ar": "سعر سلعة 100، خُفّض بنسبة 20% ثم رُفع السعر الجديد بنسبة 20%. ما السعر النهائي؟",
+    "en": "An item costs 100, its price is reduced by 20%, then the new price is raised by 20%. What is the final price?",
+    "fr": "Un article coûte 100, son prix baisse de 20 %, puis le nouveau prix augmente de 20 %. Quel est le prix final ?"
+   }
+  },
+  {
+   "answer": 3,
+   "explanation": {
+    "ar": "أخذ الماعز أولًا يترك الذئب مع الملفوف بأمان، أما غير ذلك فيترك زوجًا خطيرًا وحده.",
+    "en": "Taking the goat first leaves the wolf safely with the cabbage; any other choice leaves a dangerous pair alone.",
+    "fr": "Prendre la chèvre d'abord laisse le loup avec le chou en sécurité ; tout autre choix laisse une paire dangereuse seule."
+   },
+   "options": [
+    {
+     "ar": "الذئب",
+     "en": "The wolf",
+     "fr": "Le loup"
+    },
+    {
+     "ar": "الملفوف",
+     "en": "The cabbage",
+     "fr": "Le chou"
+    },
+    {
+     "ar": "لا شيء",
+     "en": "Nothing",
+     "fr": "Rien"
+    },
+    {
+     "ar": "الماعز",
+     "en": "The goat",
+     "fr": "La chèvre"
+    }
+   ],
+   "q": {
+    "ar": "فلاح معه ذئب وماعز وملفوف ويريد عبور نهر بقارب يحمل معه شيئًا واحدًا فقط، ولا يستطيع ترك الذئب مع الماعز ولا الماعز مع الملفوف وحدهما. ماذا يأخذ معه أولًا؟",
+    "en": "A farmer must cross a river with a wolf, a goat and a cabbage, in a boat that can carry only one of them, never leaving the wolf alone with the goat or the goat alone with the cabbage. What does he take first?",
+    "fr": "Un fermier doit traverser une rivière avec un loup, une chèvre et un chou, dans un bateau qui ne peut emporter qu'un seul des trois, sans jamais laisser le loup seul avec la chèvre ni la chèvre seule avec le chou. Que prend-il en premier ?"
+   }
+  },
+  {
+   "answer": 3,
+   "explanation": {
+    "ar": "كل حد يصف الحد قبله: 111221 تُقرأ ثلاث واحدات واثنان وواحد، أي 312211.",
+    "en": "Each term describes the one before: 111221 reads as three 1s, two 2s, one 1, giving 312211.",
+    "fr": "Chaque terme décrit le précédent : 111221 se lit trois 1, deux 2, un 1, soit 312211."
+   },
+   "options": [
+    {
+     "ar": "1112221",
+     "en": "1112221",
+     "fr": "1112221"
+    },
+    {
+     "ar": "122111",
+     "en": "122111",
+     "fr": "122111"
+    },
+    {
+     "ar": "311221",
+     "en": "311221",
+     "fr": "311221"
+    },
+    {
+     "ar": "312211",
+     "en": "312211",
+     "fr": "312211"
+    }
+   ],
+   "q": {
+    "ar": "ما الحد التالي في المتتالية: 1، 11، 21، 1211، 111221، ؟",
+    "en": "What is the next term in the sequence: 1, 11, 21, 1211, 111221, ?",
+    "fr": "Quel est le terme suivant de la suite : 1, 11, 21, 1211, 111221, ?"
+   }
+  },
+  {
+   "answer": 2,
+   "explanation": {
+    "ar": "القاعدة: الضرب في 2 ثم إضافة 1، 2، 3، 4 على التوالي، فيكون التالي 90 × 2 + 5 = 185.",
+    "en": "The rule is multiply by 2 then add 1, 2, 3, 4 in turn, so next is 90 × 2 + 5 = 185.",
+    "fr": "La règle : multiplier par 2 puis ajouter 1, 2, 3, 4 successivement, donc 90 × 2 + 5 = 185."
+   },
+   "options": [
+    {
+     "ar": "180",
+     "en": "180",
+     "fr": "180"
+    },
+    {
+     "ar": "181",
+     "en": "181",
+     "fr": "181"
+    },
+    {
+     "ar": "185",
+     "en": "185",
+     "fr": "185"
+    },
+    {
+     "ar": "184",
+     "en": "184",
+     "fr": "184"
+    }
+   ],
+   "q": {
+    "ar": "ما العدد التالي في المتتالية: 4، 9، 20، 43، 90، ؟",
+    "en": "What is the next number in the sequence: 4, 9, 20, 43, 90, ?",
+    "fr": "Quel est le nombre suivant dans la suite : 4, 9, 20, 43, 90, ?"
+   }
+  },
+  {
+   "answer": 2,
+   "explanation": {
+    "ar": "كل عدد يساوي السابق مضروبًا في (السابق − 1) زائد 1: ‏43 × 42 + 1 = 1807.",
+    "en": "Each number equals the previous one times (the previous one − 1) plus 1: 43 × 42 + 1 = 1807.",
+    "fr": "Chaque nombre vaut le précédent multiplié par (le précédent − 1) plus 1 : 43 × 42 + 1 = 1807."
+   },
+   "options": [
+    {
+     "ar": "1849",
+     "en": "1849",
+     "fr": "1849"
+    },
+    {
+     "ar": "1291",
+     "en": "1291",
+     "fr": "1291"
+    },
+    {
+     "ar": "1807",
+     "en": "1807",
+     "fr": "1807"
+    },
+    {
+     "ar": "1723",
+     "en": "1723",
+     "fr": "1723"
+    }
+   ],
+   "q": {
+    "ar": "ما العدد التالي في المتتالية: 2، 3، 7، 43، ؟",
+    "en": "What is the next number in the sequence: 2, 3, 7, 43, ?",
+    "fr": "Quel est le nombre suivant dans la suite : 2, 3, 7, 43, ?"
+   }
+  },
+  {
+   "answer": 3,
+   "explanation": {
+    "ar": "اختيارك الأول يصيب السيارة باحتمال 1/3 فقط، وفي الحالتين الأخريين يقودك التبديل إليها، فاحتمال الفوز بالتبديل 2/3.",
+    "en": "Your first pick hits the car with probability only 1/3; in the other two cases switching leads you to it, so switching wins with probability 2/3.",
+    "fr": "Ton premier choix ne vise la voiture qu'avec une probabilité de 1/3 ; dans les deux autres cas, changer te mène à elle, soit 2/3."
+   },
+   "options": [
+    {
+     "ar": "1/3",
+     "en": "1/3",
+     "fr": "1/3"
+    },
+    {
+     "ar": "1/2",
+     "en": "1/2",
+     "fr": "1/2"
+    },
+    {
+     "ar": "3/4",
+     "en": "3/4",
+     "fr": "3/4"
+    },
+    {
+     "ar": "2/3",
+     "en": "2/3",
+     "fr": "2/3"
+    }
+   ],
+   "q": {
+    "ar": "في مسابقة توجد 3 أبواب: خلف واحد سيارة وخلف الآخرين ماعزان. تختار بابًا، ثم يفتح المقدم الذي يعرف مكان السيارة بابًا آخر خلفه ماعز، ويعرض عليك تبديل اختيارك. ما احتمال الفوز بالسيارة إذا بدّلت؟",
+    "en": "In a game show there are 3 doors: behind one is a car and behind the other two are goats. You pick a door, then the host, who knows where the car is, opens another door hiding a goat and offers you the chance to switch. What is the probability of winning the car if you switch?",
+    "fr": "Dans un jeu, il y a 3 portes : derrière l'une une voiture, derrière les deux autres des chèvres. Tu choisis une porte, puis le présentateur, qui sait où est la voiture, ouvre une autre porte cachant une chèvre et te propose de changer. Quelle est la probabilité de gagner la voiture en changeant ?"
+   }
+  },
+  {
+   "answer": 0,
+   "explanation": {
+    "ar": "إذا كان B صادقًا كان C كاذبًا وكان قول A كاذبًا، فيتحقق شرط صادق واحد؛ أما الحالتان الأخريان فتعطيان صادقين أو صفرًا.",
+    "en": "If B tells the truth, then C lies and A's statement is false, giving exactly one truth-teller; the other cases give two or none.",
+    "fr": "Si B dit la vérité, alors C ment et l'affirmation de A est fausse : il y a bien un seul véridique ; les autres cas donnent deux véridiques ou zéro."
+   },
+   "options": [
+    {
+     "ar": "B",
+     "en": "B",
+     "fr": "B"
+    },
+    {
+     "ar": "A",
+     "en": "A",
+     "fr": "A"
+    },
+    {
+     "ar": "C",
+     "en": "C",
+     "fr": "C"
+    },
+    {
+     "ar": "لا أحد",
+     "en": "Nobody",
+     "fr": "Personne"
+    }
+   ],
+   "q": {
+    "ar": "ثلاثة أشخاص A وB وC، واحد منهم فقط يقول الحقيقة والآخران يكذبان. يقول A: «B كاذب»، ويقول B: «C كاذب»، ويقول C: «A وB كاذبان». من الصادق؟",
+    "en": "Three people A, B and C: exactly one tells the truth and the other two lie. A says: \"B is lying\", B says: \"C is lying\", C says: \"A and B are both lying\". Who tells the truth?",
+    "fr": "Trois personnes A, B et C : une seule dit la vérité, les deux autres mentent. A dit : « B ment », B dit : « C ment », C dit : « A et B mentent ». Qui dit la vérité ?"
+   }
+  },
+  {
+   "answer": 1,
+   "explanation": {
+    "ar": "عدد التوافيق: 8 × 7 × 6 ÷ (3 × 2 × 1) = 56.",
+    "en": "The number of combinations is 8 × 7 × 6 ÷ (3 × 2 × 1) = 56.",
+    "fr": "Le nombre de combinaisons est 8 × 7 × 6 ÷ (3 × 2 × 1) = 56."
+   },
+   "options": [
+    {
+     "ar": "24",
+     "en": "24",
+     "fr": "24"
+    },
+    {
+     "ar": "56",
+     "en": "56",
+     "fr": "56"
+    },
+    {
+     "ar": "336",
+     "en": "336",
+     "fr": "336"
+    },
+    {
+     "ar": "512",
+     "en": "512",
+     "fr": "512"
+    }
+   ],
+   "q": {
+    "ar": "بكم طريقة يمكن اختيار 3 طلاب من مجموعة فيها 8 طلاب، دون اعتبار الترتيب؟",
+    "en": "In how many ways can 3 students be chosen from a group of 8, ignoring order?",
+    "fr": "De combien de façons peut-on choisir 3 élèves parmi 8, sans tenir compte de l'ordre ?"
+   }
+  },
+  {
+   "answer": 1,
+   "explanation": {
+    "ar": "عدد التباديل: 5 × 4 × 3 × 2 × 1 = 120.",
+    "en": "The number of permutations is 5 × 4 × 3 × 2 × 1 = 120.",
+    "fr": "Le nombre de permutations est 5 × 4 × 3 × 2 × 1 = 120."
+   },
+   "options": [
+    {
+     "ar": "25",
+     "en": "25",
+     "fr": "25"
+    },
+    {
+     "ar": "120",
+     "en": "120",
+     "fr": "120"
+    },
+    {
+     "ar": "60",
+     "en": "60",
+     "fr": "60"
+    },
+    {
+     "ar": "720",
+     "en": "720",
+     "fr": "720"
+    }
+   ],
+   "q": {
+    "ar": "بكم ترتيب مختلف يمكن وضع 5 كتب مختلفة على رف واحد؟",
+    "en": "In how many different orders can 5 different books be arranged on a shelf?",
+    "fr": "De combien de façons différentes peut-on ranger 5 livres différents sur une étagère ?"
+   }
+  },
+  {
+   "answer": 1,
+   "explanation": {
+    "ar": "النتيجة الوحيدة بلا وجه هي ظهور الظهر على القطع الثلاث باحتمال 1/8، فيكون احتمال وجه واحد على الأقل 1 − 1/8 = 7/8.",
+    "en": "The only outcome with no heads is three tails, with probability 1/8, so the probability of at least one head is 1 − 1/8 = 7/8.",
+    "fr": "Le seul résultat sans face est trois fois pile, de probabilité 1/8 ; la probabilité d'au moins un face est donc 1 − 1/8 = 7/8."
+   },
+   "options": [
+    {
+     "ar": "1/8",
+     "en": "1/8",
+     "fr": "1/8"
+    },
+    {
+     "ar": "7/8",
+     "en": "7/8",
+     "fr": "7/8"
+    },
+    {
+     "ar": "3/8",
+     "en": "3/8",
+     "fr": "3/8"
+    },
+    {
+     "ar": "1/2",
+     "en": "1/2",
+     "fr": "1/2"
+    }
+   ],
+   "q": {
+    "ar": "عند رمي 3 قطع نقدية عادلة، ما احتمال ظهور الوجه مرة واحدة على الأقل؟",
+    "en": "When 3 fair coins are tossed, what is the probability of getting heads at least once?",
+    "fr": "Quand on lance 3 pièces équilibrées, quelle est la probabilité d'obtenir face au moins une fois ?"
+   }
+  },
+  {
+   "answer": 0,
+   "explanation": {
+    "ar": "الأزواج المناسبة هي (4،6) و(5،5) و(6،4): ثلاث نتائج من 36، فالاحتمال 3/36 = 1/12.",
+    "en": "The favourable pairs are (4,6), (5,5) and (6,4): three outcomes out of 36, so 3/36 = 1/12.",
+    "fr": "Les paires favorables sont (4,6), (5,5) et (6,4) : 3 résultats sur 36, soit 3/36 = 1/12."
+   },
+   "options": [
+    {
+     "ar": "1/12",
+     "en": "1/12",
+     "fr": "1/12"
+    },
+    {
+     "ar": "1/36",
+     "en": "1/36",
+     "fr": "1/36"
+    },
+    {
+     "ar": "1/6",
+     "en": "1/6",
+     "fr": "1/6"
+    },
+    {
+     "ar": "5/36",
+     "en": "5/36",
+     "fr": "5/36"
+    }
+   ],
+   "q": {
+    "ar": "عند رمي حجري نرد عادلين، ما احتمال أن يكون مجموع العددين 10؟",
+    "en": "When two fair dice are rolled, what is the probability that the sum is 10?",
+    "fr": "Quand on lance deux dés équilibrés, quelle est la probabilité que la somme soit 10 ?"
+   }
+  },
+  {
+   "answer": 1,
+   "explanation": {
+    "ar": "من يدرس مادة واحدة على الأقل: 18 + 15 − 8 = 25، فيبقى 30 − 25 = 5 طلاب.",
+    "en": "Those studying at least one subject number 18 + 15 − 8 = 25, leaving 30 − 25 = 5.",
+    "fr": "Ceux qui étudient au moins une matière sont 18 + 15 − 8 = 25, il en reste 30 − 25 = 5."
+   },
+   "options": [
+    {
+     "ar": "3",
+     "en": "3",
+     "fr": "3"
+    },
+    {
+     "ar": "5",
+     "en": "5",
+     "fr": "5"
+    },
+    {
+     "ar": "7",
+     "en": "7",
+     "fr": "7"
+    },
+    {
+     "ar": "10",
+     "en": "10",
+     "fr": "10"
+    }
+   ],
+   "q": {
+    "ar": "في فصل فيه 30 طالبًا: 18 يدرسون الرياضيات، و15 يدرسون الفيزياء، و8 يدرسون المادتين معًا. كم طالبًا لا يدرس أيًّا منهما؟",
+    "en": "In a class of 30 students, 18 study mathematics, 15 study physics, and 8 study both. How many students study neither?",
+    "fr": "Dans une classe de 30 élèves, 18 étudient les mathématiques, 15 la physique et 8 les deux matières. Combien d'élèves n'étudient ni l'une ni l'autre ?"
+   }
+  },
+  {
+   "answer": 2,
+   "explanation": {
+    "ar": "في أسوأ حال تسحب 3 جوارب بألوان مختلفة، والرابعة لا بد أن تطابق إحداها.",
+    "en": "In the worst case the first 3 socks are all different colours, and the fourth must match one of them.",
+    "fr": "Dans le pire des cas, les 3 premières chaussettes sont de couleurs différentes et la quatrième correspond forcément à l'une d'elles."
+   },
+   "options": [
+    {
+     "ar": "2",
+     "en": "2",
+     "fr": "2"
+    },
+    {
+     "ar": "3",
+     "en": "3",
+     "fr": "3"
+    },
+    {
+     "ar": "4",
+     "en": "4",
+     "fr": "4"
+    },
+    {
+     "ar": "6",
+     "en": "6",
+     "fr": "6"
+    }
+   ],
+   "q": {
+    "ar": "في درج مظلم جوارب من 3 ألوان. ما أقل عدد من الجوارب يجب سحبه لضمان الحصول على زوج من اللون نفسه؟",
+    "en": "A dark drawer holds socks of 3 colours. What is the minimum number of socks you must draw to guarantee a matching pair?",
+    "fr": "Un tiroir sombre contient des chaussettes de 3 couleurs. Combien de chaussettes faut-il tirer au minimum pour garantir une paire de la même couleur ?"
+   }
+  },
+  {
+   "answer": 3,
+   "explanation": {
+    "ar": "من كل رأس تخرج 7 أقطار، والمجموع 10 × 7 ÷ 2 = 35 لأن كل قطر حُسب مرتين.",
+    "en": "From each vertex 7 diagonals can be drawn, giving 10 × 7 ÷ 2 = 35, since each diagonal is counted twice.",
+    "fr": "De chaque sommet partent 7 diagonales, soit 10 × 7 ÷ 2 = 35, car chacune est comptée deux fois."
+   },
+   "options": [
+    {
+     "ar": "20",
+     "en": "20",
+     "fr": "20"
+    },
+    {
+     "ar": "30",
+     "en": "30",
+     "fr": "30"
+    },
+    {
+     "ar": "45",
+     "en": "45",
+     "fr": "45"
+    },
+    {
+     "ar": "35",
+     "en": "35",
+     "fr": "35"
+    }
+   ],
+   "q": {
+    "ar": "كم قطرًا في مضلع منتظم له 10 أضلاع؟",
+    "en": "How many diagonals does a regular polygon with 10 sides have?",
+    "fr": "Combien de diagonales possède un polygone régulier à 10 côtés ?"
+   }
+  },
+  {
+   "answer": 1,
+   "explanation": {
+    "ar": "مجموع قوى العدد 2 حتى 512 يساوي ضعف الحد الأخير ناقص 1: ‏1024 − 1 = 1023.",
+    "en": "The sum of the powers of 2 up to 512 equals twice the last term minus 1: 1024 − 1 = 1023.",
+    "fr": "La somme des puissances de 2 jusqu'à 512 vaut le double du dernier terme moins 1 : 1024 − 1 = 1023."
+   },
+   "options": [
+    {
+     "ar": "512",
+     "en": "512",
+     "fr": "512"
+    },
+    {
+     "ar": "1023",
+     "en": "1023",
+     "fr": "1023"
+    },
+    {
+     "ar": "1024",
+     "en": "1024",
+     "fr": "1024"
+    },
+    {
+     "ar": "2047",
+     "en": "2047",
+     "fr": "2047"
+    }
+   ],
+   "q": {
+    "ar": "ما مجموع: 1 + 2 + 4 + 8 + ... + 512؟",
+    "en": "What is the sum: 1 + 2 + 4 + 8 + ... + 512?",
+    "fr": "Quelle est la somme : 1 + 2 + 4 + 8 + ... + 512 ?"
+   }
+  },
+  {
+   "answer": 1,
+   "explanation": {
+    "ar": "الأصفار تأتي من عوامل 5: ‏100 ÷ 5 = 20، زائد 100 ÷ 25 = 4، فيكون المجموع 24.",
+    "en": "The zeros come from factors of 5: 100 ÷ 5 = 20, plus 100 ÷ 25 = 4, giving 24 in total.",
+    "fr": "Les zéros viennent des facteurs 5 : 100 ÷ 5 = 20, plus 100 ÷ 25 = 4, soit 24 au total."
+   },
+   "options": [
+    {
+     "ar": "10",
+     "en": "10",
+     "fr": "10"
+    },
+    {
+     "ar": "24",
+     "en": "24",
+     "fr": "24"
+    },
+    {
+     "ar": "20",
+     "en": "20",
+     "fr": "20"
+    },
+    {
+     "ar": "25",
+     "en": "25",
+     "fr": "25"
+    }
+   ],
+   "q": {
+    "ar": "كم صفرًا في نهاية العدد 100! (مضروب 100)؟",
+    "en": "How many zeros are at the end of the number 100! (100 factorial)?",
+    "fr": "Combien de zéros y a-t-il à la fin du nombre 100! (factorielle de 100) ?"
+   }
+  },
+  {
+   "answer": 0,
+   "explanation": {
+    "ar": "عقرب الدقائق عند 120 درجة، وعقرب الساعات عند 7 × 30 + 10 = 220 درجة، والفرق 100 درجة.",
+    "en": "The minute hand is at 120 degrees and the hour hand at 7 × 30 + 10 = 220 degrees, a difference of 100 degrees.",
+    "fr": "La grande aiguille est à 120 degrés, la petite à 7 × 30 + 10 = 220 degrés : l'écart est 100 degrés."
+   },
+   "options": [
+    {
+     "ar": "100 درجة",
+     "en": "100 degrees",
+     "fr": "100 degrés"
+    },
+    {
+     "ar": "90 درجة",
+     "en": "90 degrees",
+     "fr": "90 degrés"
+    },
+    {
+     "ar": "110 درجات",
+     "en": "110 degrees",
+     "fr": "110 degrés"
+    },
+    {
+     "ar": "120 درجة",
+     "en": "120 degrees",
+     "fr": "120 degrés"
+    }
+   ],
+   "q": {
+    "ar": "ما قياس الزاوية الصغرى بين عقربي الساعة عند السابعة وعشرين دقيقة تمامًا؟",
+    "en": "What is the smaller angle between the hands of a clock at exactly twenty past seven?",
+    "fr": "Quel est le plus petit angle entre les aiguilles d'une horloge à sept heures vingt précises ?"
+   }
+  },
+  {
+   "answer": 1,
+   "explanation": {
+    "ar": "المعدل الصافي في الساعة: 1/6 + 1/4 − 1/12 = 1/3 من الخزان، فيمتلئ في 3 ساعات.",
+    "en": "The net rate per hour is 1/6 + 1/4 − 1/12 = 1/3 of the tank, so it fills in 3 hours.",
+    "fr": "Le débit net par heure est 1/6 + 1/4 − 1/12 = 1/3 du réservoir, donc il se remplit en 3 heures."
+   },
+   "options": [
+    {
+     "ar": "ساعتان",
+     "en": "2 hours",
+     "fr": "2 heures"
+    },
+    {
+     "ar": "3 ساعات",
+     "en": "3 hours",
+     "fr": "3 heures"
+    },
+    {
+     "ar": "4 ساعات",
+     "en": "4 hours",
+     "fr": "4 heures"
+    },
+    {
+     "ar": "6 ساعات",
+     "en": "6 hours",
+     "fr": "6 heures"
+    }
+   ],
+   "q": {
+    "ar": "يملأ أنبوب خزانًا في 6 ساعات، ويملؤه آخر في 4 ساعات، بينما يفرغه مصرف في 12 ساعة. إذا فُتحت الثلاثة معًا والخزان فارغ، فبعد كم ساعة يمتلئ؟",
+    "en": "One pipe fills a tank in 6 hours, another fills it in 4 hours, while a drain empties it in 12 hours. If all three are open together with the tank empty, in how many hours will it be full?",
+    "fr": "Un tuyau remplit un réservoir en 6 heures, un autre en 4 heures, tandis qu'une vidange le vide en 12 heures. Si les trois sont ouverts ensemble, réservoir vide, en combien d'heures sera-t-il plein ?"
+   }
+  },
+  {
+   "answer": 2,
+   "explanation": {
+    "ar": "عمر الابن الآن 10 سنوات والأب 40، وبعد 20 سنة يصبحان 30 و60، أي الضعف.",
+    "en": "The son is 10 and the father 40; in 20 years they will be 30 and 60, exactly double.",
+    "fr": "Le fils a 10 ans et le père 40 ; dans 20 ans ils auront 30 et 60 ans, soit le double."
+   },
+   "options": [
+    {
+     "ar": "32 سنة",
+     "en": "32 years old",
+     "fr": "32 ans"
+    },
+    {
+     "ar": "36 سنة",
+     "en": "36 years old",
+     "fr": "36 ans"
+    },
+    {
+     "ar": "40 سنة",
+     "en": "40 years old",
+     "fr": "40 ans"
+    },
+    {
+     "ar": "48 سنة",
+     "en": "48 years old",
+     "fr": "48 ans"
+    }
+   ],
+   "q": {
+    "ar": "عمر أب الآن أربعة أمثال عمر ابنه، وبعد 20 سنة سيصبح عمره ضعف عمر ابنه. كم عمر الأب الآن؟",
+    "en": "A father's age is now four times his son's age, and in 20 years it will be twice his son's age. How old is the father now?",
+    "fr": "L'âge d'un père vaut aujourd'hui quatre fois celui de son fils, et dans 20 ans il vaudra le double. Quel est l'âge du père aujourd'hui ?"
+   }
+  },
+  {
+   "answer": 3,
+   "explanation": {
+    "ar": "العدد 23 يحقق الشروط: 23 = 3×7+2، و23 = 5×4+3، و23 = 7×3+2، ولا عدد موجب أصغر منه يحققها كلها.",
+    "en": "23 satisfies the conditions: 23 = 3×7+2, 23 = 5×4+3 and 23 = 7×3+2, and no smaller positive number satisfies them all.",
+    "fr": "23 remplit les conditions : 23 = 3×7+2, 23 = 5×4+3 et 23 = 7×3+2, et aucun nombre positif plus petit ne les remplit toutes."
+   },
+   "options": [
+    {
+     "ar": "8",
+     "en": "8",
+     "fr": "8"
+    },
+    {
+     "ar": "13",
+     "en": "13",
+     "fr": "13"
+    },
+    {
+     "ar": "38",
+     "en": "38",
+     "fr": "38"
+    },
+    {
+     "ar": "23",
+     "en": "23",
+     "fr": "23"
+    }
+   ],
+   "q": {
+    "ar": "ما أصغر عدد موجب يترك باقي 2 عند قسمته على 3، وباقي 3 عند قسمته على 5، وباقي 2 عند قسمته على 7؟",
+    "en": "What is the smallest positive number that leaves a remainder of 2 when divided by 3, a remainder of 3 when divided by 5, and a remainder of 2 when divided by 7?",
+    "fr": "Quel est le plus petit nombre positif qui laisse un reste de 2 quand on le divise par 3, un reste de 3 quand on le divise par 5 et un reste de 2 quand on le divise par 7 ?"
+   }
+  },
+  {
+   "answer": 3,
+   "explanation": {
+    "ar": "الترتيبان الممكنان هما B A D C أو D C B A، والثاني يجعل A أخيرًا فهو مستبعد، فيقف B أولًا.",
+    "en": "The two possible orders are B A D C and D C B A; the second puts A last, so it is excluded and B stands first.",
+    "fr": "Les deux ordres possibles sont B A D C ou D C B A ; le second place A en dernier, il est donc exclu, et B est premier."
+   },
+   "options": [
+    {
+     "ar": "A",
+     "en": "A",
+     "fr": "A"
+    },
+    {
+     "ar": "C",
+     "en": "C",
+     "fr": "C"
+    },
+    {
+     "ar": "D",
+     "en": "D",
+     "fr": "D"
+    },
+    {
+     "ar": "B",
+     "en": "B",
+     "fr": "B"
+    }
+   ],
+   "q": {
+    "ar": "أربعة أشخاص A وB وC وD يقفون في صف واحد: B قبل A مباشرة، وC بعد D مباشرة، وA ليس في آخر الصف. من يقف أولًا؟",
+    "en": "Four people A, B, C and D stand in a line: B is immediately before A, C is immediately after D, and A is not last. Who stands first?",
+    "fr": "Quatre personnes A, B, C et D sont en file : B est juste avant A, C est juste après D, et A n'est pas le dernier. Qui est en tête de la file ?"
+   }
+  },
+  {
+   "answer": 0,
+   "explanation": {
+    "ar": "يعبر 1 و2 في دقيقتين، يعود 1 في دقيقة، يعبر 7 و10 في 10 دقائق، يعود 2 في دقيقتين، ثم يعبر 1 و2 في دقيقتين: المجموع 17 دقيقة.",
+    "en": "1 and 2 cross in 2 minutes, 1 returns in 1 minute, 7 and 10 cross in 10 minutes, 2 returns in 2 minutes, then 1 and 2 cross in 2 minutes: 17 minutes in total.",
+    "fr": "1 et 2 traversent en 2 minutes, 1 revient en 1 minute, 7 et 10 traversent en 10 minutes, 2 revient en 2 minutes, puis 1 et 2 traversent en 2 minutes : total 17 minutes."
+   },
+   "options": [
+    {
+     "ar": "17 دقيقة",
+     "en": "17 minutes",
+     "fr": "17 minutes"
+    },
+    {
+     "ar": "19 دقيقة",
+     "en": "19 minutes",
+     "fr": "19 minutes"
+    },
+    {
+     "ar": "20 دقيقة",
+     "en": "20 minutes",
+     "fr": "20 minutes"
+    },
+    {
+     "ar": "21 دقيقة",
+     "en": "21 minutes",
+     "fr": "21 minutes"
+    }
+   ],
+   "q": {
+    "ar": "أربعة أشخاص يحتاجون 1 و2 و7 و10 دقائق لعبور جسر، ولا يعبره أكثر من شخصين معًا، ومعهم مصباح واحد يجب أن يحمله العابرون، وسرعة الاثنين هي سرعة الأبطأ. ما أقل زمن لعبورهم جميعًا؟",
+    "en": "Four people take 1, 2, 7 and 10 minutes to cross a bridge. At most two can cross at a time, with a single torch that the crossers must carry, and a pair moves at the slower person's speed. What is the minimum time for all of them to cross?",
+    "fr": "Quatre personnes mettent 1, 2, 7 et 10 minutes pour traverser un pont. Au plus deux peuvent traverser à la fois, avec une seule lampe que les passants doivent porter, et le couple avance à la vitesse du plus lent. Quel est le temps minimal pour que tous traversent ?"
+   }
+  }
+ ]
+}
